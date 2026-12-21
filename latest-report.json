@@ -1,5 +1,48 @@
 {
-  "approved": [],
+  "approved": [
+    {
+      "slug": "textbooks-from-different-decades-narrating-the-same-war",
+      "title": "Textbooks from Different Decades Narrating the Same War: A Comparison Protocol",
+      "discipline": "History",
+      "bncc": "EM13CHS203",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T16:01:58Z",
+      "published_long": "21 December 2026, 16:01 UTC (GMT)",
+      "abstract": "The objective of this article is to explain how history textbooks published in different decades can narrate the same war in markedly different ways, and to offer a replicable approach for comparing those narratives without treating any single edition as a transparent window on the past. The approach combines textbook research, collective memory theory, and historical thinking: it specifies how to select editions across decades, how to code actors, causes, victims, heroes, images, maps, exercises, and silences, and how to separate factual correction from changes in moral framing and national identity. The main result is a five-layer reading grid that distinguishes chronology, agency, suffering, responsibility, and closure, together with two synthesis tables that make decade-by-decade comparison auditable in classroom and research settings. The article concludes that differences between editions are themselves historical evidence. When students compare how a war begins, who acts, who suffers, who is blamed, and how the story ends, they learn both about the war and about the societies that later chose how to remember it in school.",
+      "keywords": [
+        "history textbooks",
+        "war narratives",
+        "collective memory",
+        "multiperspectivity",
+        "historical thinking",
+        "textbook comparison"
+      ],
+      "code": "WsoJQLzqZq7l"
+    },
+    {
+      "slug": "uruguay-womens-suffrage-1932-before-larger-south-american-neighbors",
+      "title": "Uruguay 1932 Women Suffrage Law Before Its Larger South American Neighbors",
+      "discipline": "History",
+      "bncc": "EM13CHS603",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T15:49:52Z",
+      "published_long": "21 December 2026, 15:49 UTC (GMT)",
+      "abstract": "The objective of this article is to explain why Uruguay recognized women's suffrage in December 1932, before most larger South American neighbors, yet women first voted in a national election only in 1938. The approach is a comparative historical review that separates organized campaigning, legislation, constitutional confirmation, first voting, and first parliamentary representation. The analysis synthesizes scholarship on Uruguayan feminism, Latin American women's movements, suffrage diffusion, and women's political representation, and compares Uruguay with Ecuador, Brazil, Argentina, Chile, and later cases. The main result is that early legislation came from a convergence of feminist organization, a reformist state language of social protection, Pan-American and international legitimacy, and party calculations that made inclusion seem manageable. The Terra coup of 1933 then interrupted electoral continuity, so formal rights preceded exercised rights by six years. The article concludes that suffrage should be studied as a sequence of institutional gates rather than a single date. Uruguay was early in law, slower in practice, and still later in representation, a pattern that clarifies both the achievement and the limits of formal democratic inclusion.",
+      "keywords": [
+        "women's suffrage",
+        "Uruguay",
+        "feminism",
+        "citizenship",
+        "Latin America",
+        "political representation"
+      ],
+      "code": "9aIHIxKensTt"
+    }
+  ],
   "rejected": [
     {
       "file": "blacksmith-tools-colonial-mining-town-mechanical-trades-history-review.json",
@@ -63,21 +106,17 @@
         "PDF missing title: expected text \"Uruguay Approved Women's Vote in 1932: Early Suffrage, Parties and Citizenship i\" not found in extracted PDF text"
       ],
       "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: uruguay-womens-vote-1932-early-suffrage-south-america-history-review | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF missing title: expected text \"Uruguay Approved Women's Vote in 1932: Early Suffrage, Parties and Citizenship i\" not found in extracted PDF text\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "valve-radio-working-class-living-room-sao-paulo-1955-domestic-sociability.json",
-      "reasons": [
-        "title too similar to published 'valve-radio-living-room-sao-paulo-working-class-1955-sociability-history-review' (title word overlap 79%/65%, must be under 50%; shared words: ['1955', 'a', 'class', 'in', 'living', 'radio', 'room', 'sociability', 'the', 'valve', 'working']); choose a genuinely different topic/title, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: valve-radio-working-class-living-room-sao-paulo-1955-domestic-sociability | discipline: History | article_type: case-study\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'valve-radio-living-room-sao-paulo-working-class-1955-sociability-history-review' (title word overlap 79%/65%, must be under 50%; shared words: ['1955', 'a', 'class', 'in', 'living', 'radio', 'room', 'sociability', 'the', 'valve', 'working']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 420157,
+  "batch_inbox_bytes": 465589,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-WsoJQLzqZq7l",
+    "Dragonfly-9aIHIxKensTt"
+  ]
 }
