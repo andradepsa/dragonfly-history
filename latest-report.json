@@ -1,46 +1,46 @@
 {
   "approved": [
     {
-      "slug": "national-census-forms-and-who-counts-as-a-brazilian-household",
-      "title": "National Census Forms and Who Counts as a Brazilian Household",
-      "discipline": "History",
-      "bncc": "EM13CHS603",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T17:20:00Z",
-      "published_long": "21 December 2026, 17:20 UTC (GMT)",
-      "abstract": "The objective of this article is to explain how national census forms decided who counts as a Brazilian household between the first census of 1872 and the census of 2022. The problem is that a household looks natural, yet every census had to define it before counting it. A dwelling, a family, a group sharing meals and a person living alone are different units. Brazilian forms moved among these meanings while the state changed around them. Drawing on census instructions, institutional histories and the historiography of classification, the article argues that the household was a political and technical compromise. It linked an address that enumerators could visit to relationships that officials could tabulate. The method is a structured historical comparison of definitions, categories and enumeration rules across census rounds. The results show three durable tensions: residence against kinship, the head or responsible person against equal members, and universal forms against peoples whose collective life fitted them badly. Indigenous self-identification from 1991 and quilombola identification in 2022 partly corrected the last tension. Census forms therefore did not merely record Brazilian households. They taught the state, and Brazilians themselves, which forms of living together became visible as a household.",
-      "keywords": [
-        "Brazilian census",
-        "household definition",
-        "domicilio",
-        "IBGE",
-        "classification",
-        "quilombola"
-      ],
-      "code": "pJcaEPlvq2uQ"
-    },
-    {
-      "slug": "railway-station-clocks-and-standard-time-in-brazilian-cities",
-      "title": "Railway Station Clocks and the Making of Standard Time in Brazilian Cities",
+      "slug": "public-libraries-reading-rooms-brazilian-capitals-1870-1930",
+      "title": "Public Libraries and Reading Rooms in Brazilian Capitals, 1870-1930: Access, Sociability and the State",
       "discipline": "History",
       "bncc": "EM13CHS203",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T17:20:00Z",
-      "published_long": "21 December 2026, 17:20 UTC (GMT)",
-      "abstract": "The objective of this article is to explain how railway station clocks helped turn standard time from an astronomical convention into an everyday civic habit in Brazilian cities between the opening of the first railways and the legal reform of 1913-1914. The problem addressed is a familiar paradox: Brazil adopted Greenwich-based legal time relatively late, in 1913, yet urban passengers, merchants, telegraph operators and railway workers had already been learning to live by shared, non-local hours for decades. Drawing on the historiography of time discipline, standard time and global time reform, and on Brazilian legal and institutional sources, the article argues that the station clock was the visible mediator between three different regimes: local solar time, company railway time and national legal time. The method is a structured historical comparison, and the contribution is a new framework: a reading protocol that treats the clock tower, the timetable, the telegraph signal and the law as one connected system rather than as separate inventions. The results show that standardisation succeeded in Brazil not when a decree was signed, but when the hour displayed above the platform became the hour by which strangers could safely make appointments, catch trains and organise work across a continental territory. Railway station clocks therefore deserve a central place in the history of standard time in Brazilian cities.",
+      "published_at": "2026-12-21T18:47:00Z",
+      "published_long": "21 December 2026, 18:47 UTC (GMT)",
+      "abstract": "The objective of this review is to explain who could actually use public libraries and reading rooms in Brazilian provincial and state capitals between 1870 and 1930. The approach compares institutional forms, subscription rules, catalogues, opening hours, collections and intended publics across the secondary literature. It treats access as a layered historical problem rather than a foundation date. Legal permission, money, distance, time, literacy, gender respectability and racial hierarchy could each close a formally open door. The main result is that sociability and gatekeeping grew together in these rooms. Reading cabinets built professional, immigrant and literary networks while fees and conduct rules filtered their membership. Popular libraries promised instruction for workers, yet paternalist sponsors distrusted the novels readers preferred. Women entered collections, memberships and separate reading rooms before they gained equal civic standing. State sponsorship expanded buildings and reports, but funding remained uneven and no national public library system existed by 1930. The conclusion is that Brazilian capitals created a real reading infrastructure whose public character was negotiated daily. This original synthesis advances the field by joining access, sociability, women, workers and the state in one comparative framework.",
       "keywords": [
-        "standard time",
-        "railway station clocks",
-        "Brazilian cities",
-        "legal time",
-        "time discipline",
-        "Henrique Morize"
+        "public libraries",
+        "reading rooms",
+        "brazilian capitals",
+        "women readers",
+        "workers",
+        "literate sociability"
       ],
-      "code": "iQqVs6jJABqb"
+      "code": "g7XaJ4CEZdhs"
+    },
+    {
+      "slug": "street-lighting-night-watchmen-brazilian-towns-1850-1920",
+      "title": "Street Lighting, Night Watchmen, and the Fear of Darkness in Brazilian Towns, 1850-1920",
+      "discipline": "History",
+      "bncc": "EM13CHS104",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:47:00Z",
+      "published_long": "21 December 2026, 18:47 UTC (GMT)",
+      "abstract": "The objective of this review is to explain how street lighting, night watchmen, and the fear of darkness reshaped Brazilian towns between 1850 and 1920. The method compares scholarship on curfews and policing with histories of oil, gas, and electric light. It also reads urban reform, domestic service, and elite sociability as evidence about who could use streets after sunset. The main result is that illumination never simply defeated darkness in a straight line. Oil lamps depended on lamplighters, gas networks depended on concessions and coal, and electric systems depended on companies, tariffs, and municipal contracts. Each technology therefore created new night work while promising order, safety, and modern prestige. Watchmen, police patrols, servants, vendors, and enslaved or free Black residents negotiated that promise in unequal ways. Fear of darkness survived brighter avenues because light was uneven, rules were selective, and respectability remained a social judgment. The conclusion is that modernity after dark should be measured by access, labor, and rights, not only by lamp counts. This novel contribution links lighting history to the history of night work and unequal citizenship in Brazil.",
+      "keywords": [
+        "street lighting",
+        "night watchmen",
+        "fear of darkness",
+        "brazilian towns",
+        "urban modernity",
+        "night work"
+      ],
+      "code": "RuiqeRgVpssl"
     }
   ],
   "rejected": [
@@ -111,12 +111,12 @@
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 466359,
+  "batch_inbox_bytes": 472440,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-pJcaEPlvq2uQ",
-    "Dragonfly-iQqVs6jJABqb"
+    "Dragonfly-g7XaJ4CEZdhs",
+    "Dragonfly-RuiqeRgVpssl"
   ]
 }
