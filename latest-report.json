@@ -1,46 +1,46 @@
 {
   "approved": [
     {
-      "slug": "textbooks-from-different-decades-narrating-the-same-war",
-      "title": "Textbooks from Different Decades Narrating the Same War: A Comparison Protocol",
-      "discipline": "History",
-      "bncc": "EM13CHS203",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T16:01:58Z",
-      "published_long": "21 December 2026, 16:01 UTC (GMT)",
-      "abstract": "The objective of this article is to explain how history textbooks published in different decades can narrate the same war in markedly different ways, and to offer a replicable approach for comparing those narratives without treating any single edition as a transparent window on the past. The approach combines textbook research, collective memory theory, and historical thinking: it specifies how to select editions across decades, how to code actors, causes, victims, heroes, images, maps, exercises, and silences, and how to separate factual correction from changes in moral framing and national identity. The main result is a five-layer reading grid that distinguishes chronology, agency, suffering, responsibility, and closure, together with two synthesis tables that make decade-by-decade comparison auditable in classroom and research settings. The article concludes that differences between editions are themselves historical evidence. When students compare how a war begins, who acts, who suffers, who is blamed, and how the story ends, they learn both about the war and about the societies that later chose how to remember it in school.",
-      "keywords": [
-        "history textbooks",
-        "war narratives",
-        "collective memory",
-        "multiperspectivity",
-        "historical thinking",
-        "textbook comparison"
-      ],
-      "code": "WsoJQLzqZq7l"
-    },
-    {
-      "slug": "uruguay-womens-suffrage-1932-before-larger-south-american-neighbors",
-      "title": "Uruguay 1932 Women Suffrage Law Before Its Larger South American Neighbors",
+      "slug": "national-census-forms-and-who-counts-as-a-brazilian-household",
+      "title": "National Census Forms and Who Counts as a Brazilian Household",
       "discipline": "History",
       "bncc": "EM13CHS603",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T15:49:52Z",
-      "published_long": "21 December 2026, 15:49 UTC (GMT)",
-      "abstract": "The objective of this article is to explain why Uruguay recognized women's suffrage in December 1932, before most larger South American neighbors, yet women first voted in a national election only in 1938. The approach is a comparative historical review that separates organized campaigning, legislation, constitutional confirmation, first voting, and first parliamentary representation. The analysis synthesizes scholarship on Uruguayan feminism, Latin American women's movements, suffrage diffusion, and women's political representation, and compares Uruguay with Ecuador, Brazil, Argentina, Chile, and later cases. The main result is that early legislation came from a convergence of feminist organization, a reformist state language of social protection, Pan-American and international legitimacy, and party calculations that made inclusion seem manageable. The Terra coup of 1933 then interrupted electoral continuity, so formal rights preceded exercised rights by six years. The article concludes that suffrage should be studied as a sequence of institutional gates rather than a single date. Uruguay was early in law, slower in practice, and still later in representation, a pattern that clarifies both the achievement and the limits of formal democratic inclusion.",
+      "published_at": "2026-12-21T17:20:00Z",
+      "published_long": "21 December 2026, 17:20 UTC (GMT)",
+      "abstract": "The objective of this article is to explain how national census forms decided who counts as a Brazilian household between the first census of 1872 and the census of 2022. The problem is that a household looks natural, yet every census had to define it before counting it. A dwelling, a family, a group sharing meals and a person living alone are different units. Brazilian forms moved among these meanings while the state changed around them. Drawing on census instructions, institutional histories and the historiography of classification, the article argues that the household was a political and technical compromise. It linked an address that enumerators could visit to relationships that officials could tabulate. The method is a structured historical comparison of definitions, categories and enumeration rules across census rounds. The results show three durable tensions: residence against kinship, the head or responsible person against equal members, and universal forms against peoples whose collective life fitted them badly. Indigenous self-identification from 1991 and quilombola identification in 2022 partly corrected the last tension. Census forms therefore did not merely record Brazilian households. They taught the state, and Brazilians themselves, which forms of living together became visible as a household.",
       "keywords": [
-        "women's suffrage",
-        "Uruguay",
-        "feminism",
-        "citizenship",
-        "Latin America",
-        "political representation"
+        "Brazilian census",
+        "household definition",
+        "domicilio",
+        "IBGE",
+        "classification",
+        "quilombola"
       ],
-      "code": "9aIHIxKensTt"
+      "code": "pJcaEPlvq2uQ"
+    },
+    {
+      "slug": "railway-station-clocks-and-standard-time-in-brazilian-cities",
+      "title": "Railway Station Clocks and the Making of Standard Time in Brazilian Cities",
+      "discipline": "History",
+      "bncc": "EM13CHS203",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T17:20:00Z",
+      "published_long": "21 December 2026, 17:20 UTC (GMT)",
+      "abstract": "The objective of this article is to explain how railway station clocks helped turn standard time from an astronomical convention into an everyday civic habit in Brazilian cities between the opening of the first railways and the legal reform of 1913-1914. The problem addressed is a familiar paradox: Brazil adopted Greenwich-based legal time relatively late, in 1913, yet urban passengers, merchants, telegraph operators and railway workers had already been learning to live by shared, non-local hours for decades. Drawing on the historiography of time discipline, standard time and global time reform, and on Brazilian legal and institutional sources, the article argues that the station clock was the visible mediator between three different regimes: local solar time, company railway time and national legal time. The method is a structured historical comparison, and the contribution is a new framework: a reading protocol that treats the clock tower, the timetable, the telegraph signal and the law as one connected system rather than as separate inventions. The results show that standardisation succeeded in Brazil not when a decree was signed, but when the hour displayed above the platform became the hour by which strangers could safely make appointments, catch trains and organise work across a continental territory. Railway station clocks therefore deserve a central place in the history of standard time in Brazilian cities.",
+      "keywords": [
+        "standard time",
+        "railway station clocks",
+        "Brazilian cities",
+        "legal time",
+        "time discipline",
+        "Henrique Morize"
+      ],
+      "code": "iQqVs6jJABqb"
     }
   ],
   "rejected": [
@@ -111,12 +111,12 @@
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 465589,
+  "batch_inbox_bytes": 466359,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-WsoJQLzqZq7l",
-    "Dragonfly-9aIHIxKensTt"
+    "Dragonfly-pJcaEPlvq2uQ",
+    "Dragonfly-iQqVs6jJABqb"
   ]
 }
