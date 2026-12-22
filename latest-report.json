@@ -1,12 +1,56 @@
 {
-  "approved": [],
+  "approved": [
+    {
+      "slug": "night-watchmen-lantern-rounds-and-the-sleeping-town-before-street-lighting",
+      "title": "Hourly calls and door checks held parish lanes answerable through darkness",
+      "discipline": "History",
+      "bncc": "EM13CHS101",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:26:00Z",
+      "published_long": "21 December 2026, 18:26 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how hourly calls and door checks held parish lanes answerable through darkness, and to assess its wider significance. It asks about night watchmen and lantern rounds in a sleeping town and its effects on access, livelihood and everyday life in a small town of markets and workshops before gas lighting. The approach is a structured review and comparative analysis of published studies and local evidence. Sources were selected for attention to night watchmen, lanterns and rounds completed per night. The findings show that hourly rounds links rounds completed per night to lantern oil used in uneven ways. Evidence also reveals integrated patterns where security against watch wages becomes most visible. Results indicate that fires reported and watch wages should be read together. A novel contribution is a new framework joining watchman, lantern and rattle. The conclusion is that night watchmen and lantern rounds in a sleeping town deserves practical attention from constables and planners. Therefore this article contributes evidence, method and a clear objective for future comparative work.",
+      "keywords": [
+        "lanterns",
+        "watch boxes",
+        "hourly rounds",
+        "watchman lantern",
+        "everyday life and material culture"
+      ],
+      "code": "Xkoey7U05Hd4"
+    },
+    {
+      "slug": "tram-conductors-ticket-punches-and-the-daily-commute-in-industrial-cities",
+      "title": "Punched fares per shift exposed evasion where route frequency lagged passenger demand",
+      "discipline": "History",
+      "bncc": "EM13CHS104",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:28:00Z",
+      "published_long": "21 December 2026, 18:28 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how punched fares per shift exposed evasion where route frequency lagged passenger demand, and to assess its wider significance. It asks about tram conductors ticket punches and daily commuting and its effects on access, livelihood and everyday life in an industrial city of tram routes between suburbs and mills. The approach is a structured review and comparative analysis of published studies and local evidence. Sources were selected for attention to conductors, ticket punches and tickets sold per shift. The findings show that fare collection links tickets sold per shift to route frequency in uneven ways. Evidence also reveals unplanned patterns where fare revenue against passenger honesty becomes most visible. Results indicate that fare evasion reports and conductor hours should be read together. A novel contribution is a new framework joining tram, conductor and punch. The conclusion is that tram conductors ticket punches and daily commuting deserves practical attention from drivers and planners. Therefore this article contributes evidence, method and a clear objective for future comparative work.",
+      "keywords": [
+        "ticket punches",
+        "fare boxes",
+        "fare collection",
+        "tram conductor",
+        "work and labour history"
+      ],
+      "code": "w8pcCapEfeHl"
+    }
+  ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 95568,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-Xkoey7U05Hd4",
+    "Dragonfly-w8pcCapEfeHl"
+  ]
 }
