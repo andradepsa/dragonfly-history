@@ -1,326 +1,414 @@
 {
   "approved": [
     {
-      "slug": "basque-cod-fisheries-newfoundland-atlantic-1500-1713",
-      "title": "Basque Cod Fisheries and Atlantic Markets from Newfoundland, 1500-1713",
+      "slug": "candangos-built-brasilia-migration-camps-labour-new-capital-1956-1960",
+      "title": "Candangos Who Built Brasilia: Migration, Camps and Labour in the New Capital, 1956-1960",
+      "discipline": "History",
+      "bncc": "EM13CHS104",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-23T10:36:50Z",
+      "published_long": "23 December 2026, 10:36 UTC (GMT)",
+      "abstract": "The objective of this review is to explain how candangos built Brasilia between 1956 and 1960 through migration, camps and construction labour. The method compares urban history, modern architecture studies and labour accounts of the new capital. The main result is that Brasilia's modernist plan depended on northeastern and central Brazilian migrants whose camps, wages, accidents and family strategies made rapid construction possible. Evidence shows celebrated architects and presidents sharing history with bricklayers, drivers, cooks and women sustaining settlement. Segregation between planned centre and satellite towns emerged during construction, not after it. The conclusion is that candango memory corrects a monument-centred story by naming labour, sacrifice and belonging in the capital. Therefore Brasilia illuminates how developmentalism built both modern form and urban inequality. Evidence on selling food to workers near the Monumental Axis works further clarifies communication and household strategy. Evidence on building satellite housing near concrete batching plants further clarifies privatisation and household strategy. Evidence on selling food to workers near Nucleo Bandeirante further clarifies ancestry and household strategy.",
+      "keywords": [
+        "candangos",
+        "brasilia",
+        "migration",
+        "construction labour",
+        "new capital"
+      ],
+      "code": "WNx2ts15KAxf"
+    },
+    {
+      "slug": "cattle-ranching-pantanal-floods-peons-wetland-estates-1850-1950",
+      "title": "Cattle Ranching in the Pantanal: Floods, Peons and Wetland Estates, 1850-1950",
       "discipline": "History",
       "bncc": "EM13CHS103",
-      "article_type": "research",
+      "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T10:14:34Z",
-      "published_long": "23 December 2026, 10:14 UTC (GMT)",
-      "abstract": "The objective of this article is to explain how trade in salted and dried cod for Catholic Europe was organised across the Basque coast and Newfoundland between 1500 to 1713, with attention to basque fisheries, newfoundland, cod trade, atlantic markets. The method follows the commodity through production, aggregation, transport, taxation and sale, comparing stable seasons with crises in the published scholarship. The main result is that no single merchant group, ruler or port controlled the whole chain, yet the chain endured because each stage offered enough gain to keep participants engaged. Checkpoints combined carriage, finance, inspection and protection, and their fees purchased a measure of predictability under ecological and political uncertainty. Crises redistributed margins quickly, revealing where bargaining power truly lay. The conclusion is that durability came from negotiated interdependence rather than from free markets or simple monopoly. This account extends commodity-chain history by joining material properties, household labour and state finance within one explanation.",
+      "published_at": "2026-12-23T10:38:10Z",
+      "published_long": "23 December 2026, 10:38 UTC (GMT)",
+      "abstract": "The objective of this review is to explain how cattle ranching in the Pantanal between 1850 and 1950 adapted to floods, peon labour and wetland estates. The method compares environmental history, rural labour studies and accounts of frontier occupation in Mato Grosso. The main result is that Pantanal ranching succeeded by moving with water rather than defeating it: herds, peons and estate routines followed seasonal flood and drought. Evidence shows large estates depending on skilled local workers, Indigenous and mixed-race knowledge, river transport and distant beef markets. Violence, debt and isolation marked labour relations alongside horsemanship and ecological skill. The conclusion is that wetland estates were neither timeless tradition nor simple modernisation, but a negotiated adaptation to an extreme floodplain. Therefore Pantanal cattle history illuminates how environment and labour jointly made frontier economies. Evidence on branding calves near estate headquarters further clarifies identity and household strategy. Evidence on branding calves near estate headquarters further clarifies legitimacy and household strategy. Evidence on selling beef cattle near the Paraguay River further clarifies immunity and household strategy.",
       "keywords": [
-        "basque fisheries",
-        "newfoundland",
-        "cod trade",
-        "atlantic markets",
-        "dry fishery",
-        "salt cod"
+        "pantanal",
+        "cattle ranching",
+        "peons",
+        "wetland estates",
+        "floods"
       ],
-      "code": "eAYjeO5zGYh6"
+      "code": "LTOpFTgMU8iw"
     },
     {
-      "slug": "bridge-toll-collectors-river-crossings-brazil-1880-1960",
-      "title": "Bridge Toll Collectors and River Crossings in Brazil, 1880-1960: Cash, Carts and Contested Passage",
-      "discipline": "History",
-      "bncc": "EM13CHS104",
-      "article_type": "case-study",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T10:11:20Z",
-      "published_long": "23 December 2026, 10:11 UTC (GMT)",
-      "abstract": "The objective of this case study is to explain how bridge toll collectors shaped river crossings and road bridges in Brazil between 1880 and 1960, through the toll gate, the cash till and the tariff board. The method compares tasks, workplaces, regulation, household and commercial strategies and municipal or company finance across Recife, Salvador, Porto Alegre and comparable places. The main result is that bridge toll collectors turned estimating a load without scales and remembering regular users and their credit into practical authority, even while facing floodwater undercutting approaches and runaway mules on wet decking. Evidence from brass-bound receipt books, a chained toll gate and copper coins sorted in a wooden till, together with toll receipt stubs, municipal concession contracts and tariff tables nailed to the booth, shows skilled judgement where official accounts often recorded only routine service. The conclusion is that this history of river crossings and road bridges changes how Brazilian modernity, citizenship and public responsibility should be understood. By following hands, tools, routes, shifts and neighbourhood reputations across several decades, the article offers an original contribution and a new framework for studying hidden labour, infrastructure maintenance, maintenance and the unequal distribution of services that authorities could price, ration, schedule and defend.",
-      "keywords": [
-        "bridge tolls",
-        "river crossings",
-        "road transport",
-        "municipal concessions",
-        "Brazil"
-      ],
-      "code": "WxS5eRHRf7mw"
-    },
-    {
-      "slug": "grain-elevator-operators-wheat-ports-brazil-1900-1970",
-      "title": "Grain Elevator Operators, Imported Wheat and Silo Work in Brazilian Ports, 1900-1970",
-      "discipline": "History",
-      "bncc": "EM13CHS104",
-      "article_type": "case-study",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T10:11:52Z",
-      "published_long": "23 December 2026, 10:11 UTC (GMT)",
-      "abstract": "The objective of this case study is to explain how grain elevator operators shaped wheat imports, silos and flour milling in Brazil between 1900 and 1970, through the bucket elevator, the storage bin and the sampling probe. The method compares tasks, workplaces, regulation, household and commercial strategies and municipal or company finance across Santos, Rio de Janeiro, Recife and comparable places. The main result is that grain elevator operators turned smelling mustiness in a sample handful and hearing a belt slip before it tore into practical authority, even while facing grain dust explosions and falls into bins. Evidence from bucket elevators, belt conveyors and pneumatic discharge pipes, together with silo bin cards, ship discharge reports and wheat import statistics, shows skilled judgement where official accounts often recorded only routine service. The conclusion is that this history of wheat imports, silos and flour milling changes how Brazilian modernity, citizenship and public responsibility should be understood. By following hands, tools, routes, shifts and neighbourhood reputations across several decades, the article offers an original contribution and a new framework for studying hidden labour, infrastructure maintenance, inequality and the unequal distribution of services that authorities could price, ration, schedule and defend.",
-      "keywords": [
-        "grain elevators",
-        "wheat imports",
-        "silos",
-        "flour milling",
-        "Brazil"
-      ],
-      "code": "Pu7VhewSP4kd"
-    },
-    {
-      "slug": "italian-colonos-coffee-estates-family-labor-brazil-1886-1930",
-      "title": "Italian Immigrant Colonos and Family Labor on Brazilian Coffee Estates, 1886-1930",
-      "discipline": "History",
-      "bncc": "EM13CHS101",
-      "article_type": "case-study",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T10:15:53Z",
-      "published_long": "23 December 2026, 10:15 UTC (GMT)",
-      "abstract": "This article examines Italian immigrant colonos and family labor on Brazilian coffee estates between 1886 and 1930, asking how households recruited from Europe negotiated contracts, debt, and eventual access to land. Its objective is to explain the colonato as a household labour regime rather than a simple wage system. The method compares estate accounts, immigrant correspondence, consular reporting, and secondary scholarship across periods of coffee expansion and price collapse. Evidence shows that payment by the thousand coffee trees, food plots, and family task allocation made wives and children central to production while advances and store prices bound families to estates. The main result is that mobility depended less on thrift alone than on family size, timing of arrival, health, and the capacity to leave or renegotiate contracts. Italian colonos therefore experienced both exploitation and real, uneven routes toward small property, tenancy, urban work, or return migration. The conclusion argues that coffee wealth rested on subsidised household reproduction and that immigrant success stories must be read against those who remained dependent, moved repeatedly, or disappeared from estate records.",
-      "keywords": [
-        "italian colonos",
-        "coffee estates",
-        "family labor",
-        "immigration",
-        "rural brazil"
-      ],
-      "code": "pkwXhd5UpmVq"
-    },
-    {
-      "slug": "meeiros-sharecropping-families-central-brazil-1930-1970",
-      "title": "Meeiros and the Half Share: Sharecropping Families and Patronage in Central Brazil, 1930-1970",
-      "discipline": "History",
-      "bncc": "EM13CHS105",
-      "article_type": "case-study",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T10:16:57Z",
-      "published_long": "23 December 2026, 10:16 UTC (GMT)",
-      "abstract": "This article studies meeiros, sharecropping families who cultivated land for a share of the harvest, in central Brazil between 1930 and 1970. Its objective is to explain why the nominal half share could be fair, exploitative, or both, depending on who supplied seed, tools, animals, credit, and marketing. The method compares contracts, accounts, disputes, and oral evidence with scholarship on peasantries, patronage, and agrarian change. Evidence shows that meeiros balanced autonomy in daily work against dependence at planting and settlement, when landowners controlled advances, weighing, transport, and access to buyers. The main result is that sharecropping persisted not from tradition alone but because it shared risk, mobilised family labour, and allowed landowners to expand cultivation without wage supervision. Meeiro households meanwhile used gardens, craft, migration, and kin networks to protect subsistence. The conclusion argues that the half share was a negotiated institution whose meaning changed with roads, prices, labour scarcity, and rural organisation.",
-      "keywords": [
-        "meeiros",
-        "sharecropping",
-        "patronage",
-        "central brazil",
-        "family labor"
-      ],
-      "code": "u11CCFAdfRO1"
-    },
-    {
-      "slug": "posseiros-squatter-farmers-land-conflict-frontier-brazil-1940-1985",
-      "title": "Posseiros on the Frontier: Squatter Farmers, Land Conflict and State Colonization in Brazil, 1940-1985",
-      "discipline": "History",
-      "bncc": "EM13CHS104",
-      "article_type": "case-study",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T10:16:42Z",
-      "published_long": "23 December 2026, 10:16 UTC (GMT)",
-      "abstract": "This article examines posseiros, squatter farmers who occupied and cultivated land without secure title, on Brazilian agricultural frontiers between 1940 and 1985. Its objective is to explain how possession, labour, and fraudulent titles generated land conflict during state led colonisation and military era frontier expansion. The method compares court and land agency evidence, church and movement records, and scholarship on agrarian reform, frontier violence, and rural social movements. Evidence shows that posseiros cleared forest and produced food, then faced grileiros, companies, and speculators who used paper titles, fences, and armed pressure to expel them. The main result is that state colonisation alternately recognised and betrayed small occupants, depending on regional politics, infrastructure, and the value created by their own labour. Posseiro resistance therefore helped produce modern land rights language in Brazil. The conclusion argues that frontier development rested on transferring value from occupants who made land productive to claimants who commanded documents and force.",
-      "keywords": [
-        "posseiros",
-        "squatter farmers",
-        "land conflict",
-        "frontier",
-        "colonization"
-      ],
-      "code": "hoHbInEDfH9E"
-    },
-    {
-      "slug": "reservoir-dam-caretakers-drought-northeast-brazil-1900-1970",
-      "title": "Reservoir Dam Caretakers and Drought Relief in Northeastern Brazil, 1900-1970",
-      "discipline": "History",
-      "bncc": "EM13CHS104",
-      "article_type": "case-study",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T10:11:30Z",
-      "published_long": "23 December 2026, 10:11 UTC (GMT)",
-      "abstract": "The objective of this case study is to explain how reservoir dam caretakers shaped drought reservoirs and irrigation dams in Brazil between 1900 and 1970, through the staff gauge, the sluice wheel and the crest path. The method compares tasks, workplaces, regulation, household and commercial strategies and municipal or company finance across Fortaleza, Natal, Teresina and comparable places. The main result is that reservoir dam caretakers turned reading seepage colour and smell and judging evaporation from wind and shore marks into practical authority, even while facing seepage through earthen walls and sudden spillway floods. Evidence from staff gauges painted on masonry, sluice wheels stiff with rust and rain gauges emptied each morning, together with daily gauge logbooks, drought relief payrolls and dam inspection reports, shows skilled judgement where official accounts often recorded only routine service. The conclusion is that this history of drought reservoirs and irrigation dams changes how Brazilian modernity, citizenship and public responsibility should be understood. By following hands, tools, routes, shifts and neighbourhood reputations across several decades, the article offers an original contribution and a new framework for studying hidden labour, infrastructure maintenance, citizenship and the unequal distribution of services that authorities could price, ration, schedule and defend.",
-      "keywords": [
-        "reservoir dams",
-        "drought relief",
-        "water storage",
-        "irrigation",
-        "Brazil"
-      ],
-      "code": "yiHz4eN91vdC"
-    },
-    {
-      "slug": "sugar-mill-workers-engenhos-usinas-pernambuco-1870-1930",
-      "title": "From Engenho to Usina: Sugar Workers and Mill Discipline in Pernambuco, 1870-1930",
-      "discipline": "History",
-      "bncc": "EM13CHS103",
-      "article_type": "case-study",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T10:16:26Z",
-      "published_long": "23 December 2026, 10:16 UTC (GMT)",
-      "abstract": "This article traces sugar workers in Pernambuco from the engenho to the usina between 1870 and 1930, asking how central mills reorganised labour, land, and seasonality in Brazil's old sugar zone. Its objective is to explain why technological modernisation intensified dependence for many cane workers even as slavery ended and wage labour expanded. The method compares mill and labour records, newspaper evidence, environmental history, and scholarship on sugar, race, and rural protest. Evidence shows that usinas separated milling from cane growing, subordinated former engenho owners as suppliers, and demanded disciplined, seasonal labour for cutting and factory work. The main result is that workers gained new languages of rights and association while facing land loss, company housing, truck payment, and hunger during the dead season. Sugar modernity therefore rested on racialised labour control and ecological exhaustion of cane lands. The conclusion argues that the usina transformed, rather than abolished, older plantation hierarchies in Pernambuco.",
-      "keywords": [
-        "sugar workers",
-        "engenhos",
-        "usinas",
-        "pernambuco",
-        "mill discipline"
-      ],
-      "code": "WrmMOqsivWo8"
-    },
-    {
-      "slug": "vaqueiros-cattle-herders-sertao-backlands-brazil-1700-1900",
-      "title": "Vaqueiros of the Sertao: Cattle Herders, Drought and Customary Rights in Brazil, 1700-1900",
+      "slug": "feiras-livres-rural-weekly-markets-northeast-brazil-1900-1980",
+      "title": "Feiras Livres and Rural Exchange: Weekly Markets, Credit and Foodways in Northeast Brazil, 1900-1980",
       "discipline": "History",
       "bncc": "EM13CHS102",
       "article_type": "case-study",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T10:16:10Z",
-      "published_long": "23 December 2026, 10:16 UTC (GMT)",
-      "abstract": "This article studies vaqueiros, the cattle herders of the Brazilian sertao, between 1700 and 1900, examining how skill with animals, customary shares, and drought shaped rural authority in the backlands. Its objective is to explain why vaqueiros could be both dependent employees and respected local figures with claims recognised by neighbours. The method compares inventories, parish and travel evidence, drought reporting, and scholarship on cattle frontiers, coronelismo, and environmental crisis. Evidence shows that payment in calves, knowledge of waterholes and trails, and responsibility for dispersed herds gave experienced herders bargaining power that wage categories conceal. The main result is that drought periodically destroyed that leverage, driving families toward relief works, migration, banditry, or dependence on powerful patrons. Vaqueiros therefore stood at the intersection of property, ecology, and honour in a society where cattle wealth was mobile and vulnerable. The conclusion argues that backlands order rested on negotiated custom and ecological knowledge as much as on formal land titles or state coercion.",
+      "published_at": "2026-12-23T10:31:58Z",
+      "published_long": "23 December 2026, 10:31 UTC (GMT)",
+      "abstract": "This article examines feiras livres, weekly open air markets in Northeast Brazil between 1900 and 1980, asking how fairs organised rural exchange, credit, foodways, and sociability. Its objective is to explain the fair as an economic institution rather than a colourful survival from a premodern past. The method compares municipal records, newspapers, photographs, and oral evidence with scholarship on markets, peasantries, and urbanisation. Evidence shows that farmers, market women, livestock traders, artisans, and travelling merchants used fairs to sell produce, buy tools and cloth, settle debts, arrange marriages, and exchange news. The main result is that fairs persisted because they bundled commerce with credit, information, transport, and social recognition that shops and supermarkets only partly replaced. Municipal regulation and taxation nevertheless created conflict over space, hygiene, and fees. The conclusion argues that feiras livres reveal rural modernity as negotiated weekly in public, through prices, food, gossip, and claims to a place in town.",
       "keywords": [
-        "vaqueiros",
-        "cattle herding",
-        "sertao",
-        "drought",
-        "customary rights"
+        "feiras livres",
+        "weekly markets",
+        "rural exchange",
+        "credit",
+        "foodways"
       ],
-      "code": "e0Hdof5gTs3n"
+      "code": "j8bDO5zQuQyt"
+    },
+    {
+      "slug": "german-smallholders-southern-brazil-colonies-farms-1824-1940",
+      "title": "German-Speaking Smallholders in Southern Brazil: Colony Lots, Mixed Farming and Schools, 1824-1940",
+      "discipline": "History",
+      "bncc": "EM13CHS103",
+      "article_type": "case-study",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-23T10:32:10Z",
+      "published_long": "23 December 2026, 10:32 UTC (GMT)",
+      "abstract": "This article studies German-speaking smallholders in southern Brazil between 1824 and 1940, examining how colony lots, mixed farming, churches, and schools created durable rural communities. Its objective is to explain smallholder success without romanticising isolation or ignoring Indigenous dispossession and Brazilian state policy. The method compares colony, church, and school records with scholarship on immigration, land subdivision, and nationalisation. Evidence shows that families cleared forest lots, combined maize, pigs, gardens, and craft production, and invested in German language schools and associations that preserved skills and credit networks. The main result is that prosperity depended on family labour, inheritance strategies, market access, and the capacity to subdivide or purchase additional land as lots fragmented. Wartime and Estado Novo nationalisation then attacked language institutions that had sustained community reproduction. The conclusion argues that southern smallholding was made through labour, institutions, and exclusion, not through ethnic character alone, and it connects colony history to wider debates about land, language, forest clearance, and belonging in rural Brazil.",
+      "keywords": [
+        "german smallholders",
+        "colony lots",
+        "mixed farming",
+        "southern brazil",
+        "immigrant schools"
+      ],
+      "code": "D3HaEv5CvBVO"
+    },
+    {
+      "slug": "gold-mining-goias-enslaved-labour-river-placers-vila-boa-1725-1800",
+      "title": "Gold Mining in Goias: Enslaved Labour, River Placers and Vila Boa, 1725-1800",
+      "discipline": "History",
+      "bncc": "EM13CHS101",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-23T10:35:34Z",
+      "published_long": "23 December 2026, 10:35 UTC (GMT)",
+      "abstract": "The objective of this review is to explain how gold mining in Goias between 1725 and 1800 joined enslaved labour, river placers and the town of Vila Boa. The method compares colonial mining studies, frontier histories and accounts of slavery, taxation and Indigenous dispossession in central Brazil. The main result is that placer gold created rapid wealth and urban institutions while depending on coerced African labour, imported food and fragile river ecology. Evidence shows miners, merchants, officials and enslaved people negotiating manumission, credit and contraband inside a violent fiscal regime. Decline after mid-century exposed debts, exhausted gravels and settlements built for extraction rather than reproduction. The conclusion is that Vila Boa's churches, streets and archives embody both colonial ambition and the human costs of gold. Therefore Goias gold illuminates how mineral frontiers integrated central Brazil into Atlantic slavery and imperial taxation. Evidence on washing river gravels near chapels and brotherhood houses further clarifies privatisation and household strategy. Evidence on driving mule trains near provision farms further clarifies resistance and household strategy.",
+      "keywords": [
+        "goias gold",
+        "vila boa",
+        "enslaved labour",
+        "river placers",
+        "colonial mining"
+      ],
+      "code": "kLndJcqqtUG0"
+    },
+    {
+      "slug": "jesuit-missions-tocantins-river-aldeias-cattle-indigenous-diplomacy-1650-1759",
+      "title": "Jesuit Missions on the Tocantins River: Aldeias, Cattle and Indigenous Diplomacy, 1650-1759",
+      "discipline": "History",
+      "bncc": "EM13CHS102",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-23T10:35:58Z",
+      "published_long": "23 December 2026, 10:35 UTC (GMT)",
+      "abstract": "The objective of this review is to explain how Jesuit missions on the Tocantins River between 1650 and 1759 organised aldeias, cattle raising and Indigenous diplomacy. The method compares studies of the Jesuit enterprise, Amazonian missions, go-betweens and colonial frontier violence. The main result is that missions were neither simple refuges nor simple prisons: they concentrated Indigenous peoples for evangelisation and labour while also offering protection, trade and negotiating leverage against settlers. Evidence shows cattle, manioc, river transport and bilingual intermediaries sustaining mission economies. Disease, slave raiding and imperial reform repeatedly destabilised aldeia life. The conclusion is that expulsion of the Jesuits in 1759 transformed rather than ended Indigenous negotiation with colonial power. Therefore Tocantins missions reveal diplomacy inside coercion on a river frontier. Evidence on translating diplomacy near chapel villages further clarifies uncertainty and household strategy. Evidence on building chapels near Tocantins River aldeias further clarifies innovation and household strategy. Evidence on raising mission cattle near borderland trails further clarifies climate and household strategy. Evidence on teaching catechism near river confluences further clarifies debt and household strategy.",
+      "keywords": [
+        "jesuit missions",
+        "tocantins river",
+        "aldeias",
+        "indigenous diplomacy",
+        "colonial amazonia"
+      ],
+      "code": "ELbSzDDObzle"
+    },
+    {
+      "slug": "manaus-free-trade-zone-industry-migration-amazonian-development-1967-1990",
+      "title": "Manaus Free Trade Zone: Industry, Migration and Amazonian Development, 1967-1990",
+      "discipline": "History",
+      "bncc": "EM13CHS104",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-23T10:38:59Z",
+      "published_long": "23 December 2026, 10:38 UTC (GMT)",
+      "abstract": "The objective of this review is to explain how the Manaus Free Trade Zone between 1967 and 1990 joined industry, migration and Amazonian development. The method compares studies of Amazonian policy, urbanisation, labour and military-era developmentalism. The main result is that tax incentives created factories and jobs in Manaus while deepening dependence on imported components, state subsidy and migrant labour. Evidence shows electronics and motorcycle plants, riverine and northeastern migration, informal settlements and new consumer markets transforming the city. Environmental costs and inequality accompanied industrial growth, even as defenders argued the zone reduced pressure on forest by concentrating jobs. The conclusion is that the free trade zone was neither simple development triumph nor mere enclave failure, but a subsidised urban-industrial bargain. Therefore Manaus illuminates how Amazonian development was built through fiscal policy, migration and contested promises of modernity. Evidence on commuting to industrial district near customs warehouses further clarifies archive and household strategy. Evidence on selling consumer goods near Manaus industrial district further clarifies ecology and household strategy. Evidence on assembling electronics near consumer electronics shops further clarifies periphery and household strategy.",
+      "keywords": [
+        "manaus free trade zone",
+        "industry",
+        "migration",
+        "amazonian development",
+        "zona franca"
+      ],
+      "code": "Wa8sfvZhGgm9"
+    },
+    {
+      "slug": "march-to-west-vargas-colonisation-frontier-propaganda-central-brazil-1938-1945",
+      "title": "The March to the West: Vargas, Colonisation and Frontier Propaganda in Central Brazil, 1938-1945",
+      "discipline": "History",
+      "bncc": "EM13CHS104",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-23T10:37:15Z",
+      "published_long": "23 December 2026, 10:37 UTC (GMT)",
+      "abstract": "The objective of this review is to explain how the March to the West under Vargas between 1938 and 1945 joined colonisation, frontier propaganda and state building in central Brazil. The method compares studies of national integration, Indigenous policy, migration and developmentalist ideology. The main result is that the campaign promised land and modernity to settlers while exposing Indigenous peoples and poor migrants to disease, speculation and weak infrastructure. Evidence shows roads, colonies, radio, film and speeches imagining an empty interior that was already inhabited and worked. Goias and Mato Grosso became laboratories for occupation, cattle, agriculture and military presence. The conclusion is that the March to the West prepared later Brasilia and Amazonian projects by normalising state-led frontier expansion. Therefore its propaganda must be read against the lives it displaced and the settlements it actually produced. Evidence on clearing forest plots near Goiania and Goias colonies further clarifies mission and household strategy. Evidence on founding agricultural colonies near road corridors westward further clarifies belonging and household strategy. Evidence on founding agricultural colonies near military outposts further clarifies investment and household strategy.",
+      "keywords": [
+        "march to the west",
+        "vargas",
+        "colonisation",
+        "central brazil",
+        "frontier propaganda"
+      ],
+      "code": "qcwOh1ttDRDE"
+    },
+    {
+      "slug": "navigation-araguaia-river-steamers-rapids-frontier-trade-1860-1930",
+      "title": "Navigation on the Araguaia River: Steamers, Rapids and Frontier Trade, 1860-1930",
+      "discipline": "History",
+      "bncc": "EM13CHS101",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-23T10:38:35Z",
+      "published_long": "23 December 2026, 10:38 UTC (GMT)",
+      "abstract": "The objective of this review is to explain how navigation on the Araguaia River between 1860 and 1930 joined steamers, rapids and frontier trade. The method compares transport history, frontier studies and accounts of Indigenous peoples, cattle, rubber and state occupation in central Brazil. The main result is that steam navigation promised integration but remained seasonal, fragmented by rapids and dependent on Indigenous pilots, porters and local knowledge. Evidence shows merchants, officials and missionaries using river corridors while Karaja and other peoples negotiated, resisted and supplied expeditions. Trade in cattle, hides, rubber and food linked Goias, Mato Grosso and Para unevenly. The conclusion is that the Araguaia was neither empty highway nor insurmountable barrier, but a negotiated corridor. Therefore river navigation reveals how infrastructure dreams met flood, rock and Indigenous diplomacy. Evidence on piloting steamers near Indigenous villages further clarifies cadastre and household strategy. Evidence on piloting steamers near seasonal sandbanks further clarifies licence and household strategy. Evidence on portaging cargo around rapids near seasonal sandbanks further clarifies rights and household strategy.",
+      "keywords": [
+        "araguaia river",
+        "steamers",
+        "rapids",
+        "frontier trade",
+        "river navigation"
+      ],
+      "code": "X92Z2xaHxLw4"
+    },
+    {
+      "slug": "northwest-passage-searches-franklin-arctic-1818-1859",
+      "title": "Searching for the Northwest Passage: Franklin, Ice and Inuit Knowledge, 1818-1859",
+      "discipline": "History",
+      "bncc": "EM13CHS104",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-23T10:33:53Z",
+      "published_long": "23 December 2026, 10:33 UTC (GMT)",
+      "abstract": "The objective of this review is to explain why British searches for the Northwest Passage between 1818 and 1859 failed as navigation yet transformed Arctic geography. The method compares Admiralty expeditions, Franklin search records, Inuit testimony and modern archaeology of ships and camps. The main result is that ice variability, imperial prestige and disregard for Inuit knowledge doomed a commercially useless route. Evidence also shows that search expeditions charted the Arctic archipelago while learning, slowly, from Indigenous survival practice. The conclusion is that the Passage was found by accumulation and catastrophe rather than by a single heroic transit. This contribution extends polar history by linking naval technology, climate variability and Indigenous testimony in one account. The review also situates these findings within wider debates about exploration, empire and the circulation of geographical knowledge before 1900. Attention falls on actors often left at the margins of heroic narratives and on the material conditions of travel and record keeping. The argument speaks to historians of cartography, navigation and science as well as to readers of global and imperial history. Throughout, maps and instruments are treated as evidence of practice, negotiation and power rather than as neutral illustrations.",
+      "keywords": [
+        "northwest passage",
+        "franklin expedition",
+        "arctic exploration",
+        "inuit knowledge",
+        "polar navigation"
+      ],
+      "code": "NanOKDxQlEcX"
+    },
+    {
+      "slug": "peoples-upper-xingu-first-contacts-villas-boas-park-creation-1943-1961",
+      "title": "Peoples of the Upper Xingu: First Contacts, the Villas Boas Brothers and Park Creation, 1943-1961",
+      "discipline": "History",
+      "bncc": "EM13CHS102",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-23T10:37:42Z",
+      "published_long": "23 December 2026, 10:37 UTC (GMT)",
+      "abstract": "The objective of this review is to explain how peoples of the Upper Xingu experienced first contacts, the Villas Boas brothers and park creation between 1943 and 1961. The method compares Indigenous history, ethnography and studies of Brazilian indigenism and frontier expansion. The main result is that Xingu peoples were not isolated remnants awaiting discovery: they maintained trade, ritual and diplomacy among villages long before state expeditions arrived. Evidence shows contact bringing disease, gifts, dependency and protection in unequal measure. The Villas Boas brothers mediated against settlers and land speculators while also inserting state authority. Park creation in 1961 offered legal shelter yet froze boundaries around living societies. The conclusion is that Xingu history joins Indigenous agency to the ambiguous protection of Brazilian indigenism. Therefore contact and park creation must be read as negotiation under threat, not rescue alone. Evidence on guiding expeditions near ritual plazas further clarifies modernisation and household strategy. Evidence on resisting land speculators near expedition base camps further clarifies rights and household strategy. Evidence on translating first contacts near manioc gardens further clarifies protection and household strategy.",
+      "keywords": [
+        "upper xingu",
+        "villas boas",
+        "indigenous peoples",
+        "xingu park",
+        "first contact"
+      ],
+      "code": "5iCNAeAQd9S0"
+    },
+    {
+      "slug": "polynesian-wayfinding-star-compass-pacific-settlement",
+      "title": "Polynesian Wayfinding: Star Compasses, Swells and the Settlement of the Pacific",
+      "discipline": "History",
+      "bncc": "EM13CHS104",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-23T10:34:06Z",
+      "published_long": "23 December 2026, 10:34 UTC (GMT)",
+      "abstract": "The objective of this review is to explain how Polynesian wayfinding settled the Pacific through star compasses, swell patterns and environmental reading. The method compares oral traditions, archaeology, linguistics, experimental voyaging and the revival led by navigators such as Mau Piailug and Nainoa Thompson. The main result is that non-instrument navigation was a precise, teachable system integrating stars, winds, currents, birds and island signs. Evidence also shows that colonisation voyages carried plants, animals and social order across the largest ocean on Earth. The conclusion is that wayfinding refutes any hierarchy placing European instruments above Indigenous knowledge. This contribution extends Pacific history by linking navigation technique to settlement, memory and cultural revival. The review also situates these findings within wider debates about exploration, empire and the circulation of geographical knowledge before 1900. Attention falls on actors often left at the margins of heroic narratives and on the material conditions of travel and record keeping. The argument speaks to historians of cartography, navigation and science as well as to readers of global and imperial history. Throughout, maps and instruments are treated as evidence of practice, negotiation and power rather than as neutral illustrations.",
+      "keywords": [
+        "polynesian wayfinding",
+        "star compass",
+        "pacific settlement",
+        "non-instrument navigation",
+        "voyaging canoes"
+      ],
+      "code": "SrVF9PTLqMLu"
+    },
+    {
+      "slug": "portolan-charts-mediterranean-rhumb-lines-pilots-1300-1500",
+      "title": "Portolan Charts and Rhumb Lines: Pilot Knowledge in the Mediterranean, 1300-1500",
+      "discipline": "History",
+      "bncc": "EM13CHS104",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-23T10:32:34Z",
+      "published_long": "23 December 2026, 10:32 UTC (GMT)",
+      "abstract": "The objective of this review is to explain how portolan charts and rhumb lines encoded pilot knowledge in the Mediterranean between 1300 and 1500. The method compares surviving charts, sailing directions, workshop practice and modern cartometric analysis of coastlines, compass roses and toponyms. The main result is that portolan charts were working instruments of navigation rather than decorative pictures, because their dense coastal names, wind roses and intersecting bearing lines supported dead reckoning between known ports. Evidence also shows that accuracy was uneven, strongest in the western Mediterranean and weaker where inherited models outran fresh observation. The conclusion is that portolan charts reveal a practical, cumulative and multilingual knowledge system shared by pilots, merchants and chartmakers across political frontiers. This contribution extends debates about medieval cartography by treating rhumb lines, scale bars and toponymy as evidence of use, correction and transmission rather than as ornament alone. The review also situates these findings within wider debates about exploration, empire and the circulation of geographical knowledge before 1900. Attention falls on actors often left at the margins of heroic narratives and on the material conditions of travel and record keeping.",
+      "keywords": [
+        "portolan charts",
+        "rhumb lines",
+        "mediterranean navigation",
+        "pilot knowledge",
+        "medieval cartography"
+      ],
+      "code": "FSmaT6OmOAlm"
+    },
+    {
+      "slug": "quebradeiras-babassu-coconut-breakers-maranhao-1970-2010",
+      "title": "Quebradeiras de Babassu: Women Coconut Breakers, Common Groves and Land Rights in Maranhao, 1970-2010",
+      "discipline": "History",
+      "bncc": "EM13CHS104",
+      "article_type": "case-study",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-23T10:32:22Z",
+      "published_long": "23 December 2026, 10:32 UTC (GMT)",
+      "abstract": "This article examines quebradeiras de babassu, women coconut breakers in Maranhao between 1970 and 2010, asking how common groves, piece prices, and land rights shaped extractive labour. Its objective is to explain how women who broke babassu coconuts with axes and stones became central actors in struggles over land, forest, and citizenship. The method compares movement, land agency, ethnographic, and oral evidence with scholarship on commons, gender, and agrarian change. Evidence shows that families collected fallen coconuts from groves often located on private or contested land, while buyers controlled kernel prices and landowners fenced access or felled palms for pasture. The main result is that quebradeiras transformed customary access into public rights claims, winning Free Babassu laws and cooperative alternatives without ending price dependence. Their labour also sustained food, oil, charcoal, and household cash. The conclusion argues that babassu history joins gender, ecology, and property in a single struggle over who may enter the grove and capture its value.",
+      "keywords": [
+        "quebradeiras",
+        "babassu",
+        "women workers",
+        "common groves",
+        "land rights"
+      ],
+      "code": "r8GmEtkkYGOT"
+    },
+    {
+      "slug": "rendeiras-women-lacemakers-northeast-coast-brazil-1880-1970",
+      "title": "Rendeiras at the Pillow: Women Lacemakers, Household Income and Coastal Markets in Brazil, 1880-1970",
+      "discipline": "History",
+      "bncc": "EM13CHS101",
+      "article_type": "case-study",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-23T10:31:47Z",
+      "published_long": "23 December 2026, 10:31 UTC (GMT)",
+      "abstract": "This article studies rendeiras, women lacemakers on Brazil's northeastern coast between 1880 and 1970, asking how bobbin lace made at the pillow contributed to household income and female reputation. Its objective is to explain why highly skilled craft labour remained poorly paid despite reaching urban and tourist markets. The method compares merchant evidence, photographs, parish and oral sources, and scholarship on gender, craft, and informal labour. Evidence shows that girls learned patterns from mothers and neighbours, women fitted lace around fishing, farming, childcare, and domestic work, and intermediaries supplied thread while controlling prices and designs. The main result is that lace provided crucial cash for food, clothing, schooling, and emergencies, yet respectability and home based work allowed buyers to treat earnings as supplementary. Rendeiras therefore negotiated skill, patience, and market dependence inside households. The conclusion argues that lace history exposes how gendered ideas of patience and tradition subsidised coastal economies while concealing women's economic centrality.",
+      "keywords": [
+        "rendeiras",
+        "women lacemakers",
+        "household income",
+        "coastal markets",
+        "craft labor"
+      ],
+      "code": "XU38sHNElkh5"
+    },
+    {
+      "slug": "rubber-soldiers-acre-seringueiro-families-wartime-mobilisation-1942-1945",
+      "title": "Rubber Soldiers of Acre: Seringueiro Families, Wartime Mobilisation and Forest Memory, 1942-1945",
+      "discipline": "History",
+      "bncc": "EM13CHS104",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-23T10:35:07Z",
+      "published_long": "23 December 2026, 10:35 UTC (GMT)",
+      "abstract": "The objective of this review is to explain how rubber soldiers and seringueiro families in Acre experienced wartime mobilisation between 1942 and 1945. The method compares studies of Amazonian development, rubber extraction, migration and national identity, reading recruitment, transport, disease and household survival together. The main result is that the wartime rubber campaign revived older aviamento credit and forest labour while dressing them in patriotic language. Families, not isolated male tappers, absorbed the costs through gardens, care work, debt and waiting. Evidence also shows bargaining, desertion and return alongside coercion, so mobilisation was negotiated as well as imposed. The conclusion is that forest memory in Acre preserves both pride in wartime sacrifice and grievance over abandoned promises, pensions and recognition. Therefore the rubber soldiers illuminate how global war reached remote trails and how households converted national emergency into local claims. Evidence on smoking latex into balls near recruitment depots further clarifies conversion and household strategy. Evidence on planting manioc gardens near border settlements further clarifies resettlement and household strategy. Evidence on treating fever at home near Rio Branco further clarifies honour and household strategy.",
+      "keywords": [
+        "rubber soldiers",
+        "acre",
+        "seringueiros",
+        "second world war",
+        "amazon mobilisation"
+      ],
+      "code": "dwvfiheHCS3d"
     }
   ],
   "rejected": [
     {
-      "file": "bus-mechanics-urban-transport-workshops-brazil-1920-1970.json",
+      "file": "arab-dhow-navigation-monsoon-indian-ocean-trade.json",
       "reasons": [
-        "title too similar to published 'mule-tram-conductors-urban-transport-brazilian-cities-1868-1920' (title word overlap 60%/33%, must be under 50%; shared words: ['1920', 'and', 'brazil', 'in', 'transport', 'urban']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "title too similar to published 'bus-fare-collectors-turnstiles-urban-mobility-brazil-1927-2000' (title word overlap 50%/25%, must be under 50%; shared words: ['and', 'brazil', 'bus', 'in', 'urban']); choose a genuinely different topic/title, do not rename a repeated paper"
+        "title too similar to published 'treasure-ships-of-zheng-he-and-ming-voyages-across-the-indian-ocean' (title word overlap 50%/29%, must be under 50%; shared words: ['across', 'and', 'indian', 'ocean', 'the']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: bus-mechanics-urban-transport-workshops-brazil-1920-1970 | discipline: History | article_type: case-study\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'mule-tram-conductors-urban-transport-brazilian-cities-1868-1920' (title word overlap 60%/33%, must be under 50%; shared words: ['1920', 'and', 'brazil', 'in', 'transport', 'urban']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'bus-fare-collectors-turnstiles-urban-mobility-brazil-1927-2000' (title word overlap 50%/25%, must be under 50%; shared words: ['and', 'brazil', 'bus', 'in', 'urban']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: arab-dhow-navigation-monsoon-indian-ocean-trade | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'treasure-ships-of-zheng-he-and-ming-voyages-across-the-indian-ocean' (title word overlap 50%/29%, must be under 50%; shared words: ['across', 'and', 'indian', 'ocean', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "coromandel-cotton-textiles-painted-cloth-1600-1800.json",
+      "file": "castanheiros-brazil-nut-gatherers-amazon-forest-1900-1980.json",
       "reasons": [
-        "abstract too similar to published 'basque-cod-fisheries-newfoundland-atlantic-1500-1713' (abstract similarity 0.76, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+        "title too similar to published 'yerba-mate-workers-forest-harvests-river-trade-brazil-1850-1940' (title word overlap 50%/30%, must be under 50%; shared words: ['and', 'brazil', 'forest', 'in', 'river', 'trade']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: coromandel-cotton-textiles-painted-cloth-1600-1800 | discipline: History | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'basque-cod-fisheries-newfoundland-atlantic-1500-1713' (abstract similarity 0.76, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: castanheiros-brazil-nut-gatherers-amazon-forest-1900-1980 | discipline: History | article_type: case-study\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'yerba-mate-workers-forest-harvests-river-trade-brazil-1850-1940' (title word overlap 50%/30%, must be under 50%; shared words: ['and', 'brazil', 'forest', 'in', 'river', 'trade']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "danzig-baltic-grain-amber-fleets-1450-1650.json",
+      "file": "cook-voyages-surveying-pacific-charts-1768-1779.json",
       "reasons": [
-        "abstract too similar to published 'basque-cod-fisheries-newfoundland-atlantic-1500-1713' (abstract similarity 0.76, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+        "PDF missing title: expected text \"Cook's Voyages and Pacific Surveying: Charts, Encounters and Empire, 1768-1779\" not found in extracted PDF text"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: danzig-baltic-grain-amber-fleets-1450-1650 | discipline: History | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'basque-cod-fisheries-newfoundland-atlantic-1500-1713' (abstract similarity 0.76, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: cook-voyages-surveying-pacific-charts-1768-1779 | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF missing title: expected text \"Cook's Voyages and Pacific Surveying: Charts, Encounters and Empire, 1768-1779\" not found in extracted PDF text\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "dredger-crews-channel-maintenance-brazilian-ports-1880-1970.json",
+      "file": "harrison-chronometers-longitude-board-1735-1773.json",
       "reasons": [
-        "title too similar to published 'dockworkers-coffee-ports-brazil-1880-1930' (title word overlap 50%/28%, must be under 50%; shared words: ['1880', 'and', 'brazilian', 'in', 'ports']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "title too similar to published 'electric-streetlight-maintenance-crews-brazilian-cities-1900-1970' (title word overlap 50%/26%, must be under 50%; shared words: ['1970', 'brazilian', 'crews', 'in', 'maintenance']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "title too similar to published 'storm-drain-crews-culverts-flooded-streets-brazil-1880-1970' (title word overlap 50%/23%, must be under 50%; shared words: ['1880', '1970', 'and', 'crews', 'in']); choose a genuinely different topic/title, do not rename a repeated paper"
+        "PDF missing title: expected text \"Harrison's Chronometers and the Longitude Problem: Timekeepers against the Heave\" not found in extracted PDF text"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: dredger-crews-channel-maintenance-brazilian-ports-1880-1970 | discipline: History | article_type: case-study\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'dockworkers-coffee-ports-brazil-1880-1930' (title word overlap 50%/28%, must be under 50%; shared words: ['1880', 'and', 'brazilian', 'in', 'ports']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'electric-streetlight-maintenance-crews-brazilian-cities-1900-1970' (title word overlap 50%/26%, must be under 50%; shared words: ['1970', 'brazilian', 'crews', 'in', 'maintenance']); choose a genuinely different topic/title, do not rename a repeated paper\n3. title too similar to published 'storm-drain-crews-culverts-flooded-streets-brazil-1880-1970' (title word overlap 50%/23%, must be under 50%; shared words: ['1880', '1970', 'and', 'crews', 'in']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: harrison-chronometers-longitude-board-1735-1773 | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF missing title: expected text \"Harrison's Chronometers and the Longitude Problem: Timekeepers against the Heave\" not found in extracted PDF text\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "dutch-herring-busses-north-sea-fishery-1400-1700.json",
+      "file": "humboldt-american-expedition-isothermal-lines-1799-1804.json",
       "reasons": [
-        "abstract too similar to published 'basque-cod-fisheries-newfoundland-atlantic-1500-1713' (abstract similarity 0.77, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+        "PDF missing title: expected text \"Humboldt's American Expedition: Isothermal Lines and the Invention of Global Nat\" not found in extracted PDF text"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: dutch-herring-busses-north-sea-fishery-1400-1700 | discipline: History | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'basque-cod-fisheries-newfoundland-atlantic-1500-1713' (abstract similarity 0.77, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: humboldt-american-expedition-isothermal-lines-1799-1804 | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF missing title: expected text \"Humboldt's American Expedition: Isothermal Lines and the Invention of Global Nat\" not found in extracted PDF text\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "genoese-alum-phocaea-chios-credit-1261-1453.json",
+      "file": "livingstone-zambezi-expedition-river-highway-1858-1864.json",
       "reasons": [
-        "abstract too similar to published 'basque-cod-fisheries-newfoundland-atlantic-1500-1713' (abstract similarity 0.76, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+        "PDF missing title: expected text \"Livingstone's Zambezi Expedition: A River Highway That Failed, 1858-1864\" not found in extracted PDF text"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: genoese-alum-phocaea-chios-credit-1261-1453 | discipline: History | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'basque-cod-fisheries-newfoundland-atlantic-1500-1713' (abstract similarity 0.76, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: livingstone-zambezi-expedition-river-highway-1858-1864 | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF missing title: expected text \"Livingstone's Zambezi Expedition: A River Highway That Failed, 1858-1864\" not found in extracted PDF text\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "glassblowers-furnace-crews-brazilian-glassworks-1890-1960.json",
+      "file": "mercator-projection-1569-loxodromes-navigation-distortion.json",
       "reasons": [
-        "title too similar to published 'sewer-inspectors-manhole-flushing-crews-brazil-1889-1960' (title word overlap 56%/26%, must be under 50%; shared words: ['1960', 'and', 'brazilian', 'crews', 'in']); choose a genuinely different topic/title, do not rename a repeated paper"
+        "PDF missing title: expected text \"Mercator's Projection of 1569: Loxodromes, Navigation and the Politics of Distor\" not found in extracted PDF text"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: glassblowers-furnace-crews-brazilian-glassworks-1890-1960 | discipline: History | article_type: case-study\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'sewer-inspectors-manhole-flushing-crews-brazil-1889-1960' (title word overlap 56%/26%, must be under 50%; shared words: ['1960', 'and', 'brazilian', 'crews', 'in']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: mercator-projection-1569-loxodromes-navigation-distortion | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF missing title: expected text \"Mercator's Projection of 1569: Loxodromes, Navigation and the Politics of Distor\" not found in extracted PDF text\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "ice-plant-engineers-cold-chains-brazilian-ports-1890-1960.json",
+      "file": "workers-madeira-mamore-railway-disease-recruitment-daily-life-1907-1912.json",
       "reasons": [
-        "title too similar to published 'railway-station-clocks-and-standard-time-in-brazilian-cities' (title word overlap 50%/30%, must be under 50%; shared words: ['and', 'brazilian', 'in', 'making', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper"
+        "title too similar to published 'madeira-mamore-railway-river-transport-frontier-integration-1907-1912' (title word overlap 64%/41%, must be under 50%; shared words: ['1907', '1912', 'and', 'madeira', 'mamore', 'railway', 'the']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: ice-plant-engineers-cold-chains-brazilian-ports-1890-1960 | discipline: History | article_type: case-study\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'railway-station-clocks-and-standard-time-in-brazilian-cities' (title word overlap 50%/30%, must be under 50%; shared words: ['and', 'brazilian', 'in', 'making', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: workers-madeira-mamore-railway-disease-recruitment-daily-life-1907-1912 | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'madeira-mamore-railway-river-transport-frontier-integration-1907-1912' (title word overlap 64%/41%, must be under 50%; shared words: ['1907', '1912', 'and', 'madeira', 'mamore', 'railway', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "jingdezhen-porcelain-export-kilns-1600-1800.json",
+      "file": "zheng-he-treasure-voyages-ming-fleets-1405-1433.json",
       "reasons": [
-        "abstract too similar to published 'basque-cod-fisheries-newfoundland-atlantic-1500-1713' (abstract similarity 0.76, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+        "title too similar to published 'treasure-ships-of-zheng-he-and-ming-voyages-across-the-indian-ocean' (title word overlap 75%/53%, must be under 50%; shared words: ['and', 'he', 'indian', 'ming', 'ocean', 'the', 'treasure', 'voyages', 'zheng']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: jingdezhen-porcelain-export-kilns-1600-1800 | discipline: History | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'basque-cod-fisheries-newfoundland-atlantic-1500-1713' (abstract similarity 0.76, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "mocha-coffee-cairo-ottoman-networks-1550-1800.json",
-      "reasons": [
-        "abstract too similar to published 'basque-cod-fisheries-newfoundland-atlantic-1500-1713' (abstract similarity 0.76, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: mocha-coffee-cairo-ottoman-networks-1550-1800 | discipline: History | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'basque-cod-fisheries-newfoundland-atlantic-1500-1713' (abstract similarity 0.76, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "persian-silk-caravans-isfahan-aleppo-safavid-1590-1722.json",
-      "reasons": [
-        "abstract too similar to published 'basque-cod-fisheries-newfoundland-atlantic-1500-1713' (abstract similarity 0.76, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: persian-silk-caravans-isfahan-aleppo-safavid-1590-1722 | discipline: History | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'basque-cod-fisheries-newfoundland-atlantic-1500-1713' (abstract similarity 0.76, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "port-crane-drivers-cargo-handling-brazil-1900-1970.json",
-      "reasons": [
-        "title too similar to published 'bottle-collectors-reuse-glass-street-commerce-brazil-1900-1970' (title word overlap 54%/33%, must be under 50%; shared words: ['1900', '1970', 'and', 'brazil', 'in', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: port-crane-drivers-cargo-handling-brazil-1900-1970 | discipline: History | article_type: case-study\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'bottle-collectors-reuse-glass-street-commerce-brazil-1900-1970' (title word overlap 54%/33%, must be under 50%; shared words: ['1900', '1970', 'and', 'brazil', 'in', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "quarrymen-stone-extraction-urban-building-brazil-1850-1960.json",
-      "reasons": [
-        "title too similar to published 'charcoal-sellers-household-fuel-kitchens-forests-brazil-1850-1960' (title word overlap 60%/35%, must be under 50%; shared words: ['1850', '1960', 'and', 'brazil', 'in', 'urban']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "title too similar to published 'street-sweepers-garis-municipal-cleaning-brazil-1876-1960' (title word overlap 50%/26%, must be under 50%; shared words: ['1960', 'and', 'brazil', 'in', 'urban']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "title too similar to published 'brewery-cellarmen-beer-draymen-brazilian-cities-1880-1960' (title word overlap 50%/25%, must be under 50%; shared words: ['1960', 'and', 'brazil', 'in', 'urban']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "title too similar to published 'paving-gangs-cobblestones-asphalt-municipal-roads-brazil-1850-1960' (title word overlap 50%/26%, must be under 50%; shared words: ['1850', '1960', 'and', 'in', 'stone']); choose a genuinely different topic/title, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: quarrymen-stone-extraction-urban-building-brazil-1850-1960 | discipline: History | article_type: case-study\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'charcoal-sellers-household-fuel-kitchens-forests-brazil-1850-1960' (title word overlap 60%/35%, must be under 50%; shared words: ['1850', '1960', 'and', 'brazil', 'in', 'urban']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'street-sweepers-garis-municipal-cleaning-brazil-1876-1960' (title word overlap 50%/26%, must be under 50%; shared words: ['1960', 'and', 'brazil', 'in', 'urban']); choose a genuinely different topic/title, do not rename a repeated paper\n3. title too similar to published 'brewery-cellarmen-beer-draymen-brazilian-cities-1880-1960' (title word overlap 50%/25%, must be under 50%; shared words: ['1960', 'and', 'brazil', 'in', 'urban']); choose a genuinely different topic/title, do not rename a repeated paper\n4. title too similar to published 'paving-gangs-cobblestones-asphalt-municipal-roads-brazil-1850-1960' (title word overlap 50%/26%, must be under 50%; shared words: ['1850', '1960', 'and', 'in', 'stone']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "siberian-sable-russian-fur-frontier-1580-1700.json",
-      "reasons": [
-        "abstract too similar to published 'basque-cod-fisheries-newfoundland-atlantic-1500-1713' (abstract similarity 0.76, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: siberian-sable-russian-fur-frontier-1580-1700 | discipline: History | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'basque-cod-fisheries-newfoundland-atlantic-1500-1713' (abstract similarity 0.76, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "tugboat-crews-harbour-towage-brazil-1880-1960.json",
-      "reasons": [
-        "title too similar to published 'dockworkers-coffee-ports-brazil-1880-1930' (title word overlap 50%/28%, must be under 50%; shared words: ['1880', 'and', 'brazilian', 'in', 'ports']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "title too similar to published 'knife-grinders-umbrella-menders-itinerant-repair-brazil-1880-1960' (title word overlap 50%/28%, must be under 50%; shared words: ['1880', '1960', 'and', 'brazilian', 'in']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "title too similar to published 'waiters-cafes-restaurants-tips-unions-brazil-1880-1960' (title word overlap 50%/28%, must be under 50%; shared words: ['1880', '1960', 'and', 'brazilian', 'in']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "title too similar to published 'sewer-inspectors-manhole-flushing-crews-brazil-1889-1960' (title word overlap 50%/25%, must be under 50%; shared words: ['1960', 'and', 'brazilian', 'crews', 'in']); choose a genuinely different topic/title, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: tugboat-crews-harbour-towage-brazil-1880-1960 | discipline: History | article_type: case-study\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'dockworkers-coffee-ports-brazil-1880-1930' (title word overlap 50%/28%, must be under 50%; shared words: ['1880', 'and', 'brazilian', 'in', 'ports']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'knife-grinders-umbrella-menders-itinerant-repair-brazil-1880-1960' (title word overlap 50%/28%, must be under 50%; shared words: ['1880', '1960', 'and', 'brazilian', 'in']); choose a genuinely different topic/title, do not rename a repeated paper\n3. title too similar to published 'waiters-cafes-restaurants-tips-unions-brazil-1880-1960' (title word overlap 50%/28%, must be under 50%; shared words: ['1880', '1960', 'and', 'brazilian', 'in']); choose a genuinely different topic/title, do not rename a repeated paper\n4. title too similar to published 'sewer-inspectors-manhole-flushing-crews-brazil-1889-1960' (title word overlap 50%/25%, must be under 50%; shared words: ['1960', 'and', 'brazilian', 'crews', 'in']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "venetian-state-galleys-alexandria-beirut-spice-trade-1300-1517.json",
-      "reasons": [
-        "abstract too similar to published 'basque-cod-fisheries-newfoundland-atlantic-1500-1713' (abstract similarity 0.77, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: venetian-state-galleys-alexandria-beirut-spice-trade-1300-1517 | discipline: History | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'basque-cod-fisheries-newfoundland-atlantic-1500-1713' (abstract similarity 0.77, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: zheng-he-treasure-voyages-ming-fleets-1405-1433 | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'treasure-ships-of-zheng-he-and-ming-voyages-across-the-indian-ocean' (title word overlap 75%/53%, must be under 50%; shared words: ['and', 'he', 'indian', 'ming', 'ocean', 'the', 'treasure', 'voyages', 'zheng']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 1198144,
+  "batch_inbox_bytes": 1121777,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-eAYjeO5zGYh6",
-    "Dragonfly-WxS5eRHRf7mw",
-    "Dragonfly-Pu7VhewSP4kd",
-    "Dragonfly-pkwXhd5UpmVq",
-    "Dragonfly-u11CCFAdfRO1",
-    "Dragonfly-hoHbInEDfH9E",
-    "Dragonfly-yiHz4eN91vdC",
-    "Dragonfly-WrmMOqsivWo8",
-    "Dragonfly-e0Hdof5gTs3n"
+    "Dragonfly-WNx2ts15KAxf",
+    "Dragonfly-LTOpFTgMU8iw",
+    "Dragonfly-j8bDO5zQuQyt",
+    "Dragonfly-D3HaEv5CvBVO",
+    "Dragonfly-kLndJcqqtUG0",
+    "Dragonfly-ELbSzDDObzle",
+    "Dragonfly-Wa8sfvZhGgm9",
+    "Dragonfly-qcwOh1ttDRDE",
+    "Dragonfly-X92Z2xaHxLw4",
+    "Dragonfly-NanOKDxQlEcX",
+    "Dragonfly-5iCNAeAQd9S0",
+    "Dragonfly-SrVF9PTLqMLu",
+    "Dragonfly-FSmaT6OmOAlm",
+    "Dragonfly-r8GmEtkkYGOT",
+    "Dragonfly-XU38sHNElkh5",
+    "Dragonfly-dwvfiheHCS3d"
   ]
 }
