@@ -1,455 +1,521 @@
 {
   "approved": [
     {
-      "slug": "anatel-telecommunications-regulation-competition-brazil-1997-2010",
-      "title": "Telecommunications Regulation and Competition under Anatel in Brazil, 1997-2010",
+      "slug": "atlantic-submarine-telegraph-cable-valentia-newfoundland-1857-1866",
+      "title": "Atlantic Submarine Telegraph Cable from Valentia to Newfoundland, 1857-1866",
       "discipline": "History",
-      "bncc": "EM13CHS106",
-      "article_type": "review",
+      "bncc": "EM13CHS302",
+      "article_type": "research",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T19:01:03Z",
-      "published_long": "23 December 2026, 19:01 UTC (GMT)",
-      "abstract": "The objective of this review is to explain how Anatel regulated telecommunications competition and universalisation in Brazil between 1997 and 2010. The method compares the General Telecommunications Law, Telebras privatisation, concession design, mobile expansion, universal-service funds and scholarship on regulatory governance. The result shows an agency that enabled rapid network growth and new entrants while struggling with incumbents, consumer protection and rural access. Evidence indicates that competition expanded mobile telephony dramatically, yet fixed-line universalisation, broadband quality and regulatory independence remained contested. The conclusion is that Anatel embodied the promises and limits of Brazil's regulatory state. Therefore telecommunications regulation and competition reveal how market reform redistributed access, rents and accountability. This original contribution extends privatisation history beyond sale prices toward interconnection, spectrum, consumer rights and the politics of connectivity. Judging Anatel requires weighing investment and coverage against capture, inequality and democratic control over essential networks across fixed telephony, mobile services, spectrum allocation, broadband expansion and consumer protection in democratic Brazil.",
+      "published_at": "2026-12-23T19:23:41Z",
+      "published_long": "23 December 2026, 19:23 UTC (GMT)",
+      "abstract": "The objective of this article is to explain how the Atlantic submarine telegraph cable between Valentia and Newfoundland was attempted in 1857, briefly worked in 1858 and succeeded durably in 1866. The method is a historical analysis of electrical engineering, cable manufacture, ship operations, finance, empire and communication practice. The main result is that success required learning from failure: better insulation, conductor design, testing, laying machinery, grappling recovery and organisation aboard the Great Eastern. The evidence also shows that instant transatlantic messages transformed diplomacy, news, markets and imperial command, while remaining expensive and vulnerable. The conclusion is that the Atlantic cable was a Victorian internet built by capital, labour and science under ocean risk. Its legacy continues in submarine fibre-optic networks that carry global data through routes, landing stations and geopolitics shaped by telegraph history. It also periodises success through failed laying, brief operation, redesign, recovery and network expansion, rather than treating 1866 as a single heroic moment.",
       "keywords": [
-        "anatel",
-        "telecommunications",
-        "regulation",
-        "competition",
-        "universalisation"
+        "atlantic cable",
+        "submarine telegraph",
+        "cyrus field",
+        "valentia",
+        "newfoundland",
+        "communication"
       ],
-      "code": "ER5q8BG5mZo7"
+      "code": "zsazWselc6rh"
     },
     {
-      "slug": "dawes-plan-1924-german-reparations-american-loans-ruhr",
-      "title": "The Dawes Plan of 1924 and the Reordering of German Reparations",
-      "discipline": "History",
-      "bncc": "EM13CHS601",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T19:02:04Z",
-      "published_long": "23 December 2026, 19:02 UTC (GMT)",
-      "abstract": "The objective of this review is to explain how the Dawes Plan of 1924 reordered German reparations after the Ruhr occupation and hyperinflation. The method compares French security demands, German fiscal collapse, American bank lending and the technical design of the Dawes committee. It follows annuities, the transfer mechanism, railway and industrial bonds and the evacuation of the Ruhr into the apparent stabilisation of the later nineteen twenties. The main result is that the plan succeeded as crisis management but failed as a final reparations settlement. It restored German credit by making payments depend on prosperity and foreign loans, while postponing the total sum and the political conflict behind it. American money therefore paid reparations that German exports had not earned, creating a circular flow vulnerable to Wall Street panic. The conclusion is that Dawes should be judged as a bridge built from credit rather than reconciliation. Its original contribution here is to join diplomatic bargaining, central banking and domestic Weimar politics in one account of postponement.",
-      "keywords": [
-        "dawes plan",
-        "german reparations",
-        "ruhr occupation",
-        "american loans",
-        "weimar republic",
-        "transfer problem"
-      ],
-      "code": "jqwTX0y598dM"
-    },
-    {
-      "slug": "esquipulas-ii-1987-central-american-peacemaking-arias-plan",
-      "title": "The Esquipulas II Accord of 1987 and Central American Peacemaking",
-      "discipline": "History",
-      "bncc": "EM13CHS601",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T19:04:33Z",
-      "published_long": "23 December 2026, 19:04 UTC (GMT)",
-      "abstract": "The objective of this review is to explain how the Esquipulas II Accord of 1987 turned Central American peacemaking from external mediation into regional presidential diplomacy. The method compares Contadora efforts, the Arias peace plan, United States support for the Nicaraguan Contras, and wars in El Salvador, Guatemala and Nicaragua. It follows commitments on ceasefire, democratisation, amnesty, elections and ending outside support for irregular forces into implementation after 1987. The main result is that Esquipulas II succeeded as framework because it linked security to democracy and gave Central American presidents authorship that Washington and guerrillas had to answer. It did not end wars immediately, and verification was weak. Yet it created timetable and legitimacy that helped produce Nicaraguan elections in 1990 and negotiated settlements in El Salvador and Guatemala. The conclusion is that regional ownership, not superpower dictation, was the accord's decisive diplomatic invention. That ownership also helps explain why later national negotiations could build on a regional framework rather than starting from superpower terms.",
-      "keywords": [
-        "esquipulas ii",
-        "arias peace plan",
-        "central america",
-        "contadora",
-        "nicaragua contra war",
-        "democratisation"
-      ],
-      "code": "GKeOVClFOBa1"
-    },
-    {
-      "slug": "furnas-hydroelectric-dams-regional-power-brazil-1957-1990",
-      "title": "Hydroelectric Dams and Regional Power under Furnas, 1957-1990",
-      "discipline": "History",
-      "bncc": "EM13CHS106",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T19:00:50Z",
-      "published_long": "23 December 2026, 19:00 UTC (GMT)",
-      "abstract": "The objective of this review is to explain how Furnas built hydroelectric dams and regional power systems in Brazil between 1957 and 1990. The method compares founding legislation, dam construction, transmission networks, river-basin planning, displacement conflicts and scholarship on energy and state enterprise. The result shows a federal utility that supplied industrial growth, integrated regional grids and developed formidable engineering capacity. Evidence also indicates flooded land, displaced communities, ecological transformation and debt-financed expansion under authoritarian developmentalism. The conclusion is that Furnas embodied both electrification as modernisation and the territorial costs of large dams. Therefore hydroelectric dams and regional power reveal how Brazil governed rivers, industry and citizenship through public enterprise. This original contribution extends energy history beyond megawatts toward watersheds, workers, displaced families and the politics of who receives electricity. Judging Furnas requires weighing reliable power and technical capability against environmental damage, inequality and democratic control over rivers, reservoirs, transmission corridors and electricity tariffs in industrialising Brazil.",
-      "keywords": [
-        "furnas",
-        "hydroelectric dams",
-        "electricity",
-        "regional development",
-        "brazilian state enterprise"
-      ],
-      "code": "pyay01awvGfD"
-    },
-    {
-      "slug": "ile-ife-glass-beads-workshops-west-africa-1000-1400",
-      "title": "Ile-Ife Glass Bead Workshops and West African Exchange, 1000-1400",
+      "slug": "base-ecclesial-communities-liberation-theology-brazil-1964-1985",
+      "title": "Base Ecclesial Communities and Liberation Theology in Brazil, 1964-1985",
       "discipline": "History",
       "bncc": "EM13CHS104",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T18:58:44Z",
-      "published_long": "23 December 2026, 18:58 UTC (GMT)",
-      "abstract": "The objective of this review is to explain how Ile-Ife glass bead workshops produced segi beads and joined West African exchange between 1000 and 1400. The method compares excavation at Igbo Olokun, bead chemistry, furnace remains, oral traditions, art history and scholarship on Yoruba urbanism and trans-Saharan trade. The result shows local glassmaking using silica-rich sand, feldspar, lime and colourants, with crucibles, furnaces and bead forming concentrated in specialised workshops. Evidence from blue-green segi beads, production debris, imported materials, brass and terracotta art, and distribution across Yorubaland and beyond indicates technological innovation linked to ritual, status and commerce. The conclusion is that Ile-Ife glass was not merely imported luxury; it was locally made material whose value rested on skill, colour, sacred association and exchange networks. Therefore bead workshops reveal medieval African cities as centres of high-temperature technology and regional trade. Sand collectors, charcoal burners, crucible makers, glassmakers, bead formers, priests, traders and wearers formed the chain from forest materials to sacred adornment.",
+      "published_at": "2026-12-23T19:19:17Z",
+      "published_long": "23 December 2026, 19:19 UTC (GMT)",
+      "abstract": "The objective of this review is to explain how base ecclesial communities and liberation theology reshaped Brazilian Catholicism between 1964 and 1985. The method compares Bible circles, bishops' statements, pastoral commissions, memoirs and scholarship on church, dictatorship and social movements. The result shows small neighbourhood and village communities turning scripture reading into literacy, land defence, union support and human-rights denunciation. Evidence indicates that the preferential option for the poor, affirmed after Medellin and Puebla, gave theological language to practices already emerging in favelas, rural settlements and factory districts. The conclusion is that base communities democratised religious authority while provoking military repression, Vatican discipline and later Pentecostal competition. Therefore their history joins faith to citizenship in modern Brazil. It shows how prayer, meeting discipline and biblical interpretation trained citizens who later built parties, unions, land movements and democratic institutions after dictatorship. Women animators, rural pastorals and urban mothers clubs carried much of that work, often without formal office or public credit in church records.",
       "keywords": [
-        "ile-ife",
-        "segi beads",
-        "glassmaking",
-        "yoruba urbanism",
-        "west african trade"
+        "base ecclesial communities",
+        "liberation theology",
+        "brazilian catholicism",
+        "dictatorship",
+        "preferential option"
       ],
-      "code": "MBAOb1AF1EH6"
+      "code": "HpNQR9TPTdTT"
     },
     {
-      "slug": "incra-colonisation-cadastre-land-conflict-brazil-1970-1985",
-      "title": "Colonisation, Cadastre and Land Conflict under Incra, 1970-1985",
+      "slug": "bessemer-converter-steel-production-sheffield-railways-1856-1880",
+      "title": "Bessemer Converter, Cheap Steel and the Remaking of Railways and Industry, 1856-1880",
       "discipline": "History",
-      "bncc": "EM13CHS103",
-      "article_type": "review",
+      "bncc": "EM13CHS302",
+      "article_type": "research",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T19:00:14Z",
-      "published_long": "23 December 2026, 19:00 UTC (GMT)",
-      "abstract": "The objective of this review is to explain how Incra, Brazil's land reform and colonisation institute, governed land between 1970 and 1985. The method compares founding legislation, rural cadastre, Amazon colonisation, expropriation limits, peasant resistance and scholarship on agrarian structure and state capacity. The result shows an agency that mapped property, settled frontier families and administered conflict without transforming concentrated landownership. Evidence indicates that colonisation displaced land reform, cadastre served taxation and control, and violence exposed the limits of bureaucratic mediation. The conclusion is that Incra embodied authoritarian modernisation of the agrarian question. Therefore colonisation, cadastre and land conflict reveal how Brazil governed territory through settlement, registration and selective coercion. This original contribution extends land history beyond reform promises toward maps, titles, roads and the everyday administration of possession. Judging Incra requires weighing frontier incorporation against dispossession, inequality and democratic land rights across frontier settlements, older estate regions and indigenous territories contested during military rule and democratic transition.",
+      "published_at": "2026-12-23T19:23:58Z",
+      "published_long": "23 December 2026, 19:23 UTC (GMT)",
+      "abstract": "This article objective is to trace how an air-blown converter announced in 1856 turned steel from scarce specialty into bulk material for transport and construction by 1880. Its method compares converter chemistry, ore phosphorus, patent licensing, Sheffield practice, railway trials and successor processes. The result shows that rapid oxidation worked only when hematite supply, manganese-rich additions, testing, integrated works and demanding customers aligned. Evidence from rails, ships, bridges and regional shifts demonstrates displacement of wrought iron and new engineering scale. The conclusion is that Bessemer steel reorganised industry while imposing hazards on workers and landscapes. That inheritance persists in present arguments over scrap, hydrogen reduction, carbon capture and fair transition for steel regions. Sheffield adaptation, phosphoric-ore limits, basic lining and open-hearth competition are treated as parts of one succession, showing how a breakthrough can open an age without remaining its only method or guaranteeing national leadership in bulk production, engineering capability or environmental responsibility over the long term.",
       "keywords": [
-        "incra",
-        "land reform",
-        "colonisation",
-        "cadastre",
-        "land conflict"
+        "bessemer converter",
+        "steel production",
+        "sheffield",
+        "railways",
+        "industrial revolution",
+        "metallurgy"
       ],
-      "code": "f8EmiiMW3a7P"
+      "code": "xoiDZOH0mLkG"
     },
     {
-      "slug": "infraero-airports-runways-concessions-brazil-1973-2011",
-      "title": "Airports, Runways and Concessions under Infraero in Brazil, 1973-2011",
+      "slug": "bhopal-gas-disaster-methyl-isocyanate-union-carbide-1984-2023",
+      "title": "Bhopal Gas Disaster, Methyl Isocyanate and Union Carbide Accountability, 1984-2023",
       "discipline": "History",
-      "bncc": "EM13CHS106",
-      "article_type": "review",
+      "bncc": "EM13CHS303",
+      "article_type": "research",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T18:59:51Z",
-      "published_long": "23 December 2026, 18:59 UTC (GMT)",
-      "abstract": "The objective of this review is to explain how Infraero built, financed and operated Brazilian airports between 1973 and 2011. The method compares founding legislation, airport investment, cross-subsidies, airline growth, regulation and scholarship on infrastructure and state enterprise. The result shows a federal company that standardised major terminals, sustained loss-making regional airports and accumulated technical expertise. Evidence also indicates political appointment, delayed investment, congestion at hub airports and dependence on charges paid by passengers and airlines. The conclusion is that Infraero embodied both national integration and the limits of centralised infrastructure management. Therefore the concession turn after 2011 reflected fiscal pressure, demand growth and governance criticism rather than simple technical failure. Airports, runways and concessions thus reveal how mobility, territory and public ownership were negotiated in Brazil. Judging Infraero requires weighing territorial coverage against congestion, accountability and investment discipline. This original contribution extends infrastructure history beyond inaugurations toward subsidies, labour, environment and everyday passenger experience in federal airports.",
+      "published_at": "2026-12-23T19:23:29Z",
+      "published_long": "23 December 2026, 19:23 UTC (GMT)",
+      "abstract": "The objective of this article is to explain the Bhopal gas disaster of December 1984, its causes in methyl isocyanate storage and plant management, and the long struggle for accountability through 2023. The method is a historical analysis of industrial process safety, toxicology, corporate and state responsibility, compensation litigation and survivor advocacy. The main result is that Bhopal was not a sudden unforeseeable accident but a disaster produced by hazardous design, degraded safety systems, cost cutting, weak regulation and nearby settlement. The evidence also shows that settlement and criminal proceedings left health care, cleanup and compensation unresolved for many survivors. The conclusion is that Bhopal remains a warning about chemical industry governance in unequal societies. Prevention requires inherently safer design, independent regulation, community right to know, corporate liability across borders and remediation that does not expire with legal settlement. It also periodises accountability through immediate release, settlement, criminal trial, cleanup dispute and curative petition, rather than treating December 1984 as a closed event.",
       "keywords": [
-        "infraero",
-        "airports",
-        "concessions",
-        "infrastructure",
-        "brazilian state enterprise"
+        "bhopal disaster",
+        "methyl isocyanate",
+        "union carbide",
+        "industrial safety",
+        "environmental justice",
+        "accountability"
       ],
-      "code": "G2OGNmwfjzvh"
+      "code": "WQkS6rBGEJnW"
     },
     {
-      "slug": "inps-social-security-unification-benefit-administration-brazil-1966-1990",
-      "title": "Social Security Unification and Benefit Administration under INPS, 1966-1990",
+      "slug": "brazil-mexico-1970-televised-football-dictatorship-national-joy",
+      "title": "Brazil at Mexico 1970: Televised Football, Dictatorship and National Joy",
       "discipline": "History",
-      "bncc": "EM13CHS106",
-      "article_type": "review",
+      "bncc": "EM13CHS104",
+      "article_type": "case-study",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T19:01:27Z",
-      "published_long": "23 December 2026, 19:01 UTC (GMT)",
-      "abstract": "The objective of this review is to explain how INPS unified Brazilian social security and administered benefits between 1966 and 1990. The method compares predecessor pension institutes, unification legislation, contribution finance, health services, rural inclusion and scholarship on welfare and bureaucracy. The result shows a mass institution that expanded coverage and standardised benefits while producing queues, fraud, fiscal strain and unequal access. Evidence indicates that unification strengthened state capacity and worker protection, yet preserved corporatist exclusions and authoritarian administration. The conclusion is that INPS embodied both social citizenship and bureaucratic domination. Therefore social security unification and benefit administration reveal how Brazil governed work, ageing, illness and poverty. This original contribution extends welfare history beyond benefit rules toward offices, documents, queues, medical examinations and the everyday encounter with the state. Judging INPS requires weighing coverage and income security against exclusion, corruption and democratic accountability across urban formal workers, rural labourers, women dependents, disabled claimants and pensioner households in Brazil.",
+      "published_at": "2026-12-23T19:21:55Z",
+      "published_long": "23 December 2026, 19:21 UTC (GMT)",
+      "abstract": "The objective of this case study is to explain how Brazil at Mexico 1970 joined televised football, dictatorship and national joy. The method compares matches, team formation, broadcasting, regime propaganda and scholarship on sport and authoritarian Brazil. The result shows Zagallo's team winning all six matches and the Jules Rimet Trophy while colour television and satellite links carried Pele, Jairzinho, Rivelino, Tostao and Carlos Alberto into homes. Evidence indicates that military rulers used victory, song and ceremony to claim national unity during censorship, torture and economic miracle. The conclusion is that joy was real and politically usable at the same time. Therefore Mexico 1970 matters beyond a greatest team debate. It reveals how football artistry, television modernity and dictatorship propaganda met in one tournament, and why Brazilians still argue over whether celebration resisted, escaped or legitimised the regime. Saldanha dismissal, Banks save, Uruguay semi-final, Carlos Alberto final goal, women excluded from playing and Black stars celebrated on screen all belong in that argument.",
       "keywords": [
-        "inps",
-        "social security",
-        "pensions",
-        "benefit administration",
-        "welfare state"
+        "brazil 1970",
+        "world cup",
+        "pele",
+        "television",
+        "dictatorship"
       ],
-      "code": "JWstL8IJZo5o"
+      "code": "90xp966r42yB"
     },
     {
-      "slug": "ipea-applied-economic-research-state-planning-brazil-1964-1990",
-      "title": "Applied Economic Research and State Planning at Ipea, 1964-1990",
+      "slug": "clube-esquina-friendship-roads-minas-song-1963-1972",
+      "title": "Clube da Esquina: Friendship, Roads and Minas Gerais Song, 1963-1972",
       "discipline": "History",
-      "bncc": "EM13CHS106",
-      "article_type": "review",
+      "bncc": "EM13CHS104",
+      "article_type": "case-study",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T19:01:15Z",
-      "published_long": "23 December 2026, 19:01 UTC (GMT)",
-      "abstract": "The objective of this review is to explain how Ipea, Brazil's institute for applied economic research, shaped state planning between 1964 and 1990. The method compares founding mandates, planning documents, research programmes, technocratic careers, policy debates and scholarship on developmentalism and bureaucracy. The result shows an institute that supplied models, diagnoses and cadres for authoritarian modernisation while preserving spaces for critical research. Evidence indicates that Ipea influenced industrial, regional and social policy, yet depended on presidential priorities, budgets and political protection. The conclusion is that applied research was a form of state power, not neutral technical support. Therefore economic research and planning at Ipea reveal how Brazil governed development through expertise, statistics and contested ideas. This original contribution extends planning history beyond plan documents toward careers, models, publications and the politics of knowledge inside the state. Judging Ipea requires weighing analytical capability against authoritarian origins, policy capture and democratic accountability.",
+      "published_at": "2026-12-23T19:19:06Z",
+      "published_long": "23 December 2026, 19:19 UTC (GMT)",
+      "abstract": "The objective of this case study is to explain how Clube da Esquina joined friendship, roads and Minas Gerais song between 1963 and 1972. The method compares albums, lyrics, memoirs, festival history and scholarship on Brazilian popular music under dictatorship. The result shows a Belo Horizonte circle around Milton Nascimento and Lo Borges turning street-corner sociability into a double album of trains, windows, departures and return. Evidence indicates that Beatles harmony, jazz improvisation, bossa nova, church singing and interior landscapes produced a sound distinct from both tropicalia and protest song. The conclusion is that friendship functioned as an artistic institution, pooling songs, arrangements, courage and memory when censorship narrowed public language. Therefore Clube da Esquina matters as cultural history, not only as a celebrated record. It mapped how young musicians from an inland capital imagined Brazil through roads, rails, friendship and a voice that crossed borders. Listening to the twenty-one tracks as a journey reveals how a neighbourhood circle negotiated race, gender, industry and censorship while making tenderness sound modern and nationally legible.",
       "keywords": [
-        "ipea",
-        "economic research",
-        "state planning",
-        "technocracy",
-        "brazilian development"
+        "clube da esquina",
+        "milton nascimento",
+        "minas gerais",
+        "brazilian popular music",
+        "friendship"
       ],
-      "code": "i5QYRURPiaoJ"
+      "code": "jN1SJsfxXSqY"
     },
     {
-      "slug": "longquan-celadon-kilns-export-trade-1100-1400",
-      "title": "Longquan Celadon Kilns and Maritime Export Trade, 1100-1400",
+      "slug": "cochlear-implant-melbourne-graeme-clark-hearing-1978-2000",
+      "title": "Cochlear Implant in Melbourne, Graeme Clark and the Restoration of Hearing, 1978-2000",
+      "discipline": "History",
+      "bncc": "EM13CHS204",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-23T19:23:18Z",
+      "published_long": "23 December 2026, 19:23 UTC (GMT)",
+      "abstract": "The objective of this article is to explain how the cochlear implant developed in Melbourne under Graeme Clark restored useful hearing to many deaf people between 1978 and 2000. The method is a historical analysis of auditory physiology, electrode design, speech-processing strategy, surgery, rehabilitation and Deaf community debate. The main result is that multichannel implants succeeded by bypassing damaged hair cells and electrically stimulating the auditory nerve with coded speech information. The evidence also shows that outcomes varied by age, duration of deafness, language experience, device access and therapy. The conclusion is that cochlear implantation was a neuroprosthetic revolution with ethical complexity. It expanded communication choices for many recipients while raising questions about Deaf identity, childhood consent, equity and the meaning of cure. Melbourne achievement joined engineering persistence to clinical learning across decades. It also periodises adoption through experimental stimulation, multichannel manufacture, paediatric expansion and candidacy widening, rather than treating switch-on as instant restoration of normal hearing.",
+      "keywords": [
+        "cochlear implant",
+        "graeme clark",
+        "hearing loss",
+        "melbourne",
+        "auditory prosthesis",
+        "deafness"
+      ],
+      "code": "AoHbcpoBE1kK"
+    },
+    {
+      "slug": "creating-enem-national-examination-school-reform-university-access-1998-2009",
+      "title": "Creating the ENEM: National Examination, School Reform and University Access, 1998-2009",
       "discipline": "History",
       "bncc": "EM13CHS104",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T18:59:06Z",
-      "published_long": "23 December 2026, 18:59 UTC (GMT)",
-      "abstract": "The objective of this review is to explain how Longquan celadon kilns produced green-glazed ceramics for Chinese and maritime export markets between 1100 and 1400. The method compares kiln archaeology, glaze and body analysis, shipwreck cargoes, tribute and trade records, and scholarship on Song, Yuan and early Ming ceramics. The result shows Longquan workshops combining porcelain stone, plant ash glaze, dragon kilns, moulded decoration and merchant distribution through Wenzhou, Ningbo, Quanzhou and Guangzhou. Evidence from bowls, dishes, vases, incense burners, figurines and large chargers found across Southeast Asia, India, Arabia and East Africa indicates adaptation to foreign tastes alongside domestic elite demand. The conclusion is that celadon success rested on material knowledge, fuel and labour organisation, kiln scale and maritime networks, not on colour alone. Therefore Longquan reveals medieval global trade through a regional ceramic industry linking forests, clay pits, kilns, ports and distant tables. Potters, fuel cutters, clay diggers, packers, boatmen, merchants, temple patrons and foreign diners formed the chain from Zhejiang hills to distant consumption.",
+      "published_at": "2026-12-23T19:19:48Z",
+      "published_long": "23 December 2026, 19:19 UTC (GMT)",
+      "abstract": "The objective of this review is to explain how creating the ENEM joined national examination, school reform and university access in Brazil between 1998 and 2009. The method compares ministry documents, examination design, curriculum reform, admissions policy and scholarship on assessment and inequality. The result shows a voluntary school-leaving test becoming a high-stakes gateway through the 2009 reform, item response theory and later unified selection. Evidence indicates that contextualised, interdisciplinary questions and an essay challenged memorisation while coaching, regional inequality and school resources shaped who could benefit. The conclusion is that the ENEM democratised information and mobility without abolishing unequal preparation. Therefore its history matters beyond testing technique. It reveals how Brazil tried to govern secondary schooling and university entry through a common examination, and why fairness depends on schools, finance and admissions rules around the test. Essay, coaching, quotas, scholarships and regional mobility all belong in that judgement, because a score travels through institutions that can widen or narrow its promise.",
       "keywords": [
-        "longquan celadon",
-        "dragon kilns",
-        "maritime trade",
-        "song ceramics",
-        "export porcelain"
+        "enem",
+        "national examination",
+        "secondary education",
+        "university access",
+        "brazil"
       ],
-      "code": "aX9XdLqlvtVS"
+      "code": "vkF4Dath0IOE"
     },
     {
-      "slug": "nuclebras-nuclear-fuel-reactors-industrial-ambition-brazil-1974-1988",
-      "title": "Nuclear Fuel, Reactors and Industrial Ambition under Nuclebras, 1974-1988",
+      "slug": "full-time-schools-rio-darcy-ribeiro-cieps-1982-1994",
+      "title": "Full-Time Schools in Rio de Janeiro: Darcy Ribeiro and the CIEPs, 1982-1994",
       "discipline": "History",
-      "bncc": "EM13CHS106",
+      "bncc": "EM13CHS104",
+      "article_type": "case-study",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-23T19:19:38Z",
+      "published_long": "23 December 2026, 19:19 UTC (GMT)",
+      "abstract": "The objective of this case study is to explain how full-time schools in Rio de Janeiro, the CIEPs associated with Darcy Ribeiro, joined architecture, meals, health and learning between 1982 and 1994. The method compares government programmes, school design, memoirs, criticism and scholarship on Brazilian public education. The result shows Centros Integrados de Educacao Publica offering poor children a long school day, food, medical and dental care, library, sport and cultural animation. Evidence indicates that Oscar Niemeyer's modular buildings made equality visible while cost, teacher formation, political discontinuity and clientelism limited consolidation. The conclusion is that the CIEPs remain a landmark because they treated school as a complete public institution for children whom the state had abandoned. Therefore their history matters beyond party dispute. It asks whether Brazil will fund time, care and buildings for learning, or continue asking poor families to compensate for a short and precarious school day. Alumni memory, teacher labour and neighbourhood defence show why buildings alone never settled that question in Rio.",
+      "keywords": [
+        "ciep",
+        "darcy ribeiro",
+        "full-time school",
+        "rio de janeiro",
+        "public education"
+      ],
+      "code": "CUC1ZJQKHNGG"
+    },
+    {
+      "slug": "leaded-petrol-clair-patterson-lead-contamination-1953-2021",
+      "title": "Leaded Petrol, Clair Patterson and the Fight against Lead Contamination, 1953-2021",
+      "discipline": "History",
+      "bncc": "EM13CHS303",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-23T19:22:42Z",
+      "published_long": "23 December 2026, 19:22 UTC (GMT)",
+      "abstract": "The objective of this article is to explain how leaded petrol spread from the 1920s, how Clair Patterson exposed global lead contamination after 1953, and how regulation finally ended leaded petrol for road vehicles by 2021. The method is a historical analysis of geochemistry, toxicology, industry defence, public health evidence and policy change. The main result is that Patterson clean-laboratory measurements showed modern humans carried far more lead than preindustrial ancestors, while child-health research proved harm at falling thresholds. The evidence also shows that industry doubt, regulatory delay and unequal exposure prolonged damage for decades. The conclusion is that leaded petrol was a preventable mass poisoning ended by measurement, medicine, activism and substitutes. Its legacy remains in soils, dust, bones and unequal neighbourhoods, reminding policy that profitable additives require proof of safety before widespread release. It also distinguishes the end of leaded petrol sales from the longer work of cleaning soil, housing, water systems and bodies that still carry the legacy of the petrol age.",
+      "keywords": [
+        "leaded petrol",
+        "clair patterson",
+        "lead poisoning",
+        "environmental health",
+        "tetraethyl lead",
+        "regulation"
+      ],
+      "code": "X2lS2wTe6PY3"
+    },
+    {
+      "slug": "magnetic-resonance-imaging-lauterbur-mansfield-hospitals-1973-2003",
+      "title": "Magnetic Resonance Imaging, Lauterbur and Mansfield, and the Remaking of Hospital Diagnosis, 1973-2003",
+      "discipline": "History",
+      "bncc": "EM13CHS204",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-23T19:23:05Z",
+      "published_long": "23 December 2026, 19:23 UTC (GMT)",
+      "abstract": "The objective of this article is to explain how magnetic resonance imaging moved from nuclear magnetic resonance physics to hospital diagnosis between 1973 and 2003. The method is a historical analysis of Paul Lauterbur imaging idea, Peter Mansfield fast methods, engineering development, clinical adoption and safety governance. The main result is that MRI succeeded by joining magnetic gradients, Fourier reconstruction, superconducting magnets, radiofrequency coils, computing and radiology practice into a system that images soft tissue without ionising radiation. The evidence also shows that cost, access, claustrophobia, implants and contrast risks limited its promise. The conclusion is that the Nobel Prize of 2003 recognised a distributed invention, not a lone breakthrough. MRI remade diagnosis by making anatomy, flow, metabolism and brain function visible in living patients, while creating new obligations for safety, equity and interpretation. It also periodises adoption through laboratory encoding, industrial scanners, sequence innovation, functional imaging and safety governance, rather than treating the Nobel Prize as the moment MRI suddenly became medicine.",
+      "keywords": [
+        "magnetic resonance imaging",
+        "lauterbur",
+        "mansfield",
+        "radiology",
+        "nuclear magnetic resonance",
+        "diagnosis"
+      ],
+      "code": "kHB60D7qSym2"
+    },
+    {
+      "slug": "mendel-pea-experiments-heredity-brno-genetics-1856-1900",
+      "title": "Mendel Pea Experiments and the Delayed Birth of Genetics in Brno, 1856-1900",
+      "discipline": "History",
+      "bncc": "EM13CHS204",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-23T19:22:07Z",
+      "published_long": "23 December 2026, 19:22 UTC (GMT)",
+      "abstract": "The objective of this article is to explain how Gregor Mendel pea experiments in Brno produced a quantitative account of heredity between 1856 and 1866, and why that account remained marginal until 1900. The method is a historical analysis of Mendel breeding records, the 1866 paper on plant hybrids, correspondence, local scientific institutions and the later rediscovery literature. The main result is that Mendel succeeded because he chose contrasting traits, counted large progenies, followed several generations and treated inheritance as combinations of discrete factors rather than blended fluids. The evidence also shows that his audience lacked a shared problem, a receptive journal network and a cytological language for connecting factors with cells. The conclusion is that genetics was not simply discovered twice. Mendel created a durable experimental grammar, while Correns, de Vries and Tschermak supplied the disciplinary setting in which that grammar became foundational. The Brno garden therefore matters as a site of counting, patience and delayed recognition.",
+      "keywords": [
+        "gregor mendel",
+        "pea experiments",
+        "heredity",
+        "genetics",
+        "brno",
+        "rediscovery"
+      ],
+      "code": "9FkWKB7KTvcT"
+    },
+    {
+      "slug": "noroeste-railway-bauru-corumba-frontier-brazil-1905-1955",
+      "title": "The Noroeste Railway from Bauru to Corumba: Frontier Integration and Cattle Frontiers, 1905-1955",
+      "discipline": "History",
+      "bncc": "EM13CHS101",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T19:00:38Z",
-      "published_long": "23 December 2026, 19:00 UTC (GMT)",
-      "abstract": "The objective of this review is to explain how Nuclebras pursued nuclear fuel, reactors and industrial ambition in Brazil between 1974 and 1988. The method compares founding legislation, the German nuclear agreement, fuel-cycle subsidiaries, Angra reactors, debt constraints and scholarship on technology and proliferation. The result shows a state holding that built heavy-equipment capacity and technical cadres while importing decisive reactor and enrichment knowledge. Evidence indicates that energy security, industrial policy and strategic autonomy were inseparable in programme justification. The conclusion is that Nuclebras embodied developmentalist ambition under conditions of dependence and fiscal crisis. Therefore nuclear fuel and reactors reveal how Brazil negotiated technology transfer, sovereignty and public debt. This original contribution extends nuclear history beyond weapons suspicion toward procurement, industry, labour and the political economy of large technological systems. Judging Nuclebras requires weighing capability formation against cost, delay, safety governance and democratic oversight across mining regions, reactor communities, heavy-equipment factories and federal institutions during military rule and democratic transition.",
+      "published_at": "2026-12-23T19:24:23Z",
+      "published_long": "23 December 2026, 19:24 UTC (GMT)",
+      "abstract": "When the first rails pushed west from Bauru in 1905, cattle country, telegraph posts and a distant river port at Corumba waited at the far end of the survey. This article follows the Noroeste Railway across grasslands and floodplains to ask what frontier integration meant for the people who lived beside the track. The objective is to weigh strategic ambition against cattle trade, town growth and Indigenous dispossession between 1905 and 1955. The method reads construction chronology beside traffic patterns, settlement history and the parallel telegraph enterprise. Results show stations becoming markets and administrative anchors, while older mule and river routes faded without vanishing. Terena and Kadiweu communities faced land pressure from a corridor justified in the language of national unity. The contribution is an original account of a railway whose traffic followed the flag. It advances frontier history by treating cattle pens, water tanks and border posts as political instruments. The conclusion is that integration succeeded as statecraft even where commerce disappointed its promoters. Therefore the line should be judged by the towns, herds and claims it created, not by freight totals alone.",
       "keywords": [
-        "nuclebras",
-        "nuclear energy",
-        "fuel cycle",
-        "technology policy",
-        "brazilian state enterprise"
+        "noroeste railway",
+        "frontier integration",
+        "cattle trade",
+        "telegraph lines",
+        "western brazil"
       ],
-      "code": "JDIJyvPAJ5BQ"
+      "code": "zotq5g1PD1kk"
     },
     {
-      "slug": "organisation-african-unity-addis-ababa-1963-pan-africanism",
-      "title": "The Organisation of African Unity Founded at Addis Ababa in 1963",
+      "slug": "offerings-iemanja-fishers-candomble-february-festival-salvador-1920-2000",
+      "title": "Offerings to Iemanja: Fishers, Candomble and the February Festival in Salvador, 1920-2000",
       "discipline": "History",
-      "bncc": "EM13CHS601",
-      "article_type": "review",
+      "bncc": "EM13CHS104",
+      "article_type": "case-study",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T19:03:46Z",
-      "published_long": "23 December 2026, 19:03 UTC (GMT)",
-      "abstract": "The objective of this review is to explain how the Organisation of African Unity founded at Addis Ababa in 1963 joined decolonisation, sovereignty and pan-African ambition. The method compares Kwame Nkrumah's union government proposal, the Monrovia group's gradualism, Ethiopian mediation and the charter principles of non-interference and territorial integrity. It follows the organisation through liberation support, border disputes, mediation, human rights and transformation into the African Union. The main result is that the OAU succeeded as diplomatic shelter for new states and liberation movements while limiting action against abusive member governments. Its defence of inherited borders prevented some wars and froze others. Its non-interference principle protected sovereignty after colonial rule and shielded dictators. The conclusion is that Addis Ababa should be judged as compromise that made continental diplomacy possible by postponing political union. Its original contribution here is to join founding bargain, liberation politics and institutional limits in one account.",
+      "published_at": "2026-12-23T19:19:28Z",
+      "published_long": "23 December 2026, 19:19 UTC (GMT)",
+      "abstract": "The objective of this case study is to explain how offerings to Iemanja joined fishers, Candomble and the February festival in Salvador between 1920 and 2000. The method compares ethnographies, festival history, religious scholarship and accounts of tourism, policing and environmental change. The result shows a fishers' devotion at Rio Vermelho becoming a citywide ritual in which baskets of flowers, perfume, mirrors and miniature boats are carried to the sea. Evidence indicates that Yoruba memory, Catholic feast days, Black women's leadership and municipal heritage remade an orixa of waters into a symbol of Salvador. The conclusion is that the festival preserves Afro-Brazilian religion in public while exposing it to tourism, commerce and ecological pressure. Therefore Iemanja's February offerings matter beyond folklore. They record how a persecuted religion claimed the beach, negotiated the state and taught a city to recognise the sea as mother, livelihood and sacred power. Baskets, boats, clothing and cleaning campaigns reveal who governs that recognition and who still bears its costs each February.",
       "keywords": [
-        "organisation of african unity",
-        "addis ababa charter",
-        "pan africanism",
-        "decolonisation",
-        "non interference",
-        "african liberation committee"
+        "iemanja",
+        "salvador",
+        "candomble",
+        "fishers",
+        "afro-brazilian festival"
       ],
-      "code": "S9g8jtmBhphA"
+      "code": "x9es8lQOlDTB"
     },
     {
-      "slug": "ragusa-quarantine-maritime-statutes-adriatic-1377-1450",
-      "title": "Ragusa Quarantine Rules and Maritime Statutes in the Adriatic, 1377-1450",
+      "slug": "professional-football-brazil-labour-race-1933-turning-point",
+      "title": "Professional Football in Brazil: Labour, Race and the 1933 Turning Point",
       "discipline": "History",
       "bncc": "EM13CHS104",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T18:59:29Z",
-      "published_long": "23 December 2026, 18:59 UTC (GMT)",
-      "abstract": "The objective of this review is to explain how Ragusa developed quarantine rules and maritime statutes in the Adriatic between 1377 and 1450. The method compares council decisions, maritime law, port records, plague chronology and scholarship on Dubrovnik trade, shipping and public health. The result shows quarantine emerging from commercial government: isolation of ships, crews, goods and travellers from plague places protected citizens while preserving trade with Venice, Ancona, Balkan hinterlands and eastern Mediterranean ports. Evidence from trentina and quarantena periods, lazaretto sites, guards, certificates, penalties and cargo airing indicates practical contagion management before germ theory. The conclusion is that Ragusan health rules rested on council authority, merchant information, coercion and negotiation with neighbours, not on medical knowledge alone. Therefore quarantine reveals medieval cities governing risk at the harbour edge, where ships, rats, fleas, cloth, grain and fear entered together. Councillors, captains, merchants, guards, porters, cleaners, gravediggers, sailors and neighbouring ports formed the chain from plague news to delayed entry.",
+      "published_at": "2026-12-23T19:21:24Z",
+      "published_long": "23 December 2026, 19:21 UTC (GMT)",
+      "abstract": "The objective of this review is to explain how professional football in Brazil joined labour, race and national identity around the 1933 turning point. The method compares club history, press, player biographies, legislation and scholarship on sport and racial democracy. The result shows amateur ideals collapsing as working-class and Black players, gate receipts, radio and state recognition made payment unavoidable. Evidence indicates that Vasco da Gama's 1923 champions, under-the-table bonuses and the Liga Carioca professional break exposed exclusion inside elite amateurism. The conclusion is that professionalism widened opportunity and created a labour market without abolishing racism, club patronage or precarious careers. Therefore 1933 matters beyond sport administration. It marks a moment when Brazil recognised the footballer as worker and national symbol, while continuing to argue over who belonged in the shirt, the stadium and the nation. Vasco, Leonidas, Domingos, radio, newspapers, stadiums and contracts show that settlement in practice, including women excluded from it and Black authority still denied after applause.",
       "keywords": [
-        "ragusa quarantine",
-        "dubrovnik",
-        "maritime statutes",
-        "plague",
-        "adriatic trade"
+        "professional football",
+        "brazil",
+        "race",
+        "labour",
+        "1933"
       ],
-      "code": "Oq6aRedmSGVC"
+      "code": "FDE9Dl7r5rag"
     },
     {
-      "slug": "rio-treaty-1947-inter-american-collective-security-hemisphere",
-      "title": "The Rio Treaty of 1947 and Inter-American Collective Security",
+      "slug": "radiocarbon-dating-willard-libby-archaeology-chronology-1949-2020",
+      "title": "Radiocarbon Dating, Willard Libby and the Remaking of Archaeological Chronology, 1949-2020",
       "discipline": "History",
-      "bncc": "EM13CHS601",
+      "bncc": "EM13CHS101",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-23T19:22:54Z",
+      "published_long": "23 December 2026, 19:22 UTC (GMT)",
+      "abstract": "The objective of this article is to explain how radiocarbon dating, announced by Willard Libby and colleagues in 1949, remade archaeological chronology through calibration, Bayesian modelling and international collaboration by 2020. The method is a historical analysis of nuclear physics, laboratory practice, archaeological reception, calibration curves and chronological modelling. The main result is that radiocarbon succeeded not as a simple clock but as a probabilistic system joining cosmic rays, tree rings, marine reservoirs, statistics and context. The evidence shows that early dates challenged diffusionist chronologies, while later calibration corrected atmospheric variation and Bayesian models integrated stratigraphy. Taken together, the carbon clock changed how deep time could be argued in archaeology, geology and environmental history. Its authority rests on transparent uncertainty, shared standards and continual revision, offering a model for sciences that measure the past without pretending to certainty. It also shows how calibration archives, from tree rings to corals, turned the atmosphere itself into a historical record that must be reconstructed before a sample can become a calendar date. The conclusion therefore treats uncertainty as a source of authority rather than a defect.",
+      "keywords": [
+        "radiocarbon dating",
+        "willard libby",
+        "archaeology",
+        "chronology",
+        "calibration",
+        "intcal"
+      ],
+      "code": "U2sYsq71JnzU"
+    },
+    {
+      "slug": "revista-realidade-photojournalism-middle-class-brazil-1966-1976",
+      "title": "Revista Realidade: Photojournalism and the Brazilian Middle Class, 1966-1976",
+      "discipline": "History",
+      "bncc": "EM13CHS104",
+      "article_type": "case-study",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-23T19:20:52Z",
+      "published_long": "23 December 2026, 19:20 UTC (GMT)",
+      "abstract": "The objective of this case study is to explain how Revista Realidade joined photojournalism, long reportage and the Brazilian middle class between 1966 and 1976. The method compares editorial history, special issues, photographers, censorship and scholarship on magazines and dictatorship. The result shows Editora Abril creating a monthly magazine that treated Amazonia, women, war, religion, consumption and urban life with colour photography and narrative reporting. Evidence indicates that middle-class readers bought modernity, curiosity and national knowledge while military censorship limited political criticism. The conclusion is that Realidade expanded Brazilian journalism's visual and literary ambition inside a commercial and authoritarian order. Therefore the magazine matters beyond nostalgia for great reportage. It reveals how a dictatorship-era middle class learned to see Brazil, how journalists negotiated censorship through theme and image, and why Veja and television eventually displaced the monthly reportage form. Covers, advertisements, special issues and photographer credits show how that displacement worked in practice for readers who wanted modern Brazil without confronting every violence of the regime.",
+      "keywords": [
+        "revista realidade",
+        "photojournalism",
+        "middle class",
+        "editora abril",
+        "dictatorship"
+      ],
+      "code": "Tc9qpvEcGqxd"
+    },
+    {
+      "slug": "sorocabana-railway-coffee-cotton-interior-brazil-1907-1971",
+      "title": "The Sorocabana Railway, Coffee and Cotton: Regional Transport in the Brazilian Interior, 1907-1971",
+      "discipline": "History",
+      "bncc": "EM13CHS102",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T19:03:24Z",
-      "published_long": "23 December 2026, 19:03 UTC (GMT)",
-      "abstract": "The objective of this review is to explain how the Rio Treaty of 1947 created inter-American collective security and why its promise was contested from the start. The method compares wartime hemispheric defence, Latin American demands for non-intervention and economic aid, and United States anti-communist strategy after 1945. It follows the treaty from Chapultepec and Rio de Janeiro through the founding of the Organization of American States, Guatemala, Cuba and later invocations. The main result is that the treaty succeeded as legal architecture for consultation while failing to equalise power inside the hemisphere. An attack on one was declared an attack on all, yet Washington retained freedom to define communism as aggression and to act through covert or unilateral means. Latin American governments used the treaty both as shield against intervention and as bargaining instrument for aid. The conclusion is that Rio should be judged as contested collective security, not as simple American alliance or Latin American surrender.",
+      "published_at": "2026-12-23T19:24:40Z",
+      "published_long": "23 December 2026, 19:24 UTC (GMT)",
+      "abstract": "Coffee made the Sorocabana Railway famous, but cotton, food crops and passengers kept it alive. This article traces the line from Sorocaba through Botucatu toward Presidente Prudente and the coast at Santos, across six decades of boom, crash and state takeover. The objective is to explain regional transport in the Brazilian interior without reducing the railway to a single export crop. The method combines freight history, town formation, workshop labour and the politics of leaseholding and public ownership. Results show adaptation after the coffee crash, as cotton wagons, migrant trains and electrified sections rewired the corridor. Foreign leaseholders, state managers and small farmers bargained over rates that decided whose harvest travelled. The contribution is a novel reading of survival through diversification rather than through any one commodity. It advances railway history by joining coffee groves and cotton gins to depots, turntables and fare disputes. The conclusion is that public ownership after 1919 reframed, but never abolished, the old export logic. Therefore the Sorocabana endures as a lesson in how regional lines outlive the crops that built them.",
       "keywords": [
-        "rio treaty",
-        "inter american system",
-        "collective security",
-        "organization of american states",
-        "hemispheric defence",
-        "non intervention"
+        "sorocabana railway",
+        "coffee trade",
+        "cotton boom",
+        "regional transport",
+        "railway labour"
       ],
-      "code": "Q5HkcLW8KKjH"
+      "code": "bGYhcPKfEOgt"
     },
     {
-      "slug": "serpro-federal-data-processing-tax-administration-brazil-1964-1990",
-      "title": "Federal Data Processing and Tax Administration under Serpro, 1964-1990",
+      "slug": "teatro-arena-forum-theatre-collective-creation-dictatorship-1953-1971",
+      "title": "Teatro de Arena and Forum Theatre: Collective Creation under Dictatorship, 1953-1971",
       "discipline": "History",
-      "bncc": "EM13CHS106",
+      "bncc": "EM13CHS104",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T18:59:41Z",
-      "published_long": "23 December 2026, 18:59 UTC (GMT)",
-      "abstract": "The objective of this review is to explain how Serpro, the federal data processing service created in Brazil in 1964, linked tax administration, computing capacity and state building through 1990. The method compares founding legislation, revenue routines, mainframe procurement, regional processing centres and scholarship on bureaucracy, technology policy and state enterprise. The result shows a public firm that made mass income taxation administratively feasible, standardised taxpayer registers and trained scarce technical cadres. Evidence also indicates dependence on imported equipment, contract bargaining with federal agencies and tension between secrecy, service quality and cost recovery. The conclusion is that Serpro was neither a mere back office nor a neutral machine room. Therefore its history reveals how fiscal extraction in Brazil came to depend on databases, programmers, punch cards, magnetic tapes and negotiated public ownership of information. Federal data processing thus joined revenue, surveillance and modernisation inside one contested institution. Judging that institution requires weighing administrative reach against democratic control over personal and fiscal records.",
+      "published_at": "2026-12-23T19:18:55Z",
+      "published_long": "23 December 2026, 19:18 UTC (GMT)",
+      "abstract": "The objective of this review is to explain how Teatro de Arena transformed Brazilian theatre between 1953 and 1971. The method compares productions, dramaturgy seminars, collective creation, censorship records and scholarship on Augusto Boal and forum theatre. The result shows a small arena company moving from imported modern drama toward Brazilian plays about workers, peasants, race and dictatorship. Evidence indicates that Eles Nao Usam Black-Tie, Arena conta Zumbi and Arena conta Tiradentes joined epic narration, popular music and rotating roles. The conclusion is that collective creation under dictatorship produced both a national stage language and the spect-actor practices later codified abroad. Therefore Teatro de Arena matters beyond theatre history. It linked rehearsal democracy, audience intervention, political education and resistance when censorship narrowed public speech. Its archive also reveals conflict over authorship, money, race, gender and the limits of participation inside a celebrated collective. Actors, musicians, writers and spectators all left traces in that contested record. Reading those traces together prevents both nostalgia and dismissal of a company that rehearsed democracy before it could practise it safely in public life.",
       "keywords": [
-        "serpro",
-        "data processing",
-        "tax administration",
-        "state enterprise",
-        "brazilian bureaucracy"
+        "teatro de arena",
+        "forum theatre",
+        "collective creation",
+        "brazilian dictatorship",
+        "augusto boal"
       ],
-      "code": "yHdHyg5PaAXL"
+      "code": "WtBDAn0T2dNP"
     },
     {
-      "slug": "sudam-amazon-development-incentives-planning-brazil-1966-2001",
-      "title": "Amazon Development Incentives and Planning under Sudam, 1966-2001",
+      "slug": "tucurui-dam-tocantins-aluminium-amazon-brazil-1974-1984",
+      "title": "The Tucurui Dam on the Tocantins River: Aluminium, Displacement and Amazonian Power, 1974-1984",
       "discipline": "History",
-      "bncc": "EM13CHS103",
+      "bncc": "EM13CHS104",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T19:00:26Z",
-      "published_long": "23 December 2026, 19:00 UTC (GMT)",
-      "abstract": "The objective of this review is to explain how Sudam, the Amazon development superintendency, used fiscal incentives and planning in Brazil between 1966 and 2001. The method compares founding legislation, tax-deduction investment funds, cattle and industrial projects, infrastructure programmes, deforestation research and scholarship on regional development. The result shows an agency that channelled corporate capital into Amazonia while rewarding land clearing, speculation and projects with weak local linkages. Evidence indicates that incentives integrated the region into national markets but intensified conflict with indigenous peoples, extractive communities and small settlers. The conclusion is that Sudam embodied authoritarian developmentalism applied to a forest frontier. Therefore Amazon development incentives and planning reveal how Brazil governed territory through tax expenditure, roads and corporate colonisation. This original contribution extends regional history beyond project lists toward incentives, land values and the political ecology of subsidised occupation. Judging Sudam requires weighing regional income and infrastructure against deforestation, inequality and democratic control over public subsidies.",
+      "published_at": "2026-12-23T19:25:15Z",
+      "published_long": "23 December 2026, 19:25 UTC (GMT)",
+      "abstract": "Aluminium smelters on the Para coast consumed the power, while Parakana villages and riverine settlements bore the flood. This article studies the Tucurui Dam on the Tocantins River from construction in 1974 to river closure a decade later. The objective is to connect Amazonian power generation to global metal markets and local displacement. The method compares impact studies, generation figures and resettlement evidence against official promises of regional development. Results show about 4,000 megawatts flowing toward energy-intensive industry as 2,430 square kilometres of forest went under water. Fish losses, mercury risk and disease followed the reservoir into downstream communities. The contribution is a novel synthesis of aluminium, displacement and subsidised electricity in one frame. It advances Amazonian history by following transmission towers from flooded forest to coastal smelters. The conclusion is that benefits were concentrated and costs were socialised by design, not by accident. Construction camps, transmission lines and resettlement villages each left legacies that later projects inherited whether they acknowledged them or not. Therefore Tucurui remains the reference case for judging later Amazonian megaprojects.",
       "keywords": [
-        "sudam",
-        "amazon development",
-        "fiscal incentives",
-        "deforestation",
-        "regional planning"
+        "tucurui dam",
+        "tocantins river",
+        "aluminium industry",
+        "displacement",
+        "amazonian power"
       ],
-      "code": "kDrX4MOAtHCy"
+      "code": "FZD3GXCDJbI3"
     },
     {
-      "slug": "tashkent-declaration-1966-india-pakistan-war-kashmir",
-      "title": "The Tashkent Declaration of 1966 after the India-Pakistan War",
+      "slug": "ultima-hora-samuel-wainer-popular-newspaper-politics-1951-1971",
+      "title": "Ultima Hora and Samuel Wainer: Popular Newspaper Politics in Brazil, 1951-1971",
       "discipline": "History",
-      "bncc": "EM13CHS601",
+      "bncc": "EM13CHS104",
+      "article_type": "case-study",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-23T19:20:23Z",
+      "published_long": "23 December 2026, 19:20 UTC (GMT)",
+      "abstract": "The objective of this case study is to explain how Ultima Hora and Samuel Wainer joined popular newspaper design, Vargas politics and photojournalism in Brazil between 1951 and 1971. The method compares memoirs, press history, political conflict, newsroom practice and scholarship on democracy and dictatorship. The result shows a Rio newspaper founded to support Getulio Vargas becoming a mass daily through photography, crime, sport, chronicle and direct language. Evidence indicates that state credit, opposition campaigns, congressional inquiry and newsroom talent made Ultima Hora both influential and vulnerable. The conclusion is that popular journalism expanded who counted as a reader while tying that expansion to patronage and polarisation. Therefore Ultima Hora matters beyond one proprietor. It reveals how postwar Brazil imagined the people in print, how enemies used finance and antisemitism against a Jewish immigrant publisher, and how dictatorship narrowed a once insurgent popular press. Photography, chronicle, sport, crime reporting, loans, inquiry and exile therefore belong in one explanation of how mass reading and political vulnerability grew together.",
+      "keywords": [
+        "ultima hora",
+        "samuel wainer",
+        "popular newspaper",
+        "getulio vargas",
+        "brazilian press"
+      ],
+      "code": "Hi3o4M4iIuLd"
+    },
+    {
+      "slug": "varig-airline-national-carrier-aviation-brazil-1927-1990",
+      "title": "VARIG and the Making of a National Carrier: Commercial Aviation in Brazil, 1927-1990",
+      "discipline": "History",
+      "bncc": "EM13CHS105",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T19:04:09Z",
-      "published_long": "23 December 2026, 19:04 UTC (GMT)",
-      "abstract": "The objective of this review is to explain how the Tashkent Declaration of 1966 ended the India-Pakistan war without settling Kashmir. The method compares battlefield stalemate in 1965, Soviet mediation by Alexei Kosygin, domestic politics in New Delhi and Rawalpindi, and the declaration's return to prewar positions. It follows Operation Gibraltar, the Lahore front, ceasefire diplomacy and the deaths and successions that followed signature. The main result is that Tashkent succeeded as war termination because both governments needed exit and Moscow supplied face-saving venue. It failed as peace settlement because Kashmir, the cause of war, was deferred to future talks that lacked mechanism or trust. Pakistan's public felt betrayed by return of captured territory without Kashmiri gains. India accepted restoration while claiming military and diplomatic success. The conclusion is that Tashkent should be judged as effective ceasefire diplomacy under superpower mediation, not as reconciliation. That distinction remains essential for later South Asian crisis diplomacy under nuclear shadow and domestic nationalist pressure.",
+      "published_at": "2026-12-23T19:25:33Z",
+      "published_long": "23 December 2026, 19:25 UTC (GMT)",
+      "abstract": "Seaplanes on a southern river became, within one lifetime, widebody jets crossing the Atlantic under a Brazilian flag. This article follows VARIG from its founding in Porto Alegre in 1927 to the deregulated skies of 1990. The objective is to explain how a private airline became a national carrier without ever becoming a state company. The method reads fleet choices, route awards, employee ownership and service culture as one connected system. Results show wartime nationalisation, the Rio air bridge and inherited international routes building both prestige and debt. Pilots, mechanics and cabin crews embodied a discipline that passengers remembered long after fares were forgotten. The contribution is an original account of flag-carrier strength turning into fragility. It advances aviation history by joining hangars and reservation desks to foreign-currency loans and oil shocks. The conclusion is that protection created the brand and also the vulnerabilities that later undid it. Therefore VARIG should be studied as an institution, not merely as a fleet list.",
       "keywords": [
-        "tashkent declaration",
-        "india pakistan war",
-        "kashmir dispute",
-        "soviet mediation",
-        "lal bahadur shastri",
-        "ayub khan"
+        "varig airline",
+        "commercial aviation",
+        "national carrier",
+        "airmail routes",
+        "jet age"
       ],
-      "code": "KWkjVVsPmVPx"
+      "code": "8EWVA3SpmUbw"
     },
     {
-      "slug": "tehran-conference-1943-grand-alliance-overlord-poland",
-      "title": "The Tehran Conference of 1943 and the Bargaining of the Grand Alliance",
+      "slug": "voyager-spacecraft-grand-tour-outer-planets-1977-1989",
+      "title": "Voyager Spacecraft and the Grand Tour of the Outer Planets, 1977-1989",
       "discipline": "History",
-      "bncc": "EM13CHS601",
-      "article_type": "review",
+      "bncc": "EM13CHS206",
+      "article_type": "research",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T19:02:15Z",
-      "published_long": "23 December 2026, 19:02 UTC (GMT)",
-      "abstract": "The objective of this review is to explain how the Tehran Conference of 1943 turned bargaining among the Grand Alliance into decisions on invasion, Poland and Germany. The method compares Soviet demands for a second front, Anglo-American strategy in the Mediterranean, and the personal diplomacy of Stalin, Roosevelt and Churchill. It follows Operation Overlord, the Curzon Line, Iranian sovereignty and promises about the postwar order from conference room to later implementation. The main result is that Tehran was the alliance's most effective summit because military necessity aligned the three powers against Germany. That alignment nevertheless rested on unequal sacrifices and ambiguous language about Eastern Europe. Stalin gained a dated invasion of France and tacit acceptance of Soviet western borders. Roosevelt gained Soviet cooperation against Germany and a promise to enter the Pacific war. Churchill gained less than he sought in the Mediterranean and watched British influence decline. The conclusion is that Tehran decided the war's direction while postponing the peace's hardest questions.",
+      "published_at": "2026-12-23T19:22:18Z",
+      "published_long": "23 December 2026, 19:22 UTC (GMT)",
+      "abstract": "The objective of this article is to explain how the Voyager spacecraft transformed knowledge of the outer planets between launch in 1977 and the Neptune encounter in 1989. The method is a historical analysis of mission design, gravity-assist navigation, instrument teams, encounter reports and later interstellar measurements. The main result is that Voyager succeeded through a rare planetary alignment joined to durable engineering, autonomous sequencing and institutions able to operate spacecraft for decades. The evidence shows that each encounter revised expectations: volcanic Io, complex Saturn rings, tilted Uranus and stormy Neptune replaced textbook diagrams with active worlds. The conclusion is that the Grand Tour was both a triumph of celestial mechanics and a lesson in long-duration infrastructure. Voyager turned a four-planet tour into a continuing measurement of the heliosphere boundary, linking planetary science, engineering memory and public imagination across generations. It also argues that the mission should be periodised by launch, planetary tour, heliopause crossing and continuing interstellar operations, rather than by a single encounter date.",
       "keywords": [
-        "tehran conference",
-        "grand alliance",
-        "operation overlord",
-        "poland borders",
-        "second front",
-        "stalin roosevelt churchill"
+        "voyager",
+        "grand tour",
+        "outer planets",
+        "nasa",
+        "gravity assist",
+        "interstellar space"
       ],
-      "code": "bwuyX01NphLB"
+      "code": "cqiIOAlRFgXP"
     }
   ],
   "rejected": [
     {
-      "file": "anglo-irish-treaty-1921-partition-irish-free-state-dominion.json",
+      "file": "container-shipping-malcom-mclean-ideal-x-ports-1956-1980.json",
       "reasons": [
-        "title too similar to published 'austrian-state-treaty-1955-neutrality-occupation-end' (title word overlap 50%/33%, must be under 50%; shared words: ['and', 'of', 'state', 'the', 'treaty']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "title too similar to published 'anglo-russian-convention-1907-persia-afghanistan-tibet' (title word overlap 56%/36%, must be under 50%; shared words: ['and', 'anglo', 'of', 'partition', 'the']); choose a genuinely different topic/title, do not rename a repeated paper"
+        "title too similar to published 'iso-container-standardisation-intermodal-freight-1956-1972' (title word overlap 55%/35%, must be under 50%; shared words: ['1956', 'and', 'container', 'of', 'remaking', 'the']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: anglo-irish-treaty-1921-partition-irish-free-state-dominion | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'austrian-state-treaty-1955-neutrality-occupation-end' (title word overlap 50%/33%, must be under 50%; shared words: ['and', 'of', 'state', 'the', 'treaty']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'anglo-russian-convention-1907-persia-afghanistan-tibet' (title word overlap 56%/36%, must be under 50%; shared words: ['and', 'anglo', 'of', 'partition', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: container-shipping-malcom-mclean-ideal-x-ports-1956-1980 | discipline: History | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'iso-container-standardisation-intermodal-freight-1956-1972' (title word overlap 55%/35%, must be under 50%; shared words: ['1956', 'and', 'container', 'of', 'remaking', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "baghdad-pact-1955-northern-tier-cold-war-alliance.json",
+      "file": "sobradinho-dam-sao-francisco-resettlement-brazil-1973-1979.json",
       "reasons": [
-        "title too similar to published 'cold-war-berlin-wall-divided-city' (title word overlap 50%/29%, must be under 50%; shared words: ['and', 'cold', 'of', 'the', 'war']); choose a genuinely different topic/title, do not rename a repeated paper"
+        "title too similar to published 'sao-francisco-river-irrigation-settlements-1948-1988' (title word overlap 58%/37%, must be under 50%; shared words: ['and', 'francisco', 'irrigation', 'politics', 'river', 'sao', 'the']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: baghdad-pact-1955-northern-tier-cold-war-alliance | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'cold-war-berlin-wall-divided-city' (title word overlap 50%/29%, must be under 50%; shared words: ['and', 'cold', 'of', 'the', 'war']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "conab-food-stocks-minimum-prices-brazil-1990-2010.json",
-      "reasons": [
-        "title too similar to published 'anatel-telecommunications-regulation-competition-brazil-1997-2010' (title word overlap 50%/31%, must be under 50%; shared words: ['2010', 'and', 'brazil', 'in', 'under']); choose a genuinely different topic/title, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: conab-food-stocks-minimum-prices-brazil-1990-2010 | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'anatel-telecommunications-regulation-competition-brazil-1997-2010' (title word overlap 50%/31%, must be under 50%; shared words: ['2010', 'and', 'brazil', 'in', 'under']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "inca-qollqa-storehouses-road-logistics-1438-1493.json",
-      "reasons": [
-        "title too similar to published 'inca-road-system-qhapaq-nan' (title word overlap 50%/31%, must be under 50%; shared words: ['and', 'in', 'inca', 'storehouses', 'the']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "title too similar to published 'inca-storehouses-qollqa-inventories-and-road-relay-runners' (title word overlap 62%/36%, must be under 50%; shared words: ['and', 'inca', 'qollqa', 'road', 'storehouses']); choose a genuinely different topic/title, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: inca-qollqa-storehouses-road-logistics-1438-1493 | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'inca-road-system-qhapaq-nan' (title word overlap 50%/31%, must be under 50%; shared words: ['and', 'in', 'inca', 'storehouses', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'inca-storehouses-qollqa-inventories-and-road-relay-runners' (title word overlap 62%/36%, must be under 50%; shared words: ['and', 'inca', 'qollqa', 'road', 'storehouses']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "mamluk-iqta-revenue-assignments-egypt-syria-1250-1450.json",
-      "reasons": [
-        "title too similar to published 'mamluk-iqta-assignments-and-nile-flood-tax-assessments' (title word overlap 50%/29%, must be under 50%; shared words: ['and', 'assignments', 'iqta', 'mamluk']); choose a genuinely different topic/title, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: mamluk-iqta-revenue-assignments-egypt-syria-1250-1450 | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'mamluk-iqta-assignments-and-nile-flood-tax-assessments' (title word overlap 50%/29%, must be under 50%; shared words: ['and', 'assignments', 'iqta', 'mamluk']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "schuman-declaration-1950-european-coal-steel-community.json",
-      "reasons": [
-        "title too similar to published 'treaty-of-rome-1957-european-economic-community-common-market' (title word overlap 50%/28%, must be under 50%; shared words: ['and', 'community', 'european', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: schuman-declaration-1950-european-coal-steel-community | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'treaty-of-rome-1957-european-economic-community-common-market' (title word overlap 50%/28%, must be under 50%; shared words: ['and', 'community', 'european', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "treaty-sevres-1920-ottoman-sovereignty-partition-anatolia.json",
-      "reasons": [
-        "title too similar to published 'street-lighting-night-watchmen-brazilian-towns-1850-1920' (title word overlap 50%/26%, must be under 50%; shared words: ['1920', 'and', 'in', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "title too similar to published 'mule-tram-conductors-urban-transport-brazilian-cities-1868-1920' (title word overlap 50%/26%, must be under 50%; shared words: ['1920', 'and', 'in', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "title too similar to published 'antarctic-treaty-1959-science-sovereignty-frozen-claims-peace' (title word overlap 50%/26%, must be under 50%; shared words: ['and', 'of', 'sovereignty', 'the', 'treaty']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "title too similar to published 'treaty-waitangi-1840-maori-sovereignty-translation-chiefs-crown' (title word overlap 60%/40%, must be under 50%; shared words: ['and', 'in', 'of', 'sovereignty', 'the', 'treaty']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "title too similar to published 'treaty-nanking-1842-opium-war-hong-kong-treaty-ports' (title word overlap 50%/28%, must be under 50%; shared words: ['and', 'in', 'of', 'the', 'treaty']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "title too similar to published 'two-plus-four-treaty-1990-german-reunification-sovereignty' (title word overlap 50%/31%, must be under 50%; shared words: ['and', 'of', 'sovereignty', 'the', 'treaty']); choose a genuinely different topic/title, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: treaty-sevres-1920-ottoman-sovereignty-partition-anatolia | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'street-lighting-night-watchmen-brazilian-towns-1850-1920' (title word overlap 50%/26%, must be under 50%; shared words: ['1920', 'and', 'in', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'mule-tram-conductors-urban-transport-brazilian-cities-1868-1920' (title word overlap 50%/26%, must be under 50%; shared words: ['1920', 'and', 'in', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n3. title too similar to published 'antarctic-treaty-1959-science-sovereignty-frozen-claims-peace' (title word overlap 50%/26%, must be under 50%; shared words: ['and', 'of', 'sovereignty', 'the', 'treaty']); choose a genuinely different topic/title, do not rename a repeated paper\n4. title too similar to published 'treaty-waitangi-1840-maori-sovereignty-translation-chiefs-crown' (title word overlap 60%/40%, must be under 50%; shared words: ['and', 'in', 'of', 'sovereignty', 'the', 'treaty']); choose a genuinely different topic/title, do not rename a repeated paper\n5. title too similar to published 'treaty-nanking-1842-opium-war-hong-kong-treaty-ports' (title word overlap 50%/28%, must be under 50%; shared words: ['and', 'in', 'of', 'the', 'treaty']); choose a genuinely different topic/title, do not rename a repeated paper\n6. title too similar to published 'two-plus-four-treaty-1990-german-reunification-sovereignty' (title word overlap 50%/31%, must be under 50%; shared words: ['and', 'of', 'sovereignty', 'the', 'treaty']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: sobradinho-dam-sao-francisco-resettlement-brazil-1973-1979 | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'sao-francisco-river-irrigation-settlements-1948-1988' (title word overlap 58%/37%, must be under 50%; shared words: ['and', 'francisco', 'irrigation', 'politics', 'river', 'sao', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 1197875,
+  "batch_inbox_bytes": 1052626,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-ER5q8BG5mZo7",
-    "Dragonfly-jqwTX0y598dM",
-    "Dragonfly-GKeOVClFOBa1",
-    "Dragonfly-pyay01awvGfD",
-    "Dragonfly-MBAOb1AF1EH6",
-    "Dragonfly-f8EmiiMW3a7P",
-    "Dragonfly-G2OGNmwfjzvh",
-    "Dragonfly-JWstL8IJZo5o",
-    "Dragonfly-i5QYRURPiaoJ",
-    "Dragonfly-aX9XdLqlvtVS",
-    "Dragonfly-JDIJyvPAJ5BQ",
-    "Dragonfly-S9g8jtmBhphA",
-    "Dragonfly-Oq6aRedmSGVC",
-    "Dragonfly-Q5HkcLW8KKjH",
-    "Dragonfly-yHdHyg5PaAXL",
-    "Dragonfly-kDrX4MOAtHCy",
-    "Dragonfly-KWkjVVsPmVPx",
-    "Dragonfly-bwuyX01NphLB"
+    "Dragonfly-zsazWselc6rh",
+    "Dragonfly-HpNQR9TPTdTT",
+    "Dragonfly-xoiDZOH0mLkG",
+    "Dragonfly-WQkS6rBGEJnW",
+    "Dragonfly-90xp966r42yB",
+    "Dragonfly-jN1SJsfxXSqY",
+    "Dragonfly-AoHbcpoBE1kK",
+    "Dragonfly-vkF4Dath0IOE",
+    "Dragonfly-CUC1ZJQKHNGG",
+    "Dragonfly-X2lS2wTe6PY3",
+    "Dragonfly-kHB60D7qSym2",
+    "Dragonfly-9FkWKB7KTvcT",
+    "Dragonfly-zotq5g1PD1kk",
+    "Dragonfly-x9es8lQOlDTB",
+    "Dragonfly-FDE9Dl7r5rag",
+    "Dragonfly-U2sYsq71JnzU",
+    "Dragonfly-Tc9qpvEcGqxd",
+    "Dragonfly-bGYhcPKfEOgt",
+    "Dragonfly-WtBDAn0T2dNP",
+    "Dragonfly-FZD3GXCDJbI3",
+    "Dragonfly-Hi3o4M4iIuLd",
+    "Dragonfly-8EWVA3SpmUbw",
+    "Dragonfly-cqiIOAlRFgXP"
   ]
 }
