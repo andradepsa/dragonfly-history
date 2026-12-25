@@ -1,35 +1,35 @@
 {
   "approved": [
     {
-      "slug": "naturalisation-oath-read-port-city-registry-office",
-      "title": "A naturalisation oath read aloud in a port city registry office",
+      "slug": "patched-school-satchel-kept-rural-school-closed",
+      "title": "A patched school satchel kept after a rural school closed",
       "discipline": "History",
-      "bncc": "EM13CHS603",
+      "bncc": "EM13CHS104",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-25T21:40:00Z",
       "published_long": "25 December 2026, 21:40 UTC (GMT)",
-      "abstract": "The objective of this review is to examine a naturalisation oath read aloud in a port city registry office before witnesses. The method reviews citizenship studies, migration history and documentary analysis, then applies a declared protocol to a composite registry ceremony. The result is that spoken words, stamped certificates and family witnesses together turn residence into recognised belonging. Evidence shows that the oath is brief, but the queue, fees, language test and waiting years behind it are long. The conclusion is that citizenship formation should be studied at the registry counter, not only in constitutions. Therefore states should make ceremonies intelligible, affordable and respectful of prior attachments. This contribution offers a new framework for reading an oath as the audible edge of a long administrative journey. A voice repeats the words, and a port city gains a citizen it already knew. Reading a naturalisation oath read aloud in a port city registry office closely, from first encounter to later consequence, keeps the analysis answerable to the people who live with its outcomes.",
+      "abstract": "The objective of this review is to examine a patched school satchel kept after a rural school closed and its pupils dispersed. The method reviews material culture studies, education history and oral memory research, then applies a declared protocol to a composite household keeping place. The result is that patches, straps and contents together record poverty, care and the value placed on schooling. Evidence shows that families kept the satchel because throwing it away would discard a child effort and a vanished institution. The conclusion is that school closure history should include objects kept at home, not only official enrolment files. Therefore museums and schools should collect satchels with names, routes and repair stories attached. This contribution offers a new framework for reading worn school objects as archives of aspiration. The leather is cracked, but the route to school still shows in every patch. Reading a patched school satchel kept after a rural school closed closely, from first encounter to later consequence, keeps the analysis answerable to the people who live with its outcomes.",
       "keywords": [
-        "naturalisation oath",
-        "port city",
-        "citizenship",
-        "registry office",
-        "belonging"
+        "school satchel",
+        "rural school",
+        "material culture",
+        "education history",
+        "family memory"
       ],
-      "code": "m2W3bayZ5bun"
+      "code": "DMHsDiXwCM71"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 51841,
+  "batch_inbox_bytes": 52020,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-m2W3bayZ5bun"
+    "Dragonfly-DMHsDiXwCM71"
   ]
 }
