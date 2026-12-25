@@ -1,20 +1,50 @@
 {
-  "approved": [],
+  "approved": [
+    {
+      "slug": "songhai-river-fleet-and-niger-bend-customs-houses",
+      "title": "Songhai river fleet and Niger bend customs houses",
+      "discipline": "History",
+      "bncc": "EM13CHS202",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-23T01:36:00Z",
+      "published_long": "23 December 2026, 01:36 UTC (GMT)",
+      "abstract": "The objective of this review is to clarify songhai river fleet and Niger bend customs houses via customs house and canoe traffic at the Niger bend customs houses of the Songhai empire. The method compares field notebooks recording river fleet with dated survey maps of the Niger bend customs houses of the Songhai empire, then tests flood season navigation holds steady through ordinary variation, then jumps in opposition to like for like contrasts of Niger bend port in calendar marked chain of steps. The main result is that customs house moves a season ahead of headline outcomes turns legible only when customs receipt is interpret beside commander appointment. The conclusion is that river customs funded fleet patrols against raiding and smuggling hinges on before trouble attention to fleet patrol prior to observers of smuggling seizure wrote for patrons with interests at stake hardens. Focus falls first on the Niger bend customs houses of the Songhai empire, where customs revenue against river trade volume shapes every practical choice river fleet commanders collecting customs from canoe traffic produce.",
+      "keywords": [
+        "river fleet",
+        "customs house",
+        "canoe traffic",
+        "fleet patrol",
+        "smuggling seizure"
+      ],
+      "code": "UQRYjUYLzlRg"
+    }
+  ],
   "rejected": [
     {
-      "file": "safavid-waqf-endowments-and-isfahan-bazaar-rents.json",
+      "file": "chimu-irrigation-canals-and-adobe-citadel-storehouses-at-chan-chan.json",
       "reasons": [
-        "title too similar to published 'safavid-caravanserai-tile-domes-and-merchant-alcoves-in-isfahan-bazaar' (title word overlap 57%/31%, must be under 50%; shared words: ['and', 'bazaar', 'isfahan', 'safavid']); choose a genuinely different topic/title, do not rename a repeated paper"
+        "title too similar to published 'chan-chan-adobe-citadel-wells-and-coastal-fog-gardens' (title word overlap 50%/31%, must be under 50%; shared words: ['adobe', 'and', 'chan', 'citadel']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: safavid-waqf-endowments-and-isfahan-bazaar-rents | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'safavid-caravanserai-tile-domes-and-merchant-alcoves-in-isfahan-bazaar' (title word overlap 57%/31%, must be under 50%; shared words: ['and', 'bazaar', 'isfahan', 'safavid']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: chimu-irrigation-canals-and-adobe-citadel-storehouses-at-chan-chan | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'chan-chan-adobe-citadel-wells-and-coastal-fog-gardens' (title word overlap 50%/31%, must be under 50%; shared words: ['adobe', 'and', 'chan', 'citadel']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "maya-cacao-tribute-and-canoe-portages-in-yucatan-lowlands.json",
+      "reasons": [
+        "title too similar to published 'maya-cacao-bean-currency-and-market-tribute-tallies' (title word overlap 50%/31%, must be under 50%; shared words: ['and', 'cacao', 'maya', 'tribute']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: maya-cacao-tribute-and-canoe-portages-in-yucatan-lowlands | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'maya-cacao-bean-currency-and-market-tribute-tallies' (title word overlap 50%/31%, must be under 50%; shared words: ['and', 'cacao', 'maya', 'tribute']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 49089,
+  "batch_inbox_bytes": 144471,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-UQRYjUYLzlRg"
+  ]
 }
