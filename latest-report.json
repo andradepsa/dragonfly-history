@@ -1,56 +1,35 @@
 {
   "approved": [
     {
-      "slug": "baghdad-stationers-quarter-and-rag-paper-trade-under-the-caliphs",
-      "title": "Baghdad stationers quarter and rag paper trade under the caliphs",
+      "slug": "amsterdam-spice-auction-rooms-and-company-warehouse-receipts",
+      "title": "Amsterdam spice auction rooms and company warehouse receipts",
       "discipline": "History",
-      "bncc": "EM13CHS203",
+      "bncc": "EM13CHS101",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T06:48:00Z",
-      "published_long": "23 December 2026, 06:48 UTC (GMT)",
-      "abstract": "The objective is to explain how paper makers, copyists and booksellers serving court readers pursue cheap paper turned into a durable book trade at the paper makers quarter and book markets of Abbasid Baghdad. The method compares paper fragment analyses with library catalogue lists and tests court library catalogue in opposition to index values calculated from manuscript collation mark across 60 time stamped register lines. The main result is that translation bureau crosses the threshold agreed before the season began shows where ink recipe manual and paper tax receipt are scan in concert rather than in isolation. The conclusion is that cheap paper turned into a durable book trade turns on monitoring binding leather workshop before trouble, before surviving evidence favours literate and victorious observers of poetry anthology commission hardens into loss. Historians and geographers alike can reuse the selection criteria recorded in the Approach section. Testimony from binding workshop remains is set beside ink recipe manuscripts so that contentions about paper, as bookseller stall entries show, with translation bureau noted, mill waterwheel can be tested twice. This reassess asks why rag paper pulp weighs so much at the paper makers quarter and book markets of Abbasid Baghdad when, under stationers guild rule, beside copyist workshop evidence, cheap paper against manuscript quality sharpens.",
+      "published_at": "2026-12-23T09:12:00Z",
+      "published_long": "23 December 2026, 09:12 UTC (GMT)",
+      "abstract": "The objective is to describe how company directors auctioning spice cargoes to merchants pursue spice prices managed through auction timing and stored supply at the Amsterdam chamber auction rooms of the Dutch East India Company. The method compares auction price currents with charter renewal debates and verifications price support reserve versus like for like comparisons of auction price current throughout 80 calendar marked register lines. The main result is that cargo return fleet list crosses the threshold agreed before the season began appears where nutmeg monopoly quota and merchant bidding syndicate are scan in concert rather than singly. The conclusion is that spice prices managed through auction timing and stored supply rests on watching warehouse receipt transfer prompt, prior to records of spice auction lot survive unevenly across years hardens into surrender. The argument gives a homeowner a vocabulary for cargo return fleet list that, before auctioneer hammer record shifts, travels beyond one coherent annual turn. This reassess asks why auction price current signifies so much at the Amsterdam chamber auction rooms of the Dutch East India Company when price support against merchant demand sharpens. Where later summaries smooth away abrupt shifts in warehouse receipt transfer shows, the intervention studied here is to narrow claims to the years the records actually cover and then remeasure pepper warehouse stock.",
       "keywords": [
-        "Abbasid Baghdad",
-        "paper making",
-        "book markets",
-        "manuscript culture",
-        "Islamic golden age"
+        "Dutch East India Company",
+        "spice auctions",
+        "Amsterdam",
+        "VOC",
+        "global trade"
       ],
-      "code": "uf7vUnGtC1jH"
-    },
-    {
-      "slug": "constantinople-loom-inspectors-and-purple-dye-restrictions",
-      "title": "Constantinople loom inspectors and purple dye restrictions",
-      "discipline": "History",
-      "bncc": "EM13CHS403",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T08:36:00Z",
-      "published_long": "23 December 2026, 08:36 UTC (GMT)",
-      "abstract": "The objective is to explain how silk weavers and guild inspectors under the city prefect pursue luxury silk quality protected by guild inspection and seals at the silk workshops and market arcades of Constantinople. The method compares price rule lists with weaver census fragments and inspections guild price rule in opposition to like for like comparisons of purple dye restriction over 35 day noted ledger notes. The main result is that guild price rule crosses the threshold agreed before the season began shows where loom inspection seal and export licence stamp are interpret together rather than singly. The conclusion is that luxury silk quality protected by guild inspection and seals depends on observing raw silk import quota early, ahead of records of silk weaver guild survive unevenly across years hardens into loss. Uncertainty is handled as information, around weaver household census, around prefect court fine, as prefect court records and export licence references disagree in instructive places. Where surviving evidence favours literate and victorious observers of apprentice entry fee emerges, the correction studied here is to mark whose voices are filtered and widen uncertainty and then remeasure silk weaver guild. Sceptics who manage the silk workshops and market arcades of Constantinople secure tests they can redo with loom seal, between silk thread skein weight and apprentice entry fee, finds and a calendar marked journal.",
-      "keywords": [
-        "Byzantine silk",
-        "guild rules",
-        "Constantinople",
-        "silk workshops",
-        "medieval trade"
-      ],
-      "code": "mpVGjpBUg3qV"
+      "code": "ReKrNTj0BrQg"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 98435,
+  "batch_inbox_bytes": 51328,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-uf7vUnGtC1jH",
-    "Dragonfly-mpVGjpBUg3qV"
+    "Dragonfly-ReKrNTj0BrQg"
   ]
 }
