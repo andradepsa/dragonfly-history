@@ -1,35 +1,35 @@
 {
   "approved": [
     {
-      "slug": "published-creche-waiting-list-privacy-audit-queue-order",
-      "title": "Published creche waiting lists and the privacy audit of queue order",
+      "slug": "spelling-choices-bilingual-school-booklet-indigenous-orthography",
+      "title": "Spelling choices in a bilingual school booklet and Indigenous orthography",
       "discipline": "History",
-      "bncc": "EM13CHS602",
+      "bncc": "EM13CHS601",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-25T20:30:00Z",
       "published_long": "25 December 2026, 20:30 UTC (GMT)",
-      "abstract": "The objective of this review is to explain how publishing a creche waiting list can fight favouritism while creating new privacy risks for families. The method compares research on clientelism, street level bureaucracy, administrative burden and data protection, then applies an audit protocol to a declared composite municipal queue. The results show that transparency works only when order, criteria, updates and appeals can be checked without exposing children or caregivers to harm. A list that publishes full names, addresses and vulnerability details may deter the very families it claims to protect. The conclusion is that queue order should be public, while personal exposure should be minimal and purposeful. The novel contribution of this review is a privacy audit that separates verifiable allocation from public shaming. That separation helps councils refuse personal favours without turning scarcity into spectacle. Order, criteria, movement, exceptions, appeals and supply can be public while identity, address and vulnerability remain protected. Councils can refuse personal favours with evidence while keeping children out of public view.",
+      "abstract": "The objective of this review is to explain how spelling choices in a bilingual school booklet shape authority over an Indigenous language. The method compares research on language revitalisation, orthography design and Indigenous education, then applies a decision audit to a declared composite booklet. The results show that letters are never only technical, because each spelling can favour one village pronunciation, one mission history or one state school norm. A booklet that hides those choices may teach children to read while teaching them whose speech counts as correct. The conclusion is that orthography should be documented, revisable and governed with speakers rather than delivered as a finished gift. The novel contribution of this review is a spelling decision audit for teachers and community editors. That audit links sound, identity, printing practicality and language rights in one usable record. Sound, dialect, inherited letters, printing limits, teacher guidance, rights and revision belong in one decision record. Children should meet print as an invitation to read, not as a judgement on home speech.",
       "keywords": [
-        "creche waiting list",
-        "queue order",
-        "privacy audit",
-        "clientelism",
-        "public allocation"
+        "bilingual booklet",
+        "Indigenous orthography",
+        "spelling choices",
+        "language revitalisation",
+        "school materials"
       ],
-      "code": "gSdwgoZyLZFS"
+      "code": "V2rKnNUSQKoD"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 46118,
+  "batch_inbox_bytes": 47664,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-gSdwgoZyLZFS"
+    "Dragonfly-V2rKnNUSQKoD"
   ]
 }
