@@ -1,12 +1,77 @@
 {
-  "approved": [],
+  "approved": [
+    {
+      "slug": "axe-blade-raw-material-journeys-shell-mound-coast",
+      "title": "Axe blade raw material journeys along the shell mound coast",
+      "discipline": "History",
+      "bncc": "EM13CHS104",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T19:40:00Z",
+      "published_long": "25 December 2026, 19:40 UTC (GMT)",
+      "abstract": "The objective of this review is to explain what the raw material of a polished axe blade found in a shell mound can reveal about journeys, exchange and craft along the pre-colonial Brazilian coast. The method combines the archaeology of sambaqui mound builders with provenance analysis, including petrography, geochemistry, use wear and the mapping of stone sources against river and coastal routes. The results show that a finished blade is the end of a chain rather than a single event. Stone could move as a rough blank, a partly ground preform or a completed axe, and each stage implies a different kind of contact between coastal and inland groups. The conclusion is that provenance turns one polished object into evidence about distance, skill and obligation. The contribution of this review is a staged protocol that separates where stone came from, where it was worked, and how it was finally used or deposited.",
+      "keywords": [
+        "polished axe",
+        "sambaqui",
+        "raw material provenance",
+        "coastal exchange",
+        "shell mound"
+      ],
+      "code": "8GRnhftBMA9O"
+    },
+    {
+      "slug": "bones-workload-farming-adoption-student-question-history",
+      "title": "Bones workload and farming adoption behind a student question",
+      "discipline": "History",
+      "bncc": "EM13CHS105",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T19:40:00Z",
+      "published_long": "25 December 2026, 19:40 UTC (GMT)",
+      "abstract": "The objective of this review is to answer a student question with evidence: if farming brought more disease and more work, why call it a revolution, and why did people adopt it? The method compares bioarchaeological studies of health, workload markers in bone, demographic models and critiques of evolutionary typologies that rank societies from savagery to civilisation. The results show that early farming often reduced stature, increased dental disease and infection, and intensified repetitive labour, while also raising carrying capacity, supporting denser settlement and creating storable surplus that states later taxed. The conclusion is that adoption was rarely a single free choice for a better life. It was a slow, uneven lock-in shaped by climate, population, taste, coercion and the absence of an easy way back. The contribution of this review is a classroom-ready distinction between progress for a population and welfare for a person. That distinction also gives students a transferable test for later progress claims, from industrialisation to new technologies, by asking who gains, who pays, and whether exit remains possible.",
+      "keywords": [
+        "agricultural transition",
+        "bioarchaeology",
+        "workload",
+        "disease",
+        "student question"
+      ],
+      "code": "ETlJXBPuZCu5"
+    },
+    {
+      "slug": "conditional-freedom-clauses-planter-wills-colonial-brazil",
+      "title": "Conditional freedom clauses in planter wills in colonial Brazil",
+      "discipline": "History",
+      "bncc": "EM13CHS101",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T19:40:00Z",
+      "published_long": "25 December 2026, 19:40 UTC (GMT)",
+      "abstract": "The objective of this review is to explain how conditional freedom clauses in planter wills worked in colonial Brazil, and what they reveal about family, faith, debt and enslaved people's strategies. The method compares the historiography of manumission, testamentary practice and slave law, and builds a coding protocol that separates unconditional grants from clauses tied to service, payment, age, marriage or the death of an heir. The results show that a conditional clause was rarely a simple gift. It postponed freedom, transferred the cost of emancipation to the enslaved person, protected heirs and creditors, and still created a written claim that could be defended before a judge. The conclusion is that these clauses should be read neither as pure benevolence nor as pure fraud. They were instruments of control that enslaved people, kin and patrons sometimes turned into enforceable paths out of slavery, and the contribution of this review is a replicable way to tell those cases apart.",
+      "keywords": [
+        "conditional freedom",
+        "planter wills",
+        "manumission",
+        "colonial Brazil",
+        "enslaved people"
+      ],
+      "code": "x8SJzyIaDQYo"
+    }
+  ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 138557,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-8GRnhftBMA9O",
+    "Dragonfly-ETlJXBPuZCu5",
+    "Dragonfly-x8SJzyIaDQYo"
+  ]
 }
