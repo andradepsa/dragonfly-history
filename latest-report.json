@@ -1,12 +1,73 @@
 {
-  "approved": [],
-  "rejected": [],
+  "approved": [
+    {
+      "slug": "guarani-co-official-language-paraguay-1992-constitution-bilingual-state",
+      "title": "Guarani as co-official language in Paraguay after the 1992 constitution",
+      "discipline": "History",
+      "bncc": "EM13CHS603",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T16:45:00Z",
+      "published_long": "25 December 2026, 16:45 UTC (GMT)",
+      "abstract": "The objective of this review is to explain how Guarani became a co-official language of Paraguay under the 1992 constitution and what that status changed in schools, courts, administration, and public life. The method is a historical analysis of constitutional text, language legislation, census categories, education policy, and peer reviewed studies of bilingual practice. The results show a distinctive case. Guarani was already spoken by a majority, including many non-indigenous Paraguayans, so recognition ratified a national vernacular rather than protecting only a small minority. Evidence also shows uneven implementation. Spanish kept advantages in examinations, higher courts, technical vocabulary, publishing, and urban employment, while Guarani gained ground in early schooling, local government, broadcasting, and symbolic state ritual. The conclusion is that co-official status mattered most where institutions funded teachers, interpreters, orthographic standards, and usable documents. Therefore legal equality alone did not create linguistic equality. It created a durable claim that citizens, teachers, and officials could invoke when demanding services in Guarani. This contribution clarifies why a majority language can still need constitutional protection against prestige, schooling, and labour market pressures.",
+      "keywords": [
+        "Guarani language",
+        "Paraguay constitution",
+        "co-official language",
+        "bilingual education",
+        "language policy"
+      ],
+      "code": "YRUo63FBfQ1T"
+    }
+  ],
+  "rejected": [
+    {
+      "file": "arquivo-publico-mineiro-provincial-paper-minas-1895-1970.json",
+      "reasons": [
+        "already published as Dragonfly-9SJKPLkaHgnF; redundant inbox copy removed"
+      ]
+    },
+    {
+      "file": "budapest-memorandum-1994-ukraine-nuclear-disarmament-security-assurances.json",
+      "reasons": [
+        "already published as Dragonfly-i9NxCSOKdnsT; redundant inbox copy removed"
+      ]
+    },
+    {
+      "file": "carnegie-public-library-buildings-britain-america-1883-1929.json",
+      "reasons": [
+        "already published as Dragonfly-eGAHBKXZm5jX; redundant inbox copy removed"
+      ]
+    },
+    {
+      "file": "cassini-carte-de-france-triangulation-state-mapping-1669-1793.json",
+      "reasons": [
+        "already published as Dragonfly-AdUazHjxv8YV; redundant inbox copy removed"
+      ]
+    },
+    {
+      "file": "fitzroy-beagle-hydrographic-surveys-south-america-1826-1836.json",
+      "reasons": [
+        "PDF missing title: expected text \"FitzRoy's Hydrographic Surveys in South America: Charts, Chronometers and the Be\" not found in extracted PDF text"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: fitzroy-beagle-hydrographic-surveys-south-america-1826-1836 | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF missing title: expected text \"FitzRoy's Hydrographic Surveys in South America: Charts, Chronometers and the Be\" not found in extracted PDF text\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "florence-flood-1966-rescue-books-archives.json",
+      "reasons": [
+        "already published as Dragonfly-Zo74cNCdPR2S; redundant inbox copy removed"
+      ]
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 341788,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-YRUo63FBfQ1T"
+  ]
 }
