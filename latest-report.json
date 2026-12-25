@@ -1,57 +1,56 @@
 {
   "approved": [
     {
-      "slug": "billposters-hoardings-city-walls-advertising-rules-history",
-      "title": "Billposters hoardings and the battle for city walls in the age of posters",
-      "discipline": "History",
-      "bncc": "EM13CHS104",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T20:50:00Z",
-      "published_long": "25 December 2026, 20:50 UTC (GMT)",
-      "abstract": "The objective of this review is to examine billposters, hoardings and the battle for city walls in the age of posters, when workers with paste buckets turned blank surfaces into public media. The method reviews advertising history, cultural history and visual culture research, then builds declared city scenarios involving theatre bills, election posters, flyposting bans, hoarding companies and council rules. Results show that walls were contested property: owners sold attention, billposters sold labour, councils regulated nuisance and audiences read the city while walking. Paste, ladders, rival overposting and weather shaped what survived as evidence. In conclusion, billposter history contributes a novel model where work, city space, advertising and regulation meet on a wall that everyone could see and nobody fully controlled. Theatre bills, election flyposting, rival brands, council hoardings, weather loss, paste craft, ladder labour, archive survival and modern billboard parallels are analysed as one contested wall system that students can map, debate and source criticise.",
-      "keywords": [
-        "billposters",
-        "hoardings",
-        "city walls",
-        "poster history",
-        "advertising regulation",
-        "flyposting"
-      ],
-      "code": "aJlfDFb8VS4E"
-    },
-    {
-      "slug": "yellow-fever-vaccination-card-carried-river-boat-crew",
-      "title": "A yellow fever vaccination card carried by a river boat crew",
+      "slug": "manumission-letter-folded-inside-family-bible-pages",
+      "title": "A manumission letter folded inside the pages of a family Bible",
       "discipline": "History",
       "bncc": "EM13CHS101",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T21:15:00Z",
-      "published_long": "25 December 2026, 21:15 UTC (GMT)",
-      "abstract": "The objective of this review is to examine a yellow fever vaccination card carried by a river boat crew, and what that small document reveals about disease, mobility and state power. The method reviews history of medicine, environmental history and documentary analysis, then applies a declared protocol to a composite river boat card. The result is that the card worked as medical record, travel permit, labour discipline and memory object at once. Evidence shows that stamps, dates and signatures joined a crew member body to ports, employers and health campaigns along the river. The conclusion is that vaccination cards should be read as historical sources about movement and care, not only as proof of injection. Therefore archives and teachers should preserve cards with crew stories, routes and port records together. This contribution offers a new framework for reading small health documents in river history. Folds, water stains, inspection marks and family keeping are evidence in that reading, beside the printed name, date, stamp and signature on the card.",
+      "published_at": "2026-12-25T21:40:00Z",
+      "published_long": "25 December 2026, 21:40 UTC (GMT)",
+      "abstract": "The objective of this review is to examine a manumission letter folded inside the pages of a family Bible across generations. The method reviews slavery historiography, documentary analysis and family memory research, then applies a declared protocol to a composite household archive. The result is that folds, witnesses and keeping places together show how freedom was documented, hidden and inherited. Evidence shows that the letter survived because kin treated paper as protection, not as a mere record of a past transaction. The conclusion is that freedom papers should be read where families kept them, between scripture, births and deaths. Therefore archives should record provenance, folding and custody alongside transcription. This contribution offers a new framework for reading manumission as a household practice of vigilance. The letter is thin, but generations guarded it like a deed to personhood. Reading a manumission letter folded inside the pages of a family Bible closely, from first encounter to later consequence, keeps the analysis answerable to the people who live with its outcomes.",
       "keywords": [
-        "yellow fever",
-        "vaccination card",
-        "river boat",
-        "public health history",
-        "mobility"
+        "manumission letter",
+        "family Bible",
+        "slavery archive",
+        "freedom papers",
+        "historical sources"
       ],
-      "code": "Im6H8AyGROuF"
+      "code": "Umhr4nDlPdwl"
+    },
+    {
+      "slug": "museum-label-primitive-hunter-gatherers-steel-tools-beside",
+      "title": "A museum label calling hunter gatherers primitive beside their steel tools",
+      "discipline": "History",
+      "bncc": "EM13CHS105",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T21:40:00Z",
+      "published_long": "25 December 2026, 21:40 UTC (GMT)",
+      "abstract": "The objective of this review is to examine a museum label calling hunter gatherers primitive beside their steel tools in a glass case. The method reviews museum studies, postcolonial critique and history of anthropology, then applies a declared protocol to a composite gallery display. The result is that one adjective, primitive, contradicts the traded steel, skilled manufacture and regional exchange visible in the case. Evidence shows that labels teach evolutionary ladders even when objects prove contact, adaptation and choice. The conclusion is that museums should rewrite labels with descendant communities and name makers, trade routes and dates. Therefore galleries should retire primitive as a description of living or recent peoples. This contribution offers a new framework for reading labels against the objects they claim to explain. The steel edge is sharp; the word beside it is the blunt instrument. Reading a museum label calling hunter gatherers primitive beside their steel tools closely, from first encounter to later consequence, keeps the analysis answerable to the people who live with its outcomes.",
+      "keywords": [
+        "museum label",
+        "hunter gatherers",
+        "primitive",
+        "steel tools",
+        "evolutionary typologies"
+      ],
+      "code": "kkOPqq4VieZ8"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 98355,
+  "batch_inbox_bytes": 102787,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-aJlfDFb8VS4E",
-    "Dragonfly-Im6H8AyGROuF"
+    "Dragonfly-Umhr4nDlPdwl",
+    "Dragonfly-kkOPqq4VieZ8"
   ]
 }
