@@ -1,35 +1,36 @@
 {
   "approved": [
     {
-      "slug": "spelling-choices-bilingual-school-booklet-indigenous-orthography",
-      "title": "Spelling choices in a bilingual school booklet and Indigenous orthography",
+      "slug": "classroom-wall-map-replacement-greenland-africa-area-comparison",
+      "title": "Replacing a classroom wall map through a Greenland and Africa area comparison",
       "discipline": "History",
-      "bncc": "EM13CHS601",
+      "bncc": "EM13CHS101",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T20:30:00Z",
-      "published_long": "25 December 2026, 20:30 UTC (GMT)",
-      "abstract": "The objective of this review is to explain how spelling choices in a bilingual school booklet shape authority over an Indigenous language. The method compares research on language revitalisation, orthography design and Indigenous education, then applies a decision audit to a declared composite booklet. The results show that letters are never only technical, because each spelling can favour one village pronunciation, one mission history or one state school norm. A booklet that hides those choices may teach children to read while teaching them whose speech counts as correct. The conclusion is that orthography should be documented, revisable and governed with speakers rather than delivered as a finished gift. The novel contribution of this review is a spelling decision audit for teachers and community editors. That audit links sound, identity, printing practicality and language rights in one usable record. Sound, dialect, inherited letters, printing limits, teacher guidance, rights and revision belong in one decision record. Children should meet print as an invitation to read, not as a judgement on home speech.",
+      "published_at": "2026-12-25T20:35:00Z",
+      "published_long": "25 December 2026, 20:35 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how replacing a classroom wall map changes what students infer about Greenland, Africa and colonial routes. The method compares cartographic theory, projection geometry and classroom source criticism, then applies an area comparison audit to two declared composite wall maps. The results show that a Mercator sheet inflates high latitude land, while an equal area sheet preserves relative size but distorts shape and direction. Greenland looks comparable to Africa on the first sheet. Africa is in fact about fourteen times larger. The conclusion is that replacement alone teaches little unless students measure, overlay and question both projections. The novel contribution of this review is a practical audit sheet linking area ratios, route reading and projection choice. That sheet helps teachers turn a new wall map into evidence about power, navigation and historical narration rather than a fresh decoration. Classroom display decisions, procurement limits and assessment artefacts are weighed alongside geometry, so the recommendation stays usable in ordinary schools with scarce wall space and modest budgets.",
       "keywords": [
-        "bilingual booklet",
-        "Indigenous orthography",
-        "spelling choices",
-        "language revitalisation",
-        "school materials"
+        "wall map",
+        "Mercator projection",
+        "equal area",
+        "Greenland",
+        "Africa",
+        "colonial routes"
       ],
-      "code": "V2rKnNUSQKoD"
+      "code": "8vUsstW7zcrx"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 47664,
+  "batch_inbox_bytes": 49416,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-V2rKnNUSQKoD"
+    "Dragonfly-8vUsstW7zcrx"
   ]
 }
