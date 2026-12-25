@@ -1,119 +1,20 @@
 {
-  "approved": [
+  "approved": [],
+  "rejected": [
     {
-      "slug": "buenos-aires-subte-line-a-anglo-argentine-tramways-1913-1930",
-      "title": "Buenos Aires Subte Line A: Anglo-Argentine Tramways and the First Southern Underground, 1913-1930",
-      "discipline": "History",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T14:10:00Z",
-      "published_long": "23 December 2026, 14:10 UTC (GMT)",
-      "abstract": "The objective of this article is to explain how Buenos Aires Subte Line A, opened in 1913 by the Anglo-Argentine Tramways Company, gave the Argentine capital the first underground railway in the southern hemisphere. The method is a historical review comparing British tramway capital, cut-and-cover construction beneath Avenida de Mayo, wooden Belgian-built cars and municipal politics over fares. The result shows that the underground succeeded because it relieved the company's own congested tram routes while protecting its concession from rivals. Evidence from extensions toward Caballito and Flores, commuter growth and later competing lines demonstrates how private monopoly and public mobility advanced together. The conclusion is that Line A contributed to a modern commuter city, yet its contribution depended on foreign capital and contested tariffs. This novel reading treats Anglo-Argentine tramways, underground travel and Buenos Aires growth as one negotiated system. The article also asks how maintenance, memory and later rebuilding changed the meaning of the Buenos Aires Subte for the communities that lived beside it every day.",
-      "keywords": [
-        "buenos aires subte",
-        "anglo-argentine tramways",
-        "urban transport",
-        "argentina",
-        "underground railways"
+      "file": "first-transcontinental-railroad-united-states-1863-1869.json",
+      "reasons": [
+        "title too similar to published 'transcontinental-railroad-land-grants-and-townsite-speculation-in-kansas' (title word overlap 56%/29%, must be under 50%; shared words: ['and', 'grants', 'land', 'railroad', 'transcontinental']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
-      "code": "wacTA14RyDk5"
-    },
-    {
-      "slug": "calcutta-botanic-garden-sibpur-plant-transfer-1787-1914",
-      "title": "The Calcutta Botanic Garden at Sibpur: Plant Transfer and Colonial Botany, 1787-1914",
-      "discipline": "History",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T14:10:00Z",
-      "published_long": "23 December 2026, 14:10 UTC (GMT)",
-      "abstract": "The objective of this article is to explain how the Calcutta Botanic Garden at Sibpur linked plant transfer, taxonomy and colonial economy between 1787 and 1914 through the work of Robert Kyd, William Roxburgh and Nathaniel Wallich. The method is a historical analysis comparing acclimatisation trials, herbarium and library and seed and plant exchange between 1787 and 1914, using published scholarship, institutional records and contemporary reports. The main result is that the garden functioned as a port-side laboratory where acclimatisation trials, herbarium taxonomy and commercial hopes were tested on living plants. Evidence shows that commercial promise versus taxonomy shaped outcomes alongside acclimatisation trials and herbarium and library. Findings also indicate that collector networks linked colonial botany to acclimatisation in practice. The conclusion is that its power came from joining river transport, collectors across Asia and correspondence with Kew and other gardens. Therefore the article contributes a novel interpretation of history of botanical gardens and extends debates about patronage, training, instruments and public credibility. The Sibpur herbarium and living collections remain reference points for South Asian plant taxonomy. That contribution matters because botanical gardens still mediate between conservation, agriculture and the politics of who owns plant knowledge.",
-      "keywords": [
-        "calcutta botanic garden",
-        "sibpur",
-        "plant transfer",
-        "colonial botany",
-        "india"
-      ],
-      "code": "kY9qr00uLQ44"
-    },
-    {
-      "slug": "corcovado-rack-railway-rio-de-janeiro-electrification-1884-1910",
-      "title": "The Corcovado Rack Railway: Steam, Forest and Electrification above Rio de Janeiro, 1884-1910",
-      "discipline": "History",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T14:10:00Z",
-      "published_long": "23 December 2026, 14:10 UTC (GMT)",
-      "abstract": "The objective of this article is to explain how the Corcovado rack railway, opened above Rio de Janeiro in 1884, turned a forested mountain into an excursion landscape and became Brazil's first electrified railway in 1910. The method is a historical review comparing Riggenbach rack engineering, imperial promotion, Tijuca forest protection, passenger traffic and electric conversion. The result shows that the line succeeded by selling the view as much as transport, while its steep gradients forced technical choices unlike ordinary Brazilian railways. Evidence from Cosme Velho, Paineiras and the summit demonstrates how leisure, water supply and urban identity climbed the same alignment. The conclusion is that the Corcovado railway contributed to modern Rio de Janeiro by joining city and forest, while its contribution depended on labour, subsidy and controlled access. This novel reading treats steam, forest and electrification above Rio de Janeiro as one negotiated system. The article also asks how maintenance, memory and later rebuilding changed the meaning of the Corcovado rack railway for the communities that lived beside it every day.",
-      "keywords": [
-        "corcovado railway",
-        "rack railway",
-        "rio de janeiro",
-        "electrification",
-        "tijuca forest"
-      ],
-      "code": "3ZjVFyb0wIej"
-    },
-    {
-      "slug": "corinth-canal-isthmus-cut-french-concession-greece-1881-1893",
-      "title": "Cutting the Corinth Isthmus: French Concession, Greek Completion and a Narrow Canal, 1881-1893",
-      "discipline": "History",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T14:10:00Z",
-      "published_long": "23 December 2026, 14:10 UTC (GMT)",
-      "abstract": "The objective of this article is to explain why the Corinth Canal, cut through the Greek isthmus between 1881 and 1893, delivered a famous shortcut that was already too narrow for the shipping of its age. The method is a historical review comparing the French concession, engineering choices, bankruptcy, Greek completion and early navigation. The result shows that finance, not excavation alone, determined the canal's dimensions, because a weak company chose a narrow profile that limited tolls, vessel size and one-way working. Evidence from ancient attempts, currant exports and coastal traffic demonstrates a local rather than global transformation. The conclusion is that Corinth contributed to Greek national prestige and regional trade, while its narrow cut warns against judging canals by opening ceremonies. This novel reading treats isthmus, concession, canal and Greek completion as a single negotiated system. The article also asks how maintenance, memory and later rebuilding changed the meaning of the Corinth Canal for the communities that lived beside it every day.",
-      "keywords": [
-        "corinth canal",
-        "isthmus of corinth",
-        "canal concessions",
-        "greece",
-        "maritime shortcuts"
-      ],
-      "code": "KOJDys0uTzXa"
-    },
-    {
-      "slug": "delag-zeppelin-commercial-airship-services-germany-1909-1914",
-      "title": "DELAG and the Zeppelin: Commercial Airship Services and Passenger Flight in Germany, 1909-1914",
-      "discipline": "History",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T14:10:00Z",
-      "published_long": "23 December 2026, 14:10 UTC (GMT)",
-      "abstract": "The objective of this article is to explain how DELAG, founded in Germany in 1909, created the first commercial airship services and taught passengers to buy flight as a scheduled product. The method is a historical review comparing Zeppelin technology, company finance, routes between Frankfurt, Baden-Baden, Hamburg and Potsdam, and the ground organisation that made rigid airships usable. The result shows that DELAG carried tens of thousands of passengers before 1914 not by speed alone but by spectacle, comfort and careful weather discipline. Evidence from accidents, cancellations and military requisition in 1914 demonstrates the fragility beneath the luxury gondola. The conclusion is that DELAG contributed to commercial aviation by inventing its passenger culture, while its contribution depended on subsidy, nationalism and hydrogen risk. This novel reading treats Zeppelin services, passenger flight and German prestige as one negotiated system. The article also asks how maintenance, memory and later rebuilding changed the meaning of the DELAG airship services for the communities that lived beside it every day.",
-      "keywords": [
-        "delag",
-        "zeppelin",
-        "commercial aviation",
-        "airship services",
-        "germany"
-      ],
-      "code": "o3mdmkhTKjOK"
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: first-transcontinental-railroad-united-states-1863-1869 | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'transcontinental-railroad-land-grants-and-townsite-speculation-in-kansas' (title word overlap 56%/29%, must be under 50%; shared words: ['and', 'grants', 'land', 'railroad', 'transcontinental']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
-  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 244182,
+  "batch_inbox_bytes": 49552,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-wacTA14RyDk5",
-    "Dragonfly-kY9qr00uLQ44",
-    "Dragonfly-3ZjVFyb0wIej",
-    "Dragonfly-KOJDys0uTzXa",
-    "Dragonfly-o3mdmkhTKjOK"
-  ]
+  "code_check": []
 }
