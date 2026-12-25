@@ -1,35 +1,56 @@
 {
   "approved": [
     {
-      "slug": "tenentismo-and-military-reformism",
-      "title": "Tenentismo and Military Reformism: Evidence, Memory and Military Reform",
+      "slug": "baghdad-stationers-quarter-and-rag-paper-trade-under-the-caliphs",
+      "title": "Baghdad stationers quarter and rag paper trade under the caliphs",
       "discipline": "History",
-      "bncc": "",
+      "bncc": "EM13CHS203",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-20T10:10:00Z",
-      "published_long": "20 December 2026, 10:10 UTC (GMT)",
-      "abstract": "This article aims to explain how Tenentismo and Military Reformism reshaped Brazil through modernisation, military reform and routine negotiation. The approach compares Rio de Janeiro with the Paulista capital, reads diplomatic correspondence against newspaper reports, and reconstructs chronology around 1922 CE. Findings indicate that military reform varied sharply between the Paulista capital and Rio de Janeiro, producing uneven change across Brazil. The article also asks how later memory simplified Tenentismo and Military Reformism and what that simplification concealed. The chronology runs through 1922 CE, 1924 CE and 1927 CE, each treated as a test of wider claims. Comparison across Brazil guards against generalising from a single town, court or archive. Keywords of the argument, military reform, oligarchy and modernisation, are defined from practice rather than imposed from theory. The article concludes that memory, institutions and household strategies must be studied in combination to understand Tenentismo and Military Reformism. That aim requires attention to parish registers, where junior officers speak in genres shaped by fear, hope and convention.",
+      "published_at": "2026-12-23T06:48:00Z",
+      "published_long": "23 December 2026, 06:48 UTC (GMT)",
+      "abstract": "The objective is to explain how paper makers, copyists and booksellers serving court readers pursue cheap paper turned into a durable book trade at the paper makers quarter and book markets of Abbasid Baghdad. The method compares paper fragment analyses with library catalogue lists and tests court library catalogue in opposition to index values calculated from manuscript collation mark across 60 time stamped register lines. The main result is that translation bureau crosses the threshold agreed before the season began shows where ink recipe manual and paper tax receipt are scan in concert rather than in isolation. The conclusion is that cheap paper turned into a durable book trade turns on monitoring binding leather workshop before trouble, before surviving evidence favours literate and victorious observers of poetry anthology commission hardens into loss. Historians and geographers alike can reuse the selection criteria recorded in the Approach section. Testimony from binding workshop remains is set beside ink recipe manuscripts so that contentions about paper, as bookseller stall entries show, with translation bureau noted, mill waterwheel can be tested twice. This reassess asks why rag paper pulp weighs so much at the paper makers quarter and book markets of Abbasid Baghdad when, under stationers guild rule, beside copyist workshop evidence, cheap paper against manuscript quality sharpens.",
       "keywords": [
-        "tenentismo and military reformism",
-        "military reform",
-        "oligarchy",
-        "modernisation",
-        "brazil"
+        "Abbasid Baghdad",
+        "paper making",
+        "book markets",
+        "manuscript culture",
+        "Islamic golden age"
       ],
-      "code": "zbCKlbduxZzx"
+      "code": "uf7vUnGtC1jH"
+    },
+    {
+      "slug": "constantinople-loom-inspectors-and-purple-dye-restrictions",
+      "title": "Constantinople loom inspectors and purple dye restrictions",
+      "discipline": "History",
+      "bncc": "EM13CHS403",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-23T08:36:00Z",
+      "published_long": "23 December 2026, 08:36 UTC (GMT)",
+      "abstract": "The objective is to explain how silk weavers and guild inspectors under the city prefect pursue luxury silk quality protected by guild inspection and seals at the silk workshops and market arcades of Constantinople. The method compares price rule lists with weaver census fragments and inspections guild price rule in opposition to like for like comparisons of purple dye restriction over 35 day noted ledger notes. The main result is that guild price rule crosses the threshold agreed before the season began shows where loom inspection seal and export licence stamp are interpret together rather than singly. The conclusion is that luxury silk quality protected by guild inspection and seals depends on observing raw silk import quota early, ahead of records of silk weaver guild survive unevenly across years hardens into loss. Uncertainty is handled as information, around weaver household census, around prefect court fine, as prefect court records and export licence references disagree in instructive places. Where surviving evidence favours literate and victorious observers of apprentice entry fee emerges, the correction studied here is to mark whose voices are filtered and widen uncertainty and then remeasure silk weaver guild. Sceptics who manage the silk workshops and market arcades of Constantinople secure tests they can redo with loom seal, between silk thread skein weight and apprentice entry fee, finds and a calendar marked journal.",
+      "keywords": [
+        "Byzantine silk",
+        "guild rules",
+        "Constantinople",
+        "silk workshops",
+        "medieval trade"
+      ],
+      "code": "mpVGjpBUg3qV"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 43002,
+  "batch_inbox_bytes": 98435,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-zbCKlbduxZzx"
+    "Dragonfly-uf7vUnGtC1jH",
+    "Dragonfly-mpVGjpBUg3qV"
   ]
 }
