@@ -1,8 +1,28 @@
 {
   "approved": [
     {
-      "slug": "fundacao-casa-popular-social-housing-policy-brazil-1946-1964",
-      "title": "Fundacao Casa Popular: Early Social Housing Policy under Dutra and Vargas, 1946-1964",
+      "slug": "mondragon-worker-cooperatives-basque-country-1943-1980",
+      "title": "Owners on the Shop Floor: Mondragon Worker Cooperatives in the Basque Country, 1943-1980",
+      "discipline": "History",
+      "bncc": "",
+      "article_type": "case-study",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-23T13:23:00Z",
+      "published_long": "23 December 2026, 13:23 UTC (GMT)",
+      "abstract": "The objective of this article is to explain how a Basque priest, technical school and worker-owned firms built the Mondragon cooperative group under Franco's Spain through the decisions of Jose Maria Arizmendiarrieta, worker-members and cooperative managers. The method compares cooperative bank, technical education and inter-cooperation funds between 1943 and 1980, using published scholarship, official records, newspapers and contemporary testimony. The main result is that Mondragon scaled because education, a cooperative bank and inter-cooperation solved capital and training problems that isolated cooperatives faced. Evidence also shows that Arizmendiarrieta inspired institutions that members had to govern themselves. Findings further indicate that member stakes tied ownership to work without tradable shares. The conclusion is that worker ownership changed authority and job security, although market pressure, wage differentials and non-member labour tested its principles. Therefore this article contributes a novel interpretation of labour history and extends debates about labour, rights, organisation and the state. Mondragon became the world's best-known large worker-cooperative group. That contribution matters because jobs, capital and Basque community survival decided whether workers could own factories without surrendering democracy to managers.",
+      "keywords": [
+        "mondragon cooperatives",
+        "worker ownership",
+        "basque country",
+        "cooperative bank",
+        "industrial democracy"
+      ],
+      "code": "KU9B5cINkPoE"
+    },
+    {
+      "slug": "pedregulho-housing-complex-rio-reidy-portinho-1946-1958",
+      "title": "Pedregulho Housing Complex in Rio de Janeiro: Reidy, Portinho and Welfare Design, 1946-1958",
       "discipline": "History",
       "bncc": "",
       "article_type": "research",
@@ -10,39 +30,19 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-23T14:15:00Z",
       "published_long": "23 December 2026, 14:15 UTC (GMT)",
-      "abstract": "The objective of this article is to explain how the Fundacao Casa Popular attempted national social housing policy in Brazil after 1946 through the work of Eurico Gaspar Dutra government, Getulio Vargas second government and pension institute builders. The method is a historical analysis comparing national housing finance, standard house designs and municipal land deals between 1946 and 1964, using published scholarship, municipal records and contemporary reports. The main result is that the foundation failed at scale because finance, land and clientelism were never joined into a stable housing system. Evidence shows that ownership versus rental shaped outcomes alongside national housing finance and standard house designs. Findings also indicate that clientelist allocation linked social housing to corporatist welfare in practice. The conclusion is that its importance lies in the agenda it set for later housing banks and movements, not in units delivered. Therefore the article contributes a novel interpretation of urban housing history and extends debates about housing, sanitation, planning and public credibility. The National Housing Bank after 1964 scaled finance without solving land or income. That contribution matters because housing programmes still fail when subsidy, land and construction capacity are designed separately.",
+      "abstract": "The objective of this article is to explain how the Pedregulho complex joined modern architecture to municipal welfare in Rio de Janeiro through the work of Affonso Eduardo Reidy, Carmen Portinho and Roberto Burle Marx. The method is a historical analysis comparing the serpentine block, intermediate access floor and brise-soleil and cobogo between 1946 and 2010, using published scholarship, municipal records and contemporary reports. The main result is that Pedregulho succeeded as design because housing, school, health and landscape were planned as one welfare environment. Evidence shows that masterpiece versus maintenance shaped outcomes alongside the serpentine block and intermediate access floor. Findings also indicate that integrated welfare facilities linked welfare modernism to the housing unit in practice. The conclusion is that its later decay shows that maintenance finance, not architectural quality, decides social housing survival. Therefore the article contributes a novel interpretation of urban housing history and extends debates about housing, sanitation, planning and public credibility. Pedregulho is canonical in histories of Brazilian modern architecture. That contribution matters because iconic social housing worldwide faces the same maintenance and tenure questions.",
       "keywords": [
-        "fundacao casa popular",
-        "social housing",
-        "brazil",
-        "housing policy",
-        "1946"
+        "pedregulho",
+        "affonso reidy",
+        "carmen portinho",
+        "rio de janeiro",
+        "social housing"
       ],
-      "code": "Z8Uhe0FhYIik"
+      "code": "gArzKTKiWXry"
     },
     {
-      "slug": "lawrence-textile-strike-bread-roses-1912",
-      "title": "Bread and Roses at Lawrence: Immigrant Textile Workers and the Strike of 1912",
-      "discipline": "History",
-      "bncc": "",
-      "article_type": "case-study",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T13:17:00Z",
-      "published_long": "23 December 2026, 13:17 UTC (GMT)",
-      "abstract": "The objective of this article is to explain how immigrant textile workers in Lawrence, Massachusetts, sustained a winter strike after a wage cut linked to shorter hours through the decisions of immigrant textile families, Joseph Ettor and Arturo Giovannitti and Elizabeth Gurley Flynn. The method compares multilingual strike committee, relief and soup kitchens and children's exodus between 1912 and 1914, using published scholarship, official records, newspapers and contemporary testimony. The main result is that the strike held because relief, multilingual committees and the children's exodus turned a wage dispute into a national moral crisis. Evidence also shows that the famous slogan joined material need to dignity, although its exact origin is debated. Findings further indicate that crowds at mill gates discouraged strikebreaking and displayed solidarity. The conclusion is that Lawrence won wages without durable union recognition, showing both the power and fragility of industrial unionism. Therefore this article contributes a novel interpretation of labour history and extends debates about labour, rights, organisation and the state. Bread and roses became a durable slogan for material and cultural demands. That contribution matters because two hours' pay decided rent, food and coal for families already living close to hunger in a mill city.",
-      "keywords": [
-        "lawrence strike 1912",
-        "bread and roses",
-        "textile workers",
-        "industrial workers of the world",
-        "immigrant labour"
-      ],
-      "code": "oxZOw3X7ueKf"
-    },
-    {
-      "slug": "letchworth-garden-city-howard-land-tenure-planning-1903-1939",
-      "title": "Letchworth Garden City: Howard, Land Tenure and Town-Country Planning, 1903-1939",
+      "slug": "red-vienna-gemeindebau-karl-marx-hof-municipal-housing-1919-1934",
+      "title": "Red Vienna Gemeindebau: Karl-Marx-Hof and Municipal Housing, 1919-1934",
       "discipline": "History",
       "bncc": "",
       "article_type": "research",
@@ -50,91 +50,28 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-23T14:15:00Z",
       "published_long": "23 December 2026, 14:15 UTC (GMT)",
-      "abstract": "The objective of this article is to explain how Letchworth tested Ebenezer Howard garden city idea in land tenure, industry and housing through the work of Ebenezer Howard, Raymond Unwin and Barry Parker. The method is a historical analysis comparing single landownership, limited dividend finance and leasehold plots between 1898 and 1939, using published scholarship, municipal records and contemporary reports. The main result is that Letchworth mattered less as a finished utopia than as a working mechanism of land purchase, leasehold and limited dividend. Evidence shows that utopia versus suburb shaped outcomes alongside single landownership and limited dividend finance. Findings also indicate that the agricultural belt linked the garden city to land value capture in practice. The conclusion is that the garden city survived by compromising with industry, commuting and speculative pressure. Therefore the article contributes a novel interpretation of history of urban planning and extends debates about housing, sanitation, planning and public credibility. The Town and Country Planning Acts absorbed green belt and new town ideas. That contribution matters because new towns and community land trusts still borrow Howard mechanism.",
+      "abstract": "The objective of this article is to explain how Red Vienna built municipal housing at scale between 1919 and 1934 through the work of Julius Tandler, Karl Ehn and Hugo Breitner. The method is a historical analysis comparing the housing tax, municipal land purchase and standardised block design between 1919 and 1934, using published scholarship, municipal records and contemporary reports. The main result is that the Gemeindebau worked because a housing tax, municipal land policy and standardised blocks turned welfare into visible urban form. Evidence shows that monumentality versus economy shaped outcomes alongside the housing tax and municipal land purchase. Findings also indicate that communal facilities linked municipal socialism to the superblock in practice. The conclusion is that municipal housing in Vienna was a fiscal and architectural system, not a collection of monuments. Therefore the article contributes a novel interpretation of urban housing history and extends debates about housing, sanitation, planning and public credibility. The Gemeindebau still houses a large share of Viennese residents under municipal or limited-profit tenure. That contribution matters because cities still debate whether public building can be both mass-produced and dignified.",
       "keywords": [
-        "letchworth",
-        "garden city",
-        "ebenezer howard",
-        "land tenure",
-        "town planning"
+        "red vienna",
+        "gemeindebau",
+        "karl-marx-hof",
+        "municipal housing",
+        "social democracy"
       ],
-      "code": "9eWfKnAEjlqC"
-    },
-    {
-      "slug": "london-dock-strike-1889-tanner-new-unionism",
-      "title": "The Tanner and the Gates: London Dockers, Casual Labour and New Unionism in 1889",
-      "discipline": "History",
-      "bncc": "",
-      "article_type": "case-study",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T13:11:00Z",
-      "published_long": "23 December 2026, 13:11 UTC (GMT)",
-      "abstract": "The objective of this article is to explain how casual London dockers won a sixpenny hourly rate and built a union from the hiring gates of the port through the decisions of casual dock labourers, Ben Tillett and John Burns and Tom Mann. The method compares the tanner demand, minimum engagement and mass picketing and processions between 1888 and 1900, using published scholarship, official records, newspapers and contemporary testimony. The main result is that the strike succeeded because a simple wage demand, mass picketing and public sympathy converted casual labour into collective power. Evidence also shows that the strike erupted from grievances but survived through leadership and relief. Findings further indicate that collections, including from Australia, converted sympathy into staying power. The conclusion is that new unionism endured where general unions organised the unskilled, although employers soon rebuilt casual discipline and federation. Therefore this article contributes a novel interpretation of labour history and extends debates about labour, rights, organisation and the state. The dockers' tanner entered labour folklore as a simple, winnable demand. That contribution matters because casual hiring decided whether a man ate that day, while the port's trade gave strikers leverage over an imperial city.",
-      "keywords": [
-        "london dock strike",
-        "dockers tanner",
-        "new unionism",
-        "casual labour",
-        "ben tillett"
-      ],
-      "code": "EywJ1HY1gYBs"
-    },
-    {
-      "slug": "lowell-mill-women-turnouts-boardinghouses-1834-1848",
-      "title": "Turnouts at Lowell: Mill Women, Boardinghouses and the Ten-Hour Campaign, 1834-1848",
-      "discipline": "History",
-      "bncc": "",
-      "article_type": "case-study",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T13:09:00Z",
-      "published_long": "23 December 2026, 13:09 UTC (GMT)",
-      "abstract": "The objective of this article is to explain how young women in Lowell's textile mills used boardinghouse networks, print and turnouts to contest wage cuts and long hours through the decisions of mill women operatives, Sarah Bagley and corporation agents and overseers. The method compares the turnout, boardinghouse networks and print and petitioning between 1823 and 1848, using published scholarship, official records, newspapers and contemporary testimony. The main result is that boardinghouse sociability and literacy turned individual grievances into collective turnouts, even as turnover weakened durable unionism. Evidence also shows that mill work offered wages and literacy inside a regime of bells and curfews. Findings further indicate that women used moral reputation to demand fair treatment without surrendering protest. The conclusion is that Lowell shows that respectability could be both a shield for protest and a cage that employers used to discipline women. Therefore this article contributes a novel interpretation of labour history and extends debates about labour, rights, organisation and the state. Lowell became a reference point for debates about women, factories and respectability. That contribution matters because wages, board charges and curfews decided whether mill work meant independence, family support or a new discipline.",
-      "keywords": [
-        "lowell mill women",
-        "factory girls",
-        "ten hour campaign",
-        "boardinghouses",
-        "women workers"
-      ],
-      "code": "CFu3Q4Ouryh4"
-    },
-    {
-      "slug": "memphis-separate-sewers-george-waring-yellow-fever-1878-1900",
-      "title": "Memphis Separate Sewers: George Waring, Yellow Fever and Drainage Reform, 1878-1900",
-      "discipline": "History",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T14:15:00Z",
-      "published_long": "23 December 2026, 14:15 UTC (GMT)",
-      "abstract": "The objective of this article is to explain how Memphis adopted George Waring separate sewers after the yellow fever catastrophe of 1878 through the work of George E. Waring Jr, Memphis merchants and state and federal investigators. The method is a historical analysis comparing separate small pipes, automatic flush tanks and house connections between 1878 and 1900, using published scholarship, municipal records and contemporary reports. The main result is that Memphis chose small-pipe separate sewers because fiscal collapse made cheap sanitation the only politically possible reform. Evidence shows that miasma versus germ theory shaped outcomes alongside separate small pipes and automatic flush tanks. Findings also indicate that sanitary taxation linked the separate system to sanitary reform in practice. The conclusion is that the Memphis system travelled worldwide as a model of economical drainage, with mixed sanitary results. Therefore the article contributes a novel interpretation of history of sanitation and extends debates about housing, sanitation, planning and public credibility. Separate sewers became standard in many new districts and suburbs. That contribution matters because cheap appropriate sanitation remains a live choice for poor cities.",
-      "keywords": [
-        "memphis",
-        "george waring",
-        "separate sewers",
-        "yellow fever",
-        "sanitation"
-      ],
-      "code": "doMSTxiq3Kt1"
+      "code": "vSdfyZzKHs3J"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 292345,
+  "batch_inbox_bytes": 144106,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-Z8Uhe0FhYIik",
-    "Dragonfly-oxZOw3X7ueKf",
-    "Dragonfly-9eWfKnAEjlqC",
-    "Dragonfly-EywJ1HY1gYBs",
-    "Dragonfly-CFu3Q4Ouryh4",
-    "Dragonfly-doMSTxiq3Kt1"
+    "Dragonfly-KU9B5cINkPoE",
+    "Dragonfly-gArzKTKiWXry",
+    "Dragonfly-vSdfyZzKHs3J"
   ]
 }
