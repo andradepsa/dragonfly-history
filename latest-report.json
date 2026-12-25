@@ -1,35 +1,43 @@
 {
   "approved": [
     {
-      "slug": "interpreters-public-offices-bolivia-official-languages-constitution",
-      "title": "Interpreters in public offices and Bolivia official languages constitution",
+      "slug": "pauses-punctuation-transcribing-veteran-oral-testimony-transcript",
+      "title": "Pauses and punctuation when transcribing a veteran oral testimony transcript",
       "discipline": "History",
-      "bncc": "EM13CHS603",
+      "bncc": "EM13CHS101",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T19:40:00Z",
-      "published_long": "25 December 2026, 19:40 UTC (GMT)",
-      "abstract": "The objective of this review is to explain what happens when a constitution recognises many official languages and a citizen then needs an interpreter in a public office in Bolivia. The method compares the 2009 plurinational constitution, language policy research and ethnographies of the Bolivian state, and builds an audit protocol for a single office encounter. The results show that constitutional recognition changes the legal claim a speaker can make, yet the encounter still depends on staffing, forms, budgets, dialect match and whether officials treat interpretation as a right or a favour. The conclusion is that interpreters are where plurinational citizenship becomes practical or fails in public. The contribution of this review is a replicable checklist that separates symbolic recognition, institutional capacity and the lived experience of being understood by the state. That checklist can be used by students, journalists and managers without specialist equipment, because its evidence is visible at the counter where citizenship is decided.",
+      "published_at": "2026-12-25T20:30:00Z",
+      "published_long": "25 December 2026, 20:30 UTC (GMT)",
+      "abstract": "The objective of this review is to explain how pauses and punctuation choices change what a veteran oral testimony transcript appears to say. The method compares oral history theory, transcription guidance and archival practice, then applies a layered notation protocol to a declared composite interview passage. The results show that commas, full stops, ellipses and bracketed silences are interpretive decisions, not neutral copies of speech. A pause before a place name can signal searching memory, emotion, caution or simple breathing, and each reading needs different evidence. The conclusion is that transcripts should preserve timing, mark uncertainty and keep the recording as the primary source. The novel contribution of this review is a practical audit sheet that lets students separate heard words, timed silence and editorial punctuation. That separation protects narrators from invented certainty and protects readers from mistaking tidy prose for an exact record of remembering under pressure. That audit sheet records heard words, timed silence, punctuation, alternative readings and narrator review status for every contested passage. Archives and classrooms both gain when that audit trail travels with every quotation.",
       "keywords": [
-        "Bolivia",
-        "official languages",
-        "interpreters",
-        "public offices",
-        "plurinational constitution"
+        "oral testimony",
+        "transcription",
+        "pauses",
+        "punctuation",
+        "veteran memory"
       ],
-      "code": "GCF4hZ7Ah9Lg"
+      "code": "uImekvNkq37w"
     }
   ],
-  "rejected": [],
+  "rejected": [
+    {
+      "file": "charcoal-bellows-rhythm-colonial-blacksmith-workshop-fuel-supply.json",
+      "reasons": [
+        "title too similar to published 'blacksmith-tools-colonial-mining-town-mechanical-trades-history-review' (title word overlap 50%/28%, must be under 50%; shared words: ['a', 'and', 'blacksmith', 'colonial', 'in']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: charcoal-bellows-rhythm-colonial-blacksmith-workshop-fuel-supply | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'blacksmith-tools-colonial-mining-town-mechanical-trades-history-review' (title word overlap 50%/28%, must be under 50%; shared words: ['a', 'and', 'blacksmith', 'colonial', 'in']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 46992,
+  "batch_inbox_bytes": 90299,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-GCF4hZ7Ah9Lg"
+    "Dragonfly-uImekvNkq37w"
   ]
 }
