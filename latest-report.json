@@ -1,36 +1,44 @@
 {
   "approved": [
     {
-      "slug": "classroom-wall-map-replacement-greenland-africa-area-comparison",
-      "title": "Replacing a classroom wall map through a Greenland and Africa area comparison",
+      "slug": "iceland-assembly-field-law-rock-reading-citizenship",
+      "title": "The Iceland assembly field, law rock reading and the making of citizenship",
       "discipline": "History",
-      "bncc": "EM13CHS101",
+      "bncc": "EM13CHS603",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-25T20:35:00Z",
       "published_long": "25 December 2026, 20:35 UTC (GMT)",
-      "abstract": "The objective of this review is to examine how replacing a classroom wall map changes what students infer about Greenland, Africa and colonial routes. The method compares cartographic theory, projection geometry and classroom source criticism, then applies an area comparison audit to two declared composite wall maps. The results show that a Mercator sheet inflates high latitude land, while an equal area sheet preserves relative size but distorts shape and direction. Greenland looks comparable to Africa on the first sheet. Africa is in fact about fourteen times larger. The conclusion is that replacement alone teaches little unless students measure, overlay and question both projections. The novel contribution of this review is a practical audit sheet linking area ratios, route reading and projection choice. That sheet helps teachers turn a new wall map into evidence about power, navigation and historical narration rather than a fresh decoration. Classroom display decisions, procurement limits and assessment artefacts are weighed alongside geometry, so the recommendation stays usable in ordinary schools with scarce wall space and modest budgets.",
+      "abstract": "The objective of this review is to examine how the Iceland assembly field and law rock reading made citizenship without a king or standing army. The method compares medieval Icelandic historiography, legal anthropology and landscape evidence, then applies an assembly audit to a declared composite Thingvellir scene. The results show that annual recitation, public courts and negotiated compensation substituted for centralised coercion for over three centuries. That order was neither egalitarian nor peaceful. Chieftains competed, feuds killed and women and enslaved people held unequal standing. The conclusion is that citizenship emerged through repeated public procedure rather than a founding constitution. The novel contribution of this review is an audit sheet linking place, recitation, adjudication and exclusion. That sheet helps students compare state formation paths without romanticising a stateless golden age. Heritage tourism and modern parliamentary symbolism are also audited, because present-day Iceland remembers the assembly selectively and that memory itself shapes citizenship education.",
       "keywords": [
-        "wall map",
-        "Mercator projection",
-        "equal area",
-        "Greenland",
-        "Africa",
-        "colonial routes"
+        "Iceland",
+        "Althing",
+        "Thingvellir",
+        "law rock",
+        "citizenship",
+        "state formation"
       ],
-      "code": "8vUsstW7zcrx"
+      "code": "A1i3UwX6pK4r"
     }
   ],
-  "rejected": [],
+  "rejected": [
+    {
+      "file": "divino-festival-banner-route-household-promise-ledger.json",
+      "reasons": [
+        "title too similar to published 'festa-divino-family-promise-five-generations-history-review' (title word overlap 50%/25%, must be under 50%; shared words: ['a', 'and', 'divino', 'promise', 'the']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: divino-festival-banner-route-household-promise-ledger | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'festa-divino-family-promise-five-generations-history-review' (title word overlap 50%/25%, must be under 50%; shared words: ['a', 'and', 'divino', 'promise', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 49416,
+  "batch_inbox_bytes": 102582,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-8vUsstW7zcrx"
+    "Dragonfly-A1i3UwX6pK4r"
   ]
 }
