@@ -1,56 +1,35 @@
 {
   "approved": [
     {
-      "slug": "manumission-letter-folded-inside-family-bible-pages",
-      "title": "A manumission letter folded inside the pages of a family Bible",
+      "slug": "naturalisation-oath-read-port-city-registry-office",
+      "title": "A naturalisation oath read aloud in a port city registry office",
       "discipline": "History",
-      "bncc": "EM13CHS101",
+      "bncc": "EM13CHS603",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-25T21:40:00Z",
       "published_long": "25 December 2026, 21:40 UTC (GMT)",
-      "abstract": "The objective of this review is to examine a manumission letter folded inside the pages of a family Bible across generations. The method reviews slavery historiography, documentary analysis and family memory research, then applies a declared protocol to a composite household archive. The result is that folds, witnesses and keeping places together show how freedom was documented, hidden and inherited. Evidence shows that the letter survived because kin treated paper as protection, not as a mere record of a past transaction. The conclusion is that freedom papers should be read where families kept them, between scripture, births and deaths. Therefore archives should record provenance, folding and custody alongside transcription. This contribution offers a new framework for reading manumission as a household practice of vigilance. The letter is thin, but generations guarded it like a deed to personhood. Reading a manumission letter folded inside the pages of a family Bible closely, from first encounter to later consequence, keeps the analysis answerable to the people who live with its outcomes.",
+      "abstract": "The objective of this review is to examine a naturalisation oath read aloud in a port city registry office before witnesses. The method reviews citizenship studies, migration history and documentary analysis, then applies a declared protocol to a composite registry ceremony. The result is that spoken words, stamped certificates and family witnesses together turn residence into recognised belonging. Evidence shows that the oath is brief, but the queue, fees, language test and waiting years behind it are long. The conclusion is that citizenship formation should be studied at the registry counter, not only in constitutions. Therefore states should make ceremonies intelligible, affordable and respectful of prior attachments. This contribution offers a new framework for reading an oath as the audible edge of a long administrative journey. A voice repeats the words, and a port city gains a citizen it already knew. Reading a naturalisation oath read aloud in a port city registry office closely, from first encounter to later consequence, keeps the analysis answerable to the people who live with its outcomes.",
       "keywords": [
-        "manumission letter",
-        "family Bible",
-        "slavery archive",
-        "freedom papers",
-        "historical sources"
+        "naturalisation oath",
+        "port city",
+        "citizenship",
+        "registry office",
+        "belonging"
       ],
-      "code": "Umhr4nDlPdwl"
-    },
-    {
-      "slug": "museum-label-primitive-hunter-gatherers-steel-tools-beside",
-      "title": "A museum label calling hunter gatherers primitive beside their steel tools",
-      "discipline": "History",
-      "bncc": "EM13CHS105",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T21:40:00Z",
-      "published_long": "25 December 2026, 21:40 UTC (GMT)",
-      "abstract": "The objective of this review is to examine a museum label calling hunter gatherers primitive beside their steel tools in a glass case. The method reviews museum studies, postcolonial critique and history of anthropology, then applies a declared protocol to a composite gallery display. The result is that one adjective, primitive, contradicts the traded steel, skilled manufacture and regional exchange visible in the case. Evidence shows that labels teach evolutionary ladders even when objects prove contact, adaptation and choice. The conclusion is that museums should rewrite labels with descendant communities and name makers, trade routes and dates. Therefore galleries should retire primitive as a description of living or recent peoples. This contribution offers a new framework for reading labels against the objects they claim to explain. The steel edge is sharp; the word beside it is the blunt instrument. Reading a museum label calling hunter gatherers primitive beside their steel tools closely, from first encounter to later consequence, keeps the analysis answerable to the people who live with its outcomes.",
-      "keywords": [
-        "museum label",
-        "hunter gatherers",
-        "primitive",
-        "steel tools",
-        "evolutionary typologies"
-      ],
-      "code": "kkOPqq4VieZ8"
+      "code": "m2W3bayZ5bun"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 102787,
+  "batch_inbox_bytes": 51841,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-Umhr4nDlPdwl",
-    "Dragonfly-kkOPqq4VieZ8"
+    "Dragonfly-m2W3bayZ5bun"
   ]
 }
