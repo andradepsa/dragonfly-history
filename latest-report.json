@@ -1,77 +1,51 @@
 {
   "approved": [
     {
-      "slug": "mondragon-worker-cooperatives-basque-country-1943-1980",
-      "title": "Owners on the Shop Floor: Mondragon Worker Cooperatives in the Basque Country, 1943-1980",
+      "slug": "tokugawa-japan-sakoku-trade",
+      "title": "Tokugawa Japan: Closed Country or Carefully Managed Trade",
       "discipline": "History",
       "bncc": "",
-      "article_type": "case-study",
+      "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T13:23:00Z",
-      "published_long": "23 December 2026, 13:23 UTC (GMT)",
-      "abstract": "The objective of this article is to explain how a Basque priest, technical school and worker-owned firms built the Mondragon cooperative group under Franco's Spain through the decisions of Jose Maria Arizmendiarrieta, worker-members and cooperative managers. The method compares cooperative bank, technical education and inter-cooperation funds between 1943 and 1980, using published scholarship, official records, newspapers and contemporary testimony. The main result is that Mondragon scaled because education, a cooperative bank and inter-cooperation solved capital and training problems that isolated cooperatives faced. Evidence also shows that Arizmendiarrieta inspired institutions that members had to govern themselves. Findings further indicate that member stakes tied ownership to work without tradable shares. The conclusion is that worker ownership changed authority and job security, although market pressure, wage differentials and non-member labour tested its principles. Therefore this article contributes a novel interpretation of labour history and extends debates about labour, rights, organisation and the state. Mondragon became the world's best-known large worker-cooperative group. That contribution matters because jobs, capital and Basque community survival decided whether workers could own factories without surrendering democracy to managers.",
+      "published_at": "2026-12-21T12:00:00Z",
+      "published_long": "21 December 2026, 12:00 UTC (GMT)",
+      "abstract": "The subject is tokugawa Japan, approached here through state control, knowledge circulation and the settings of Edo and Dejima island. The objective is to clarify whether sakoku isolated Japan or channelled foreign contact through controlled gates that still transmitted knowledge from the vantage point of Edo and Dejima island. The approach combines close analysis of translated books with comparison across places, social positions and the turning point of 1603. Analysis of domain archives, material traces and later recollection tests inherited narratives against documented practice. Results show that Tokugawa shoguns mediated considerable forces through households, law, belief and local obligation. The results reveal a patchwork of rapid transformation, compromise and refusal across Japan. The material likewise shows early modern trade connecting household choices to markets, states and movements. Its contribution is a scheme linking modernity, market and conversion while preserving regional difference. It therefore concludes that judgements under constraint, not inevitability, drove the result. Therefore the study advances discussion on Tokugawa and offers criteria for teaching and further research.",
       "keywords": [
-        "mondragon cooperatives",
-        "worker ownership",
-        "basque country",
-        "cooperative bank",
-        "industrial democracy"
+        "Tokugawa",
+        "sakoku",
+        "Japan",
+        "early modern trade"
       ],
-      "code": "KU9B5cINkPoE"
-    },
-    {
-      "slug": "pedregulho-housing-complex-rio-reidy-portinho-1946-1958",
-      "title": "Pedregulho Housing Complex in Rio de Janeiro: Reidy, Portinho and Welfare Design, 1946-1958",
-      "discipline": "History",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T14:15:00Z",
-      "published_long": "23 December 2026, 14:15 UTC (GMT)",
-      "abstract": "The objective of this article is to explain how the Pedregulho complex joined modern architecture to municipal welfare in Rio de Janeiro through the work of Affonso Eduardo Reidy, Carmen Portinho and Roberto Burle Marx. The method is a historical analysis comparing the serpentine block, intermediate access floor and brise-soleil and cobogo between 1946 and 2010, using published scholarship, municipal records and contemporary reports. The main result is that Pedregulho succeeded as design because housing, school, health and landscape were planned as one welfare environment. Evidence shows that masterpiece versus maintenance shaped outcomes alongside the serpentine block and intermediate access floor. Findings also indicate that integrated welfare facilities linked welfare modernism to the housing unit in practice. The conclusion is that its later decay shows that maintenance finance, not architectural quality, decides social housing survival. Therefore the article contributes a novel interpretation of urban housing history and extends debates about housing, sanitation, planning and public credibility. Pedregulho is canonical in histories of Brazilian modern architecture. That contribution matters because iconic social housing worldwide faces the same maintenance and tenure questions.",
-      "keywords": [
-        "pedregulho",
-        "affonso reidy",
-        "carmen portinho",
-        "rio de janeiro",
-        "social housing"
-      ],
-      "code": "gArzKTKiWXry"
-    },
-    {
-      "slug": "red-vienna-gemeindebau-karl-marx-hof-municipal-housing-1919-1934",
-      "title": "Red Vienna Gemeindebau: Karl-Marx-Hof and Municipal Housing, 1919-1934",
-      "discipline": "History",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T14:15:00Z",
-      "published_long": "23 December 2026, 14:15 UTC (GMT)",
-      "abstract": "The objective of this article is to explain how Red Vienna built municipal housing at scale between 1919 and 1934 through the work of Julius Tandler, Karl Ehn and Hugo Breitner. The method is a historical analysis comparing the housing tax, municipal land purchase and standardised block design between 1919 and 1934, using published scholarship, municipal records and contemporary reports. The main result is that the Gemeindebau worked because a housing tax, municipal land policy and standardised blocks turned welfare into visible urban form. Evidence shows that monumentality versus economy shaped outcomes alongside the housing tax and municipal land purchase. Findings also indicate that communal facilities linked municipal socialism to the superblock in practice. The conclusion is that municipal housing in Vienna was a fiscal and architectural system, not a collection of monuments. Therefore the article contributes a novel interpretation of urban housing history and extends debates about housing, sanitation, planning and public credibility. The Gemeindebau still houses a large share of Viennese residents under municipal or limited-profit tenure. That contribution matters because cities still debate whether public building can be both mass-produced and dignified.",
-      "keywords": [
-        "red vienna",
-        "gemeindebau",
-        "karl-marx-hof",
-        "municipal housing",
-        "social democracy"
-      ],
-      "code": "vSdfyZzKHs3J"
+      "code": "0JOIrPJpfGDz"
     }
   ],
-  "rejected": [],
+  "rejected": [
+    {
+      "file": "trail-of-tears-and-indian-removal.json",
+      "reasons": [
+        "title too similar to published 'algerian-independence-and-fln-state' (title word overlap 50%/31%, must be under 50%; shared words: ['a', 'and', 'critical', 'of', 'review']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'brazilian-real-plan-and-stabilisation' (title word overlap 50%/31%, must be under 50%; shared words: ['a', 'and', 'critical', 'of', 'review']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'chinese-civil-war-and-communist-victory' (title word overlap 50%/31%, must be under 50%; shared words: ['a', 'and', 'critical', 'of', 'review']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'garamantes-and-saharan-oasis-civilisation' (title word overlap 50%/31%, must be under 50%; shared words: ['a', 'and', 'critical', 'of', 'review']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'great-depression-and-global-economic-collapse' (title word overlap 50%/31%, must be under 50%; shared words: ['a', 'and', 'critical', 'of', 'review']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'guinea-bissau-liberation-and-cabral-thought' (title word overlap 50%/31%, must be under 50%; shared words: ['a', 'and', 'critical', 'of', 'review']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'history-of-spaceflight-and-satellite-states' (title word overlap 50%/31%, must be under 50%; shared words: ['a', 'and', 'critical', 'of', 'review']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'hittite-empire-and-bronze-age-diplomacy' (title word overlap 50%/31%, must be under 50%; shared words: ['a', 'and', 'critical', 'of', 'review']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'kenya-mau-mau-uprising-and-emergency' (title word overlap 50%/31%, must be under 50%; shared words: ['a', 'and', 'critical', 'of', 'review']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'medieval-towns-and-communal-movements' (title word overlap 50%/31%, must be under 50%; shared words: ['a', 'and', 'critical', 'of', 'review']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: trail-of-tears-and-indian-removal | discipline: History | article_type: case-study\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'algerian-independence-and-fln-state' (title word overlap 50%/31%, must be under 50%; shared words: ['a', 'and', 'critical', 'of', 'review']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'brazilian-real-plan-and-stabilisation' (title word overlap 50%/31%, must be under 50%; shared words: ['a', 'and', 'critical', 'of', 'review']); choose a genuinely different topic/title, do not rename a repeated paper\n3. title too similar to published 'chinese-civil-war-and-communist-victory' (title word overlap 50%/31%, must be under 50%; shared words: ['a', 'and', 'critical', 'of', 'review']); choose a genuinely different topic/title, do not rename a repeated paper\n4. title too similar to published 'garamantes-and-saharan-oasis-civilisation' (title word overlap 50%/31%, must be under 50%; shared words: ['a', 'and', 'critical', 'of', 'review']); choose a genuinely different topic/title, do not rename a repeated paper\n5. title too similar to published 'great-depression-and-global-economic-collapse' (title word overlap 50%/31%, must be under 50%; shared words: ['a', 'and', 'critical', 'of', 'review']); choose a genuinely different topic/title, do not rename a repeated paper\n6. title too similar to published 'guinea-bissau-liberation-and-cabral-thought' (title word overlap 50%/31%, must be under 50%; shared words: ['a', 'and', 'critical', 'of', 'review']); choose a genuinely different topic/title, do not rename a repeated paper\n7. title too similar to published 'history-of-spaceflight-and-satellite-states' (title word overlap 50%/31%, must be under 50%; shared words: ['a', 'and', 'critical', 'of', 'review']); choose a genuinely different topic/title, do not rename a repeated paper\n8. title too similar to published 'hittite-empire-and-bronze-age-diplomacy' (title word overlap 50%/31%, must be under 50%; shared words: ['a', 'and', 'critical', 'of', 'review']); choose a genuinely different topic/title, do not rename a repeated paper\n9. title too similar to published 'kenya-mau-mau-uprising-and-emergency' (title word overlap 50%/31%, must be under 50%; shared words: ['a', 'and', 'critical', 'of', 'review']); choose a genuinely different topic/title, do not rename a repeated paper\n10. title too similar to published 'medieval-towns-and-communal-movements' (title word overlap 50%/31%, must be under 50%; shared words: ['a', 'and', 'critical', 'of', 'review']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 144106,
+  "batch_inbox_bytes": 90235,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-KU9B5cINkPoE",
-    "Dragonfly-gArzKTKiWXry",
-    "Dragonfly-vSdfyZzKHs3J"
+    "Dragonfly-0JOIrPJpfGDz"
   ]
 }
