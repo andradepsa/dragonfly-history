@@ -1,31 +1,97 @@
 {
-  "approved": [],
+  "approved": [
+    {
+      "slug": "apprentice-artificers-schools-federal-technical-training-brazil-1909-1942",
+      "title": "Schools of Apprentice Artificers and Federal Technical Training in Brazil, 1909-1942",
+      "discipline": "History",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-23T13:44:27Z",
+      "published_long": "23 December 2026, 13:44 UTC (GMT)",
+      "abstract": "The objective of this review is to explain how schools of apprentice artificers built federal technical training in Brazil between 1909 and 1942. The method compares decrees, workshop curricula and historiography on vocational education, child welfare and industrialisation. The result shows nineteen state-capital schools teaching carpentry, metalwork, tailoring and drawing to poor boys. Admission favoured orphans and disadvantaged children, so assistance and discipline framed every craft lesson. Reformers in the 1920s criticised obsolete workshops and demanded teachers, machines and closer links to industry. The conclusion argues that these schools mattered as state presence in capitals before mass industry arrived. Their graduates, buildings and regulations later fed industrial lyceums and federal technical schools. Evidence from the apprentice artificers school in federal Brazil between 1909 and 1942 connects access, authority and legitimacy to everyday routines of teaching, learning, discipline and care. The analysis therefore speaks to wider debates about public education, professional formation, social inequality and the changing role of the state in modern history. This novel contribution treats the workshop bench as a site where republican citizenship was manufactured.",
+      "keywords": [
+        "apprentice artificers",
+        "technical training",
+        "brazil 1909",
+        "vocational education",
+        "nilo pecanha"
+      ],
+      "code": "9C3bsWdkE8v2"
+    },
+    {
+      "slug": "bank-of-england-war-finance-note-issue-london-1694-1714",
+      "title": "The Bank of England, War Finance and Note Issue in London, 1694-1714",
+      "discipline": "History",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-23T14:00:00Z",
+      "published_long": "23 December 2026, 14:00 UTC (GMT)",
+      "abstract": "The objective of this article is to explain how the Bank of England linked war finance, note issue and public debt in London between 1694 and 1714. The method is a historical analysis of the Tonnage Act, subscriptions, Exchequer bills, recoinage, charter renewal and competition with goldsmith bankers and rival projects. The result shows that the Bank succeeded because it solved a fiscal problem for the state while giving investors transferable claims, interest and a payments instrument. William Paterson's proposal, Charles Montagu's parliamentary management and war against France created urgency, but credibility depended on taxes, subscriptions and repeated charter bargains. The conclusion is that central banking in England began as a negotiated fiscal partnership, not as a neutral technical invention. Note issue, government lending and shareholder privilege grew together, shaping later debates about monopoly, convertibility and lender-of-last-resort responsibility. This study contributes a framework connecting war, taxation, investor confidence and monetary institutions in the financial revolution of early modern Britain and its empire.",
+      "keywords": [
+        "bank of england",
+        "war finance",
+        "note issue",
+        "london",
+        "public debt"
+      ],
+      "code": "0keQObfGjJCh"
+    },
+    {
+      "slug": "bardi-peruzzi-florentine-banking-collapse-sovereign-default-1343-1346",
+      "title": "Bardi and Peruzzi in Florence: Banking Collapse and Sovereign Default, 1343-1346",
+      "discipline": "History",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-23T14:00:00Z",
+      "published_long": "23 December 2026, 14:00 UTC (GMT)",
+      "abstract": "The objective of this article is to explain how the Bardi and Peruzzi companies in Florence moved from European banking leadership to collapse between 1343 and 1346. The method is a comparative historical review of company organisation, sovereign lending, cloth and grain trade, deposit taking and branch correspondence across Italy, France, England and Naples. The result shows that royal default mattered greatly, yet it interacted with war finance, illiquid loans, partner liability, Florentine politics and shrinking confidence among depositors and correspondents. Edward III of England and Robert of Naples were crucial debtors, but neither debtor alone explains the timing or the different failure dates of the two houses. The conclusion is that medieval banking collapse should be studied as a liquidity and trust crisis inside a network, not as a simple morality tale about reckless lenders. Florence recovered through other firms, while creditors, partners and rulers learned that sovereign promises could destroy private balance sheets. This interpretation contributes a network framework for sovereign default, banking fragility and commercial credit before modern central banks existed anywhere in Europe.",
+      "keywords": [
+        "bardi",
+        "peruzzi",
+        "florence",
+        "sovereign default",
+        "medieval banking"
+      ],
+      "code": "gANRdeVO38VO"
+    }
+  ],
   "rejected": [
     {
-      "file": "opening-vatican-apostolic-archive-scholars-1881-1925.json",
+      "file": "ptolemy-geography-printed-editions-renaissance-mapmaking-1475-1540.json",
       "reasons": [
-        "already published as Dragonfly-WkRoK4ET1PZw; redundant inbox copy removed"
+        "PDF missing title: expected text \"Ptolemy's Geography in Print: Coordinates, Editions and Renaissance Mapmaking, 1\" not found in extracted PDF text"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: ptolemy-geography-printed-editions-renaissance-mapmaking-1475-1540 | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF missing title: expected text \"Ptolemy's Geography in Print: Coordinates, Editions and Renaissance Mapmaking, 1\" not found in extracted PDF text\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "rennell-bengal-survey-hindoostan-map-1764-1793.json",
+      "reasons": [
+        "already published as Dragonfly-rnbLRucabap7; redundant inbox copy removed"
       ]
     },
     {
-      "file": "ortelius-theatrum-orbis-terrarum-atlas-1570.json",
+      "file": "rumyantsev-museum-library-lenin-library-moscow-1862-1945.json",
       "reasons": [
-        "already published as Dragonfly-i2Xk9geDPZ8B; redundant inbox copy removed"
-      ]
-    },
-    {
-      "file": "portuguese-reading-cabinet-recife-immigrant-reading-1850-1930.json",
-      "reasons": [
-        "already published as Dragonfly-o3iIp5MgOzkQ; redundant inbox copy removed"
+        "already published as Dragonfly-JOeKGOmt9T1i; redundant inbox copy removed"
       ]
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 144828,
+  "batch_inbox_bytes": 288129,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-9C3bsWdkE8v2",
+    "Dragonfly-0keQObfGjJCh",
+    "Dragonfly-gANRdeVO38VO"
+  ]
 }
