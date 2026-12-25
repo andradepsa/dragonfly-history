@@ -2,47 +2,28 @@
   "approved": [],
   "rejected": [
     {
-      "file": "imperial-record-department-state-paper-india-1891-1947.json",
+      "file": "opening-vatican-apostolic-archive-scholars-1881-1925.json",
       "reasons": [
-        "already published as Dragonfly-JAPMWwZ1jaeC; redundant inbox copy removed"
+        "already published as Dragonfly-WkRoK4ET1PZw; redundant inbox copy removed"
       ]
     },
     {
-      "file": "jefferson-books-library-of-congress-washington-1815-1897.json",
+      "file": "ortelius-theatrum-orbis-terrarum-atlas-1570.json",
       "reasons": [
-        "already published as Dragonfly-BxlI4nZg3Luj; redundant inbox copy removed"
+        "already published as Dragonfly-i2Xk9geDPZ8B; redundant inbox copy removed"
       ]
     },
     {
-      "file": "la-condamine-peru-geodesic-mission-equator-1735-1744.json",
+      "file": "portuguese-reading-cabinet-recife-immigrant-reading-1850-1930.json",
       "reasons": [
-        "already published as Dragonfly-3YZo94K89w7E; redundant inbox copy removed"
-      ]
-    },
-    {
-      "file": "legal-deposit-bibliotheque-nationale-paris-1793-1914.json",
-      "reasons": [
-        "title too similar to published 'pasteur-institute-paris-rabies-serum-therapy-network-1885-1914' (title word overlap 50%/25%, must be under 50%; shared words: ['1914', 'and', 'in', 'paris', 'the']); choose a genuinely different topic/title, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: legal-deposit-bibliotheque-nationale-paris-1793-1914 | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'pasteur-institute-paris-rabies-serum-therapy-network-1885-1914' (title word overlap 50%/25%, must be under 50%; shared words: ['1914', 'and', 'in', 'paris', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "maury-wind-current-charts-ocean-routes-1847-1861.json",
-      "reasons": [
-        "already published as Dragonfly-PqjwMW5If3of; redundant inbox copy removed"
-      ]
-    },
-    {
-      "file": "museu-paulista-ipiranga-independence-memory-1890-1922.json",
-      "reasons": [
-        "already published as Dragonfly-Zi7GiHcTUYvo; redundant inbox copy removed"
+        "already published as Dragonfly-o3iIp5MgOzkQ; redundant inbox copy removed"
       ]
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 298781,
+  "batch_inbox_bytes": 144828,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
