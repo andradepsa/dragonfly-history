@@ -1,28 +1,8 @@
 {
   "approved": [
     {
-      "slug": "maua-bank-credit-railways-uruguay-brazil-1851-1878",
-      "title": "The Maua Bank, Credit, Railways and Uruguay Connections in Brazil, 1851-1878",
-      "discipline": "History",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T14:00:00Z",
-      "published_long": "23 December 2026, 14:00 UTC (GMT)",
-      "abstract": "The objective of this article is to explain how the Maua Bank connected credit, railways and Uruguay connections in Brazil between 1851 and 1878. The method is a historical analysis of Irineu Evangelista de Sousa, banking partnerships, government finance, railway promotion, gas lighting, shipbuilding and the crisis of the 1870s. The result shows that Maua built an unusually integrated business network, yet political opposition, illiquid investments and foreign commitments weakened the bank that supported it. Rio de Janeiro, Montevideo, London and coffee-exporting regions were linked through bills, deposits, loans and concessions that promised modernisation under the Brazilian Empire. The conclusion is that Maua's rise and fall reveal both entrepreneurial ambition and the institutional limits of private credit in a slaveholding, export-led economy. Railways, urban services and banking innovation survived, while creditors and the founder absorbed losses when confidence and liquidity disappeared. This study contributes a framework linking banking, infrastructure, diplomacy and development before a modern central bank existed in Brazil or the River Plate region.",
-      "keywords": [
-        "maua bank",
-        "brazil",
-        "railways",
-        "uruguay",
-        "commercial credit"
-      ],
-      "code": "QcAFwzvlKvnb"
-    },
-    {
-      "slug": "morrill-land-grant-act-1862-public-university-united-states",
-      "title": "The Morrill Land-Grant Act of 1862 and the Public University in the United States",
+      "slug": "payment-by-results-school-inspection-revised-code-england-1862-1897",
+      "title": "Payment by Results: School Inspection and the Revised Code in England, 1862-1897",
       "discipline": "History",
       "bncc": "",
       "article_type": "review",
@@ -30,63 +10,26 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-23T13:44:27Z",
       "published_long": "23 December 2026, 13:44 UTC (GMT)",
-      "abstract": "The objective of this review is to explain how the Morrill Land-Grant Act of 1862 reshaped the public university in the United States. The method compares federal legislation, college histories and scholarship on agriculture, engineering, race and Indigenous land. The result shows institutions that taught farming and mechanic arts while gradually adding liberal studies, research and extension. Access widened for white farm families and some women, yet segregation and dispossession structured the grant itself. The Hatch Act, second Morrill Act and Smith-Lever Act converted colleges into research and outreach systems. The conclusion argues that land-grant democracy was real, incomplete and materially founded on expropriated land. Extension agents, experiment stations and county fairs carried university knowledge beyond campus boundaries. Evidence from the land-grant university in the United States between 1862 and 1914 connects access, authority and legitimacy to everyday routines of teaching, learning, discipline and care. The analysis therefore speaks to wider debates about public education, professional formation, social inequality and the changing role of the state in modern history. This novel contribution reads endowment acres, curricula and county work as one connected history.",
+      "abstract": "The objective of this review is to explain how payment by results joined school inspection and the Revised Code in England between 1862 and 1897. The method compares codes, inspector reports and historiography on elementary schooling, grants and teacher training. The result shows grants tied to attendance and individual examination in reading, writing and arithmetic. Teachers drilled the three Rs, registers gained financial meaning and inspectors became auditors of learning. Critics attacked cramming and narrowed curriculum, while defenders praised accountability for public money. Merit grants and broader subjects gradually softened the system before payment by results ended in 1897. The conclusion argues that inspection created modern educational data through suspicion as much as support. Evidence from the inspected elementary school in Victorian England between 1862 and 1897 connects access, authority and legitimacy to everyday routines of teaching, learning, discipline and care. The analysis therefore speaks to wider debates about public education, professional formation, social inequality and the changing role of the state in modern history. This novel contribution reads grant schedules, logbooks and examination cards as one governing technology.",
       "keywords": [
-        "morrill act",
-        "land-grant universities",
-        "public higher education",
-        "agriculture",
-        "united states"
+        "payment by results",
+        "school inspection",
+        "revised code",
+        "england",
+        "elementary education"
       ],
-      "code": "TUnpnwJNMzcv"
-    },
-    {
-      "slug": "palmstruch-stockholms-banco-riksbank-paper-notes-sweden-1656-1668",
-      "title": "Palmstruch, Stockholms Banco and Riksbank Paper Notes in Sweden, 1656-1668",
-      "discipline": "History",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T14:00:00Z",
-      "published_long": "23 December 2026, 14:00 UTC (GMT)",
-      "abstract": "The objective of this article is to explain how Johan Palmstruch, Stockholms Banco and the early Riksbank created paper notes in Sweden between 1656 and 1668. The method is a historical review comparing copper plate money, deposit banking, lending, note issue, redemption pressure and parliamentary control under the Swedish Estates. The result shows that banknotes emerged from practical inconvenience and fiscal need, not from abstract theory alone, because heavy copper money made large payments slow and costly. Palmstruch issued kreditivsedlar in 1661, overextended credit, faced redemption demands and lost control as the Riksdag reorganised banking under public authority in 1668. The conclusion is that the Riksbank was born from failure, learning and institutional restraint, rather than from a clean founding moment. Sweden therefore offers an early lesson in convertibility, reserves, political oversight and the danger of financing expenditure with promises. This account contributes a comparative framework linking note issue, copper money, war finance and central banking before modern monetary constitutions were written.",
-      "keywords": [
-        "palmstruch",
-        "riksbank",
-        "banknotes",
-        "sweden",
-        "copper money"
-      ],
-      "code": "IEasbIDWW7l6"
+      "code": "njVxdDngYKDP"
     }
   ],
-  "rejected": [
-    {
-      "file": "john-law-banque-royale-mississippi-paper-money-france-1716-1720.json",
-      "reasons": [
-        "title too similar to published 'song-dynasty-paper-money-merchants-history-review' (title word overlap 50%/24%, must be under 50%; shared words: ['and', 'in', 'money', 'paper']); choose a genuinely different topic/title, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: john-law-banque-royale-mississippi-paper-money-france-1716-1720 | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'song-dynasty-paper-money-merchants-history-review' (title word overlap 50%/24%, must be under 50%; shared words: ['and', 'in', 'money', 'paper']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "monitorial-schools-mutual-teaching-imperial-brazil-1827-1854.json",
-      "reasons": [
-        "title too similar to published 'normal-schools-feminisation-primary-teaching-brazil-1835-1930' (title word overlap 50%/29%, must be under 50%; shared words: ['and', 'brazil', 'in', 'schools', 'teaching']); choose a genuinely different topic/title, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: monitorial-schools-mutual-teaching-imperial-brazil-1827-1854 | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'normal-schools-feminisation-primary-teaching-brazil-1835-1930' (title word overlap 50%/29%, must be under 50%; shared words: ['and', 'brazil', 'in', 'schools', 'teaching']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 247983,
+  "batch_inbox_bytes": 50120,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-QcAFwzvlKvnb",
-    "Dragonfly-TUnpnwJNMzcv",
-    "Dragonfly-IEasbIDWW7l6"
+    "Dragonfly-njVxdDngYKDP"
   ]
 }
