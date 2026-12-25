@@ -1,35 +1,56 @@
 {
   "approved": [
     {
-      "slug": "patched-school-satchel-kept-rural-school-closed",
-      "title": "A patched school satchel kept after a rural school closed",
+      "slug": "censored-prisoner-letters-black-ink-family-archive-box",
+      "title": "Censored prisoner letters with black ink lines in a family archive box",
       "discipline": "History",
-      "bncc": "EM13CHS104",
+      "bncc": "EM13CHS101",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T21:40:00Z",
-      "published_long": "25 December 2026, 21:40 UTC (GMT)",
-      "abstract": "The objective of this review is to examine a patched school satchel kept after a rural school closed and its pupils dispersed. The method reviews material culture studies, education history and oral memory research, then applies a declared protocol to a composite household keeping place. The result is that patches, straps and contents together record poverty, care and the value placed on schooling. Evidence shows that families kept the satchel because throwing it away would discard a child effort and a vanished institution. The conclusion is that school closure history should include objects kept at home, not only official enrolment files. Therefore museums and schools should collect satchels with names, routes and repair stories attached. This contribution offers a new framework for reading worn school objects as archives of aspiration. The leather is cracked, but the route to school still shows in every patch. Reading a patched school satchel kept after a rural school closed closely, from first encounter to later consequence, keeps the analysis answerable to the people who live with its outcomes.",
+      "published_at": "2026-12-25T21:47:00Z",
+      "published_long": "25 December 2026, 21:47 UTC (GMT)",
+      "abstract": "The objective of this review is to examine censored prisoner letters with black ink lines kept in a family archive box. The method reviews archival theory, history of emotions and censorship studies, then applies a declared protocol to a composite case built from published evidence. The result is that the censorship rule distributes letters confiscated unevenly, while the prisoner who writes responds with situated competence that official summaries miss. Evidence shows that a censored letter at the prison cell desk makes power, timing and cost visible in ordinary practice. Findings also show that keep every letter in order is a patterned decision, not mere improvisation, and that reform must start with the letter quota. The conclusion is that prisoner letters, censorship, black ink should be studied together, because family memory operates through material detail, negotiated rules and unequal exposure to coded meanings lost. This contribution offers a new framework for reading small scenes without romanticising constraint or dismissing local knowledge.",
       "keywords": [
-        "school satchel",
-        "rural school",
-        "material culture",
-        "education history",
-        "family memory"
+        "prisoner letters",
+        "censorship",
+        "black ink",
+        "family archive",
+        "historical sources"
       ],
-      "code": "DMHsDiXwCM71"
+      "code": "AL4Vvn7zW5jD"
+    },
+    {
+      "slug": "radio-announcer-reads-election-results-candlelight-town-hall",
+      "title": "A radio announcer reads election results by candlelight in a town hall",
+      "discipline": "History",
+      "bncc": "EM13CHS602",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T21:46:00Z",
+      "published_long": "25 December 2026, 21:46 UTC (GMT)",
+      "abstract": "The objective of this review is to examine a radio announcer reading election results by candlelight in a town hall. The method reviews media history, democratic ritual and public sphere, then applies a declared protocol to a composite case built from published evidence. The result is that the power cut distributes a misread figure unevenly, while the radio announcer responds with situated competence that official summaries miss. Evidence shows that a microphone at the town hall steps makes power, timing and cost visible in ordinary practice. Findings also show that read figures twice slowly is a patterned decision, not mere improvisation, and that reform must start with the count sequence. The conclusion is that radio announcer, election results, candlelight should be studied together, because political communication operates through material detail, negotiated rules and unequal exposure to rumour filling the silence. This contribution offers a new framework for reading small scenes without romanticising constraint or dismissing local knowledge.",
+      "keywords": [
+        "radio announcer",
+        "election results",
+        "candlelight",
+        "town hall",
+        "democracy"
+      ],
+      "code": "chxaQx5jNqa7"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 52020,
+  "batch_inbox_bytes": 98696,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-DMHsDiXwCM71"
+    "Dragonfly-AL4Vvn7zW5jD",
+    "Dragonfly-chxaQx5jNqa7"
   ]
 }
