@@ -1,56 +1,35 @@
 {
   "approved": [
     {
-      "slug": "censored-prisoner-letters-black-ink-family-archive-box",
-      "title": "Censored prisoner letters with black ink lines in a family archive box",
+      "slug": "schoolchildren-copy-empire-borders-outdated-classroom-atlas",
+      "title": "Schoolchildren copy empire borders from an outdated classroom atlas",
       "discipline": "History",
-      "bncc": "EM13CHS101",
+      "bncc": "EM13CHS105",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T21:47:00Z",
-      "published_long": "25 December 2026, 21:47 UTC (GMT)",
-      "abstract": "The objective of this review is to examine censored prisoner letters with black ink lines kept in a family archive box. The method reviews archival theory, history of emotions and censorship studies, then applies a declared protocol to a composite case built from published evidence. The result is that the censorship rule distributes letters confiscated unevenly, while the prisoner who writes responds with situated competence that official summaries miss. Evidence shows that a censored letter at the prison cell desk makes power, timing and cost visible in ordinary practice. Findings also show that keep every letter in order is a patterned decision, not mere improvisation, and that reform must start with the letter quota. The conclusion is that prisoner letters, censorship, black ink should be studied together, because family memory operates through material detail, negotiated rules and unequal exposure to coded meanings lost. This contribution offers a new framework for reading small scenes without romanticising constraint or dismissing local knowledge.",
+      "published_at": "2026-12-25T21:45:00Z",
+      "published_long": "25 December 2026, 21:45 UTC (GMT)",
+      "abstract": "The objective of this review is to examine schoolchildren copying empire borders from an outdated classroom atlas. The method reviews history of cartography, decolonisation and curriculum history, then applies a declared protocol to a composite case built from published evidence. The result is that the outdated border line distributes learning vanished empires unevenly, while the schoolteacher responds with situated competence that official summaries miss. Evidence shows that a worn classroom atlas at the classroom desk row makes power, timing and cost visible in ordinary practice. Findings also show that paste corrections over pages is a patterned decision, not mere improvisation, and that reform must start with the curriculum order. The conclusion is that classroom atlas, empire borders, schoolchildren should be studied together, because imagined communities operates through material detail, negotiated rules and unequal exposure to offending new citizens. This contribution offers a new framework for reading small scenes without romanticising constraint or dismissing local knowledge.",
       "keywords": [
-        "prisoner letters",
-        "censorship",
-        "black ink",
-        "family archive",
-        "historical sources"
+        "classroom atlas",
+        "empire borders",
+        "schoolchildren",
+        "cartography",
+        "decolonisation"
       ],
-      "code": "AL4Vvn7zW5jD"
-    },
-    {
-      "slug": "radio-announcer-reads-election-results-candlelight-town-hall",
-      "title": "A radio announcer reads election results by candlelight in a town hall",
-      "discipline": "History",
-      "bncc": "EM13CHS602",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T21:46:00Z",
-      "published_long": "25 December 2026, 21:46 UTC (GMT)",
-      "abstract": "The objective of this review is to examine a radio announcer reading election results by candlelight in a town hall. The method reviews media history, democratic ritual and public sphere, then applies a declared protocol to a composite case built from published evidence. The result is that the power cut distributes a misread figure unevenly, while the radio announcer responds with situated competence that official summaries miss. Evidence shows that a microphone at the town hall steps makes power, timing and cost visible in ordinary practice. Findings also show that read figures twice slowly is a patterned decision, not mere improvisation, and that reform must start with the count sequence. The conclusion is that radio announcer, election results, candlelight should be studied together, because political communication operates through material detail, negotiated rules and unequal exposure to rumour filling the silence. This contribution offers a new framework for reading small scenes without romanticising constraint or dismissing local knowledge.",
-      "keywords": [
-        "radio announcer",
-        "election results",
-        "candlelight",
-        "town hall",
-        "democracy"
-      ],
-      "code": "chxaQx5jNqa7"
+      "code": "MxNrB6kZJOZw"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 98696,
+  "batch_inbox_bytes": 49922,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-AL4Vvn7zW5jD",
-    "Dragonfly-chxaQx5jNqa7"
+    "Dragonfly-MxNrB6kZJOZw"
   ]
 }
