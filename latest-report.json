@@ -1,70 +1,36 @@
 {
   "approved": [
     {
-      "slug": "fountains-abbey-cistercian-sheep-granges",
-      "title": "Fountains Abbey Granges and the Yorkshire Cistercian Wool Trade",
+      "slug": "ferrymen-keeping-toll-ledgers-at-a-river-crossing-before-bridges-arrived",
+      "title": "Ferrymen keeping toll ledgers at a river crossing before bridges arrived",
       "discipline": "History",
       "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T21:30:00Z",
-      "published_long": "24 December 2026, 21:30 UTC (GMT)",
-      "abstract": "The subject is fountains Abbey Granges and the Yorkshire Cistercian Wool Trade, approached here through monastic granges, lay brothers and the settings of York and River Skell. Its aim is to assess whether Cistercian granges represented withdrawal from the globe or deep involvement in commercial farming with material drawn from Fountains Abbey and River Skell. Methodologically, the analysis reads grange descriptions closely and compares places, social positions and the watershed of 1540. Analysis of wool customs records, material traces and later memory tests inherited narratives against documented practice. The findings show Abbot Marmaduke Huby translating large forces into decisions about inventories, law and obligation. The results reveal a patchwork of rapid transformation, compromise and refusal across Yorkshire in northern England. Evidence also reveals how Fountains Abbey linked daily decisions to larger markets, states and movements. The article contributes a framework joining tribute, exchange and religion without flattening regional specificity. It therefore concludes that decisions under constraint, not inevitability, drove the result. The article thus contributes to discussion on Fountains Abbey and proposes criteria for teaching and inquiry.",
+      "published_at": "2026-12-26T08:00:00Z",
+      "published_long": "26 December 2026, 08:00 UTC (GMT)",
+      "abstract": "Ferrymen keeping toll ledgers at a river crossing before bridges arrived recorded far more than coins collected from travellers. The objective of this review is to examine how those ledgers reveal traffic, credit, weather, kinship and local authority. The method reviews research on inland trade, state formation and documentary practices, then applies a declared audit to ledger categories. The results show graded evidence rather than simple passenger counts, and the findings separate a working transport system from the rival claim that ferries were marginal survivals before modern bridges. Contrasts between market days and flood days, and between cash payments and credit entries for neighbours, make the interpretation testable against toll tables and parish records. The conclusion is that small account books deserve central place in transport history. Therefore this contribution provides an original audit framework for reading ferrymen ledgers as social evidence. Careful reading turns routine toll entries into evidence about everyday mobility, obligation and trust across generations of river users.",
       "keywords": [
-        "Fountains Abbey",
-        "Cistercians",
-        "granges",
-        "wool"
+        "ferrymen",
+        "toll ledgers",
+        "river crossing",
+        "bridges",
+        "transport history",
+        "local archives"
       ],
-      "code": "UwMFhC2FuvLh"
-    },
-    {
-      "slug": "murray-darling-irrigation-salinity-australia-1887-1956",
-      "title": "Salt in the Furrows: Murray-Darling Irrigation, River Politics and Salinity, 1887-1956",
-      "discipline": "History",
-      "bncc": "",
-      "article_type": "case-study",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T14:23:00Z",
-      "published_long": "23 December 2026, 14:23 UTC (GMT)",
-      "abstract": "The objective of this article is to explain how Murray-Darling irrigation colonies promised yeoman farms in arid Australia while salt, debt and state rivalry accumulated through the decisions of irrigation settlers and orchardists, state irrigation departments and Alfred Deakin and promoters. The method compares canal irrigation, interstate agreement and soldier settlement credit between 1887 and 1956, using published scholarship, official records, newspapers and contemporary testimony. The main result is that irrigation endured because state development, soldier settlement and export fruit made river control a national promise. Evidence also shows that Mildura endured, while many soldier blocks failed under debt and salt. Findings further indicate that applying water without drainage raised saline water tables into soils. The conclusion is that salinity revealed that diverting a variable river without drainage transferred costs downstream and into the soil. Therefore this article contributes a novel interpretation of environmental history and extends debates about forests, rivers, extraction and the state. Murray-Darling Basin planning still negotiates irrigation, salt and environmental flows. That contribution matters because river allocations decided whether orchards, wheat towns and downstream users received water or salt.",
-      "keywords": [
-        "murray darling basin",
-        "irrigation australia",
-        "salinity",
-        "river politics",
-        "mildura"
-      ],
-      "code": "yiLqJkjbwWDU"
+      "code": "S2SKGD2MtuOo"
     }
   ],
-  "rejected": [
-    {
-      "file": "nisia-floresta-rights-translation-girls-schooling-brazil-1832-1855.json",
-      "reasons": [
-        "title too similar to published 'fundeb-education-finance-municipal-schooling-brazil-2007-2020' (title word overlap 50%/26%, must be under 50%; shared words: ['and', 'brazil', 'education', 'in', 'schooling']); choose a genuinely different topic/title, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: nisia-floresta-rights-translation-girls-schooling-brazil-1832-1855 | discipline: History | article_type: case-study\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'fundeb-education-finance-municipal-schooling-brazil-2007-2020' (title word overlap 50%/26%, must be under 50%; shared words: ['and', 'brazil', 'education', 'in', 'schooling']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "paraiba-valley-coffee-forest-clearance-brazil-1820-1888.json",
-      "reasons": [
-        "title too similar to published 'coffee-vale-paraiba-enslaved-labour' (title word overlap 50%/26%, must be under 50%; shared words: ['coffee', 'in', 'paraiba', 'the', 'valley']); choose a genuinely different topic/title, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: paraiba-valley-coffee-forest-clearance-brazil-1820-1888 | discipline: History | article_type: case-study\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'coffee-vale-paraiba-enslaved-labour' (title word overlap 50%/26%, must be under 50%; shared words: ['coffee', 'in', 'paraiba', 'the', 'valley']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 203642,
+  "batch_inbox_bytes": 48082,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-UwMFhC2FuvLh",
-    "Dragonfly-yiLqJkjbwWDU"
+    "Dragonfly-S2SKGD2MtuOo"
   ]
 }
