@@ -1,36 +1,66 @@
 {
   "approved": [
     {
-      "slug": "kindertransport-unaccompanied-children-refugee-rescue-britain-1938-1940",
-      "title": "Children alone across the sea: the Kindertransport, unaccompanied refugee rescue and Britain, 1938-1940",
+      "slug": "rosetta-stone-champollion-young-cartouche-coptic-1822",
+      "title": "Reading the writing of the gods: the Rosetta Stone, cartouches, Coptic and decipherment, 1799-1822",
       "discipline": "History",
       "bncc": "",
       "article_type": "research",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T13:43:00Z",
-      "published_long": "26 December 2026, 13:43 UTC (GMT)",
-      "abstract": "Objective: This study examines the Kindertransport that brought unaccompanied children from Nazi Germany, Austria and Czechoslovakia to Britain between December 1938 and 1940. It asks how a rescue built for children alone could save nearly ten thousand lives while separating families. The method compares parliamentary decisions, refugee committee records, transport organisation, foster placement and later memory in published scholarship. Results show a narrow bargain. Britain waived visas and entry permits for children under seventeen, but private guarantors had to fund care and promise eventual re-emigration. Jewish and Quaker networks selected children, arranged trains and ships, and found homes under severe time pressure. Outcomes ranged from warm fostering and schooling to loneliness, domestic service, evacuation and internment after war began. Most parents left behind were murdered, so temporary refuge became permanent exile. The conclusion argues that the Kindertransport was neither simple national generosity nor mere restriction. It was an improvised child rescue whose success and wound came from the same condition: adults were largely refused, while children could enter because they seemed temporary, dependent and assimilable.",
+      "published_at": "2026-12-26T13:53:00Z",
+      "published_long": "26 December 2026, 13:53 UTC (GMT)",
+      "abstract": "Objective: This study examines the decipherment of Egyptian hieroglyphs through the Rosetta Stone, from its discovery at Rashid in 1799 to Jean-François Champollion's announcement in 1822. It asks how a broken priestly decree in three scripts unlocked a writing system unread for some fourteen centuries. The method compares museum scholarship, histories of decipherment and recent bicentenary research. It follows the stone's discovery, transfer to Britain, early work on Demotic and cartouches, Thomas Young's phonetic insight, Champollion's Coptic knowledge and the final breakthrough. Results show that no single genius acted alone. The Greek text supplied meaning, royal names supplied sound values, and Coptic supplied the language behind the signs. Hieroglyphs proved phonetic, logographic and determinative at once. The conclusion argues that decipherment was a cumulative, international and colonial process. Its novel contribution joins linguistic mechanism with ownership, rivalry and the stone's present meaning for Egypt and the British Museum. Careful comparison of sign values across cartouches, inscriptions and Coptic vocabulary made that integration testable, repeatable and persuasive to sceptical scholars across Europe and beyond.",
       "keywords": [
-        "Kindertransport",
-        "unaccompanied children",
-        "refugee rescue",
-        "Britain",
-        "Kristallnacht",
-        "foster care"
+        "Rosetta Stone",
+        "hieroglyphs",
+        "Champollion",
+        "Thomas Young",
+        "cartouche",
+        "Coptic"
       ],
-      "code": "6XUx65odkVXC"
+      "code": "jltehHniIGcB"
+    },
+    {
+      "slug": "tay-bridge-disaster-high-girders-cast-iron-wind-1879",
+      "title": "Thirteen spans in the storm: the Tay Bridge disaster, cast iron columns and wind loading, 1879",
+      "discipline": "History",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T13:53:00Z",
+      "published_long": "26 December 2026, 13:53 UTC (GMT)",
+      "abstract": "Objective: This study examines the Tay Bridge disaster of 28 December 1879, when thirteen high girder spans fell into the Firth of Tay with a passenger train during a storm. It asks how a celebrated railway bridge, opened in 1878, could fail so completely after only nineteen months. The method compares the official inquiry tradition, forensic engineering reappraisals and recent legal history of the disaster. It follows design, cast iron columns, wind loading, construction quality, maintenance and the inquiry itself as one connected system. Results show that no single gust explains the collapse. Thomas Bouch designed tall, lightly braced columns for a wind pressure far below later standards. Foundry defects, weak lugs, slack joints and poor inspection then reduced the margin further. The train added lateral load and movement at the worst moment. The conclusion argues that the Tay Bridge disaster was a systems failure before that term existed. Its novel contribution is to join engineering evidence with inquiry procedure and corporate governance. The bridge fell because design optimism, material limits and weak oversight reinforced one another, and its lessons reshaped British bridge practice.",
+      "keywords": [
+        "Tay Bridge disaster",
+        "Thomas Bouch",
+        "cast iron",
+        "wind loading",
+        "railway history",
+        "forensic engineering"
+      ],
+      "code": "GmXDYYIgPs1S"
     }
   ],
-  "rejected": [],
+  "rejected": [
+    {
+      "file": "yap-rai-stone-money-voyages.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/8 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: yap-rai-stone-money-voyages | discipline: History | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/8 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 43031,
+  "batch_inbox_bytes": 133827,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-6XUx65odkVXC"
+    "Dragonfly-jltehHniIGcB",
+    "Dragonfly-GmXDYYIgPs1S"
   ]
 }
