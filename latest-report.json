@@ -1,104 +1,116 @@
 {
   "approved": [
     {
-      "slug": "luddites-machine-breaking-textile-workers-england-1811-1816",
-      "title": "The Luddites reconsidered: machine-breaking, textile work and bargaining power",
+      "slug": "lisbon-earthquake-1755-pombal-baixa-reconstruction-enlightenment",
+      "title": "Lisbon earthquake 1755: Pombal, Baixa reconstruction and Enlightenment crisis",
       "discipline": "History",
       "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T20:00:00Z",
-      "published_long": "26 December 2026, 20:00 UTC (GMT)",
-      "abstract": "The objective of this review is to explain Luddite machine-breaking in England between 1811 and 1816 as a response to wages, skill, product quality and bargaining power rather than simple hatred of technology. The method compares labour history, economic history, regional studies and Luddite writings from Nottinghamshire, Lancashire and Yorkshire. The evidence shows selective attacks on frames, looms and cropping machines linked to employers who cut rates, used unskilled labour or produced inferior goods. Results also show differences among hosiery, cotton and woollen districts, so a single national movement is misleading. State repression, food prices, war and weak union rights shaped the turn to secrecy and violence. Later uses of Luddite as an insult for technophobia distort that history and weaken present debates about automation. The conclusion is that machine-breaking was a bargaining tactic under constrained institutions, although it could intimidate workers and destroy livelihoods. Therefore, the contribution is a framework separating machinery, employment relations, skill, quality and state power in the history of technological change.",
+      "published_at": "2026-12-26T20:18:00Z",
+      "published_long": "26 December 2026, 20:18 UTC (GMT)",
+      "abstract": "The objective of this review is to explain how the Lisbon earthquake of 1 November 1755 became at once a physical catastrophe, a test of state capacity, and an Enlightenment crisis about providence. The method compares historical scholarship on the earthquake, tsunami and fire with research on economic loss, parish reporting, urban reconstruction in the Baixa, and European public debate. The result shows that destruction alone does not explain the turning point. Evidence from mortality disputes, price and wage volatility, Manuel da Maia and his four rebuilding options, the Pombaline cage, and the Voltaire and Rousseau exchange indicates a linked sequence. A ruined capital created room for ministerial power under Pombal. That power then converted emergency rule into surveyed streets, regulated property, seismic building practice, and a new language for natural disaster. The conclusion is that Lisbon matters because catastrophe, reconstruction and philosophy changed together. Therefore the original contribution is a single causal account joining Baixa reconstruction to the Enlightenment crisis, rather than treating Pombal, urban design and theodicy as separate stories.",
       "keywords": [
-        "Luddites",
-        "machine-breaking",
-        "textile workers",
-        "industrialization",
-        "collective bargaining",
-        "automation"
+        "Lisbon earthquake 1755",
+        "Pombal",
+        "Baixa reconstruction",
+        "Enlightenment",
+        "theodicy",
+        "seismology"
       ],
-      "code": "jjExypg42EjS"
-    },
-    {
-      "slug": "palmares-quilombo-zumbi-maroon-state-brazil-1605-1695",
-      "title": "Palmares and Zumbi: a maroon state, colonial war and Afro-Brazilian memory",
-      "discipline": "History",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T20:00:00Z",
-      "published_long": "26 December 2026, 20:00 UTC (GMT)",
-      "abstract": "The objective of this review is to explain Palmares as a maroon state formed through flight from slavery, African and Indigenous knowledge, farming, defence and diplomacy in colonial Brazil. The method compares historical, archaeological, anthropological and cultural studies of the settlements in the Serra da Barriga, their leaders Ganga Zumba and Zumbi, and their destruction in 1694 and 1695. The evidence shows a durable Afro-Brazilian polity rather than a temporary camp of fugitives. Results also show that population estimates, political structure and cultural composition remain debated because most written sources came from colonial enemies. Archaeology and recent research on Indigenous participation complicate older images of a purely African republic. Heritage politics after abolition transformed Zumbi into a national symbol of Black resistance, while local communities still contest land and recognition. The conclusion is that Palmares should be read through both state formation under slavery and memory after destruction. Therefore, the contribution is a novel framework linking resistance, subsistence, warfare, negotiation and commemoration without reducing the quilombo to a single hero.",
-      "keywords": [
-        "Palmares",
-        "Zumbi",
-        "quilombo",
-        "maroon state",
-        "colonial Brazil",
-        "Afro-Brazilian memory"
-      ],
-      "code": "k8W1IvGjkoq8"
+      "code": "vBK0MI8l0UuW"
     }
   ],
   "rejected": [
     {
-      "file": "great-zimbabwe-stone-enclosures-indian-ocean-trade.json",
+      "file": "black-death-1346-1353-yersinia-pestis-labour-serfdom-europe.json",
       "reasons": [
-        "already published as Dragonfly-nohR0bGnEuih; redundant inbox copy removed"
-      ]
-    },
-    {
-      "file": "mongol-yam-relay-stations-imperial-communications.json",
-      "reasons": [
-        "already published as Dragonfly-4f2qzLAiIW8Y; redundant inbox copy removed"
-      ]
-    },
-    {
-      "file": "seneca-falls-declaration-sentiments-womens-rights-1848.json",
-      "reasons": [
-        "PDF missing title: expected text \"Seneca Falls in 1848: declaration, coverture and the naming of women's rights\" not found in extracted PDF text"
+        "theme already published or too similar to published 'black-death-plague-europe-transformation' title 'The Black Death: Plague, Labour and the Remaking of Medieval Europe' (title word overlap 43%/23%, must be under 40%; shared words: ['black', 'death', 'labour']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: seneca-falls-declaration-sentiments-womens-rights-1848 | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF missing title: expected text \"Seneca Falls in 1848: declaration, coverture and the naming of women's rights\" not found in extracted PDF text\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: black-death-1346-1353-yersinia-pestis-labour-serfdom-europe | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'black-death-plague-europe-transformation' title 'The Black Death: Plague, Labour and the Remaking of Medieval Europe' (title word overlap 43%/23%, must be under 40%; shared words: ['black', 'death', 'labour']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "sogdian-merchants-silk-road-letters-dunhuang.json",
+      "file": "cinchona-bark-quinine-jesuit-powder-plantation-history.json",
       "reasons": [
-        "already published as Dragonfly-tTGsbA3wQvXc; redundant inbox copy removed"
+        "generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with pdflatex:\n\n\nLaTeX Warning: Citation `ref3' on page 8 undefined on input line 172.\n\n\nLaTeX Warning: Citation `ref8' on page 8 undefined on input line 172.\n\n\nLaTeX Warning: Citation `ref9' on page 8 undefined on input line 174.\n\n\nLaTeX Warning: Citation `ref7' on page 8 undefined on input line 174.\n\n\nLaTeX Warning: Citation `ref3' on page 8 undefined on input line 176.\n\n\nLaTeX Warning: Citation `ref6' on page 8 undefined on input line 178.\n\n\nLaTeX Warning: Citation `r; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: cinchona-bark-quinine-jesuit-powder-plantation-history | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with pdflatex:\n\n\nLaTeX Warning: Citation `ref3' on page 8 undefined on input line 172.\n\n\nLaTeX Warning: Citation `ref8' on page 8 undefined on input line 172.\n\n\nLaTeX Warning: Citation `ref9' on page 8 undefined on input line 174.\n\n\nLaTeX Warning: Citation `ref7' on page 8 undefined on input line 174.\n\n\nLaTeX Warning: Citation `ref3' on page 8 undefined on input line 176.\n\n\nLaTeX Warning: Citation `ref6' on page 8 undefined on input line 178.\n\n\nLaTeX Warning: Citation `r; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "cirio-nazare-belem-devotion-procession-1793-2013.json",
+      "reasons": [
+        "already published as Dragonfly-ojADi82Hz9Ih; redundant inbox copy removed"
       ]
     },
     {
-      "file": "tax-farming-contracts-derry-1550-1750.json",
+      "file": "coffeehouse-newspaper-reading-public-sphere-history.json",
       "reasons": [
-        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+        "generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with pdflatex:\n\n\nLaTeX Warning: Citation `ref10' on page 8 undefined on input line 174.\n\n\nLaTeX Warning: Citation `ref4' on page 8 undefined on input line 176.\n\n\nLaTeX Warning: Citation `ref2' on page 8 undefined on input line 178.\n\n\nLaTeX Warning: Citation `ref3' on page 8 undefined on input line 178.\n\n\nLaTeX Warning: Citation `ref4' on page 8 undefined on input line 180.\n\n\nLaTeX Warning: Citation `ref5' on page 8 undefined on input line 180.\n\n[8]\n\nLaTeX Warning: Citati; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: tax-farming-contracts-derry-1550-1750 | discipline: History | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: coffeehouse-newspaper-reading-public-sphere-history | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with pdflatex:\n\n\nLaTeX Warning: Citation `ref10' on page 8 undefined on input line 174.\n\n\nLaTeX Warning: Citation `ref4' on page 8 undefined on input line 176.\n\n\nLaTeX Warning: Citation `ref2' on page 8 undefined on input line 178.\n\n\nLaTeX Warning: Citation `ref3' on page 8 undefined on input line 178.\n\n\nLaTeX Warning: Citation `ref4' on page 8 undefined on input line 180.\n\n\nLaTeX Warning: Citation `ref5' on page 8 undefined on input line 180.\n\n[8]\n\nLaTeX Warning: Citati; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "timbuktu-manuscripts-saharan-scholarship-mali-songhai.json",
+      "file": "great-irish-famine-blight-relief-emigration-1845-1852.json",
       "reasons": [
-        "already published as Dragonfly-EEbzctJTOX2j; redundant inbox copy removed"
+        "repeated series theme: title starts with 'the great' like 3 already published in this discipline ['great-stink-1858-bazalgette-sewers-thames-pollution-london-sanitation', 'great-trigonometrical-survey-india-arc-1802-1871', 'great-western-brazil-railway-pernambuco-sugar-1881-1930']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: great-irish-famine-blight-relief-emigration-1845-1852 | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. repeated series theme: title starts with 'the great' like 3 already published in this discipline ['great-stink-1858-bazalgette-sewers-thames-pollution-london-sanitation', 'great-trigonometrical-survey-india-arc-1802-1871', 'great-western-brazil-railway-pernambuco-sugar-1881-1930']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "han-dynasty-bamboo-slip-documents-imperial-bureaucracy.json",
+      "reasons": [
+        "already published as Dragonfly-LWWSvMrD6kLf; redundant inbox copy removed"
       ]
     },
     {
-      "file": "vaccination-campaign-delivery-stirling-1830-1914.json",
+      "file": "heian-court-womens-diaries-japanese-literary-history.json",
       "reasons": [
-        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+        "repeated series theme: title starts with 'heian court' like 2 already published in this discipline ['heian-court-poetry-contests-and-incense-guessing-games', 'heian-court-diaries-and-shoen-estate-petitions-in-kyoto-provinces']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: vaccination-campaign-delivery-stirling-1830-1914 | discipline: History | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: heian-court-womens-diaries-japanese-literary-history | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. repeated series theme: title starts with 'heian court' like 2 already published in this discipline ['heian-court-poetry-contests-and-incense-guessing-games', 'heian-court-diaries-and-shoen-estate-petitions-in-kyoto-provinces']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "norse-greenland-settlements-climate-trade-abandonment.json",
+      "reasons": [
+        "already published as Dragonfly-no0Ee2RXu6iW; redundant inbox copy removed"
+      ]
+    },
+    {
+      "file": "partition-india-1947-radcliffe-line-refugees-violence-memory.json",
+      "reasons": [
+        "theme already published or too similar to published 'india-partition-1947-violence-memory' title 'Partition of India: Independence, Mass Violence and Divided Memory' (title word overlap 57%/36%, must be under 40%; shared words: ['india', 'memory', 'partition', 'violence']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: partition-india-1947-radcliffe-line-refugees-violence-memory | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'india-partition-1947-violence-memory' title 'Partition of India: Independence, Mass Violence and Divided Memory' (title word overlap 57%/36%, must be under 40%; shared words: ['india', 'memory', 'partition', 'violence']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "roman-annona-grain-supply-ostia-urban-food-security.json",
+      "reasons": [
+        "already published as Dragonfly-eS7oHFk5fYwb; redundant inbox copy removed"
+      ]
+    },
+    {
+      "file": "rosary-brotherhoods-congado-minas-gerais-black-catholic.json",
+      "reasons": [
+        "already published as Dragonfly-rOKuwUnLqzRS; redundant inbox copy removed"
+      ]
+    },
+    {
+      "file": "te-tiriti-waitangi-kawanatanga-tino-rangatiratanga-1840.json",
+      "reasons": [
+        "theme already published or too similar to published 'treaty-waitangi-1840-maori-sovereignty-translation-chiefs-crown' title 'The Treaty of Waitangi in 1840: Maori Sovereignty, Translation and the Crown' (title word overlap 43%/23%, must be under 40%; shared words: ['1840', 'sovereignty', 'waitangi']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: te-tiriti-waitangi-kawanatanga-tino-rangatiratanga-1840 | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'treaty-waitangi-1840-maori-sovereignty-translation-chiefs-crown' title 'The Treaty of Waitangi in 1840: Maori Sovereignty, Translation and the Crown' (title word overlap 43%/23%, must be under 40%; shared words: ['1840', 'sovereignty', 'waitangi']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 411933,
+  "batch_inbox_bytes": 584713,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-jjExypg42EjS",
-    "Dragonfly-k8W1IvGjkoq8"
+    "Dragonfly-vBK0MI8l0UuW"
   ]
 }
