@@ -1,42 +1,44 @@
 {
   "approved": [
     {
-      "slug": "oaxaca-cochineal-mixtec-producers-trade",
-      "title": "Oaxaca Cochineal and Mixtec Producers in the Atlantic Dye Trade",
+      "slug": "fire-alarm-telegraph-street-boxes-coded-location-false-alarms",
+      "title": "Pulling the box: fire-alarm telegraph street boxes, coded location and false alarms in American cities",
       "discipline": "History",
       "bncc": "",
       "article_type": "research",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T21:30:00Z",
-      "published_long": "24 December 2026, 21:30 UTC (GMT)",
-      "abstract": "This article examines oaxaca Cochineal and Mixtec Producers in the Atlantic Dye Trade through the connected dynamics of indigenous production and insect dye in Oaxaca in colonial Mexico during the 1520 to 1800 CE. The objective is to clarify how Spanish merchants captured the profits of a dye produced by Indigenous households from the vantage point of Tlaxcala and Seville. Methodologically, the analysis reads merchant correspondence closely and compares places, social positions and the watershed of 1580. The study tests received accounts against dried cochineal samples in collections, surviving objects and the remembrance of subsequent generations. Results show that Spanish merchants mediated substantial forces through debts, law, belief and place-based obligation. The results reveal a patchwork of rapid transformation, compromise and refusal across Oaxaca in colonial Mexico. Evidence also reveals how red dye trade linked routine decisions to broader markets, states and movements. The study offers an original scheme that joins science to print and culture in one narrative. The conclusion is that constrained agency explains the consequence better than heroes or structures alone. The article thus contributes to debate on cochineal and proposes criteria for teaching and inquiry.",
+      "published_at": "2026-12-26T12:45:00Z",
+      "published_long": "26 December 2026, 12:45 UTC (GMT)",
+      "abstract": "Objective: This study examines fire-alarm telegraph street boxes as a coded location system in American cities from the Boston installation of 1852 to the telephone era. It asks how a box that transmitted only its own number reorganised trust, access and municipal response. Method: The analysis compares inventor accounts, institutional histories, fire-service scholarship and recent research on unwanted alarms. It traces design, commercial diffusion, key control, false alarms and competition from telephones. Results: Evidence shows that street boxes reduced the need to describe a fire location in words, because the signal itself identified a mapped corner. That strength created a weakness. Any person who could reach and operate a box could summon costly apparatus without proving that a fire existed. Cities therefore balanced open access against locks, keys, penalties and patrol. Conclusion: Therefore the fire-alarm box should be read as social infrastructure, not only as electrical equipment. Its history contributes a precise account of how coded location, public access and false alarms shaped emergency government before voice telephony and centralised emergency numbers.",
       "keywords": [
-        "cochineal",
-        "oaxaca",
-        "mixtec producers",
-        "red dye trade"
+        "fire alarm telegraph",
+        "street boxes",
+        "Boston",
+        "Gamewell",
+        "false alarms",
+        "emergency communication"
       ],
-      "code": "OCCpcMDuom5j"
+      "code": "whA1RtYo72cZ"
     }
   ],
   "rejected": [
     {
-      "file": "elevator-operators-push-button-automation-trust-labor.json",
+      "file": "planter-testament-inventory-appraisal-prices-enslaved-valuation-audit.json",
       "reasons": [
-        "placeholder 'placeholder' in output (page/JSON, article.tex); replace with real content"
+        "generation/LaTeX compilation failed (UnicodeDecodeError): 'utf-8' codec can't decode byte 0xe9 in position 17022: invalid continuation byte; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: elevator-operators-push-button-automation-trust-labor | discipline: History | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. placeholder 'placeholder' in output (page/JSON, article.tex); replace with real content\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: planter-testament-inventory-appraisal-prices-enslaved-valuation-audit | discipline: History | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (UnicodeDecodeError): 'utf-8' codec can't decode byte 0xe9 in position 17022: invalid continuation byte; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 91431,
+  "batch_inbox_bytes": 89508,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-OCCpcMDuom5j"
+    "Dragonfly-whA1RtYo72cZ"
   ]
 }
