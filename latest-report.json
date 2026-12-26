@@ -1,56 +1,59 @@
 {
   "approved": [
     {
-      "slug": "bell-ringers-teach-teenagers-rope-patterns-for-feast-days-from-handwritten-notebooks",
-      "title": "Bell ringers teach teenagers rope patterns for feast days from handwritten notebooks",
+      "slug": "vatican-city-and-lateran-treaty",
+      "title": "Vatican City and Lateran Treaty: Actors, Institutions and Diplomacy",
       "discipline": "History",
-      "bncc": "EM13CHS104",
-      "article_type": "review",
+      "bncc": "",
+      "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T01:12:00Z",
-      "published_long": "26 December 2026, 01:12 UTC (GMT)",
-      "abstract": "The objective of this review is to examine bell ringers who teach teenagers rope patterns for feast days from handwritten notebooks. The method reviews scholarship on intangible heritage, memory and craft transmission, then applies a declared coding protocol to composite tower scenes. The analysis compares notebook notation, embodied correction, feast-day performance and recruitment across ageing teams, restored bells and new housing. Results show that notebooks preserve sequences while hands, ears and tower sociability preserve timing, safety and meaning. Evidence also shows that teenagers stay when teaching grants real responsibility early, rather than years of watching from the corner. The strongest transmission combines annotated notebooks, supervised rope time, named feast roles and respect for ringers who wrote the margins. Findings further indicate that heritage listing can fund teaching and repair, or freeze a living practice into performance for visitors. The conclusion is that handwritten notebooks are transmission infrastructure, linking material culture to embodied intangible heritage. Therefore parishes, municipalities and heritage bodies should archive notebooks with ringers consent, fund teaching time and protect practice access to towers.",
+      "published_at": "2026-12-20T12:34:00Z",
+      "published_long": "20 December 2026, 12:34 UTC (GMT)",
+      "abstract": "This article aims to explain how Vatican City and Lateran Treaty reshaped Vatican City through papal sovereignty, church and state and everyday negotiation. The analysis follows Pope Pius XI and diplomats through institutions, households and markets, using maps and surveys and sermons as its evidentiary base. Findings indicate that diplomacy varied sharply between St Peters Square and the papal palace, producing uneven transformation across Vatican City. Comparison across Vatican City guards against generalising from a single town, court or archive. Attention centres on St Peters Square, Rome and the actors who connected them, namely Pope Pius XI and Benito Mussolini. The article also asks how later memory simplified Vatican City and Lateran Treaty and what that simplification concealed. The chronology runs through 1870 CE, 1929 CE and 1984 CE, each treated as a test of wider claims. The conclusion accordingly contributes a fresh framework for teaching and researching Vatican City and Lateran Treaty beyond heroic or declinist narratives. The objective is to explain transformation without flattening the inhabitants who lived through it into illustrations of a thesis.",
       "keywords": [
-        "intangible heritage",
-        "bell ringing",
-        "handwritten notebooks",
-        "feast days",
-        "intergenerational transmission"
+        "vatican city and lateran treaty",
+        "papal sovereignty",
+        "church and state",
+        "diplomacy",
+        "vatican city"
       ],
-      "code": "wkjxZWNTQfxA"
-    },
-    {
-      "slug": "radio-hosts-read-listeners-letters-praising-the-governor-and-skip-complaints-about-clinic-queues",
-      "title": "Radio hosts read listeners letters praising the governor and skip complaints about clinic queues",
-      "discipline": "History",
-      "bncc": "EM13CHS602",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T01:10:00Z",
-      "published_long": "26 December 2026, 01:10 UTC (GMT)",
-      "abstract": "The objective of this review is to examine radio hosts who read listeners letters praising the governor and skip complaints about clinic queues. The method reviews scholarship on populism, broadcasting history and clientelism, then applies a declared coding protocol to composite programme scenes. The analysis compares letters read aloud, letters skipped, phone calls screened and clinic complaints redirected across election and non-election seasons. Results show that selective reading manufactures a grateful public while converting service failures into private requests for favours. Evidence also shows that hosts mediate between governor and listeners, trading praise for access, advertising and protection from criticism. The strongest programmes for accountability read complaints with names, dates and follow-up, even when sponsors prefer gratitude. Findings further indicate that archives of unread letters, where they survive, reveal the public that broadcasting claimed to represent. The conclusion is that listeners letters are political infrastructure, sorting praise from complaint and citizenship from clientelism. Therefore broadcasters, regulators and historians should preserve complete letter files, disclose selection rules and audit whose complaints reach air.",
-      "keywords": [
-        "populism",
-        "radio broadcasting",
-        "listeners letters",
-        "clientelism",
-        "media history"
-      ],
-      "code": "Wtmphs8pPRrH"
+      "code": "5LlXBgrhIZuM"
     }
   ],
-  "rejected": [],
+  "rejected": [
+    {
+      "file": "venezuelan-independence-and-bolivar-project.json",
+      "reasons": [
+        "title too similar to published 'cape-verde-independence-and-diaspora' (title word overlap 50%/31%, must be under 50%; shared words: ['and', 'chronology', 'comparison', 'independence']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: venezuelan-independence-and-bolivar-project | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'cape-verde-independence-and-diaspora' (title word overlap 50%/31%, must be under 50%; shared words: ['and', 'chronology', 'comparison', 'independence']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "venezuelan-oil-boom-and-democratic-pact.json",
+      "reasons": [
+        "title too similar to published 'algerian-independence-and-fln-state' (title word overlap 50%/31%, must be under 50%; shared words: ['a', 'and', 'critical', 'of', 'review']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'brazilian-real-plan-and-stabilisation' (title word overlap 50%/31%, must be under 50%; shared words: ['a', 'and', 'critical', 'of', 'review']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'chinese-civil-war-and-communist-victory' (title word overlap 50%/31%, must be under 50%; shared words: ['a', 'and', 'critical', 'of', 'review']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'garamantes-and-saharan-oasis-civilisation' (title word overlap 50%/31%, must be under 50%; shared words: ['a', 'and', 'critical', 'of', 'review']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'great-depression-and-global-economic-collapse' (title word overlap 50%/31%, must be under 50%; shared words: ['a', 'and', 'critical', 'of', 'review']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'guinea-bissau-liberation-and-cabral-thought' (title word overlap 50%/31%, must be under 50%; shared words: ['a', 'and', 'critical', 'of', 'review']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'history-of-spaceflight-and-satellite-states' (title word overlap 50%/31%, must be under 50%; shared words: ['a', 'and', 'critical', 'of', 'review']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'hittite-empire-and-bronze-age-diplomacy' (title word overlap 50%/31%, must be under 50%; shared words: ['a', 'and', 'critical', 'of', 'review']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'kenya-mau-mau-uprising-and-emergency' (title word overlap 50%/31%, must be under 50%; shared words: ['a', 'and', 'critical', 'of', 'review']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'medieval-towns-and-communal-movements' (title word overlap 50%/31%, must be under 50%; shared words: ['a', 'and', 'critical', 'of', 'review']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: venezuelan-oil-boom-and-democratic-pact | discipline: History | article_type: case-study\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'algerian-independence-and-fln-state' (title word overlap 50%/31%, must be under 50%; shared words: ['a', 'and', 'critical', 'of', 'review']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'brazilian-real-plan-and-stabilisation' (title word overlap 50%/31%, must be under 50%; shared words: ['a', 'and', 'critical', 'of', 'review']); choose a genuinely different topic/title, do not rename a repeated paper\n3. title too similar to published 'chinese-civil-war-and-communist-victory' (title word overlap 50%/31%, must be under 50%; shared words: ['a', 'and', 'critical', 'of', 'review']); choose a genuinely different topic/title, do not rename a repeated paper\n4. title too similar to published 'garamantes-and-saharan-oasis-civilisation' (title word overlap 50%/31%, must be under 50%; shared words: ['a', 'and', 'critical', 'of', 'review']); choose a genuinely different topic/title, do not rename a repeated paper\n5. title too similar to published 'great-depression-and-global-economic-collapse' (title word overlap 50%/31%, must be under 50%; shared words: ['a', 'and', 'critical', 'of', 'review']); choose a genuinely different topic/title, do not rename a repeated paper\n6. title too similar to published 'guinea-bissau-liberation-and-cabral-thought' (title word overlap 50%/31%, must be under 50%; shared words: ['a', 'and', 'critical', 'of', 'review']); choose a genuinely different topic/title, do not rename a repeated paper\n7. title too similar to published 'history-of-spaceflight-and-satellite-states' (title word overlap 50%/31%, must be under 50%; shared words: ['a', 'and', 'critical', 'of', 'review']); choose a genuinely different topic/title, do not rename a repeated paper\n8. title too similar to published 'hittite-empire-and-bronze-age-diplomacy' (title word overlap 50%/31%, must be under 50%; shared words: ['a', 'and', 'critical', 'of', 'review']); choose a genuinely different topic/title, do not rename a repeated paper\n9. title too similar to published 'kenya-mau-mau-uprising-and-emergency' (title word overlap 50%/31%, must be under 50%; shared words: ['a', 'and', 'critical', 'of', 'review']); choose a genuinely different topic/title, do not rename a repeated paper\n10. title too similar to published 'medieval-towns-and-communal-movements' (title word overlap 50%/31%, must be under 50%; shared words: ['a', 'and', 'critical', 'of', 'review']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 101929,
+  "batch_inbox_bytes": 125159,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-wkjxZWNTQfxA",
-    "Dragonfly-Wtmphs8pPRrH"
+    "Dragonfly-5LlXBgrhIZuM"
   ]
 }
