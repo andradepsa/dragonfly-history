@@ -1,44 +1,77 @@
 {
   "approved": [
     {
-      "slug": "urban-history-megacities-informal",
-      "title": "Megacities and Informal Urbanism: How the Majority Builds the City",
+      "slug": "a-censor-pencil-removes-a-factory-strike-from-a-1978-newspaper-photograph",
+      "title": "A censor pencil removes a factory strike from a 1978 newspaper photograph",
       "discipline": "History",
-      "bncc": "",
-      "article_type": "case-study",
+      "bncc": "EM13CHS101",
+      "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T12:00:00Z",
-      "published_long": "21 December 2026, 12:00 UTC (GMT)",
-      "abstract": "Focusing on megacities and Informal Urbanism, the study traces informality alongside land tenure across Global South and beyond in the twentieth and twenty-first centuries. Its aim is to assess how residents build cities without institutional planning, and whether upgrading or eviction serves their futures with material drawn from planning offices and water points. The method joins source criticism of aerial photographs to comparison between planning offices, informal settlements and the moment of 2016. Reading household surveys against material traces and subsequent memory exposes where inherited narratives mislead. Evidence indicates that land speculators negotiated wider pressures through reforms, kinship and belief. The results reveal a patchwork of rapid transformation, compromise and refusal across Global South and beyond. The material likewise shows housing connecting household choices to markets, states and movements. The study offers an original framework that joins theatre to legitimacy and legitimacy in one account. It therefore concludes that decisions under constraint, not inevitability, drove the result. The article thus contributes to debate on megacities and proposes criteria for teaching and inquiry.",
+      "published_at": "2026-12-26T00:06:00Z",
+      "published_long": "26 December 2026, 00:06 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how a censor pencil removes a factory strike from a 1978 newspaper photograph, and what that removal reveals about the public record of workers collective action. The method reviews research on press history, visual evidence and authoritarian censorship, then applies a declared protocol to composite newsroom cases, surviving prints and illustrative ranges in a metropolitan newsroom under military rule. The result is that censorship worked less by banning images outright than by cropping, delaying and captioning them until strikers disappeared from their own action. The conclusion is that historians should read censored photographs against negatives, contact sheets and union leaflets, because the pencil line itself is evidence of what power feared readers would see. This novel contribution compares censoring a factory strike photograph before newspaper publication across contrasting conditions, asking who records the event, who pays its costs and who can appeal when records conflict. Readers should judge the argument by dated evidence, named actors and the declared indicators: photographs published with strikers visible, days between strike and printed image, archive copies surviving outside the newsroom. The review therefore treats a concrete scene as a test of institutions, not as an anecdote in search of a moral.",
       "keywords": [
-        "megacities",
-        "informal settlements",
-        "urban history",
-        "housing"
+        "censorship",
+        "press photography",
+        "factory strike",
+        "visual evidence",
+        "authoritarian rule"
       ],
-      "code": "ROoIzIiUMR5c"
-    }
-  ],
-  "rejected": [
+      "code": "JdG6QfDSCadd"
+    },
     {
-      "file": "united-states-womens-liberation-movement.json",
-      "reasons": [
-        "title too similar to published 'afghan-taliban-emergence' (title word overlap 56%/36%, must be under 50%; shared words: ['a', 'critical', 'movement', 'of', 'review']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "title too similar to published 'guinea-bissau-liberation-and-cabral-thought' (title word overlap 50%/31%, must be under 50%; shared words: ['a', 'critical', 'liberation', 'of', 'review']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "title too similar to published 'history-of-spaceflight-and-satellite-states' (title word overlap 50%/31%, must be under 50%; shared words: ['a', 'critical', 'of', 'review', 'states']); choose a genuinely different topic/title, do not rename a repeated paper"
+      "slug": "a-wedding-dress-sewn-from-parachute-silk-records-wartime-scarcity-and-ingenuity",
+      "title": "A wedding dress sewn from parachute silk records wartime scarcity and ingenuity",
+      "discipline": "History",
+      "bncc": "EM13CHS104",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T00:08:00Z",
+      "published_long": "26 December 2026, 00:08 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how a wedding dress sewn from parachute silk records wartime scarcity and ingenuity, and what that garment reveals about dignity under rationing. The method reviews research on material culture, dress history and wartime austerity, then applies a declared protocol to composite households, preserved garments and illustrative ranges in a household preparing a wedding in the 1940s. The result is that the dress carries two histories at once: military silk descending from war, and domestic skill converting scarcity into celebration without surrendering beauty. The conclusion is that museums and families should preserve maker names, alterations and afterlives with such dresses, because the ingenuity lies in the seams and remakings, not only in the wedding photograph. This novel contribution compares sewing a wedding dress from parachute silk under rationing across contrasting conditions, asking who records the event, who pays its costs and who can appeal when records conflict. Readers should judge the argument by dated evidence, named actors and the declared indicators: dresses preserved with maker names attached, garments remade after the wedding day, stories transmitted with the dress across generations. The review therefore treats a concrete scene as a test of institutions, not as an anecdote in search of a moral.",
+      "keywords": [
+        "material culture",
+        "wedding dress",
+        "parachute silk",
+        "wartime rationing",
+        "ingenuity"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: united-states-womens-liberation-movement | discipline: History | article_type: case-study\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'afghan-taliban-emergence' (title word overlap 56%/36%, must be under 50%; shared words: ['a', 'critical', 'movement', 'of', 'review']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'guinea-bissau-liberation-and-cabral-thought' (title word overlap 50%/31%, must be under 50%; shared words: ['a', 'critical', 'liberation', 'of', 'review']); choose a genuinely different topic/title, do not rename a repeated paper\n3. title too similar to published 'history-of-spaceflight-and-satellite-states' (title word overlap 50%/31%, must be under 50%; shared words: ['a', 'critical', 'of', 'review', 'states']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "code": "NtEyM0aNAjQP"
+    },
+    {
+      "slug": "icelandic-women-stop-work-for-one-day-in-1975-demanding-equal-pay",
+      "title": "Icelandic women stop work for one day in 1975 demanding equal pay",
+      "discipline": "History",
+      "bncc": "EM13CHS603",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T00:10:00Z",
+      "published_long": "26 December 2026, 00:10 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how Icelandic women stopped work for one day in 1975 demanding equal pay, and what that stoppage revealed about citizenship built on unpaid labour. The method reviews research on women history, labour history and citizenship, then applies a declared protocol to composite households, workplace records and illustrative ranges in an island capital. The result is that withdrawing paid and unpaid work together made women economic contribution suddenly visible, because schools, offices, shops and homes faltered on the same morning. The conclusion is that the day should be read as a citizenship claim rather than a symbolic gesture, because it priced care work in public and pressed equal pay onto the political agenda that followed. This novel contribution compares stopping paid and unpaid work for one day to demand equality across contrasting conditions, asking who records the event, who pays its costs and who can appeal when records conflict. Readers should judge the argument by dated evidence, named actors and the declared indicators: women participating in the one-day stoppage, workplaces closed or slowed that day, equal pay measures adopted in following years. The review therefore treats a concrete scene as a test of institutions, not as an anecdote in search of a moral.",
+      "keywords": [
+        "Iceland",
+        "women strike",
+        "equal pay",
+        "citizenship",
+        "unpaid work"
+      ],
+      "code": "vLHr0RXmqea2"
     }
   ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 90599,
+  "batch_inbox_bytes": 150435,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-ROoIzIiUMR5c"
+    "Dragonfly-JdG6QfDSCadd",
+    "Dragonfly-NtEyM0aNAjQP",
+    "Dragonfly-vLHr0RXmqea2"
   ]
 }
