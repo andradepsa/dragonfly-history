@@ -1,34 +1,34 @@
 {
   "approved": [
     {
-      "slug": "belfast-dock-strike-jim-larkin-1907",
-      "title": "Jim Larkin and the Belfast Dock Strike of 1907",
+      "slug": "bisbee-deportation-arizona-copper-miners-1917",
+      "title": "The Bisbee Deportation and the Expulsion of Arizona Copper Miners in 1917",
       "discipline": "History",
       "bncc": "",
-      "article_type": "research",
+      "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-24T21:30:00Z",
       "published_long": "24 December 2026, 21:30 UTC (GMT)",
-      "abstract": "Focusing on jim Larkin and the Belfast Dock Strike of 1907, the study traces police labour protest alongside casual dock labour across Belfast, Ireland in the 1907-1908. Its aim is to assess how far cross-sectarian solidarity among Belfast workers survived the strike with material drawn from River Lagan and Belfast. The approach combines close reading of union files with comparison across places, social positions and the turning point of 1908. Reading police reports against material traces and subsequent remembrance exposes where inherited narratives mislead. Results show that Belfast dock labourers mediated large forces through barracks, law, belief and place-based obligation. Findings indicate uneven shift, rapid in some settings and negotiated or resisted in others. The material likewise shows casual labour connecting household choices to markets, states and movements. Its contribution is a framework linking warfare, ideology and register while preserving regional difference. It concludes that agency within constraint, rather than heroes or structures in isolation, best explains the outcome. The article thus contributes to discussion on Belfast dock strike and proposes criteria for teaching and inquiry.",
+      "abstract": "This article examines the Bisbee Deportation and the Expulsion of Arizona Copper Miners in 1917 through the connected developments of internal exile and vigilante deputization in Southwestern United States during the 1917. Its aim is to assess whether wartime security fears or a corporate anti-union strategy best explains the deportation with material drawn from Warren mining district and Columbus. The approach combines close reading of Phelps Dodge company files with comparison across places, social positions and the turning point of 1917. The study tests received reports against federal commission report, surviving objects and the recollection of later generations. Results show that Harry Wheeler mediated substantial forces through treaties, law, belief and local obligation. Findings indicate uneven shift, rapid in some settings and negotiated or resisted in others. The material likewise shows Industrial Workers of the Globe connecting household choices to markets, states and movements. Its contribution is a framework linking elite, discipline and tradition while preserving regional difference. The conclusion is that constrained agency explains the result better than heroes or structures alone. Therefore the study advances controversy on Bisbee deportation and offers criteria for teaching and further research.",
       "keywords": [
-        "Belfast dock strike",
-        "Jim Larkin",
-        "casual labour",
-        "Irish labour history"
+        "Bisbee deportation",
+        "copper mining",
+        "Industrial Workers of the World",
+        "Arizona labour history"
       ],
-      "code": "ttL0BXYlkRiC"
+      "code": "utC3Yn7FZmpb"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 47091,
+  "batch_inbox_bytes": 48372,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-ttL0BXYlkRiC"
+    "Dragonfly-utC3Yn7FZmpb"
   ]
 }
