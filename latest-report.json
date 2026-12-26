@@ -1,12 +1,64 @@
 {
-  "approved": [],
-  "rejected": [],
+  "approved": [
+    {
+      "slug": "french-law-1905-separation-church-state-laicite",
+      "title": "Separating Church and State: The French Law of 1905 and the Making of Laicite",
+      "discipline": "History",
+      "bncc": "",
+      "article_type": "case-study",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-23T14:24:00Z",
+      "published_long": "23 December 2026, 14:24 UTC (GMT)",
+      "abstract": "The objective of this article is to explain how separating church and state through the French law of 1905 shaped the making of laicite through the decisions of Aristide Briand, Emile Combes and Pope Pius X. The method compares end of clergy stipends, associations cultuelles and state ownership of buildings between 1901 and 1958, using published scholarship, official records, newspapers and contemporary testimony. The main result is that the law was a liberal settlement against both clerical privilege and Jacobin attempts to eradicate religion. Evidence also shows that Briand's text protected worship while Combes-era closures punished orders. Findings further indicate that barred religious signs and proselytism in state institutions. The conclusion is that inventories, associations and later accommodations turned separation into negotiated laicite rather than simple exclusion. Therefore this article contributes a novel interpretation of religious history and extends debates about religion, ritual, culture and the state. Laicite became a constitutional principle of the Fourth and Fifth Republics. That contribution matters because schools, hospitals, cemeteries and villages revolved around parish buildings, clergy stipends and religious orders.",
+      "keywords": [
+        "laicite",
+        "separation law 1905",
+        "french republic",
+        "catholic church",
+        "secularism"
+      ],
+      "code": "ceQME1QvADS2"
+    },
+    {
+      "slug": "homestead-act-1862-public-land-settlers-united-states",
+      "title": "Free Land, Costly Farms: The Homestead Act and Settler Claims, 1862-1934",
+      "discipline": "History",
+      "bncc": "",
+      "article_type": "case-study",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-23T14:35:00Z",
+      "published_long": "23 December 2026, 14:35 UTC (GMT)",
+      "abstract": "The objective of this article is to explain how free land became costly farms as settler claims under the Homestead Act dispossessed Indigenous peoples and favoured capital, railroads and speculators through the decisions of Abraham Lincoln and Congress, homesteader families and Indigenous nations. The method compares five-year residence, commutation and railroad grants between 1862 and 1976, using statutes, land records, newspapers and published scholarship on homestead act. The main result is that homesteading democratised access at the margin while the larger land system rewarded railroads, speculators and those with capital to survive dry years. Evidence also shows that roughly 1.6 million claims were patented, while many entries were relinquished or commuted. Findings further indicate that later laws adapted acreage to aridity and invited corporate abuse. The conclusion is that the act's promise outlived its ecology, leaving a mythology of free land that hides prior Indigenous ownership. Therefore this article contributes a novel interpretation of agrarian history and extends debates about homestead act, public land and rural change. Homesteading transferred about 270 million acres, roughly a tenth of United States land. That contribution matters because land policy decided who could become a proprietor in a republic that celebrated independent farmers.",
+      "keywords": [
+        "homestead act",
+        "public land",
+        "settler colonialism",
+        "great plains",
+        "land claims"
+      ],
+      "code": "XuCVT14tQYcG"
+    }
+  ],
+  "rejected": [
+    {
+      "file": "estatuto-da-terra-1964-land-statute-brazil-military-rule.json",
+      "reasons": [
+        "PDF missing title: expected text \"Reform without Redistribution: Brazil's Land Statute of 1964 under Military Rule\" not found in extracted PDF text"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: estatuto-da-terra-1964-land-statute-brazil-military-rule | discipline: History | article_type: case-study\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF missing title: expected text \"Reform without Redistribution: Brazil's Land Statute of 1964 under Military Rule\" not found in extracted PDF text\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 146991,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-ceQME1QvADS2",
+    "Dragonfly-XuCVT14tQYcG"
+  ]
 }
