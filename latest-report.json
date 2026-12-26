@@ -1,27 +1,43 @@
 {
-  "approved": [],
+  "approved": [
+    {
+      "slug": "iceland-keeps-no-permanent-army-ancient-assembly-decides-laws",
+      "title": "Iceland keeps no permanent army while its ancient assembly still decides laws",
+      "discipline": "History",
+      "bncc": "EM13CHS603",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T23:30:00Z",
+      "published_long": "25 December 2026, 23:30 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how Iceland keeps no permanent army while its ancient assembly, the Althing, still decides laws. The method reviews medieval history, small state research and constitutional studies, then applies a declared protocol separating institutional continuity from national myth. The result is that Iceland substituted law, diplomacy and alliance shelter for a standing army across very different centuries. Evidence shows the assembly tradition survived loss of independence, foreign rule and restoration, changing functions while retaining legitimacy. The conclusion is that small state security can rest on institutions and alliances rather than permanent military force. This novel contribution therefore reads the assembly plain, the law rock and modern defence agreements as one long archive of governed vulnerability. The review also compares Iceland keeping no permanent army while its ancient assembly still decides laws across contrasting places and periods, asking who records the event, who pays its costs and who can appeal when records conflict. Readers should therefore judge the argument by the dated evidence, named actors and declared categories presented in the tables and sections that follow.",
+      "keywords": [
+        "Iceland",
+        "Althing",
+        "small states",
+        "assembly tradition",
+        "citizenship"
+      ],
+      "code": "hNzX3TVqCbGk"
+    }
+  ],
   "rejected": [
     {
-      "file": "rural-boss-distributes-medicine-election-eve-collects-treated-family-vote.json",
+      "file": "young-black-residents-map-bars-turn-away-clients-curly-hair.json",
       "reasons": [
-        "title too similar to published 'coronel-medicine-before-election-clientelism-history-review' (title word overlap 50%/30%, must be under 50%; shared words: ['and', 'election', 'family', 'medicine', 'the', 'vote']); choose a genuinely different topic/title, do not rename a repeated paper"
+        "title too similar to published 'black-youth-collective-mapping-bars-curly-hair-exclusion-history-review' (title word overlap 58%/41%, must be under 50%; shared words: ['bars', 'black', 'clients', 'curly', 'hair', 'that', 'young']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: rural-boss-distributes-medicine-election-eve-collects-treated-family-vote | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'coronel-medicine-before-election-clientelism-history-review' (title word overlap 50%/30%, must be under 50%; shared words: ['and', 'election', 'family', 'medicine', 'the', 'vote']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "student-asks-why-farming-called-revolution-raised-disease-labour.json",
-      "reasons": [
-        "title too similar to published 'agricultural-revolution-disease-work-student-question-history-review' (title word overlap 64%/39%, must be under 50%; shared words: ['a', 'and', 'disease', 'if', 'it', 'revolution', 'why']); choose a genuinely different topic/title, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: student-asks-why-farming-called-revolution-raised-disease-labour | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'agricultural-revolution-disease-work-student-question-history-review' (title word overlap 64%/39%, must be under 50%; shared words: ['a', 'and', 'disease', 'if', 'it', 'revolution', 'why']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: young-black-residents-map-bars-turn-away-clients-curly-hair | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'black-youth-collective-mapping-bars-curly-hair-exclusion-history-review' (title word overlap 58%/41%, must be under 50%; shared words: ['bars', 'black', 'clients', 'curly', 'hair', 'that', 'young']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 96096,
+  "batch_inbox_bytes": 96927,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-hNzX3TVqCbGk"
+  ]
 }
