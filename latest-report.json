@@ -1,35 +1,43 @@
 {
   "approved": [
     {
-      "slug": "black-newspaper-editors-in-the-1930s-denounce-segregated-dance-halls",
-      "title": "Black newspaper editors in the 1930s denounce segregated dance halls",
+      "slug": "uruguayan-tupamaros-and-urban-guerrilla-war",
+      "title": "Uruguayan Tupamaros and Urban Guerrilla War: Chronology, Comparison and Repression",
       "discipline": "History",
-      "bncc": "EM13CHS601",
+      "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T00:12:00Z",
-      "published_long": "26 December 2026, 00:12 UTC (GMT)",
-      "abstract": "The objective of this review is to examine how Black newspaper editors in the 1930s denounced segregated dance halls, and what those denunciations reveal about equal access to public leisure and citizenship. The method reviews research on Black press history, urban culture and racial democracy debates, then applies a declared protocol to composite newsroom cases, reader letters and illustrative ranges in a large Brazilian industrial city. The result is that editorials converted humiliation at a dance hall door into public evidence, naming halls, dates and door policies that official narratives of racial harmony preferred to ignore. The conclusion is that leisure exclusion should be read as a citizenship question, because editors understood the ballroom door as a test of whether abolition and republican promises applied after dark. This novel contribution compares denouncing segregated dance halls in Black newspapers across contrasting conditions, asking who records the event, who pays its costs and who can appeal when records conflict. Readers should judge the argument by dated evidence, named actors and the declared indicators: dance halls named for barring Black patrons, reader letters reporting exclusion incidents, halls changing door policy after denunciation. The review therefore treats a concrete scene as a test of institutions, not as an anecdote in search of a moral.",
+      "published_at": "2026-12-20T14:18:00Z",
+      "published_long": "20 December 2026, 14:18 UTC (GMT)",
+      "abstract": "This article aims to explain how Uruguayan Tupamaros and Urban Guerrilla War reshaped Uruguay through democracy, repression and routine negotiation. The analysis follows Tupamaro fighters and Raul Sendic through institutions, households and markets, using state chronicles and parish registers as its evidentiary base. The results reveal that democracy depended on negotiation under unequal power rather than command alone. The chronology runs through 1963 CE, 1970 CE and 1973 CE, each treated as a test of wider claims. Attention centres on Montevideo, the interior and the actors who connected them, namely Raul Sendic and Tupamaro fighters. Comparison across Uruguay guards against generalising from a single town, court or archive. Keywords of the argument, urban guerrilla, repression and democracy, are defined from practice rather than imposed from theory. The conclusion therefore contributes a novel framework for teaching and researching Uruguayan Tupamaros and Urban Guerrilla War beyond heroic or declinist narratives. Why did Raul Sendic invest so heavily in repression, and what did that investment cost Tupamaro fighters in Montevideo?.",
       "keywords": [
-        "Black press",
-        "segregation",
-        "dance halls",
-        "citizenship",
-        "urban leisure"
+        "uruguayan tupamaros and urban guerrilla",
+        "urban guerrilla",
+        "repression",
+        "democracy",
+        "uruguay"
       ],
-      "code": "kmTF34AcIHTy"
+      "code": "iT3pZrI7Y6uU"
     }
   ],
-  "rejected": [],
+  "rejected": [
+    {
+      "file": "uruguayan-civil-wars-and-colorado-blanco-rivalry.json",
+      "reasons": [
+        "title too similar to published 'armenian-genocide-and-memory-politics' (title word overlap 50%/25%, must be under 50%; shared words: ['actors', 'and', 'institutions', 'politics']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: uruguayan-civil-wars-and-colorado-blanco-rivalry | discipline: History | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'armenian-genocide-and-memory-politics' (title word overlap 50%/25%, must be under 50%; shared words: ['actors', 'and', 'institutions', 'politics']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 50346,
+  "batch_inbox_bytes": 84895,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-kmTF34AcIHTy"
+    "Dragonfly-iT3pZrI7Y6uU"
   ]
 }
