@@ -1,35 +1,34 @@
 {
   "approved": [
     {
-      "slug": "zulu-kingdom-and-shaka-statecraft",
-      "title": "Zulu Kingdom and Shaka Statecraft: Military Organisation and Mfecane Debate Reconsidered",
+      "slug": "acadian-aboiteau-dikes-grand-pre",
+      "title": "Acadian Aboiteau Dikes and Marshland Farming at Grand Pre",
       "discipline": "History",
       "bncc": "",
-      "article_type": "research",
+      "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-20T16:42:00Z",
-      "published_long": "20 December 2026, 16:42 UTC (GMT)",
-      "abstract": "The purpose of this study is to reassess Zulu Kingdom and Shaka Statecraft, asking how British settlers and Dingiswayo experienced mfecane debate in the Tugela river. The approach compares KwaZulu with the Tugela river, reads inventories against official chronicles, and reconstructs chronology around 1816 CE. The results demonstrate that military organisation depended on negotiation under unequal power rather than command alone. The chronology runs through 1816 CE, 1828 CE and 1879 CE, each treated as a test of wider claims. Keywords of the argument, military organisation, mfecane debate and statecraft, are defined from practice rather than imposed from theory. Attention centres on KwaZulu, Natal and the actors who connected them, namely Shaka and Dingiswayo. Comparison across southern Africa guards against generalising from a single town, court or archive. The article concludes that recollection, institutions and household strategies must be studied jointly to understand Zulu Kingdom and Shaka Statecraft. Power worked through fleets and prices as much as through proclamations issued far from the Tugela river.",
+      "published_at": "2026-12-24T21:30:00Z",
+      "published_long": "24 December 2026, 21:30 UTC (GMT)",
+      "abstract": "This article examines acadian Aboiteau Dikes and Marshland Farming at Grand Pre through the intertwined dynamics of tidal marshes and dykeland agriculture in Acadia in present day Nova Scotia during the 1680 to 1755 CE. The objective is to clarify how communal dike maintenance shaped Acadian village society before the deportation from the vantage point of Bay of Fundy and Annapolis Royal. Methodologically, the analysis reads aboiteau sluice remains closely and compares places, social positions and the watershed of 1682. The study tests received reports against deportation lists, surviving objects and the memory of later generations. Results show that Acadian farming families mediated substantial forces through prices, law, belief and place-based obligation. Findings indicate uneven shift, rapid in some settings and negotiated or resisted in others. The material likewise shows acadian dikes connecting household choices to markets, states and movements. The article contributes a scheme joining commodity, discipline and intervention without flattening regional specificity. It concludes that agency within constraint, rather than heroes or structures alone, best explains the result. Therefore the study advances discussion on acadian dikes and offers criteria for teaching and further research.",
       "keywords": [
-        "zulu kingdom and shaka statecraft",
-        "military organisation",
-        "mfecane debate",
-        "statecraft",
-        "southern africa"
+        "acadian dikes",
+        "aboiteau",
+        "grand pre",
+        "marshland farming"
       ],
-      "code": "e7pt180cpH0j"
+      "code": "PRz1R2wxRiAS"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 43633,
+  "batch_inbox_bytes": 46722,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-e7pt180cpH0j"
+    "Dragonfly-PRz1R2wxRiAS"
   ]
 }
