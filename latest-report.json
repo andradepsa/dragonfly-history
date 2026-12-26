@@ -1,35 +1,12 @@
 {
-  "approved": [
-    {
-      "slug": "pilgrims-leave-painted-votive-tablets-at-a-roadside-shrine-after-safe-journeys",
-      "title": "Pilgrims leave painted votive tablets at a roadside shrine after safe journeys",
-      "discipline": "History",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T03:27:00Z",
-      "published_long": "26 December 2026, 03:27 UTC (GMT)",
-      "abstract": "The objective of this review is to examine how pilgrims leave painted votive tablets at a roadside shrine after safe journeys. The method reviews research on pilgrimage, material religion and historical sources, then reads declared composite shrine scenes across one pilgrimage season. The result shows that a painted tablet is not a naive souvenir left by credulous travellers. Evidence shows that pilgrims, shrine keepers, painters, drivers and families negotiate danger, gratitude, memory, identity and obligation through images, inscriptions, offerings and roadside care. The conclusion is that votive tablets are historical sources written by people often absent from official archives. Therefore the article contributes a novel reading of roadside shrines as public archives of mobility. It concludes that when historians dismiss votive objects as folklore, they lose evidence about travel risk, emotion, labour and belief. The review also compares roadside shrines, church ex-voto walls and museum collections, showing why each setting distributes voice, preservation and meaning differently across pilgrimage landscapes.",
-      "keywords": [
-        "pilgrims",
-        "votive tablets",
-        "roadside shrine",
-        "safe journeys",
-        "historical sources"
-      ],
-      "code": "hAJygnOsMLlV"
-    }
-  ],
+  "approved": [],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 50264,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-hAJygnOsMLlV"
-  ]
+  "code_check": []
 }
