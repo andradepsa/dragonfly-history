@@ -1,86 +1,12 @@
 {
-  "approved": [
-    {
-      "slug": "indian-councils-act-1909-morley-minto-separate-electorates",
-      "title": "Representation by Community: The Indian Councils Act of 1909 and Separate Electorates",
-      "discipline": "History",
-      "bncc": "",
-      "article_type": "case-study",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T14:25:00Z",
-      "published_long": "23 December 2026, 14:25 UTC (GMT)",
-      "abstract": "The objective of this article is to explain how limited council reform joined Indian political ambition to communal categories with long consequences through the decisions of John Morley, Lord Minto and Aga Khan and Muslim League leaders. The method compares separate electorates, enlarged councils and budget discussion between 1861 and 1947, using constitutions, statutes, parliamentary records, newspapers and published scholarship. The main result is that Morley-Minto reform expanded Indian politics while channelling it through communal rolls that later hardened into partition logic. Evidence also shows that officials welcomed a demand they had encouraged, so causation runs both ways. Findings further indicate that represented landlords, universities, commerce and municipalities as interests. The conclusion is that the act shows representation design is never neutral, because categories used to count voters teach citizens who they are. Therefore this article contributes a novel interpretation of political history and extends debates about indian councils act 1909, morley-minto and institutional change. Separate electorates extended to Sikhs, Christians and others in later reforms. That contribution matters because councils decided budgets, laws and careers for hundreds of millions who had no vote for the empire that ruled them.",
-      "keywords": [
-        "indian councils act 1909",
-        "morley-minto",
-        "separate electorates",
-        "british india",
-        "representation"
-      ],
-      "code": "BNmz961YAGem"
-    },
-    {
-      "slug": "leticia-incident-colombia-peru-amazon-mediation-1932-1934",
-      "title": "A Port Seized on the Amazon: Leticia, Colombia, Peru and League Mediation, 1932-1934",
-      "discipline": "History",
-      "bncc": "",
-      "article_type": "case-study",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T14:16:00Z",
-      "published_long": "23 December 2026, 14:16 UTC (GMT)",
-      "abstract": "The objective of this article is to explain how Peruvian seizure of Leticia in 1932 challenged the Salomón-Lozano Treaty and drew League of Nations mediation through the decisions of Peruvian Loreto nationalists, Colombian government of Olaya Herrera and Sánchez Cerro and Óscar Benavides. The method compares fait accompli seizure, legal mobilisation and League administration between 1922 and 1934, using published scholarship, official records, newspapers and contemporary testimony. The main result is that local Peruvian nationalism seized Leticia, but Colombian mobilisation and League pressure restored the treaty without full war. Evidence also shows that local initiative and Lima complicity remain entangled in Peruvian politics. Findings further indicate that Brazil and neighbours pressed settlement before war widened. The conclusion is that the settlement confirmed arbitration and status quo principles while exposing how Amazon frontiers remained governed from distant capitals. Therefore this article contributes a novel interpretation of diplomatic history and extends debates about war, diplomacy, frontiers and the state. Leticia remains Colombia's Amazon port beside Peruvian and Brazilian frontiers. That contribution matters because Leticia decided Colombia's Amazon outlet, Peru's Loreto pride and whether treaties could survive armed revision.",
-      "keywords": [
-        "leticia incident",
-        "colombia peru dispute",
-        "amazon frontier",
-        "league of nations mediation",
-        "salomon lozano treaty"
-      ],
-      "code": "qBLLBK2dErkO"
-    },
-    {
-      "slug": "quarantine-clerks-fumigating-letters-arriving-from-infected-ports",
-      "title": "Quarantine clerks fumigating letters arriving from infected ports",
-      "discipline": "History",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T10:15:00Z",
-      "published_long": "26 December 2026, 10:15 UTC (GMT)",
-      "abstract": "Quarantine clerks fumigating letters arriving from infected ports treated paper itself as a possible carrier of disease. The objective of this review is to examine how mail was slit, smoked, perfumed and stamped before release to anxious recipients. The method compares scholarship on maritime quarantine with a declared audit of fumigation method, port origin, delay and marking. The results show that letter disinfection balanced commerce, communication and contagion fears, and the evidence separates ritual reassurance from rival readings of pure bureaucratic theatre. Contrasts between plague ports and healthy ports, and between stamped and unstamped letters, make interpretation testable. The conclusion is that fumigated letters reveal states negotiating risk at the border of paper and plague. Therefore this contribution provides an original audit framework for the material history of public health, linking object biography, lazaretto registers and the fragile trust placed in disinfected paper moving between plague ports, lazarettos, merchants, officials and anxious families awaiting news.",
-      "keywords": [
-        "quarantine",
-        "fumigation",
-        "letters",
-        "plague",
-        "lazaretto",
-        "postal history"
-      ],
-      "code": "nC69jYtkhtMY"
-    }
-  ],
-  "rejected": [
-    {
-      "file": "meiji-constitution-1889-imperial-diet-japan.json",
-      "reasons": [
-        "title too similar to published 'meiji-restoration-modernisation-japan' (title word overlap 50%/21%, must be under 50%; shared words: ['and', 'imperial', 'meiji', 'the']); choose a genuinely different topic/title, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: meiji-constitution-1889-imperial-diet-japan | discipline: History | article_type: case-study\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'meiji-restoration-modernisation-japan' (title word overlap 50%/21%, must be under 50%; shared words: ['and', 'imperial', 'meiji', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "approved": [],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 197699,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-BNmz961YAGem",
-    "Dragonfly-qBLLBK2dErkO",
-    "Dragonfly-nC69jYtkhtMY"
-  ]
+  "code_check": []
 }
