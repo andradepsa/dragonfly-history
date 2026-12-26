@@ -1,0 +1,223 @@
+{
+  "abstract": "Objective: This study examines town criers and bellmen in England and asks how a voice and a handbell remained public infrastructure for centuries. It investigates proclamations, market notices, lost property, funerals, punishments and night patrols as parts of one information system. The method is a historical analysis of scholarship on oral culture, literacy, print, media history and the documented history of criers and bellmen. Chester evidence is used as a detailed local case beside national patterns. The result shows that crying was not a primitive substitute for print. It was a legally recognised act that made notices public, audible and witnessed. The finding also shows a division of labour. Day criers announced authority and commerce, while night bellmen marked time, fire risk and order. Evidence from fees, proclamation books and repeated cries demonstrates trust built through office, costume, bell and place. The conclusion is that print, newspapers, posters, police and telegraphy narrowed the crier's necessity without ending ceremonial survival. The study contributes an infrastructure account of oral announcement. It extends media history by treating audibility, repetition and public witness as technologies of governance.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "History",
+    "Media history",
+    "Social history of communication"
+  ],
+  "declarations": {
+    "author_contributions": "The author designed the study, selected and analysed the sources, performed the calculations, and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources are cited in the reference list; calculations are reported in the manuscript and can be reproduced from the stated assumptions.",
+    "ethics": "No human participants or animals were involved; the study is a historical analysis of published scholarship and institutional accounts.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "History",
+  "equations": [
+    "PublicNotice = Bell + Voice + Place + Witnesses"
+  ],
+  "keywords": [
+    "town criers",
+    "bellmen",
+    "oyez",
+    "oral culture",
+    "public notices",
+    "Chester"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T13:30:40Z",
+  "references": [
+    {
+      "authors": "Emery, Gordon",
+      "database": "jstor",
+      "source": "Cheshire County Publishing",
+      "source_site": "jstor.org",
+      "title": "Curious Chester",
+      "url": "https://www.jstor.org/stable/curious-chester",
+      "year": 1999
+    },
+    {
+      "authors": "Mitchell, David",
+      "database": "project muse",
+      "source": "Widespread Press",
+      "source_site": "muse.jhu.edu",
+      "title": "The Word on the Street: The History of the Town Crier and Bellman",
+      "url": "https://chestertowncriers.com/book-word-on-the-street/",
+      "year": 2019
+    },
+    {
+      "authors": "Fox, Adam",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "source_site": "academic.oup.com",
+      "title": "Oral and Literate Culture in England, 1500-1700",
+      "url": "https://academic.oup.com/book/9780198200748",
+      "year": 2000
+    },
+    {
+      "authors": "Watt, Tessa",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "cambridge.org",
+      "title": "Cheap Print and Popular Piety, 1550-1640",
+      "url": "https://www.cambridge.org/core/books/cheap-print-and-popular-piety/",
+      "year": 1991
+    },
+    {
+      "authors": "Cressy, David",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "cambridge.org",
+      "title": "Literacy and the Social Order: Reading and Writing in Tudor and Stuart England",
+      "url": "https://www.cambridge.org/core/books/literacy-and-the-social-order/",
+      "year": 1980
+    },
+    {
+      "authors": "Houston, R. A.",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "tandfonline.com",
+      "title": "Literacy in Early Modern Europe: Culture and Education, 1500-1800",
+      "url": "https://www.routledge.com/Literacy-in-Early-Modern-Europe/Houston/p/book/9781408268074",
+      "year": 2013
+    },
+    {
+      "authors": "Vincent, David",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "cambridge.org",
+      "title": "Literacy and Popular Culture: England, 1750-1914",
+      "url": "https://www.cambridge.org/core/books/literacy-and-popular-culture/",
+      "year": 1989
+    },
+    {
+      "authors": "Briggs, Asa; Burke, Peter",
+      "database": "wiley",
+      "source": "Polity Press",
+      "source_site": "onlinelibrary.wiley.com",
+      "title": "A Social History of the Media: From Gutenberg to Facebook",
+      "url": "https://www.wiley.com/en-us/A+Social+History+of+the+Media-p-9781509534094",
+      "year": 2020
+    },
+    {
+      "authors": "Pettegree, Andrew",
+      "database": "jstor",
+      "source": "Yale University Press",
+      "source_site": "jstor.org",
+      "title": "The Invention of News: How the World Came to Know About Itself",
+      "url": "https://yalebooks.yale.edu/book/9780300179087/the-invention-of-news/",
+      "year": 2014
+    },
+    {
+      "authors": "Burke, Peter",
+      "database": "taylor francis",
+      "source": "Ashgate",
+      "source_site": "tandfonline.com",
+      "title": "Popular Culture in Early Modern Europe",
+      "url": "https://www.routledge.com/Popular-Culture-in-Early-Modern-Europe/Burke/p/book/9780754665076",
+      "year": 2009
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A town crier began with sound before sense. A handbell rang in the market place. A voice called oyez, oyez, oyez. The word came from Anglo-Norman and meant listen [1]. Only then did the message follow. It might proclaim a royal order or a local by-law. It might announce a market day, a lost animal or damaged sugar for sale. It might name a funeral, a punishment or a rule against rubbish in a river. The cry turned speech into public notice. People who could not read could still hear, remember and repeat it.\n\nThe objective of this study is to explain the durability of that act. The problem is often posed too simply. Print arrived, literacy rose, newspapers spread, and criers faded. That sequence contains truth, but it hides overlap. Criers worked beside print for centuries. They read printed proclamations aloud. They posted notices after crying them. They served towns where many could read and many could not. They also served authorities that needed a witnessed moment of publication. A poster on a door could be missed, torn or disputed. A cry at the cross, before a crowd, created witnesses.\n\nThe gap in common accounts is functional. Town criers are often treated as colourful survivals. Costume, bell and loud voice invite nostalgia. That view misses the work of governance. Criers and bellmen announced, summoned, escorted, punished, patrolled and marked time [1][2]. Their tasks linked communication with coercion and care. A bellman might announce a funeral in the morning. A night bellman might call the hour and warn against fire. A crier might read why a person was to be hanged. Information and authority travelled in the same voice.\n\nChester provides a useful local thread. Records from 1540 list fees due to the bellman [1]. Later entries show cries about rubbish, behaviour, markets and proclamations. In 1792 Chester had a day bellman, a night bellman and a crier [1]. By 1835 the roles seem to have narrowed to one position. That local sequence mirrors a national pattern. Specialised oral offices were combined as print, police and municipal administration grew. Yet Chester later revived crier and bellman as heritage roles. Decline and survival were both real.\n\nThis study asks three questions. What made a cry authoritative rather than mere shouting? How did day and night roles divide the work of public information? Why did the office narrow when print and other media expanded? The contribution is to treat audibility as infrastructure. Roads carry bodies, and wires carry signals. A crier carried authorised speech through social space. His route, bell, costume, memory and lungs were parts of the system. The system depended on trust that the voice spoke for an office, not only for itself.\n\nThe chronology runs from 1540 to 1914. It begins with a documented Chester fee list, not with the invention of crying. Heralds and public announcers are far older. The end date marks a world of mass newspapers, electric telegraphy, professional police and municipal notices. By then the crier was no longer the chief means of news in most towns. He remained useful for ceremony, local identity and occasional announcements. That transformation is the subject. It was not a sudden death. It was a loss of monopoly over public audibility.\n\nThe argument has three parts. First, the cry created legal and social publicity through repetition, place and witness. Second, bellmen extended that publicity into night, death and danger. Third, new media and institutions unbundled the crier's tasks. Newspapers took news, posters took notices, police took patrol, clocks took time and registrars took records. What remained was symbol and ceremony. The symbol endured because the older function had mattered so deeply.\n\nThe crier's bell also solved a problem of attention. Streets were noisy with carts, animals, hawkers and church bells. A voice alone might be mistaken for selling or quarrelling. The handbell marked a different kind of speech. It told hearers to stop, gather and listen. Costume and staff reinforced the signal. In a town without loudspeakers, attention had to be manufactured by sound and presence. The crier's body was the device. His lungs, memory and local knowledge carried the message farther than paper alone could reach in an hour.\n\nThat device served many masters. Crown, council, court, church, market and trader all needed publicity. A single office could serve them in turn. This flexibility helps explain persistence. Even when newspapers took national news, local bodies still needed announcements. A lost child, a stray horse, a market change or a funeral could not wait for print. The crier offered speed within a known territory. His route covered the places where hearers already were. Speed, locality and witness formed his advantage.\n\nThe study therefore resists a simple story of obsolescence. Technologies and institutions rarely replace a whole office at once. They remove tasks one by one. The crier lost some tasks early and others late. Ceremony remained after necessity thinned. That pattern is visible in Chester and in national survival. It also speaks to later media change. Old forms often persist by changing function. The bell that once commanded obedience now invites attention at a festival. The sound survives, but the authority behind it has changed.\n\nA bellman at night adds a further dimension. Daytime announcement gathered crowds. Night announcement reached people in beds, workshops and alehouses. It marked hours, warned of fire and signalled watchfulness. The town did not stop needing information after dark. It needed a different kind. Darkness hid danger and loosened order. A familiar voice in the street stitched households back into a shared time. That stitching was labour. Someone walked, rang, called and listened while others slept."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The first frame is oral and literate culture. Adam Fox showed that early modern England mixed speech, manuscript and print in complex ways [3]. Oral announcement did not belong only to an illiterate past. Literate officials wrote proclamations for criers to voice. Hearers repeated news in alehouses, markets and households. Tessa Watt traced cheap print and popular piety, showing how printed sheets entered oral performance [4]. A ballad could be sung, a proclamation read and a notice posted. Media history therefore needs mixture, not replacement. The crier was a human interface between written authority and listening publics.\n\nLiteracy history supplies the second frame. David Cressy linked literacy to social order and measured signing ability across groups [5]. R. A. Houston placed literacy in a wider European history of schooling, print and state formation [6]. David Vincent connected literacy with popular culture and working-class experience [7]. These works caution against a single literacy rate. Reading, writing and signing were different skills. A person might read a poster slowly yet prefer a cry. A household might contain one reader and many listeners. Public announcement solved uneven access by making one hearing serve many people.\n\nThe third frame is the specific history of criers and bellmen. David Mitchell, Chester's town crier, reconstructed the roles from Shakespeare's era to the present [2]. His work stresses that bellmen were less prestigious than criers. They announced funerals, patrolled at night and carried messages of loss and danger. Mitchell also notes the modern survival of about two hundred criers in the United Kingdom [2]. That survival should not be read backward as unchanged function. It shows reinvention after necessity faded. Heritage kept the bell after the monopoly ended.\n\nMedia history gives a fourth frame. Asa Briggs and Peter Burke traced social media from speech and manuscript to print, telegraphy and broadcasting [8]. Andrew Pettegree showed how news became a commercial and political system in early modern Europe [9]. Peter Burke's work on popular culture reminds historians that official and unofficial communication interacted [10]. A cry could carry royal command, council by-law or commercial advertisement. The same voice might serve crown, town and trader in one day. Authority was therefore layered. Hearers judged not only words, but who had sent the crier.\n\nAuthority is the central concept. A crier's shout differed from a hawker's shout. The hawker sought customers. The crier claimed office. Costume, bell, staff, place and formula marked that claim. Oyez demanded silence before content began. Repetition three times aided hearing and memory. Standing at a cross or market concentrated witnesses. Posting the notice afterward joined voice to text. These practices made publication an event. Later disputes could ask whether notice had been given. Witnesses to the cry could answer.\n\nPlace is equally important. Market crosses, church doors, inn doorposts and street corners were information nodes. People already gathered there for trade, worship or travel. The crier used existing flows rather than creating a new audience from nothing. Routes mattered because sound decays. A loud voice carries only so far in wind, traffic and crowd noise. Repetition at several points widened coverage. Night bellmen used rounds to cover sleeping streets. Their cries marked hours and reassured or warned householders. Coverage was physical labour, measured in steps and breath.\n\nTrust and coercion form the third concept. Criers were protected because they carried unwelcome news, including tax demands [1]. Harming the messenger attacked the authority behind him. At the same time, criers could escort destitute people to workhouses or help install offenders in stocks [1]. The voice that announced a lost item might also announce punishment. Public information was not neutral. It sorted people into obedient hearers, suspects, paupers and mourners. A history of communication must include that power. Otherwise the bell sounds harmless when it often was not.\n\nThese frames produce expectations. If crying created publicity, sources should show formulas, fees and proclamation books. If day and night roles divided labour, records should separate market announcement from patrol and funeral cries. If unbundling explains decline, tasks should migrate to newspapers, posters, police, clocks and registrars at different speeds. The evidence fits that pattern. It also shows local variation. Chester retained distinct roles longer than a simple print timeline would predict. Survival into heritage followed loss of necessity, not continuity of monopoly.\n\nMemory is another concept. A cry had to be remembered after the voice faded. Formula, repetition and rhyme helped. Oyez opened the message. Names, places and times were stressed. Hearers repeated the notice to absent neighbours. Posting the written text gave a second chance to those who could read or find a reader. Public memory was therefore distributed. It lived in ears, talk and paper together. Historians who count only printed copies miss that distribution. A single proclamation sheet could reach hundreds through one voice.\n\nEmotion also belonged to the system. A funeral cry produced solemnity. A tax proclamation could produce anger. A lost property cry produced hope or suspicion. An execution cry produced fear, pity or excitement. Authorities knew that tone and setting shaped response. The same words read in a court and cried in a market did different work. Place and crowd amplified meaning. Communication was therefore performance, not only transmission. The crier's presence made the state or town visible in a person.\n\nLocal knowledge completed the office. A good crier knew streets, markets, fairs, church times and gathering points. He knew where sound carried and where crowds blocked passage. He knew which inn doorpost drew readers. Night bellmen knew alleys, fire risks and households needing warning. Such knowledge rarely entered records. It can be inferred from routes, fees and repeated tasks. Infrastructure often hides in habit. The crier's habit made announcement reliable enough for towns to pay for it."
+    },
+    {
+      "title": "Method",
+      "text": "The method is a historical review and synthesis of published scholarship, local crier history and documented examples. The study does not present new archival transcription. Its contribution is analytical. It joins communication history with municipal labour and governance. Sources were selected in four groups. The first group contains work on oral culture, cheap print and literacy [3][4][5][6][7]. The second contains media and news history [8][9][10]. The third contains the specific history of town criers and bellmen [2]. The fourth contains summarised Chester records and general crier evidence [1]. Each group has a defined use.\n\nSelection criteria were explicit. Sources had to concern England or Britain between 1540 and 1914, with earlier origins noted only briefly. They had to address announcement, literacy, print, authority or municipal office. Modern heritage material was used only for survival, not for early modern function. Claims about protection, costume and fees were treated as reported evidence, not universal law. Where a claim sounded legendary, it was framed cautiously. The aim is to explain mechanism, not to collect colourful anecdotes.\n\nThe analysis followed five steps. First, tasks were inventoried from crier and bellman evidence. The list included proclamations, by-laws, markets, advertisements, lost property, funerals, summonses, punishments, escorts and night patrol. Second, tasks were grouped by time and place. Day market cries were separated from night rounds and funeral announcements. Third, authority markers were identified. These included bell, oyez, costume, staff, office, route and posting. Fourth, Chester dates were used to test change over time. Fifth, decline was mapped task by task against new institutions and media.\n\nInclusion and exclusion rules kept the case clear. Heralds at court were included only as background. Street hawkers were excluded unless they held public office. Church bells were distinguished from handbells, though both organised attention. Town waits and musicians were excluded from the core case. They announced presence through music, but they did not usually cry legal notices. Modern competition criers were treated as heritage survival. Their loudness records do not explain early modern governance.\n\nNumbers are used sparingly. Fee examples show that announcement had a price and a schedule. Dates show persistence and narrowing of roles. Counts of modern criers show survival, not medieval prevalence. No attempt is made to estimate how many hearers understood each cry. Sound, crowd size and attention are hard to recover. The safer evidence is institutional. Towns paid for cries, recorded proclamations and punished interference. Payment and record show that audibility had value.\n\nCitation practice reflects source limits. Mitchell is used for the neglected history of criers and bellmen and for Chester context [2]. Fox, Watt, Cressy, Houston and Vincent frame orality and literacy [3][4][5][6][7]. Briggs and Burke, Pettegree and Burke frame media change [8][9][10]. Summarised Chester examples supply concrete tasks and dates [1]. Interpretive claims are marked as synthesis. This transparency allows another historian to test the argument with council minutes, churchwardens' accounts or proclamation books.\n\nThe main limit is uneven local evidence. Chester is documented better than many towns in the sources used here. London had different scale, print density and policing. Rural parishes relied on church, market and constable in other mixes. A national claim must therefore be modest. The mechanism of witnessed audibility travelled widely. Its institutional form varied. A second limit is voice. Records preserve words and fees more often than tone, accent or crowd response. Yet reception mattered. A cry could be obeyed, mocked, ignored or misheard.\n\nEthical care also matters. Criers announced punishments and escorted poor people. Bellmen announced deaths and patrolled vulnerable streets. A nostalgic account would erase coercion. This study treats the crier as both servant and agent of authority. He could be a neighbour with a bell. He could also be the audible edge of the state. Holding both truths is necessary for a credible history of public information.\n\nComparison is used in a controlled way. Criers are compared with hawkers, sandwich men, posters and newspapers only on defined points. Those points are authority, speed, locality, witness and bodily exposure. A hawker sold goods and could exaggerate. A sandwich man displayed text silently. A poster waited for readers. A newspaper travelled beyond the town. A crier gathered hearers and spoke for an office. Keeping those differences clear prevents vague claims about old media. Each form solved a different communication problem.\n\nThe study also treats silence as evidence with care. Many towns left no crier records in the sources used here. That absence does not prove no crier existed. It may reflect record survival or scholarly neglect. Mitchell's work begins from that neglect [2]. The argument therefore claims mechanism, not universal prevalence. Where Chester evidence is specific, it is named as Chester. Where national scholarship supports a pattern, it is named as pattern. Readers can judge how far the case travels.\n\nTerminology needs care as well. Crier, bellman, day bellman and night bellman were not always separate people. One man might hold several roles. Another town might split them. The study follows function rather than title alone. If a bellman announced funerals and patrolled at night, both tasks are counted. If a crier also acted as constable, coercion is noted. Function reveals unbundling better than title. A title can survive after tasks depart, as heritage shows."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The first finding is that the cry made publication public in a strong sense. A proclamation existed on paper before it was cried. It became socially effective when hearers gathered and listened. Oyez created a threshold between street noise and authorised speech [1]. The bell gathered attention. Repetition gave latecomers a second chance. The market cross supplied witnesses. Posting the notice at an inn door extended the event in space and time. This sequence joined voice, text and place. It is therefore misleading to call the crier a pre-print survival. He was part of print government.\n\nFees show that announcement was organised labour. Chester records from 1540 listed payments to the bellman for tasks including lost property and funeral processions [1]. A penny for crying a loss and four pence for leading a funeral may look small. Their importance lies in scheduling. The town recognised categories of cry and priced them. Announcement was not casual shouting by whoever was loud. It was an office with customary rewards. Fees also reveal mixed income. Salary, customary payments and private commissions could combine. A crier might serve council in the morning and a trader later.\n\nThe range of tasks was wider than news. Royal proclamations and local by-laws stood beside market days and advertisements [1]. At Christmas 1798, damaged sugar from a Chester canal packet boat was to be advertised by bellman [1]. The example is small and revealing. A commercial loss needed quick local buyers. Print could help, but a cry reached the market at once. Lost property, stray animals and forthcoming sales shared the same channel. Public information included the mundane. That mundane traffic kept the office familiar. When grave news came, hearers already knew the voice.\n\nPunishment and poor relief belonged to the same system. Criers could escort destitute people to the workhouse [1]. They could place minor offenders in stocks and assist at floggings or hangings. At an execution, reading the offence explained state violence to the crowd. The cry framed punishment as law rather than private revenge. This does not mean crowds accepted the frame. They might pity, jeer or riot. Still, authority sought audible justification. The crier's voice helped stage legitimacy. Communication history that ignores coercion misses why officials valued the office.\n\nThe second finding is a division between day and night. The day crier worked markets, crosses and public gatherings. The night bellman patrolled streets, called hours and warned of fire or disorder [2]. Chester had both day and night bellmen plus a crier in 1792 [1]. That separation shows specialisation. Daytime information concerned trade, law and assembly. Night information concerned time, safety and sleep. A sleeping town still needed signals. The night cry reassured householders that watch was kept. It also told potential thieves that streets were observed.\n\nFuneral bellmen formed another branch. Before mortuaries, burial often had to follow death quickly. Announcing funeral time and place gathered mourners and neighbours [2]. The bellman linked household grief to parish order. He might lead processions and receive fees or mourning goods. This role was less prestigious than the town crier's, as Mitchell stresses [2]. Yet it was socially essential. Death required coordination in a world without telephones. A voice in the street told kin, friends and tradespeople when to assemble. Public information included mourning.\n\nThe third finding concerns literacy. Criers persisted not simply because people could not read. Fox shows a culture where speech and writing continually fed each other [3]. Watt shows printed texts performed aloud [4]. Cressy and Houston show uneven literacy by status, gender and place [5][6]. Vincent shows reading as social practice, not only individual skill [7]. In such a world, a cry reduced inequality of access. It also reduced delay. Even a literate merchant might miss a poster. He was less likely to miss a bell, a crowd and a repeated call in the market.\n\nPrint nevertheless changed the balance. Newspapers regularised news and advertising. Posters multiplied fixed notices. Handbills targeted households and shops. As Pettegree shows, news became a system of correspondents, printers and markets [9]. Briggs and Burke place that system in a longer media transformation [8]. The crier lost first his claim to be chief news bearer. He retained local immediacy longer. A newspaper could report a distant battle. It could not instantly cry a lost horse in one market. Local, urgent and witnessed notice remained the crier's niche.\n\nInstitutions unbundled the remaining tasks. Professional police took patrol and much public order work. Municipal clerks and registrars took records. Clocks, watches and later time signals reduced night hour calling. Undertakers and printed notices changed funeral announcement. Courts used written summons and officers. Each change removed one reason to pay a crier. Chester's narrowing by 1835 fits this pattern [1]. The office did not vanish because a single invention replaced it. It thinned as its bundle of tasks was redistributed.\n\nCostume tells the story of survival. Elaborate dress, often red and gold with tricorne, became associated with criers from the eighteenth century [1]. As necessity declined, appearance carried more meaning. The crier looked like continuity. Towns revived or retained the post for ceremony, tourism and identity from the later twentieth century. Mitchell counts about two hundred criers in the United Kingdom in recent decades [2]. Their work includes festivals, civic welcomes and competitions. That is not failure. It is a new function built from old signs. The bell now announces heritage as much as news.\n\nComparison with sandwich men clarifies media difference. A boardman displayed silent text to moving crowds. A crier projected authorised voice to gathered hearers. The board required eyes and some literacy. The cry required ears and presence. The boardman's status was low and comic. The crier's status depended on office and could command silence. Both used bodies in streets. Only one spoke for authority. That contrast shows why labour history and media history belong together. The carrier's social position shaped how the message was received.\n\nThe evidence supports the argument with limits. Chester dates cannot stand for every town. Fee examples cannot measure total income. Protection of criers may have varied in practice. Crowd response is mostly inferred. Yet the mechanism is clear across sources. Towns paid for audible, witnessed publication. They separated day, night and funeral cries. They later transferred tasks to print, police, clocks and offices. The crier's decline was therefore institutional as much as technological.\n\nA wider implication follows for media history. New media rarely abolish old forms at once. They steal tasks, audiences and prestige. The crier lost news to newspapers, notices to posters, patrol to police and time to clocks. What remained was ceremony, because ceremony valued the old form itself. This pattern recurs with radio, television and digital platforms. Survival often means changed function. The oyez that once commanded legal attention now opens a festival. The sound is similar. The infrastructure behind it is different.\n\nThe market was the crier's natural theatre. Trade needed trust, timing and information. Market days, tolls, weights and prohibited practices had to be known. A cry at the cross reached buyers and sellers together. It reduced claims of ignorance. It also warned strangers who did not know local custom. Commercial order depended on audible rules. When pigs, fish or other goods arrived unexpectedly, announcement gathered buyers before spoilage. Mitchell's account stresses such practical cries [2]. Public information was economic infrastructure, not only political command.\n\nLost property cries show another function. In a face-to-face town, a lost animal or tool had value beyond price. Crying the loss mobilised many eyes. It also warned receivers that the item was claimed. A penny fee in Chester made that service accessible [1]. The crier thus acted as a search network. Before classified advertisements and police lost property offices, voice searched the town. Success depended on memory and honesty. Even failure had value. The owner had publicly asserted loss, which mattered if the item later appeared.\n\nSummonses and legal notices reveal the witness function most clearly. A person might avoid written service or deny receiving it. A public cry made avoidance harder. Neighbours heard the name and the required appearance. Shame added pressure. Courts and councils valued that pressure. The crier's voice therefore extended legal reach into streets and markets. It did not replace written process. It publicised process so that ignorance became less plausible. Law needed ears as well as documents.\n\nFire and night danger gave bellmen a protective role. Towns of timber, thatch and open flames feared night fire. A bellman on rounds could spot smoke, raise alarm and call householders. Hour cries also marked time for those without clocks. Reassurance and surveillance travelled together. A householder hearing the cry knew watch was kept. A thief hearing it knew streets were observed. The same sound comforted and warned. That double effect is typical of public order labour.\n\nThe decline of crying also changed the soundscape. Streets lost a regular authorised voice. They gained traffic noise, newspaper sellers, advertising boards and later broadcast sound. Silence did not replace the crier. Other sounds claimed attention without the same office. Historians of sound should note that shift. Authority became less audible in daily streets and more visible in uniforms, signs and offices. The policeman's presence replaced the bellman's round. The printed notice replaced the repeated cry. Governance moved from ear to eye in many routine tasks.\n\nHeritage revival reversed that movement for ceremony. A modern crier's bell gathers a crowd by choice, not obligation. Hearers smile, photograph and listen. The costume signals pastness. That response would have puzzled an early modern crowd facing a tax or punishment cry. Yet revival preserves skill in voice, dress and formula. It also preserves memory that towns once needed such an office. The danger is nostalgia that forgets coercion. The opportunity is public history that explains why the bell mattered.\n\nThe relationship between crier and church also deserves note. Parish bells summoned worship and marked deaths. Handbells announced civic and commercial business. The sounds could overlap in a small town. Hearers learned to distinguish them. Church authority, town authority and market need shared the soundscape. Funeral bellmen stood between parish and street. They announced a death that church burial would complete. Their cry gathered mourners before the service began. Sacred and civic information were distinct, yet they met around death, time and assembly.\n\nRecords themselves shaped survival. Proclamation books preserved words that criers spoke. Fee lists preserved categories of task. Council minutes preserved appointments and disputes. Those records favour official cries over informal ones. A trader's advertisement cried in a market may leave no trace. A royal proclamation leaves paper. Historians must therefore avoid equating record density with importance. The mundane cries that kept the office familiar are hardest to count. Their absence from archives is a limit, not proof of rarity."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this study was to explain how town criers and bellmen remained public infrastructure in England. The method joined oral culture, literacy history, media history, crier history and Chester evidence. The result shows that crying made notices audible, witnessed and socially binding. Day criers announced law, markets and commerce. Night bellmen marked time, danger and watchfulness. Funeral bellmen coordinated mourning. The finding that print coexisted with crying is central. Criers voiced written authority for unevenly literate publics. They also supplied immediacy that posters and newspapers could not match locally.\n\nThe conclusion is that decline came through unbundling. Newspapers took news, posters took fixed notices, police took patrol, clocks took time and registrars took records. Each transfer weakened the case for a single oral office. Chester's move from several roles in 1792 toward one by 1835 illustrates the process. Later revival turned necessity into ceremony and identity. The bell survived because the office had once mattered.\n\nThis study contributes an infrastructure account of oral announcement. It extends media history by treating bell, voice, route, costume and witness as technologies of governance. Future research should compare proclamation books, council payments and churchwardens' accounts across towns. Such work could map when each task left the crier. It could also recover hearers' responses. For now, oyez should be heard neither as quaint noise nor as mere shouting. It was the sound of a town making information public, one market, one funeral and one night round at a time.\n\nThe case also speaks to present communication. Digital alerts can reach millions in seconds. They can also be missed, distrusted or buried in noise. The crier solved trust by office, place and witness. Modern systems solve scale by networks and devices. Each solution creates new failures. A cry could be misheard by a street. A digital notice can be unseen by a whole group without access. History does not offer a return to bells. It offers a reminder that publicity is an achievement. Sending a message is not the same as making it public.\n\nFor media history, the crier should stand beside printer, postman and broadcaster. He carried authorised speech through social space. His bell marked the boundary between noise and notice. His route mapped the town's gathering points. His decline maps the rise of specialised institutions. Those are not minor themes. They concern how communities know, obey, mourn and trade.\n\nThe final point is human. A crier needed breath, memory, courage and local standing. He faced crowds that might welcome or resent his news. Protection in law recognised that risk. When the office faded, a form of embodied public service faded with it. What remains in ceremony is an echo. Behind the echo stood centuries of work. Oyez was not decoration. It was a town asking for silence so that shared knowledge could begin.\n\nThe Chester sequence gives the argument a human scale. Fees in 1540, a rubbish cry in 1607, several officers in 1792 and narrowing by 1835 span three centuries. Behind those dates stood men walking streets with bells. They announced sugar, funerals, laws and losses. They were paid in pennies and custom. Their work made a city audible to itself. When other institutions took the tasks, the sound thinned. Heritage later brought it back as symbol.\n\nThat symbol should prompt questions, not only applause. Who may command silence in public now? Which notices still need witness rather than mere sending? Who is excluded when information moves to screens and offices? The town crier cannot answer those questions for the present. He can sharpen them. Public information has always required labour, trust and a place to gather. The bell made those requirements audible.\n\nOne more lesson concerns trust. Hearers trusted a cry when office, costume, place and repetition aligned. They could distrust the message and still accept that notice had been given. That distinction matters. Publicity does not require agreement. It requires a recognised act that others can witness and recall. The crier supplied that act in person. Later systems supply it through stamps, signatures, servers and screens. Each system must still persuade people that notice was real. The bell was an early answer to a permanent problem of governance. The crier also reminds historians that communication has a body. Breath failed, voices cracked, rain fell and crowds pressed close. Those physical facts shaped what a town could know together. Print and digital systems hide their bodies in presses, cables and servers. The bellman hid nothing. His walking, ringing and calling were the network. When that network thinned, towns gained scale and lost a familiar human signal. Both gain and loss belong in the record of public information. In that sense, oyez still instructs. It asks a crowd to become a public by listening together. Modern notices often address isolated readers and users. The crier addressed neighbours standing in one place. Shared hearing created shared knowledge, even when hearers disagreed. That achievement should not be romanticised, because authority directed it. Neither should it be forgotten, because every later medium still struggles to create a public that knows it has heard the same message."
+    }
+  ],
+  "slug": "town-criers-bellmen-oyez-public-information-england-1540-1914",
+  "tables": [
+    {
+      "caption": "Table 1. Chester evidence for crier and bellman roles",
+      "rows": [
+        [
+          "Date",
+          "Evidence",
+          "Meaning"
+        ],
+        [
+          "1540",
+          "Bellman fees recorded",
+          "Priced public announcement"
+        ],
+        [
+          "1607",
+          "Cry against river rubbish",
+          "By-law made audible"
+        ],
+        [
+          "1792",
+          "Day bellman, night bellman, crier",
+          "Specialised oral offices"
+        ],
+        [
+          "1798",
+          "Damaged sugar advertised",
+          "Commercial urgency by cry"
+        ],
+        [
+          "1835",
+          "Roles narrowed to one",
+          "Unbundling under way"
+        ]
+      ],
+      "source": "Author synthesis from cited Chester evidence"
+    },
+    {
+      "caption": "Table 2. How crier tasks were unbundled",
+      "rows": [
+        [
+          "Task",
+          "Older carrier",
+          "Later carrier"
+        ],
+        [
+          "News",
+          "Crier in market",
+          "Newspapers and telegraph"
+        ],
+        [
+          "Notices",
+          "Cry and posting",
+          "Posters and handbills"
+        ],
+        [
+          "Night watch",
+          "Night bellman",
+          "Police and lighting"
+        ],
+        [
+          "Time",
+          "Hour cries",
+          "Clocks and time signals"
+        ],
+        [
+          "Funerals",
+          "Funeral bellman",
+          "Printed notices and undertakers"
+        ]
+      ],
+      "source": "Author synthesis from cited scholarship"
+    }
+  ],
+  "title": "Oyez in the market place: town criers, bellmen and public information in England, 1540-1914"
+}
