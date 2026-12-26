@@ -1,12 +1,80 @@
 {
-  "approved": [],
-  "rejected": [],
+  "approved": [
+    {
+      "slug": "antikythera-mechanism-bronze-gears-calendars-planets-cosmos",
+      "title": "A portable cosmos in bronze: the Antikythera Mechanism, calendars, eclipses and planets",
+      "discipline": "History",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T13:59:00Z",
+      "published_long": "26 December 2026, 13:59 UTC (GMT)",
+      "abstract": "Objective: This study examines the Antikythera Mechanism, a corroded bronze astronomical calculator recovered from a shipwreck off Antikythera in 1901. It asks how Greek makers encoded the Sun, Moon, planets, calendars and eclipses in geared dials more than two thousand years ago. The method compares Derek de Solla Price's early reconstruction, X-ray tomography published in Nature, Alexander Jones's historical synthesis and the 2021 University College London model of the planetary cosmos. Results show that surviving fragments preserve thirty gearwheels, spiral Metonic and Saros dials, an Olympiad display and inscriptions describing a front cosmos. Period relations such as 462 years for Venus and 442 years for Saturn forced new thinking about epicyclic gearing. The conclusion argues that the mechanism joined Babylonian cycles, Greek geometry and skilled bronze craftsmanship in a portable cosmos. Its novel contribution separates secure evidence from reconstruction while explaining why each generation of imaging changed the historical question. That distinction protects wonder from exaggeration and shows ancient science as mathematical, mechanical and social at once.",
+      "keywords": [
+        "Antikythera Mechanism",
+        "Greek astronomy",
+        "bronze gears",
+        "Metonic cycle",
+        "Saros cycle",
+        "planetary periods"
+      ],
+      "code": "wSTtr4NdTLWU"
+    },
+    {
+      "slug": "boston-molasses-flood-tank-rivets-rheology-north-end-1919",
+      "title": "A brown-painted warning: the Boston molasses flood, tank failure and cold rheology, 1919",
+      "discipline": "History",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T13:59:00Z",
+      "published_long": "26 December 2026, 13:59 UTC (GMT)",
+      "abstract": "Objective: This study examines the Boston molasses flood of 15 January 1919, when a riveted steel tank in the North End released about 2.3 million gallons of molasses onto Commercial Street. It asks how a foodstuff stored for industrial alcohol became a lethal wave that killed twenty-one people and injured about 150. The method compares Stephen Puleo's archival history, engineering reassessments of the tank, fluid-dynamics research on cold molasses and centenary accounts of memory and regulation. Results show that thin, brittle steel, weak rivet holes, inadequate testing and ignored leaks left a safety margin far below the design claim. Warm molasses then spread as a dense gravity current, while rapid cooling raised viscosity and trapped victims during rescue. The conclusion argues that corporate haste, immigrant neighbourhood exposure and weak inspection converted a preventable tank failure into urban disaster. Its novel contribution joins tank metallurgy, molasses rheology, litigation and building regulation in one causal account of the flood. That integration explains both the first destructive minutes and the sticky hours that followed for rescuers, residents, horses, firefighters and cleanup crews across the North End.",
+      "keywords": [
+        "Boston molasses flood",
+        "North End",
+        "tank failure",
+        "rheology",
+        "industrial alcohol",
+        "building regulation"
+      ],
+      "code": "BAGMEHD3kyyq"
+    }
+  ],
+  "rejected": [
+    {
+      "file": "fishing-rights-disputes-boston-1300-1500.json",
+      "reasons": [
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: fishing-rights-disputes-boston-1300-1500 | discipline: History | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "triangle-shirtwaist-fire-locked-exits-asch-building-1911.json",
+      "reasons": [
+        "theme already published or too similar to published 'triangle-shirtwaist-fire-factory-laws-new-york-1911-1914' title 'Locked Doors in New York: The Triangle Shirtwaist Fire and Factory Law, 1911-1914' (title word overlap 45%/28%, must be under 40%; shared words: ['1911', 'fire', 'locked', 'shirtwaist', 'triangle']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: triangle-shirtwaist-fire-locked-exits-asch-building-1911 | discipline: History | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'triangle-shirtwaist-fire-factory-laws-new-york-1911-1914' title 'Locked Doors in New York: The Triangle Shirtwaist Fire and Factory Law, 1911-1914' (title word overlap 45%/28%, must be under 40%; shared words: ['1911', 'fire', 'locked', 'shirtwaist', 'triangle']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "zenu-canal-network-mompos-wetlands.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/8 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: zenu-canal-network-mompos-wetlands | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/8 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 226749,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-wSTtr4NdTLWU",
+    "Dragonfly-BAGMEHD3kyyq"
+  ]
 }
