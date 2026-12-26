@@ -1,8 +1,8 @@
 {
   "approved": [
     {
-      "slug": "benin-bronzes-looting-1897-restitution-ownership-museums",
-      "title": "The Benin Bronzes after 1897: looting, museum ownership and restitution",
+      "slug": "luddites-machine-breaking-textile-workers-england-1811-1816",
+      "title": "The Luddites reconsidered: machine-breaking, textile work and bargaining power",
       "discipline": "History",
       "bncc": "",
       "article_type": "review",
@@ -10,27 +10,95 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-26T20:00:00Z",
       "published_long": "26 December 2026, 20:00 UTC (GMT)",
-      "abstract": "The objective of this review is to explain how the Benin Bronzes moved from palace looting in 1897 to contested museum ownership and partial restitution after 2021. The method compares historical, legal, museological and scientific studies of the punitive expedition, dispersal through sale and gift, and recent returns to Nigeria. The evidence shows that the objects were neither ownerless curiosities nor neutral diplomatic gifts, because their removal followed military conquest and the exile of the Oba. Results also show disagreement about casualty figures, lawful title, customary ownership and the proper recipient of returned works. German, British, American and university decisions therefore followed different routes, even when they accepted a shared colonial origin. Scientific analysis of brass further connects the plaques to earlier Atlantic metal trade, without weakening the specific history of seizure. The conclusion is that restitution is strongest when provenance, Edo customary authority, Nigerian state claims and diasporic memory are distinguished rather than collapsed. Therefore, the contribution is a novel layered framework for museum ownership that separates seizure, title, custody, access and repair. Such separation clarifies why returning objects can be historically necessary while still leaving governance questions open.",
+      "abstract": "The objective of this review is to explain Luddite machine-breaking in England between 1811 and 1816 as a response to wages, skill, product quality and bargaining power rather than simple hatred of technology. The method compares labour history, economic history, regional studies and Luddite writings from Nottinghamshire, Lancashire and Yorkshire. The evidence shows selective attacks on frames, looms and cropping machines linked to employers who cut rates, used unskilled labour or produced inferior goods. Results also show differences among hosiery, cotton and woollen districts, so a single national movement is misleading. State repression, food prices, war and weak union rights shaped the turn to secrecy and violence. Later uses of Luddite as an insult for technophobia distort that history and weaken present debates about automation. The conclusion is that machine-breaking was a bargaining tactic under constrained institutions, although it could intimidate workers and destroy livelihoods. Therefore, the contribution is a framework separating machinery, employment relations, skill, quality and state power in the history of technological change.",
       "keywords": [
-        "Benin Bronzes",
-        "restitution",
-        "colonial looting",
-        "museum ownership",
-        "Edo heritage",
-        "provenance"
+        "Luddites",
+        "machine-breaking",
+        "textile workers",
+        "industrialization",
+        "collective bargaining",
+        "automation"
       ],
-      "code": "bjl9VtAsmCIF"
+      "code": "jjExypg42EjS"
+    },
+    {
+      "slug": "palmares-quilombo-zumbi-maroon-state-brazil-1605-1695",
+      "title": "Palmares and Zumbi: a maroon state, colonial war and Afro-Brazilian memory",
+      "discipline": "History",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T20:00:00Z",
+      "published_long": "26 December 2026, 20:00 UTC (GMT)",
+      "abstract": "The objective of this review is to explain Palmares as a maroon state formed through flight from slavery, African and Indigenous knowledge, farming, defence and diplomacy in colonial Brazil. The method compares historical, archaeological, anthropological and cultural studies of the settlements in the Serra da Barriga, their leaders Ganga Zumba and Zumbi, and their destruction in 1694 and 1695. The evidence shows a durable Afro-Brazilian polity rather than a temporary camp of fugitives. Results also show that population estimates, political structure and cultural composition remain debated because most written sources came from colonial enemies. Archaeology and recent research on Indigenous participation complicate older images of a purely African republic. Heritage politics after abolition transformed Zumbi into a national symbol of Black resistance, while local communities still contest land and recognition. The conclusion is that Palmares should be read through both state formation under slavery and memory after destruction. Therefore, the contribution is a novel framework linking resistance, subsistence, warfare, negotiation and commemoration without reducing the quilombo to a single hero.",
+      "keywords": [
+        "Palmares",
+        "Zumbi",
+        "quilombo",
+        "maroon state",
+        "colonial Brazil",
+        "Afro-Brazilian memory"
+      ],
+      "code": "k8W1IvGjkoq8"
     }
   ],
-  "rejected": [],
+  "rejected": [
+    {
+      "file": "great-zimbabwe-stone-enclosures-indian-ocean-trade.json",
+      "reasons": [
+        "already published as Dragonfly-nohR0bGnEuih; redundant inbox copy removed"
+      ]
+    },
+    {
+      "file": "mongol-yam-relay-stations-imperial-communications.json",
+      "reasons": [
+        "already published as Dragonfly-4f2qzLAiIW8Y; redundant inbox copy removed"
+      ]
+    },
+    {
+      "file": "seneca-falls-declaration-sentiments-womens-rights-1848.json",
+      "reasons": [
+        "PDF missing title: expected text \"Seneca Falls in 1848: declaration, coverture and the naming of women's rights\" not found in extracted PDF text"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: seneca-falls-declaration-sentiments-womens-rights-1848 | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF missing title: expected text \"Seneca Falls in 1848: declaration, coverture and the naming of women's rights\" not found in extracted PDF text\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "sogdian-merchants-silk-road-letters-dunhuang.json",
+      "reasons": [
+        "already published as Dragonfly-tTGsbA3wQvXc; redundant inbox copy removed"
+      ]
+    },
+    {
+      "file": "tax-farming-contracts-derry-1550-1750.json",
+      "reasons": [
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: tax-farming-contracts-derry-1550-1750 | discipline: History | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "timbuktu-manuscripts-saharan-scholarship-mali-songhai.json",
+      "reasons": [
+        "already published as Dragonfly-EEbzctJTOX2j; redundant inbox copy removed"
+      ]
+    },
+    {
+      "file": "vaccination-campaign-delivery-stirling-1830-1914.json",
+      "reasons": [
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: vaccination-campaign-delivery-stirling-1830-1914 | discipline: History | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 44788,
+  "batch_inbox_bytes": 411933,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-bjl9VtAsmCIF"
+    "Dragonfly-jjExypg42EjS",
+    "Dragonfly-k8W1IvGjkoq8"
   ]
 }
