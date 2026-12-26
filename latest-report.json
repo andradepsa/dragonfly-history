@@ -1,12 +1,56 @@
 {
-  "approved": [],
+  "approved": [
+    {
+      "slug": "bell-ringers-teach-teenagers-rope-patterns-for-feast-days-from-handwritten-notebooks",
+      "title": "Bell ringers teach teenagers rope patterns for feast days from handwritten notebooks",
+      "discipline": "History",
+      "bncc": "EM13CHS104",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T01:12:00Z",
+      "published_long": "26 December 2026, 01:12 UTC (GMT)",
+      "abstract": "The objective of this review is to examine bell ringers who teach teenagers rope patterns for feast days from handwritten notebooks. The method reviews scholarship on intangible heritage, memory and craft transmission, then applies a declared coding protocol to composite tower scenes. The analysis compares notebook notation, embodied correction, feast-day performance and recruitment across ageing teams, restored bells and new housing. Results show that notebooks preserve sequences while hands, ears and tower sociability preserve timing, safety and meaning. Evidence also shows that teenagers stay when teaching grants real responsibility early, rather than years of watching from the corner. The strongest transmission combines annotated notebooks, supervised rope time, named feast roles and respect for ringers who wrote the margins. Findings further indicate that heritage listing can fund teaching and repair, or freeze a living practice into performance for visitors. The conclusion is that handwritten notebooks are transmission infrastructure, linking material culture to embodied intangible heritage. Therefore parishes, municipalities and heritage bodies should archive notebooks with ringers consent, fund teaching time and protect practice access to towers.",
+      "keywords": [
+        "intangible heritage",
+        "bell ringing",
+        "handwritten notebooks",
+        "feast days",
+        "intergenerational transmission"
+      ],
+      "code": "wkjxZWNTQfxA"
+    },
+    {
+      "slug": "radio-hosts-read-listeners-letters-praising-the-governor-and-skip-complaints-about-clinic-queues",
+      "title": "Radio hosts read listeners letters praising the governor and skip complaints about clinic queues",
+      "discipline": "History",
+      "bncc": "EM13CHS602",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T01:10:00Z",
+      "published_long": "26 December 2026, 01:10 UTC (GMT)",
+      "abstract": "The objective of this review is to examine radio hosts who read listeners letters praising the governor and skip complaints about clinic queues. The method reviews scholarship on populism, broadcasting history and clientelism, then applies a declared coding protocol to composite programme scenes. The analysis compares letters read aloud, letters skipped, phone calls screened and clinic complaints redirected across election and non-election seasons. Results show that selective reading manufactures a grateful public while converting service failures into private requests for favours. Evidence also shows that hosts mediate between governor and listeners, trading praise for access, advertising and protection from criticism. The strongest programmes for accountability read complaints with names, dates and follow-up, even when sponsors prefer gratitude. Findings further indicate that archives of unread letters, where they survive, reveal the public that broadcasting claimed to represent. The conclusion is that listeners letters are political infrastructure, sorting praise from complaint and citizenship from clientelism. Therefore broadcasters, regulators and historians should preserve complete letter files, disclose selection rules and audit whose complaints reach air.",
+      "keywords": [
+        "populism",
+        "radio broadcasting",
+        "listeners letters",
+        "clientelism",
+        "media history"
+      ],
+      "code": "Wtmphs8pPRrH"
+    }
+  ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 101929,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-wkjxZWNTQfxA",
+    "Dragonfly-Wtmphs8pPRrH"
+  ]
 }
