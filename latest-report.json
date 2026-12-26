@@ -1,12 +1,66 @@
 {
-  "approved": [],
-  "rejected": [],
+  "approved": [
+    {
+      "slug": "timbuktu-sankore-manuscripts-songhai-scholarship-book-trade",
+      "title": "Manuscripts of Timbuktu: Sankore scholarship, family libraries and the book trade",
+      "discipline": "History",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T20:36:00Z",
+      "published_long": "26 December 2026, 20:36 UTC (GMT)",
+      "abstract": "The objective of this study is to explain how Timbuktu manuscripts sustained Sankore scholarship, family libraries and a trans-Saharan book trade under Mali and Songhai. The method is a comparative analysis of chronicles, manuscript catalogues, colophons, ownership notes and scholarship on Arabic learning in West Africa. The results show that books moved through copying, teaching, inheritance, sale and caravan transport rather than resting in one central library. Evidence indicates that Sankore, Djinguereber and Sidi Yahya mosques anchored networks of teachers whose students carried texts to desert and savanna towns. Paper, ink, bindings and marginal notes therefore recorded both knowledge and family status across centuries of political change. The conclusion is that Timbuktu endured as a scholarly city because households protected portable libraries when empires, invasions and colonial rule threatened public institutions. This contribution offers a novel account of manuscript survival and extends debate beyond famous gold and salt caravans alone.",
+      "keywords": [
+        "Timbuktu manuscripts",
+        "Sankore scholarship",
+        "family libraries",
+        "trans-Saharan book trade",
+        "Songhai"
+      ],
+      "code": "wvMX3cHh4oAH"
+    }
+  ],
+  "rejected": [
+    {
+      "file": "great-stink-1858-bazalgette-sewers-thames-pollution-london-sanitation.json",
+      "reasons": [
+        "already published as Dragonfly-9t7UBCzUbOp3; redundant inbox copy removed"
+      ]
+    },
+    {
+      "file": "hamburg-cholera-1892-elbe-water-merchant-government-filtration.json",
+      "reasons": [
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/10 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[3]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)",
+        "duplicate slug 'hamburg-cholera-1892-elbe-water-merchant-government-filtration' (already published or in this batch as 'Hamburg Cholera in 1892: Elbe Water, Merchant Government and Delayed Filtration in a Port City'); use a different slug/topic or controlled republish with republish=true and the same code",
+        "theme already published or too similar to published 'hamburg-cholera-1892-elbe-water-merchant-government-filtration' title 'Hamburg Cholera in 1892: Elbe Water, Merchant Government and Delayed Filtration in a Port City' (title word overlap 100%/100%, must be under 40%; shared words: ['1892', 'cholera', 'city', 'delayed', 'elbe', 'filtration', 'government', 'hamburg', 'merchant', 'port', 'water']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "abstract too similar to published 'hamburg-cholera-1892-elbe-water-merchant-government-filtration' (abstract similarity 1.00, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: hamburg-cholera-1892-elbe-water-merchant-government-filtration | discipline: History | article_type: case-study\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/10 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[3]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n2. duplicate slug 'hamburg-cholera-1892-elbe-water-merchant-government-filtration' (already published or in this batch as 'Hamburg Cholera in 1892: Elbe Water, Merchant Government and Delayed Filtration in a Port City'); use a different slug/topic or controlled republish with republish=true and the same code\n3. theme already published or too similar to published 'hamburg-cholera-1892-elbe-water-merchant-government-filtration' title 'Hamburg Cholera in 1892: Elbe Water, Merchant Government and Delayed Filtration in a Port City' (title word overlap 100%/100%, must be under 40%; shared words: ['1892', 'cholera', 'city', 'delayed', 'elbe', 'filtration', 'government', 'hamburg', 'merchant', 'port', 'water']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n4. abstract too similar to published 'hamburg-cholera-1892-elbe-water-merchant-government-filtration' (abstract similarity 1.00, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "joseon-sillok-veritable-records-historiography-kingship-1392-1910.json",
+      "reasons": [
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/10 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: joseon-sillok-veritable-records-historiography-kingship-1392-1910 | discipline: History | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/10 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "wampum-belts-covenant-chain-haudenosaunee-diplomacy-1677-1755.json",
+      "reasons": [
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: wampum-belts-covenant-chain-haudenosaunee-diplomacy-1677-1755 | discipline: History | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 221649,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-wvMX3cHh4oAH"
+  ]
 }
