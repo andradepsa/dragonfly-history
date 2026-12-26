@@ -1,35 +1,35 @@
 {
   "approved": [
     {
-      "slug": "vietnam-war-and-anti-colonial-struggle",
-      "title": "Vietnam War and Anti-Colonial Struggle: Decolonisation and Guerrilla War Reconsidered",
+      "slug": "tinsmiths-repair-enamel-mugs-at-a-market-stall-piled-with-dented-kettles",
+      "title": "Tinsmiths repair enamel mugs at a market stall piled with dented kettles",
       "discipline": "History",
       "bncc": "",
-      "article_type": "research",
+      "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-20T11:47:00Z",
-      "published_long": "20 December 2026, 11:47 UTC (GMT)",
-      "abstract": "The objective of this article is to examine Vietnam War and Anti-Colonial Struggle in Vietnam during the 1946 to 1975, with attention to guerrilla war and superpower intervention. The method combines critical review of scholarship with analysis of private letters, tax registers and comparative testimony from Saigon and Dien Bien Phu. The results demonstrate that guerrilla war depended on negotiation under unequal authority rather than command alone. The article also asks how later memory simplified Vietnam War and Anti-Colonial Struggle and what that simplification concealed. Keywords of the argument, decolonisation, guerrilla war and superpower intervention, are defined from practice rather than imposed from theory. Comparison across Vietnam guards against generalising from a single town, court or archive. The chronology runs through 1946 CE, 1954 CE and 1975 CE, each treated as a test of wider claims. The conclusion accordingly contributes a fresh framework for teaching and researching Vietnam War and Anti-Colonial Struggle beyond heroic or declinist narratives. Testimony from private letters and diplomatic correspondence pulls in distinct directions, which is precisely why decolonisation needs careful definition here.",
+      "published_at": "2026-12-26T02:21:00Z",
+      "published_long": "26 December 2026, 02:21 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how tinsmiths repair enamel mugs at a market stall piled with dented kettles. The method reviews research on material culture, craft skill and repair economies, then reads declared composite market scenes across one trading day. The result shows that a patched mug carries far more than hot tea. Evidence shows that solder, rivets, handle wire and hammered dents record household budgets, taste, migration and the value placed on keeping familiar objects in service. The conclusion is that repair stalls are archives of everyday life, written in metal rather than on paper. Therefore the article contributes a novel reading of the tinsmith stall as a place where historians can study consumption, poverty, ingenuity and care together. It concludes that when cheap replacements erase repair trades, societies lose both practical skill and a visible record of how ordinary people endured scarcity. The review also compares kettle mending, shoe repair and radio fixing, showing why each trade preserves different memories of work, family and neighbourhood obligation.",
       "keywords": [
-        "vietnam war and anti-colonial struggle",
-        "decolonisation",
-        "guerrilla war",
-        "superpower intervention",
-        "vietnam"
+        "tinsmiths",
+        "enamel mugs",
+        "material culture",
+        "repair history",
+        "market stall"
       ],
-      "code": "FrvABWHd3YCY"
+      "code": "Qd6YTy3xYl5H"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 42860,
+  "batch_inbox_bytes": 46332,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-FrvABWHd3YCY"
+    "Dragonfly-Qd6YTy3xYl5H"
   ]
 }
