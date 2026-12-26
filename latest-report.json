@@ -1,20 +1,77 @@
 {
-  "approved": [],
-  "rejected": [
+  "approved": [
     {
-      "file": "agadez-bilma-taghlamt-salt-caravans.json",
-      "reasons": [
-        "title too similar to published 'zanzibar-ivory-caravans-omani-merchants-elephants-1820-1890' (title word overlap 50%/24%, must be under 50%; shared words: ['and', 'caravans', 'the', 'to']); choose a genuinely different topic/title, do not rename a repeated paper"
+      "slug": "blacksmiths-repair-iron-ploughshares-beside-a-village-forge-before-spring-sowing",
+      "title": "Blacksmiths repair iron ploughshares beside a village forge before spring sowing",
+      "discipline": "History",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T03:21:00Z",
+      "published_long": "26 December 2026, 03:21 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how blacksmiths repair iron ploughshares beside a village forge before spring sowing. The method reviews research on material culture, craft skill and agrarian history, then reads declared composite forge scenes across one sowing season. The result shows that a repaired ploughshare is not a minor maintenance task before real farming begins. Evidence shows that blacksmiths, farmers, apprentices and carriers negotiate soil, iron quality, credit and timing through hammer blows, quenching troughs and worn cutting edges. The conclusion is that agricultural change often hides inside repair rather than invention. Therefore the article contributes a novel reading of the forge as an archive of rural knowledge. It concludes that when historians celebrate new machines and ignore mending, they miss how villages actually survived scarcity. The review also compares forge repair, factory replacement and museum display, showing why each setting distributes skill, value and memory differently across farming communities.",
+      "keywords": [
+        "blacksmiths",
+        "iron ploughshares",
+        "village forge",
+        "spring sowing",
+        "material culture"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: agadez-bilma-taghlamt-salt-caravans | discipline: History | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'zanzibar-ivory-caravans-omani-merchants-elephants-1820-1890' (title word overlap 50%/24%, must be under 50%; shared words: ['and', 'caravans', 'the', 'to']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "code": "zgsoP55ZWvm9"
+    },
+    {
+      "slug": "indigenous-weavers-dye-wool-skeins-with-cochineal-beside-a-highland-market-stall",
+      "title": "Indigenous weavers dye wool skeins with cochineal beside a highland market stall",
+      "discipline": "History",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T03:25:00Z",
+      "published_long": "26 December 2026, 03:25 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how indigenous weavers dye wool skeins with cochineal beside a highland market stall. The method reviews research on textile history, colonial trade and indigenous protagonism, then reads declared composite market scenes across one dyeing season. The result shows that a red skein at a market stall is not a surviving fragment of a vanished tradition. Evidence shows that weavers, dyers, insect harvesters, traders and buyers negotiate colour, price, identity, ecology and authenticity through dye baths, sample threads and remembered recipes. The conclusion is that indigenous textile knowledge has shaped global colour history while remaining a living practice. Therefore the article contributes a novel reading of cochineal dyeing as historical authorship. It concludes that when museums and markets celebrate red textiles without naming indigenous makers, they repeat colonial extraction in aesthetic form. The review also compares household dyeing, market demonstration and museum display, showing why each setting distributes credit, income and meaning differently across weaving communities.",
+      "keywords": [
+        "indigenous weavers",
+        "cochineal dye",
+        "wool skeins",
+        "highland market",
+        "textile history"
+      ],
+      "code": "j7aVblkqIjKd"
+    },
+    {
+      "slug": "pastoralist-families-pitch-felt-tents-beside-winter-wells-on-a-frozen-steppe",
+      "title": "Pastoralist families pitch felt tents beside winter wells on a frozen steppe",
+      "discipline": "History",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T03:23:00Z",
+      "published_long": "26 December 2026, 03:23 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how pastoralist families pitch felt tents beside winter wells on a frozen steppe. The method reviews research on nomadism, pastoral mobility and state formation, then reads declared composite winter camp scenes across one cold season. The result shows that a felt tent beside a well is not evidence of a timeless nomadic stage before settled civilisation. Evidence shows that families, herders, well keepers, traders and officials negotiate water, pasture, kinship, markets and borders through tent placement, herd splitting and remembered droughts. The conclusion is that mobility and settlement form a repertoire, not an evolutionary ladder. Therefore the article contributes a novel reading of winter camps as historical institutions. It concludes that when historians oppose nomad and sedentary as fixed types, they misread flexible strategies that have sustained steppe life for centuries. The review also compares winter wells, summer pastures and town markets, showing why each setting distributes risk, authority and belonging differently across pastoral worlds.",
+      "keywords": [
+        "pastoralist families",
+        "felt tents",
+        "winter wells",
+        "frozen steppe",
+        "nomadism"
+      ],
+      "code": "rVI77lWg6VoR"
     }
   ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 46400,
+  "batch_inbox_bytes": 146270,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-zgsoP55ZWvm9",
+    "Dragonfly-j7aVblkqIjKd",
+    "Dragonfly-rVI77lWg6VoR"
+  ]
 }
