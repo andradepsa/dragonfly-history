@@ -1,122 +1,35 @@
 {
-  "approved": [
-    {
-      "slug": "antikythera-mechanism-modelled-planetary-motions-with-bronze-gears-in-ancient-greece",
-      "title": "Antikythera mechanism modelled planetary motions with bronze gears in ancient Greece",
-      "discipline": "History",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T15:55:00Z",
-      "published_long": "26 December 2026, 15:55 UTC (GMT)",
-      "abstract": "The Antikythera mechanism modelled planetary motions with bronze gears in ancient Greece, turning a hand crank into calendars and eclipse predictions. The objective is to explain how a corroded shipwreck device encoded solar, lunar and planetary cycles known to Hellenistic astronomers. The method compares inscription readings, X-ray tomography, gear counts and reconstructions with scholarship on Greek astronomy. The results show that differential gearing, pin-and-slot lunar motion and spiral dials compressed complex period relations into a portable cosmos. Evidence from fragment A, the Saros dial and recent front-cover reconstructions reveals both sophistication and uncertainty. The conclusion is that the mechanism was a mechanical model of astronomical knowledge, not a mysterious anomaly. Therefore it should be taught through craftsmen, astronomers, sailors and museum scientists together. This contribution extends history of science by joining workshop practice, mathematics and imaging technology in one account. Survival as eighty-two corroded fragments, recovered by divers and read through tomography, is treated as central historical evidence.",
-      "keywords": [
-        "Antikythera mechanism",
-        "bronze gears",
-        "Greek astronomy",
-        "eclipse prediction",
-        "ancient technology"
-      ],
-      "code": "Mxr2DdZYLOp7"
-    },
-    {
-      "slug": "code-of-hammurabi-carved-laws-on-basalt-stele-in-ancient-babylon",
-      "title": "Code of Hammurabi carved laws on basalt stele in ancient Babylon",
-      "discipline": "History",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T15:53:00Z",
-      "published_long": "26 December 2026, 15:53 UTC (GMT)",
-      "abstract": "The Code of Hammurabi carved laws on a basalt stele in ancient Babylon, presenting royal justice under divine authority. The objective is to explain how nearly three hundred provisions organised property, family, labour, injury and punishment in Mesopotamia. The method compares the stele text and prologue with earlier law collections, letters, contracts and modern Assyriological scholarship. The results show that the monument advertised kingship, standardised expectations and preserved scribal learning more than it served as a courtroom statute. Evidence from talionic penalties, graded social ranks and later copies reveals both severity and limits. The conclusion is that Hammurabi laws endured because scribes copied a royal image of order for a thousand years. Therefore the stele should be taught through courts, households, fields and scribal schools together. This contribution extends legal history by joining monument, administration and everyday transactions in one account. Survival through conquest, erasure, school copying and museum recovery is treated as the central historical evidence for that argument.",
-      "keywords": [
-        "Hammurabi",
-        "Babylon",
-        "cuneiform law",
-        "basalt stele",
-        "Mesopotamia"
-      ],
-      "code": "NutYZifHX9wE"
-    },
-    {
-      "slug": "hagia-sophia-dome-raised-over-constantinople-under-justinian-in-537",
-      "title": "Hagia Sophia dome raised over Constantinople under Justinian in 537",
-      "discipline": "History",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T15:52:00Z",
-      "published_long": "26 December 2026, 15:52 UTC (GMT)",
-      "abstract": "The Hagia Sophia dome was raised over Constantinople under Justinian and dedicated in 537, only five years after riots destroyed its predecessor. The objective is to explain how architects Anthemius of Tralles and Isidore of Miletus carried a vast dome on pendentives above a rectangular nave. The method compares Procopius and other early descriptions with structural surveys, mosaic evidence and modern conservation scholarship. The results show that geometry, brick vaulting, imperial finance, liturgical movement and earthquake repair together produced the enduring building. Evidence from the 558 dome collapse, later buttresses and Ottoman minarets reveals adaptation rather than a single finished design. The conclusion is that Hagia Sophia endured because successive regimes repaired and reinterpreted its daring structure. Therefore its history should join engineering, worship, empire and preservation in one account. This contribution extends Byzantine history by treating light, sound, labour and maintenance as central historical causes. Survival after riot, earthquake, plunder, conversion and reconversion is treated as the central historical evidence for that argument.",
-      "keywords": [
-        "Hagia Sophia",
-        "Justinian",
-        "Constantinople",
-        "Byzantine architecture",
-        "Anthemius of Tralles"
-      ],
-      "code": "xKQ4Ct0loy3u"
-    },
-    {
-      "slug": "spanish-armada-scattered-by-storms-and-english-fireships-in-1588",
-      "title": "Spanish Armada scattered by storms and English fireships in 1588",
-      "discipline": "History",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T15:54:00Z",
-      "published_long": "26 December 2026, 15:54 UTC (GMT)",
-      "abstract": "The Spanish Armada was scattered by storms and English fireships in 1588 after failing to join the army waiting in Flanders. The objective is to explain how logistics, gunnery, weather, command decisions and Dutch resistance defeated Philip II invasion plan. The method compares Spanish and English dispatches, muster and victualling records, wreck evidence and modern naval scholarship. The results show that fireships at Calais broke formation, while supply failure and the northern return voyage caused most losses. Evidence from Gravelines, Irish wrecks and delayed pay reveals a campaign strained before battle began. The conclusion is that Armada defeat was systemic rather than a single heroic English victory. Therefore 1588 should be taught through sailors, soldiers, shipwrights, weather and finance together. This contribution extends naval history by joining strategy, environment and administration in one account. Survival of most ships after Gravelines, followed by wreck and disease on the northern return, is treated as central evidence.",
-      "keywords": [
-        "Spanish Armada",
-        "Elizabeth I",
-        "Philip II",
-        "fireships",
-        "Channel campaign 1588"
-      ],
-      "code": "RcVZkmXUVVqy"
-    }
-  ],
+  "approved": [],
   "rejected": [
     {
-      "file": "festa-divino-banner-succession-five-generation-vow-interruption-audit-history.json",
+      "file": "black-women-recyclers-association-minute-book-quorum-rotating-chair-audit-history.json",
       "reasons": [
-        "paper page off-pattern TOP 2: old menu/share still present >Share<"
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 5/14 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[5]', '[7]', '[8]', '[9]', '[10]', '[13]'] with references about the exact theme and cite each in the text)"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: festa-divino-banner-succession-five-generation-vow-interruption-audit-history | discipline: History | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. paper page off-pattern TOP 2: old menu/share still present >Share<\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: black-women-recyclers-association-minute-book-quorum-rotating-chair-audit-history | discipline: History | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 5/14 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[5]', '[7]', '[8]', '[9]', '[10]', '[13]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "nazi-occupation-resistance-networks-france-revolution-reform-and-counter-revolution.json",
+      "file": "digital-revolution-personal-computing-diffusion-technology-media-and-everyday-experience.json",
       "reasons": [
-        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)",
-        "theme already published or too similar to published 'napoleonic-code-legal-export-revolution-reform-and-counter-revolution' title 'Napoleonic code legal export: revolution reform and counter-revolution' (title word overlap 43%/25%, must be under 40%; shared words: ['counter', 'reform', 'revolution']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
-        "abstract too similar to published 'napoleonic-code-legal-export-revolution-reform-and-counter-revolution' (abstract similarity 0.71, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text; broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: nazi-occupation-resistance-networks-france-revolution-reform-and-counter-revolution | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)\n2. theme already published or too similar to published 'napoleonic-code-legal-export-revolution-reform-and-counter-revolution' title 'Napoleonic code legal export: revolution reform and counter-revolution' (title word overlap 43%/25%, must be under 40%; shared words: ['counter', 'reform', 'revolution']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n3. abstract too similar to published 'napoleonic-code-legal-export-revolution-reform-and-counter-revolution' (abstract similarity 0.71, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: digital-revolution-personal-computing-diffusion-technology-media-and-everyday-experience | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text; broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "union-leader-father-of-poor-stadium-work-card-signing-ceremony-audit.json",
+      "file": "welfare-state-beveridge-report-ideology-mobilization-and-state-capacity.json",
       "reasons": [
-        "theme already published or too similar to published 'union-leader-father-poor-stadium-work-card-signing-history-review' title 'Father of the Poor in the Stadium: Signing Work Cards as Gift and Right' (title word overlap 75%/40%, must be under 40%; shared words: ['cards', 'father', 'poor', 'right', 'stadium', 'work']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[8]', '[9]'] with references about the exact theme and cite each in the text; broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)",
+        "abstract too similar to published 'bandeirantes-interior-expansion-expeditions-development-dictatorship-and-democratization' (abstract similarity 0.64, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: union-leader-father-of-poor-stadium-work-card-signing-ceremony-audit | discipline: History | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'union-leader-father-poor-stadium-work-card-signing-history-review' title 'Father of the Poor in the Stadium: Signing Work Cards as Gift and Right' (title word overlap 75%/40%, must be under 40%; shared words: ['cards', 'father', 'poor', 'right', 'stadium', 'work']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: welfare-state-beveridge-report-ideology-mobilization-and-state-capacity | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[8]', '[9]'] with references about the exact theme and cite each in the text; broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)\n2. abstract too similar to published 'bandeirantes-interior-expansion-expeditions-development-dictatorship-and-democratization' (abstract similarity 0.64, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 328357,
+  "batch_inbox_bytes": 144825,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-Mxr2DdZYLOp7",
-    "Dragonfly-NutYZifHX9wE",
-    "Dragonfly-xKQ4Ct0loy3u",
-    "Dragonfly-RcVZkmXUVVqy"
-  ]
+  "code_check": []
 }
