@@ -1,56 +1,19 @@
 {
-  "approved": [
+  "approved": [],
+  "rejected": [
     {
-      "slug": "bell-founders-pour-molten-bronze-into-clay-moulds-in-a-cathedral-yard",
-      "title": "Bell founders pour molten bronze into clay moulds in a cathedral yard",
-      "discipline": "History",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T07:00:00Z",
-      "published_long": "26 December 2026, 07:00 UTC (GMT)",
-      "abstract": "The objective of this review is to examine how bell founders pour molten bronze into clay moulds in a cathedral yard. The method reviews research on material culture, craft knowledge and sound heritage, then reads declared composite scenes from a bell casting. The result shows that pouring bronze is not only a technical step before a bell rings. Evidence shows that founders, clergy, apprentices, donors and neighbours negotiate skill, memory, faith and public sound through moulds, inscriptions, furnaces and remembered tones. The conclusion is that bells are made as social objects before they become instruments. Therefore the article contributes a novel reading of the cathedral yard as a workshop of material and immaterial culture. It concludes that when heritage policy preserves the finished bell and ignores the casting, it misses where craft knowledge, community identity and acoustic belonging are actually organised. The review also compares traditional mould casting, industrial foundries and digital acoustic design, showing why each setting distributes skill, risk and recognition differently across craft communities.",
-      "keywords": [
-        "bell founders",
-        "molten bronze",
-        "clay moulds",
-        "cathedral yard",
-        "material culture"
-      ],
-      "code": "shGGzDCho7zX"
-    },
-    {
-      "slug": "gravediggers-carve-names-and-dates-into-limestone-headstones-behind-a-chapel",
-      "title": "Gravediggers carve names and dates into limestone headstones behind a chapel",
-      "discipline": "History",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T07:00:00Z",
-      "published_long": "26 December 2026, 07:00 UTC (GMT)",
-      "abstract": "The objective of this review is to examine how gravediggers carve names and dates into limestone headstones behind a chapel. The method reviews research on death, memory and material culture, then reads declared composite scenes from a chapel churchyard. The result shows that carving a headstone is not only decoration after burial. Evidence shows that gravediggers, families, clergy, stonemasons and historians negotiate identity, grief, status and evidence through chisels, inscriptions, plots and remembered lives. The conclusion is that historical sources are made in churchyards as much as in archives. Therefore the article contributes a novel reading of the headstone as a narrative institution. It concludes that when history reads only registers and ignores stones, it misses where ordinary lives, family memory and community belonging are actually organised. The review also compares hand carving, industrial engraving and digital memorial databases, showing why each setting distributes voice, durability and recognition differently across mourning communities.",
-      "keywords": [
-        "gravediggers",
-        "limestone headstones",
-        "names and dates",
-        "chapel",
-        "historical sources"
-      ],
-      "code": "TWZu67NOwTdD"
+      "file": "gravediggers-carve-names-and-dates-into-limestone-headstones-behind-a-chapel.json",
+      "reasons": [
+        "already published as Dragonfly-TWZu67NOwTdD; redundant inbox copy removed"
+      ]
     }
   ],
-  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 102129,
+  "batch_inbox_bytes": 51383,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-shGGzDCho7zX",
-    "Dragonfly-TWZu67NOwTdD"
-  ]
+  "code_check": []
 }
