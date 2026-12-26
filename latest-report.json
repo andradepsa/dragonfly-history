@@ -1,19 +1,64 @@
 {
-  "approved": [],
+  "approved": [
+    {
+      "slug": "baseball-spectators-urban-leisure-united-states-1869-1920",
+      "title": "Baseball Spectators and Urban Leisure in the United States, 1869-1920",
+      "discipline": "History",
+      "bncc": "",
+      "article_type": "case-study",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-23T14:49:00Z",
+      "published_long": "23 December 2026, 14:49 UTC (GMT)",
+      "abstract": "The objective of this article is to explain how professional baseball turned urban crowds, newspapers and ballparks into a shared leisure ritual through the decisions of professional players, club owners and working-class fans. The method compares the enclosed ballpark, the league schedule and the box score between 1869 and 1920, using written records, testimony and published scholarship on baseball. The main result is that spectatorship grew because professional teams, enclosed parks, newspapers and streetcars made the game a repeatable city ritual. Evidence also shows that professional pay challenged claims that sport should be pure recreation. Findings further indicate that joined distant neighbourhoods to a shared afternoon ritual. The conclusion is that the ballpark joined neighbourhood loyalty to commercial entertainment, teaching crowds how to be fans. Therefore this article contributes a novel interpretation of social history and extends debates about baseball, spectators and everyday life. The ballpark became a model for commercial spectator sport worldwide. That contribution matters because baseball crowds show modern leisure being organised by transport, print, gambling and civic identity.",
+      "keywords": [
+        "baseball",
+        "spectators",
+        "urban leisure",
+        "united states",
+        "sport history"
+      ],
+      "code": "TrtLjdZsX2Xl"
+    },
+    {
+      "slug": "chicago-board-of-trade-grain-futures-standardised-grades-1848-1914",
+      "title": "Chicago Board of Trade: Grain Futures and Standardised Grades, 1848-1914",
+      "discipline": "History",
+      "bncc": "",
+      "article_type": "case-study",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-23T12:18:00Z",
+      "published_long": "23 December 2026, 12:18 UTC (GMT)",
+      "abstract": "The objective of this article is to explain how the Chicago Board of Trade used grain futures, standardised grades and elevators to turn prairie harvests into a national commodity market through the decisions of Chicago grain merchants, elevator operators and prairie farmers. The method compares standardised grades, warehouse receipts and futures contracts between 1848 and 1914, using written records, material evidence and published scholarship on chicago board of trade. The main result is that the Board succeeded because standardised grades, warehouse receipts and clearing rules made grain fungible and contracts enforceable. Evidence also shows that futures supplied hedging and liquidity while inviting manipulation scandals. Findings further indicate that required deposits and daily settlement to limit default. The conclusion is that Chicago futures show markets as institutions of measurement, where trust in grades mattered as much as supply and demand. Therefore this article contributes a novel interpretation of economic history and extends debates about chicago board of trade, grain futures and economic history and trade. Chicago grading and futures models spread to other commodity exchanges worldwide. That contribution matters because farmers, elevator operators, millers and speculators all priced risk through Chicago quotations telegraphed across the continent.",
+      "keywords": [
+        "chicago board of trade",
+        "grain futures",
+        "standardised grades",
+        "commodity markets",
+        "american agriculture"
+      ],
+      "code": "r1zq0nJRi56G"
+    }
+  ],
   "rejected": [
     {
-      "file": "verdun-1916-attrition-artillery-meuse-fortresses.json",
+      "file": "bicycle-craze-womens-mobility-1890s.json",
       "reasons": [
-        "already published as Dragonfly-28B9JeWRX0Ri; redundant inbox copy removed"
-      ]
+        "PDF missing title: expected text \"The Bicycle Craze and Women's Mobility in the 1890s\" not found in extracted PDF text"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: bicycle-craze-womens-mobility-1890s | discipline: History | article_type: case-study\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF missing title: expected text \"The Bicycle Craze and Women's Mobility in the 1890s\" not found in extracted PDF text\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 47862,
+  "batch_inbox_bytes": 141508,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-TrtLjdZsX2Xl",
+    "Dragonfly-r1zq0nJRi56G"
+  ]
 }
