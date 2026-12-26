@@ -1,85 +1,34 @@
 {
-  "approved": [
-    {
-      "slug": "mayor-inaugurates-footbridge-twice-municipal-election",
-      "title": "A mayor inaugurates one footbridge twice before a municipal election",
-      "discipline": "History",
-      "bncc": "EM13CHS602",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T22:56:00Z",
-      "published_long": "25 December 2026, 22:56 UTC (GMT)",
-      "abstract": "The objective of this review is to examine a mayor who inaugurates one footbridge twice before a municipal election and to ask what repeated ceremony reveals about local power. The method reviews political history, clientelism studies and ritual analysis, then applies a declared protocol to inauguration speeches, works records and neighbourhood testimony across one electoral cycle. The result is that the second inauguration was not vanity alone, since each ceremony recruited a different audience and converted unfinished works into electoral credit. Evidence shows residents used both ceremonies to extract promises about lighting, paving and bus stops, so ritual also armed the governed. The conclusion is that inaugurations should be studied as negotiations with dates, audiences and debts attached. Therefore electoral history needs works calendars beside campaign speeches. This contribution offers a new framework linking footbridge, ceremony, credit and negotiation in one account. It is an original advance because it follows a ribbon cutting until large questions of democratic accountability become testable.",
-      "keywords": [
-        "footbridge inauguration",
-        "municipal election",
-        "clientelism",
-        "public works",
-        "political ritual"
-      ],
-      "code": "KTWRLcMfC5Jw"
-    },
-    {
-      "slug": "ugandan-amin-dictatorship-and-expulsions",
-      "title": "Ugandan Amin Dictatorship and Expulsions: Dictatorship and Expulsion Reconsidered",
-      "discipline": "History",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-20T11:17:00Z",
-      "published_long": "20 December 2026, 11:17 UTC (GMT)",
-      "abstract": "This article aims to explain how Ugandan Amin Dictatorship and Expulsions reshaped Uganda through expulsion, dictatorship and everyday negotiation. The method combines critical review of scholarship with analysis of police files, school textbooks and comparative evidence from Entebbe and Kampala. The results reveal that dictatorship depended on negotiation under unequal influence rather than command alone. Comparison across Uganda guards against generalising from a single town, court or archive. The chronology runs through 1971 CE, 1972 CE and 1979 CE, each treated as a test of wider claims. The article also asks how later memory simplified Ugandan Amin Dictatorship and Expulsions and what that simplification concealed. Attention centres on Kampala, Entebbe and the actors who connected them, namely Idi Amin and Asian Ugandans. In conclusion, the article contributes an original interpretation that joins baptism, province and material practice in Uganda. Older narratives treated Ugandan Amin Dictatorship and Expulsions as a backdrop to rulers, yet Idi Amin appear in inventories as judgement makers with constraints of their own.",
-      "keywords": [
-        "ugandan amin dictatorship and expulsions",
-        "dictatorship",
-        "expulsion",
-        "violence",
-        "uganda"
-      ],
-      "code": "pSKnzy6pOvv9"
-    },
-    {
-      "slug": "women-queue-registry-office-identity-cards-suffrage",
-      "title": "Women queue at a registry office for first identity cards after suffrage",
-      "discipline": "History",
-      "bncc": "EM13CHS603",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T22:57:00Z",
-      "published_long": "25 December 2026, 22:57 UTC (GMT)",
-      "abstract": "The objective of this review is to examine women who queue at a registry office for first identity cards after suffrage and to ask how paperwork converts a vote into citizenship. The method reviews citizenship studies, gender history and bureaucratic ethnography, then applies a declared protocol to registry ledgers, queue testimony and electoral rolls across the first registration years. The result is that the identity card mattered beyond elections, since it unlocked wages, travel, bank accounts and legal standing that suffrage alone had not delivered. Evidence shows clerks, fees, photographs and literacy tests filtered the new right, so the queue itself became a second franchise struggle. The conclusion is that enfranchisement should be dated by documents obtained, not only laws proclaimed. Therefore archives of registration deserve central place in democratic history. This contribution offers a new framework linking queue, card, clerk and citizenship in one account. It is an original advance because it follows a queue until large questions of belonging become testable.",
-      "keywords": [
-        "identity cards",
-        "women suffrage",
-        "registry office",
-        "citizenship",
-        "bureaucracy"
-      ],
-      "code": "t8OspljpiWUW"
-    }
-  ],
+  "approved": [],
   "rejected": [
     {
-      "file": "ukrainian-independence-and-orange-revolution.json",
+      "file": "marajoara-clay-vessel-geometric-patterns-precolonial-amazonian-cosmology.json",
       "reasons": [
-        "title too similar to published 'cape-verde-independence-and-diaspora' (title word overlap 50%/31%, must be under 50%; shared words: ['and', 'chronology', 'comparison', 'independence']); choose a genuinely different topic/title, do not rename a repeated paper"
+        "title too similar to published 'marajoara-ceramics-material-culture-amazonian-cosmology-review' (title word overlap 58%/37%, must be under 50%; shared words: ['a', 'amazonian', 'as', 'clay', 'cosmology', 'geometric', 'marajoara']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: ukrainian-independence-and-orange-revolution | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'cape-verde-independence-and-diaspora' (title word overlap 50%/31%, must be under 50%; shared words: ['and', 'chronology', 'comparison', 'independence']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: marajoara-clay-vessel-geometric-patterns-precolonial-amazonian-cosmology | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'marajoara-ceramics-material-culture-amazonian-cosmology-review' (title word overlap 58%/37%, must be under 50%; shared words: ['a', 'amazonian', 'as', 'clay', 'cosmology', 'geometric', 'marajoara']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "quilombola-midwife-public-health-system-traditional-knowledge-medical-records.json",
+      "reasons": [
+        "title too similar to published 'quilombola-midwife-sus-traditional-knowledge-medical-record-review' (title word overlap 50%/29%, must be under 50%; shared words: ['a', 'knowledge', 'midwife', 'quilombola', 'the', 'traditional']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: quilombola-midwife-public-health-system-traditional-knowledge-medical-records | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'quilombola-midwife-sus-traditional-knowledge-medical-record-review' (title word overlap 50%/29%, must be under 50%; shared words: ['a', 'knowledge', 'midwife', 'quilombola', 'the', 'traditional']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "retouching-erases-figure-official-photograph-proclamation-republic.json",
+      "reasons": [
+        "title too similar to published 'retouched-proclamation-republic-photograph-erased-figure-history-review' (title word overlap 55%/33%, must be under 50%; shared words: ['figure', 'of', 'photograph', 'proclamation', 'republic', 'the']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: retouching-erases-figure-official-photograph-proclamation-republic | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'retouched-proclamation-republic-photograph-erased-figure-history-review' (title word overlap 55%/33%, must be under 50%; shared words: ['figure', 'of', 'photograph', 'proclamation', 'republic', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 177200,
+  "batch_inbox_bytes": 144023,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-KTWRLcMfC5Jw",
-    "Dragonfly-pSKnzy6pOvv9",
-    "Dragonfly-t8OspljpiWUW"
-  ]
+  "code_check": []
 }
