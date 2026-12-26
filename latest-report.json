@@ -1,32 +1,117 @@
 {
-  "approved": [],
+  "approved": [
+    {
+      "slug": "great-zimbabwe-stone-walls-shona-authorship-colonial-denial",
+      "title": "Houses of stone reclaimed: Great Zimbabwe, Shona authorship and colonial denial",
+      "discipline": "History",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T19:51:00Z",
+      "published_long": "26 December 2026, 19:51 UTC (GMT)",
+      "abstract": "Objective: this review explains how Great Zimbabwe, a stone-walled Shona capital, was long denied African authorship and later reclaimed by archaeology and heritage politics. Method: the approach compares excavation reports, colonial writing, oral and documentary evidence, radiocarbon chronology and recent research on households, water and political economy. Result: the evidence shows a large African urban society, built mainly between the eleventh and fifteenth centuries, whose walls organised residence, ritual, cattle wealth and regional exchange rather than hiding a foreign colony. Findings also show that denial was not a harmless error. It served land seizure, racial hierarchy and the confiscation of a past. Conclusion: Great Zimbabwe therefore contributes two histories at once. One concerns medieval African state formation on the Zimbabwe plateau. The other concerns how evidence, empire and memory fought over stone walls. Reclaiming authorship does not end debate about decline, population or power. It restores the proper starting point for those debates.\n\nThe review also distinguishes imported goods from imported builders, and political decline from disappearance, because those confusions sustained denial long after excavation had answered the authorship question.",
+      "keywords": [
+        "Great Zimbabwe",
+        "Shona history",
+        "colonial denial",
+        "African urbanism",
+        "heritage"
+      ],
+      "code": "kAGPA9VtFByp"
+    },
+    {
+      "slug": "rapa-nui-moai-transport-collapse-debate-deforestation",
+      "title": "Walking statues, not a suicide note: Rapa Nui, moai transport and the collapse debate",
+      "discipline": "History",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T19:51:00Z",
+      "published_long": "26 December 2026, 19:51 UTC (GMT)",
+      "abstract": "Objective: this review explains how Rapa Nui, also called Easter Island, became a parable of collapse and how archaeology has revised that story through moai transport, deforestation and contact history. Method: the approach compares early European accounts, oral traditions, pollen and soil evidence, quarry excavation, statue transport experiments and demographic research. Result: the evidence shows real forest loss and major social change, but not a simple self-inflicted collapse before European contact. Findings also show that slave raids, disease and colonial dispossession after contact caused catastrophic population loss. Conclusion: Rapa Nui therefore contributes a warning against easy environmental moral tales. Islanders transformed a difficult landscape, built monumental ahu and moai, adapted to scarcity, and later endured violence imposed from outside. Their history is one of ingenuity and trauma, not a rehearsal script for planetary suicide.\n\nThe review also distinguishes environmental transformation from demographic collapse, and statue toppling from societal disappearance, because those distinctions decide where responsibility for catastrophe lies.",
+      "keywords": [
+        "Rapa Nui",
+        "moai transport",
+        "deforestation",
+        "collapse debate",
+        "Polynesian history"
+      ],
+      "code": "n9gnql08mHmz"
+    },
+    {
+      "slug": "zong-massacre-insurance-gregson-gilbert-1781-1783",
+      "title": "Cargo that was people: the Zong massacre, insurance and Gregson v Gilbert, 1781-1783",
+      "discipline": "History",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T19:51:00Z",
+      "published_long": "26 December 2026, 19:51 UTC (GMT)",
+      "abstract": "Objective: this review explains how the Zong massacre of 1781 turned enslaved Africans thrown into the sea into an insurance claim in Gregson v Gilbert. Method: the approach compares court reports, abolitionist papers, maritime history, legal scholarship and recent research on the ship, its owners and Jamaica. Result: the evidence shows that commercial law classified people as cargo, that a jury first accepted the owners' claim, and that judges later ordered a new trial on narrow grounds. Findings also show that abolitionists converted a property dispute into public evidence of murder, although no crew member faced a murder prosecution. Conclusion: the Zong therefore contributes a history of law, slavery and memory in one case. It reveals how insurance priced human life, how procedure could both expose and contain atrocity, and why numbers such as one hundred and thirty-two still require careful handling.\n\nThe review also distinguishes abolitionist publicity from legal justice, and a documented death toll from a complete record, because both distinctions shaped how the massacre was remembered.",
+      "keywords": [
+        "Zong massacre",
+        "Gregson v Gilbert",
+        "marine insurance",
+        "slave trade",
+        "abolition"
+      ],
+      "code": "yhrnF7RzSzq7"
+    }
+  ],
   "rejected": [
     {
-      "file": "amazon-rubber-boom-debt-peonage-seringueiro-labor-1879-1912.json",
+      "file": "berlin-conference-congo-free-state-effective-occupation-1884-1885.json",
       "reasons": [
-        "already published as Dragonfly-s2IJi3jCUyRk; redundant inbox copy removed"
-      ]
-    },
-    {
-      "file": "encilhamento-stock-speculation-credit-inflation-brazil-1890-1891.json",
-      "reasons": [
-        "already published as Dragonfly-OW9k8JVwSjme; redundant inbox copy removed"
-      ]
-    },
-    {
-      "file": "milk-supply-regulation-quito-1830-1914.json",
-      "reasons": [
-        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+        "theme already published or too similar to published 'berlin-conference-1884-1885-africa-partition-colonial-borders' title 'Berlin Conference 1884-1885: Partition of Africa and Colonial Borders' (title word overlap 62%/38%, must be under 40%; shared words: ['1884', '1885', 'berlin', 'conference', 'partition']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: milk-supply-regulation-quito-1830-1914 | discipline: History | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: berlin-conference-congo-free-state-effective-occupation-1884-1885 | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'berlin-conference-1884-1885-africa-partition-colonial-borders' title 'Berlin Conference 1884-1885: Partition of Africa and Colonial Borders' (title word overlap 62%/38%, must be under 40%; shared words: ['1884', '1885', 'berlin', 'conference', 'partition']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "diretas-ja-crowds-congress-vote-denied-transition-1984.json",
+      "reasons": [
+        "already published as Dragonfly-qfninSSgZfoe; redundant inbox copy removed"
+      ]
+    },
+    {
+      "file": "fgts-1966-wage-squeeze-military-dictatorship-brazil-1964-1985.json",
+      "reasons": [
+        "PDF missing title: expected text \"The 1966 FGTS and the Wage Squeeze under Brazil's Military Dictatorship, 1964-19\" not found in extracted PDF text"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: fgts-1966-wage-squeeze-military-dictatorship-brazil-1964-1985 | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF missing title: expected text \"The 1966 FGTS and the Wage Squeeze under Brazil's Military Dictatorship, 1964-19\" not found in extracted PDF text\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "iwakura-mission-treaty-revision-observation-meiji-japan-1871-1873.json",
+      "reasons": [
+        "theme already published or too similar to published 'iwakura-mission-1871-1873-meiji-japan-diplomacy-learning' title 'The Iwakura Mission of 1871-1873: Meiji Japan, Treaty Revision and Learning from the West' (title word overlap 78%/58%, must be under 40%; shared words: ['1871', '1873', 'iwakura', 'japan', 'learning', 'meiji', 'mission']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: iwakura-mission-treaty-revision-observation-meiji-japan-1871-1873 | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'iwakura-mission-1871-1873-meiji-japan-diplomacy-learning' title 'The Iwakura Mission of 1871-1873: Meiji Japan, Treaty Revision and Learning from the West' (title word overlap 78%/58%, must be under 40%; shared words: ['1871', '1873', 'iwakura', 'japan', 'learning', 'meiji', 'mission']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "oil-nationalism-petrobras-creation-campaign-brazil-1947-1953.json",
+      "reasons": [
+        "already published as Dragonfly-JwzxbkNO7Tgu; redundant inbox copy removed"
+      ]
+    },
+    {
+      "file": "tenentismo-junior-officers-political-reform-brazil-1922-1930.json",
+      "reasons": [
+        "already published as Dragonfly-UErqM4qM2gut; redundant inbox copy removed"
+      ]
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 139568,
+  "batch_inbox_bytes": 410541,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-kAGPA9VtFByp",
+    "Dragonfly-n9gnql08mHmz",
+    "Dragonfly-yhrnF7RzSzq7"
+  ]
 }
