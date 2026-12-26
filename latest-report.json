@@ -1,26 +1,65 @@
 {
-  "approved": [],
-  "rejected": [
+  "approved": [
     {
-      "file": "coffee-export-taxes-imperial-provincial-finance-brazil-1822-1889.json",
-      "reasons": [
-        "theme already published or too similar to published 'provincial-treasuries-fiscal-federalism-brazil-1834-1889' title 'Provincial Treasuries and Fiscal Federalism in Brazil, 1834-1889' (title word overlap 43%/23%, must be under 40%; shared words: ['1889', 'brazil', 'provincial']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      "slug": "guernica-bombing-condor-legion-picasso-memory-1937",
+      "title": "Ruins, denial and an icon: the bombing of Guernica, Picasso and memory, 1937 to the present",
+      "discipline": "History",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T19:32:00Z",
+      "published_long": "26 December 2026, 19:32 UTC (GMT)",
+      "abstract": "Objective: This review examines the bombing of Guernica on 26 April 1937, its disputed military purpose, civilian toll and transformation into a global symbol. Method: The study compares scholarship on the Spanish Civil War, aerial bombardment, press reporting, commemoration and Picasso's painting, and checks casualty and tonnage claims against simple calculations. Result: Evidence shows a German Condor Legion and Italian attack that devastated the Basque town, killed hundreds rather than the thousands first reported, and served Francoist advance toward Bilbao. Denial and propaganda magnified international outrage. Picasso converted news into an enduring anti war image, while later commemoration reclaimed local memory after dictatorship. Conclusion: Guernica matters as event, representation and memory at once. Separating those layers clarifies both the crime and the symbol. The contribution extends familiar iconography toward evidence, casualty revision and the politics of remembrance. Operational evidence, press reporting, visual representation and commemoration must therefore be read together, because each layer changed how later audiences understood Guernica, Spain and civilian bombing.",
+      "keywords": [
+        "Guernica",
+        "Spanish Civil War",
+        "Condor Legion",
+        "aerial bombardment",
+        "Picasso",
+        "historical memory"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: coffee-export-taxes-imperial-provincial-finance-brazil-1822-1889 | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'provincial-treasuries-fiscal-federalism-brazil-1834-1889' title 'Provincial Treasuries and Fiscal Federalism in Brazil, 1834-1889' (title word overlap 43%/23%, must be under 40%; shared words: ['1889', 'brazil', 'provincial']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "code": "HZJo4UZaLADv"
     },
     {
-      "file": "land-law-1850-possession-sesmarial-grants-brazilian-property-registration.json",
+      "slug": "haitian-revolution-bois-caiman-toussaint-dessalines-vertieres-1791-1804",
+      "title": "From Bois Caiman to Vertieres: enslaved insurgency and Haitian independence, 1791 to 1804",
+      "discipline": "History",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T19:40:00Z",
+      "published_long": "26 December 2026, 19:40 UTC (GMT)",
+      "abstract": "Objective: this review explains how an uprising of enslaved people in French Saint-Domingue became the independent state of Haiti between 1791 and 1804. Method: the approach compares classic and recent historiography with a dated chronology of revolt, abolition, civil war and foreign invasion. It asks how plantation labour, African political memory, French revolutionary law and military organisation interacted across thirteen years of conflict. Result: the evidence shows neither a spontaneous explosion nor a simple copy of events in Paris. Enslaved insurgents first exploited divisions among white colonists and free people of colour. Leaders such as Toussaint Louverture then converted armed bands into armies and administrations. France abolished slavery in 1794, yet Napoleon later tried to restore colonial control by force. That reversal reunited former rivals under Jean-Jacques Dessalines and ended at Vertieres in November 1803. Conclusion: Haitian independence therefore joined emancipation to sovereignty in a way no other Atlantic revolution achieved. It also left a state burdened by war damage, diplomatic isolation and coercive labour policies. The case contributes a sharper test for claims about agency, revolution and the limits of universal rights.",
+      "keywords": [
+        "Haitian Revolution",
+        "Saint-Domingue",
+        "Toussaint Louverture",
+        "Dessalines",
+        "abolition of slavery"
+      ],
+      "code": "RmUQGIPk541J"
+    }
+  ],
+  "rejected": [
+    {
+      "file": "mongol-yam-relay-stations-paiza-households-eurasia-1229-1368.json",
       "reasons": [
-        "already published as Dragonfly-bKC0V6I3ogDo; redundant inbox copy removed"
-      ]
+        "theme already published or too similar to published 'mongol-yam-relay-stations-imperial-communications' title 'The Mongol Yam Relay Stations: Horses, Tablets and the Cost of Imperial Communication' (title word overlap 56%/33%, must be under 40%; shared words: ['horses', 'mongol', 'relay', 'tablets', 'yam']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: mongol-yam-relay-stations-paiza-households-eurasia-1229-1368 | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'mongol-yam-relay-stations-imperial-communications' title 'The Mongol Yam Relay Stations: Horses, Tablets and the Cost of Imperial Communication' (title word overlap 56%/33%, must be under 40%; shared words: ['horses', 'mongol', 'relay', 'tablets', 'yam']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 93554,
+  "batch_inbox_bytes": 132428,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-HZJo4UZaLADv",
+    "Dragonfly-RmUQGIPk541J"
+  ]
 }
