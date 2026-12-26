@@ -1,12 +1,107 @@
 {
-  "approved": [],
-  "rejected": [],
+  "approved": [
+    {
+      "slug": "ale-conners-testing-brewed-ale-quality-for-a-medieval-borough-court",
+      "title": "Ale conners testing brewed ale quality for a medieval borough court",
+      "discipline": "History",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T10:15:00Z",
+      "published_long": "26 December 2026, 10:15 UTC (GMT)",
+      "abstract": "Ale conners testing brewed ale quality for a medieval borough court turned taste, measure and price into public law. The objective of this review is to examine how appointed tasters inspected ale, presented offenders and protected consumers before laboratory analysis. The method compares scholarship on medieval brewing and borough regulation with a declared audit of inspection method, offence type, penalty and brewer identity. The results show that conners operated a practical quality system linking sensory judgement to court enforcement, and the evidence separates consumer protection from rival readings of mere moral policing or revenue extraction. Contrasts between weak ale and short measure offences, and between female brewsters and male brewers, make interpretation testable. The conclusion is that ale conning reveals governance through the senses in medieval towns. Therefore this contribution provides an original audit framework for the material history of food regulation, linking object biography, court rolls and the skilled palates that governed everyday drink.",
+      "keywords": [
+        "ale conners",
+        "medieval borough",
+        "ale quality",
+        "food regulation",
+        "brewsters",
+        "court records"
+      ],
+      "code": "W9qPMUdLJznJ"
+    },
+    {
+      "slug": "ottoman-constitution-1876-parliament-midhat-suspension-restoration",
+      "title": "A Constitution Suspended: Midhat Pasha, the Ottoman Parliament of 1876 and Its Restoration in 1908",
+      "discipline": "History",
+      "bncc": "",
+      "article_type": "case-study",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-23T14:24:00Z",
+      "published_long": "23 December 2026, 14:24 UTC (GMT)",
+      "abstract": "The objective of this article is to explain how the empire's first constitution promised representation and was suspended within two years, then restored by revolution through the decisions of Midhat Pasha, Abdülhamid II and Young Ottoman writers. The method compares elected chamber of deputies, appointed senate and citizenship clauses between 1839 and 1918, using constitutions, statutes, parliamentary records, newspapers and published scholarship. The main result is that the constitution failed as a shield in 1876 yet succeeded as a programme, because exiles and officers kept its text alive until 1908. Evidence also shows that timing before the Istanbul conference suggests theatre, drafting suggests conviction. Findings further indicate that promised accountability that palace practice soon denied. The conclusion is that Ottoman constitutionalism shows a suspended charter can organise opposition more powerfully than a working parliament. Therefore this article contributes a novel interpretation of political history and extends debates about ottoman constitution, midhat pasha and institutional change. The 1908 restoration reopened parliament and unleashed press, parties and elections empire-wide. That contribution matters because Muslims, Christians and Jews across three continents were promised citizenship, representation and legal equality in one text.",
+      "keywords": [
+        "ottoman constitution",
+        "midhat pasha",
+        "parliament",
+        "tanzimat",
+        "young turks"
+      ],
+      "code": "GICC3JjnTo3t"
+    },
+    {
+      "slug": "pendleton-act-1883-merit-civil-service-united-states",
+      "title": "Merit against the Spoils: The Pendleton Act and the United States Civil Service, 1865-1901",
+      "discipline": "History",
+      "bncc": "",
+      "article_type": "case-study",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-23T14:20:00Z",
+      "published_long": "23 December 2026, 14:20 UTC (GMT)",
+      "abstract": "The objective of this article is to explain how competitive examination began displacing party patronage in the federal service through the decisions of George H. Pendleton, Chester Arthur and Dorman B. Eaton. The method compares competitive examination, classification of posts and bipartisan commission between 1865 and 1901, using constitutions, statutes, parliamentary records, newspapers and published scholarship. The main result is that merit reform advanced when assassination, scandal and party competition made patronage costlier than the jobs it delivered. Evidence also shows that only about ten percent of federal posts were classified in 1883, so reform began as an enclave. Findings further indicate that cut the levy that turned clerks into compulsory party financiers. The conclusion is that the classified service grew by presidential extension and bureaucratic precedent rather than by one founding statute alone. Therefore this article contributes a novel interpretation of political history and extends debates about pendleton act, civil service reform and institutional change. By 1901 well over half of federal employees worked under classification and examination. That contribution matters because customs houses, post offices and land offices touched citizens daily, so the quality and honesty of clerks shaped trust in the federal state.",
+      "keywords": [
+        "pendleton act",
+        "civil service reform",
+        "merit system",
+        "spoils system",
+        "patronage"
+      ],
+      "code": "E5s1wrxYW9FN"
+    },
+    {
+      "slug": "platine-war-caseros-rosas-brazil-river-plate-1851-1852",
+      "title": "Caseros and the River Plate: Brazil, Rosas and the Platine War Settlement, 1851-1852",
+      "discipline": "History",
+      "bncc": "",
+      "article_type": "case-study",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-23T14:02:00Z",
+      "published_long": "23 December 2026, 14:02 UTC (GMT)",
+      "abstract": "The objective of this article is to explain how Brazil, Uruguay and Entre Ríos combined against Juan Manuel de Rosas and defeated him at Caseros in 1852 through the decisions of Brazilian imperial diplomats and officers, Justo José de Urquiza and Juan Manuel de Rosas. The method compares subsidy diplomacy, buffer state policy and river navigation claims between 1851 and 1864, using published scholarship, official records, newspapers and contemporary testimony. The main result is that Brazil used subsidies, diplomacy and an army in Uruguay to break Rosas without annexing the Plate, preferring weak buffer neighbours. Evidence also shows that security, trade, prestige and fear of republican contagion all drove intervention. Findings further indicate that Urquiza supplied Argentine legitimacy that Brazil alone could not claim. The conclusion is that Caseros ended Rosista hegemony but opened decades of Plate intervention in which Brazil paid for influence it could not stabilise. Therefore this article contributes a novel interpretation of military history and extends debates about war, diplomacy, frontiers and the state. Caseros remains foundational to Argentine debates over Rosas, federalism and national unity. That contribution matters because the settlement decided Uruguay's independence, river navigation, Paraguay's position and Brazil's southern security.",
+      "keywords": [
+        "platine war",
+        "battle of caseros",
+        "juan manuel de rosas",
+        "river plate",
+        "brazilian diplomacy"
+      ],
+      "code": "2D6nooKIEbw6"
+    }
+  ],
+  "rejected": [
+    {
+      "file": "parliament-act-1911-house-of-lords-veto-britain.json",
+      "reasons": [
+        "PDF missing title: expected text \"Peers against the Budget: The Parliament Act of 1911 and the End of the Lords' V\" not found in extracted PDF text"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: parliament-act-1911-house-of-lords-veto-britain | discipline: History | article_type: case-study\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF missing title: expected text \"Peers against the Budget: The Parliament Act of 1911 and the End of the Lords' V\" not found in extracted PDF text\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 246577,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-W9qPMUdLJznJ",
+    "Dragonfly-GICC3JjnTo3t",
+    "Dragonfly-E5s1wrxYW9FN",
+    "Dragonfly-2D6nooKIEbw6"
+  ]
 }
