@@ -1,20 +1,96 @@
 {
-  "approved": [],
+  "approved": [
+    {
+      "slug": "berlin-airlift-templehof-coal-corridors-blockade-1948-1949",
+      "title": "Coal by air through the corridors: the Berlin Airlift, Tempelhof and the blockade, 1948-1949",
+      "discipline": "History",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T13:43:00Z",
+      "published_long": "26 December 2026, 13:43 UTC (GMT)",
+      "abstract": "Objective: This study examines the Berlin Airlift of 1948 and 1949, when American, British and French aircraft supplied West Berlin after the Soviet Union blocked land and water access. It asks how an improvised air bridge fed and heated more than two million people without provoking war. The method compares blockade politics, air corridor rules, aircraft capacity, coal and food logistics, airfield construction and civilian endurance in published scholarship. Results show a system built under pressure. Transport aircraft flew fixed corridors to Tempelhof, Gatow and Tegel, landed in all weather, unloaded in minutes and returned for another load. At peak, aircraft arrived every few minutes and delivered about thirteen thousand tons in a day. Coal for power and heating mattered as much as food. Berliners unloaded planes, rebuilt runways and accepted rationing while Soviet fighters harassed but did not stop the flights. The blockade ended in May 1949. The conclusion argues that the airlift succeeded as logistics, deterrence and political theatre together. It proved that air power could sustain a city, while also hardening the division of Germany and Europe.",
+      "keywords": [
+        "Berlin Airlift",
+        "blockade",
+        "Tempelhof",
+        "coal",
+        "air corridors",
+        "West Berlin"
+      ],
+      "code": "08bmR2kzyBTS"
+    },
+    {
+      "slug": "halifax-explosion-mont-blanc-imo-collision-narrows-1917",
+      "title": "Twenty minutes beside a floating magazine: the Halifax Explosion, Mont-Blanc, Imo and the Narrows in 1917",
+      "discipline": "History",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T13:43:00Z",
+      "published_long": "26 December 2026, 13:43 UTC (GMT)",
+      "abstract": "Objective: This study examines the Halifax Explosion of 6 December 1917, when the French munitions ship Mont-Blanc collided with the Belgian relief ship Imo in the Narrows and exploded beside Richmond. It asks how a wartime port, crowded with convoys, refugees, soldiers and industry, turned a harbour collision into the largest human-made explosion before the atomic age. The method compares harbour regulation, ship movement, cargo, warning failure, blast effects, relief organisation and legal inquiry in published scholarship. Results show a chain rather than a single error. Loaded munitions, benzol on deck, narrow water, unclear right of way, whistles misunderstood, fire without effective warning, and dense wooden housing combined within twenty minutes. About two thousand people died and nine thousand were injured. Rescue by neighbours, soldiers, sailors and American relief trains was fast, yet identification, housing and compensation took years. The conclusion argues that Halifax was not only a disaster of war cargo. It was a disaster of urban exposure, where port efficiency placed explosive risk beside homes, schools and workplaces with no evacuation system.",
+      "keywords": [
+        "Halifax Explosion",
+        "Mont-Blanc",
+        "Imo",
+        "Richmond",
+        "munitions ship",
+        "disaster warning"
+      ],
+      "code": "8NNA0fUlRFwF"
+    },
+    {
+      "slug": "thames-tunnel-brunel-tunnelling-shield-rotherhithe-wapping-1825-1843",
+      "title": "Thirty-six cells under the river: Brunel tunnelling shield and the Thames Tunnel, 1825-1843",
+      "discipline": "History",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T16:31:00Z",
+      "published_long": "26 December 2026, 16:31 UTC (GMT)",
+      "abstract": "Objective: This study examines the Thames Tunnel between Rotherhithe and Wapping, built from 1825 to 1843, and asks why Marc Isambard Brunel's tunnelling shield succeeded where earlier attempts under the river had failed. The method is a source-critical review of institutional guides, engineering histories and shield-tunnelling literature, with simple rate and cost calculations used to test claims about progress. Results show that the shield did not remove water, foul air or weak ground; it changed the order of work so that men excavated small supported cells while brick lining followed close behind. Evidence from floods in 1827 and 1828, a long stoppage for money, a Treasury loan and a second shield shows that finance and geology governed the timetable as much as invention. The conclusion therefore treats the tunnel as a coupled technical, financial and human system rather than a lone genius story. It contributes a clear distinction between supporting the face, sealing the river bed and sustaining the company long enough to finish.",
+      "keywords": [
+        "Thames Tunnel",
+        "Marc Isambard Brunel",
+        "tunnelling shield",
+        "Rotherhithe",
+        "Wapping",
+        "soft ground"
+      ],
+      "code": "DmBoM2dqp9An"
+    }
+  ],
   "rejected": [
     {
-      "file": "tsushima-so-clan-busan-waegwan-trade.json",
+      "file": "venetian-arsenal-shipwrights-state-yard.json",
       "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/8 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]'] with references about the exact theme and cite each in the text)"
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/8 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)",
+        "theme already published or too similar to published 'venetian-arsenal-galley-production-and-state-shipbuilding-labour' title 'Venetian Arsenal galley production and state shipbuilding labour' (title word overlap 57%/36%, must be under 40%; shared words: ['arsenal', 'galley', 'state', 'venetian']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: tsushima-so-clan-busan-waegwan-trade | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/8 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: venetian-arsenal-shipwrights-state-yard | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/8 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)\n2. theme already published or too similar to published 'venetian-arsenal-galley-production-and-state-shipbuilding-labour' title 'Venetian Arsenal galley production and state shipbuilding labour' (title word overlap 57%/36%, must be under 40%; shared words: ['arsenal', 'galley', 'state', 'venetian']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "yanga-maroon-treaty-veracruz-highlands.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/8 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: yanga-maroon-treaty-veracruz-highlands | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/8 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 48316,
+  "batch_inbox_bytes": 221357,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-08bmR2kzyBTS",
+    "Dragonfly-8NNA0fUlRFwF",
+    "Dragonfly-DmBoM2dqp9An"
+  ]
 }
