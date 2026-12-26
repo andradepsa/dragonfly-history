@@ -1,51 +1,66 @@
 {
   "approved": [
     {
-      "slug": "samuel-plimsoll-load-line-freeboard-merchant-ships-1876-1890",
-      "title": "The painted limit: Samuel Plimsoll, the load line, freeboard and merchant ships, 1876-1890",
+      "slug": "crystal-palace-great-exhibition-prefabricated-iron-glass-hyde-park-1851",
+      "title": "A palace from standard parts: Crystal Palace, Paxton prefabrication and the Great Exhibition, 1851",
       "discipline": "History",
       "bncc": "",
       "article_type": "research",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T16:21:00Z",
-      "published_long": "26 December 2026, 16:21 UTC (GMT)",
-      "abstract": "Objective: this study examines Samuel Plimsoll, the load line painted on merchant hulls, and the long gap between a compulsory mark in 1876 and a fixed, enforceable freeboard after 1890. The method is a comparative analysis of campaign biography, naval history, museum accounts, classification society records, and the later international load line convention. Results show that the famous circle and horizontal line did not by itself save sailors, because owners at first chose where to paint it and surveyors lacked a common table. Evidence from Lloyd's Register, the Board of Trade tables of 1886, and the Merchant Shipping Acts reveals a slower mechanism: public scandal, detention powers, reserve buoyancy calculations, seasonal marks, and inspection turned paint into law. The finding also explains why the Plimsoll line survived as a family of marks for fresh, tropical, summer, winter, and North Atlantic water rather than one universal depth. Conclusion: therefore the contribution is to separate symbol from system, showing that maritime safety advanced when a visible load line, a measured freeboard, and an authority able to stop a ship finally coincided in British and then international practice.",
+      "published_at": "2026-12-26T16:31:00Z",
+      "published_long": "26 December 2026, 16:31 UTC (GMT)",
+      "abstract": "Objective: This study examines the Crystal Palace built in Hyde Park for the Great Exhibition of 1851 and asks how Joseph Paxton's prefabricated iron and glass hall was designed, erected and understood in less than a year. The method is a source-critical review of architectural, exhibition and Paxton scholarship, with simple module, pane and visitor calculations used to test reported scale. Results show that the decisive mechanism was standardisation: a repeated bay, standard glass sheets from Chance Brothers, cast-iron columns and girders made by Fox, Henderson and Company, and assembly by thousands of workers on a prepared grid. Evidence also shows that the building was an exhibit in itself, proving British industrial capacity while sheltering more than one hundred thousand objects. The conclusion therefore treats the Crystal Palace as a temporary building with permanent consequences for prefabrication, exhibitions and South Kensington. It contributes a separation of design module, supply chain and public meaning.",
       "keywords": [
-        "Samuel Plimsoll",
-        "Plimsoll line",
-        "load line",
-        "freeboard",
-        "merchant ships",
-        "reserve buoyancy"
+        "Crystal Palace",
+        "Great Exhibition 1851",
+        "Joseph Paxton",
+        "prefabrication",
+        "iron and glass",
+        "Hyde Park"
       ],
-      "code": "53Kw8N8ZNPu7"
+      "code": "osxELu3d22uB"
+    },
+    {
+      "slug": "london-beer-flood-meux-brewery-vat-st-giles-1814",
+      "title": "Porter through the wall: the London Beer Flood, Meux brewery vat and St Giles cellars, 1814",
+      "discipline": "History",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T16:31:00Z",
+      "published_long": "26 December 2026, 16:31 UTC (GMT)",
+      "abstract": "Objective: This study examines the London Beer Flood at the Meux Horse Shoe Brewery in St Giles on 17 October 1814 and asks why a routine slipped iron hoop became a fatal industrial disaster. The method is a source-critical review of newspaper-derived accounts, institutional records and brewing history, with simple volume and pressure calculations used to test the reported scale. Results show that the decisive mechanism was not fermentation alone but stored liquid energy in a 22-foot wooden vat, a neighbouring vessel opened by impact, a weak rear wall and cellar dwellings placed directly behind the brewery. Evidence also shows an uneven legal settlement: the coroner called the deaths an act of God, families received no compensation from the firm, yet excise relief helped save Meux and Company from bankruptcy. The conclusion therefore treats the flood as a problem of industrial scale beside poverty, not as a comic accident. It contributes a clear separation of trigger, amplification and exposure, and it explains why lined concrete vats mattered after 1814.",
+      "keywords": [
+        "London Beer Flood",
+        "Meux brewery",
+        "St Giles rookery",
+        "porter vat",
+        "industrial disaster",
+        "excise relief"
+      ],
+      "code": "ndleBvZMi5ik"
     }
   ],
   "rejected": [
     {
-      "file": "sulu-sultanate-jolo-pearl-trade.json",
+      "file": "valve-radio-1955-listening-circle-programme-choice-household-audit-history.json",
       "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/8 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]'] with references about the exact theme and cite each in the text)"
+        "paper page off-pattern TOP 2: old menu/share still present >Share<"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: sulu-sultanate-jolo-pearl-trade | discipline: History | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/8 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "transatlantic-telegraph-cable-great-eastern-hearts-content-1866.json",
-      "reasons": [
-        "PDF missing title: expected text 'Two cables by September: the transatlantic telegraph, the Great Eastern and Hear' not found in extracted PDF text"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: transatlantic-telegraph-cable-great-eastern-hearts-content-1866 | discipline: History | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF missing title: expected text 'Two cables by September: the transatlantic telegraph, the Great Eastern and Hear' not found in extracted PDF text\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: valve-radio-1955-listening-circle-programme-choice-household-audit-history | discipline: History | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. paper page off-pattern TOP 2: old menu/share still present >Share<\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 133456,
+  "batch_inbox_bytes": 129381,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-53Kw8N8ZNPu7"
+    "Dragonfly-osxELu3d22uB",
+    "Dragonfly-ndleBvZMi5ik"
   ]
 }
