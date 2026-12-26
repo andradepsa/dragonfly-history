@@ -1,32 +1,101 @@
 {
-  "approved": [],
+  "approved": [
+    {
+      "slug": "cod-wars-iceland-britain-net-cutting-keflavik-1958-1976",
+      "title": "The Cod Wars: Iceland, Britain, Net-Cutting and Keflavik Leverage, 1958-1976",
+      "discipline": "History",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T18:17:00Z",
+      "published_long": "26 December 2026, 18:17 UTC (GMT)",
+      "abstract": "The Cod Wars between Iceland and Britain pose a puzzle of asymmetric power. Iceland, a small state without an army, repeatedly defeated a major naval power over fishery limits between 1958 and 1976. The objective of this study is to explain that outcome. The method compares the three confrontations as one linked sequence, tracing stakes, law, alliance leverage and coercion in published sources. The results show four mechanisms operating together: existential fishery dependence made Icelandic resolve credible, legal change legitimised each extension, the Keflavik base gave alliance leverage over London, and net-cutting imposed costs without lethal escalation. Evidence from each round supports this combined account over monocausal rivals. The conclusion is that weakness was converted into strength, and therefore the Cod Wars contribute a general lesson on small-state bargaining, calibrated force and the making of the 200 nautical mile zone in modern ocean law. British fishing towns, Icelandic crews and NATO planners all appear in that account, because the dispute joined livelihood, sovereignty and Cold War strategy in one contested sea.",
+      "keywords": [
+        "Cod Wars",
+        "Iceland",
+        "fishery limits",
+        "Keflavik",
+        "law of the sea",
+        "net-cutting"
+      ],
+      "code": "ErXbLeAAFvcU"
+    },
+    {
+      "slug": "strasbourg-dancing-plague-frau-troffea-saint-vitus-1518",
+      "title": "The Strasbourg Dancing Plague of 1518: Frau Troffea, Saint Vitus and a City That Prescribed Music",
+      "discipline": "History",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T18:07:00Z",
+      "published_long": "26 December 2026, 18:07 UTC (GMT)",
+      "abstract": "The objective of this study is to explain the Strasbourg dancing plague of July and August 1518, when Frau Troffea began dancing in a street and hundreds reportedly joined her over the following weeks. The method compares civic chronicles, council decisions and modern medical and historical interpretations, separating what contemporaries recorded from what later writers added. The evidence shows a city council that first prescribed more dancing, with musicians, a stage and red shoes, before reversing course toward pilgrimage to the shrine of Saint Vitus at Saverne. Ergot poisoning fits the reported coordination poorly, while stress, hunger, religious expectation and social contagion fit the sequence better, though no single cause is proven. The conclusion is that the episode is best read as a documented interaction between suffering bodies, a shared belief in a dancing curse and authorities whose remedy amplified the behaviour they feared. The findings contribute a sequence-based test for explaining collective affliction without reducing sufferers to a single diagnosis or dismissing their experience.",
+      "keywords": [
+        "dancing plague 1518",
+        "Strasbourg",
+        "Frau Troffea",
+        "Saint Vitus",
+        "mass psychogenic illness",
+        "social contagion"
+      ],
+      "code": "yslSKn8n6NNb"
+    }
+  ],
   "rejected": [
     {
-      "file": "domestic-service-advertisements-brazilian-newspapers-1850-1930.json",
+      "file": "caribbean-sugar-slavery-apprenticeship-emancipation-republics-revolutions-and-citizenship-claims.json",
       "reasons": [
-        "already published as Dragonfly-9hiseubotJ9a; redundant inbox copy removed"
-      ]
-    },
-    {
-      "file": "mexican-muralism-after-1921-public-history-state-education.json",
-      "reasons": [
-        "already published as Dragonfly-K7NW71TQ86ll; redundant inbox copy removed"
-      ]
-    },
-    {
-      "file": "park-keeper-duties-sussex-1870-1930.json",
-      "reasons": [
-        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[10]'] with references about the exact theme and cite each in the text)"
+        "abstract too similar to published 'bandeirantes-interior-expansion-expeditions-development-dictatorship-and-democratization' (abstract similarity 0.60, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: park-keeper-duties-sussex-1870-1930 | discipline: History | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: caribbean-sugar-slavery-apprenticeship-emancipation-republics-revolutions-and-citizenship-claims | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'bandeirantes-interior-expansion-expeditions-development-dictatorship-and-democratization' (abstract similarity 0.60, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "erfurt-latrine-disaster-henry-vi-hoftag-petersberg-1184.json",
+      "reasons": [
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 4/11 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[3]', '[4]', '[5]', '[7]', '[8]', '[10]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: erfurt-latrine-disaster-henry-vi-hoftag-petersberg-1184 | discipline: History | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 4/11 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[3]', '[4]', '[5]', '[7]', '[8]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "fire-brigades-urban-risk-brazilian-cities-1856-1930.json",
+      "reasons": [
+        "already published as Dragonfly-BsIN2XpcCeBL; redundant inbox copy removed"
+      ]
+    },
+    {
+      "file": "haitian-revolution-abolition-atlantic-universal-rights-1791-1804.json",
+      "reasons": [
+        "already published as Dragonfly-q5Jx2q7Jz6uP; redundant inbox copy removed"
+      ]
+    },
+    {
+      "file": "municipal-markets-food-inspectors-brazilian-cities-1830-1930.json",
+      "reasons": [
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/11 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[11]'] with references about the exact theme and cite each in the text)",
+        "duplicate slug 'municipal-markets-food-inspectors-brazilian-cities-1830-1930' (already published or in this batch as 'Municipal Markets and Food Inspectors in Brazilian Cities, 1830-1930: Hygiene, Prices and Trust'); use a different slug/topic or controlled republish with republish=true and the same code",
+        "theme already published or too similar to published 'municipal-markets-food-inspectors-brazilian-cities-1830-1930' title 'Municipal Markets and Food Inspectors in Brazilian Cities, 1830-1930: Hygiene, Prices and Trust' (title word overlap 100%/100%, must be under 40%; shared words: ['1830', '1930', 'brazilian', 'cities', 'food', 'hygiene', 'inspectors', 'markets', 'municipal', 'prices', 'trust']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "abstract too similar to published 'municipal-markets-food-inspectors-brazilian-cities-1830-1930' (abstract similarity 1.00, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: municipal-markets-food-inspectors-brazilian-cities-1830-1930 | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/11 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[11]'] with references about the exact theme and cite each in the text)\n2. duplicate slug 'municipal-markets-food-inspectors-brazilian-cities-1830-1930' (already published or in this batch as 'Municipal Markets and Food Inspectors in Brazilian Cities, 1830-1930: Hygiene, Prices and Trust'); use a different slug/topic or controlled republish with republish=true and the same code\n3. theme already published or too similar to published 'municipal-markets-food-inspectors-brazilian-cities-1830-1930' title 'Municipal Markets and Food Inspectors in Brazilian Cities, 1830-1930: Hygiene, Prices and Trust' (title word overlap 100%/100%, must be under 40%; shared words: ['1830', '1930', 'brazilian', 'cities', 'food', 'hygiene', 'inspectors', 'markets', 'municipal', 'prices', 'trust']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n4. abstract too similar to published 'municipal-markets-food-inspectors-brazilian-cities-1830-1930' (abstract similarity 1.00, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "new-zealand-womens-suffrage-petition-1893-electoral-act-global-citizenship.json",
+      "reasons": [
+        "already published as Dragonfly-cCEe1z9dIqpb; redundant inbox copy removed"
+      ]
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 140647,
+  "batch_inbox_bytes": 368736,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-ErXbLeAAFvcU",
+    "Dragonfly-yslSKn8n6NNb"
+  ]
 }
