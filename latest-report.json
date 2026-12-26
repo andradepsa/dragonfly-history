@@ -1,56 +1,35 @@
 {
   "approved": [
     {
-      "slug": "factory-owners-build-a-workers-chapel-beside-the-mill-gate-and-ring-its-bell",
-      "title": "Factory owners build a workers chapel beside the mill gate and ring its bell",
+      "slug": "village-pupils-raise-a-new-national-flag-over-a-former-customs-post",
+      "title": "Village pupils raise a new national flag over a former customs post",
       "discipline": "History",
       "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T02:25:00Z",
-      "published_long": "26 December 2026, 02:25 UTC (GMT)",
-      "abstract": "The objective of this review is to examine how factory owners build a workers chapel beside the mill gate and ring its bell. The method reviews research on paternalism, industrial religion and labour discipline, then reads declared composite mill town scenes across one working week. The result shows that the chapel was never only a place of worship. Evidence shows that its bell, seating, choir, Sunday school and owner patronage organised time, respectability, charity and obedience around the factory. The conclusion is that paternalist gifts can create genuine community while also extending employer power into family and spiritual life. Therefore the article contributes a novel reading of the mill chapel as an institution where care, control and worker appropriation must be judged together. It concludes that when historians treat such chapels as simple benevolence or simple manipulation, they miss how workers used, resisted and reshaped them. The review also compares mill chapels, company schools and works sports clubs, showing why each institution distributes loyalty, discipline and belonging differently across industrial communities.",
+      "published_at": "2026-12-26T02:27:00Z",
+      "published_long": "26 December 2026, 02:27 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how village pupils raise a new national flag over a former customs post. The method reviews research on nationalism, citizenship and everyday state formation, then reads declared composite village scenes across one school term. The result shows that the flag raising is a lesson in belonging, memory and obligation at once. Evidence shows that the old customs building, pupil ceremony, teacher speech, family attendance and border routines together teach what a new country claims and what citizens may expect in return. The conclusion is that state formation becomes real in small rituals where children, buildings and symbols meet. Therefore the article contributes a novel reading of the school flag ceremony as citizenship education grounded in a reused border building. It concludes that when such rituals present unity without discussing who was excluded, taxed or displaced at the customs post, national memory becomes thinner than the history it claims to honour. The review also compares flag raisings, citizenship ceremonies and border museum openings, showing why each ritual distributes pride, obligation and exclusion differently across new political communities.",
       "keywords": [
-        "workers chapel",
-        "factory paternalism",
-        "mill gate",
-        "industrial religion",
-        "labour history"
+        "national flag",
+        "customs post",
+        "citizenship education",
+        "state formation",
+        "village school"
       ],
-      "code": "5YYjqZllb9FU"
-    },
-    {
-      "slug": "schoolchildren-compare-two-newspaper-accounts-of-the-same-bridge-inauguration",
-      "title": "Schoolchildren compare two newspaper accounts of the same bridge inauguration",
-      "discipline": "History",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T02:23:00Z",
-      "published_long": "26 December 2026, 02:23 UTC (GMT)",
-      "abstract": "The objective of this review is to examine how schoolchildren compare two newspaper accounts of the same bridge inauguration. The method reviews research on historical thinking, source criticism and press history, then reads declared composite classroom scenes across one lesson sequence. The result shows that disagreement between newspapers is a teaching resource rather than a problem to hide. Evidence shows that headlines, crowd counts, speeches, photographs and silences reveal different audiences, owners and hopes attached to the new bridge. The conclusion is that children learn history best when they ask who produced a source, for whom and with what evidence. Therefore the article contributes a novel reading of the paired newspaper lesson as training in democratic judgement, not only in past facts. It concludes that when classrooms present a single settled account, pupils lose the chance to practise corroboration before they meet contested claims online. The review also compares bridge inaugurations, election reports and disaster coverage, showing why each pairing teaches different lessons about evidence, emotion and public memory.",
-      "keywords": [
-        "newspaper accounts",
-        "bridge inauguration",
-        "historical thinking",
-        "source criticism",
-        "classroom history"
-      ],
-      "code": "GPzDHp1UghOn"
+      "code": "KcYOpmVtWcHN"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 98003,
+  "batch_inbox_bytes": 48564,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-5YYjqZllb9FU",
-    "Dragonfly-GPzDHp1UghOn"
+    "Dragonfly-KcYOpmVtWcHN"
   ]
 }
