@@ -1,35 +1,56 @@
 {
   "approved": [
     {
-      "slug": "tinsmiths-repair-enamel-mugs-at-a-market-stall-piled-with-dented-kettles",
-      "title": "Tinsmiths repair enamel mugs at a market stall piled with dented kettles",
+      "slug": "factory-owners-build-a-workers-chapel-beside-the-mill-gate-and-ring-its-bell",
+      "title": "Factory owners build a workers chapel beside the mill gate and ring its bell",
       "discipline": "History",
       "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T02:21:00Z",
-      "published_long": "26 December 2026, 02:21 UTC (GMT)",
-      "abstract": "The objective of this review is to examine how tinsmiths repair enamel mugs at a market stall piled with dented kettles. The method reviews research on material culture, craft skill and repair economies, then reads declared composite market scenes across one trading day. The result shows that a patched mug carries far more than hot tea. Evidence shows that solder, rivets, handle wire and hammered dents record household budgets, taste, migration and the value placed on keeping familiar objects in service. The conclusion is that repair stalls are archives of everyday life, written in metal rather than on paper. Therefore the article contributes a novel reading of the tinsmith stall as a place where historians can study consumption, poverty, ingenuity and care together. It concludes that when cheap replacements erase repair trades, societies lose both practical skill and a visible record of how ordinary people endured scarcity. The review also compares kettle mending, shoe repair and radio fixing, showing why each trade preserves different memories of work, family and neighbourhood obligation.",
+      "published_at": "2026-12-26T02:25:00Z",
+      "published_long": "26 December 2026, 02:25 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how factory owners build a workers chapel beside the mill gate and ring its bell. The method reviews research on paternalism, industrial religion and labour discipline, then reads declared composite mill town scenes across one working week. The result shows that the chapel was never only a place of worship. Evidence shows that its bell, seating, choir, Sunday school and owner patronage organised time, respectability, charity and obedience around the factory. The conclusion is that paternalist gifts can create genuine community while also extending employer power into family and spiritual life. Therefore the article contributes a novel reading of the mill chapel as an institution where care, control and worker appropriation must be judged together. It concludes that when historians treat such chapels as simple benevolence or simple manipulation, they miss how workers used, resisted and reshaped them. The review also compares mill chapels, company schools and works sports clubs, showing why each institution distributes loyalty, discipline and belonging differently across industrial communities.",
       "keywords": [
-        "tinsmiths",
-        "enamel mugs",
-        "material culture",
-        "repair history",
-        "market stall"
+        "workers chapel",
+        "factory paternalism",
+        "mill gate",
+        "industrial religion",
+        "labour history"
       ],
-      "code": "Qd6YTy3xYl5H"
+      "code": "5YYjqZllb9FU"
+    },
+    {
+      "slug": "schoolchildren-compare-two-newspaper-accounts-of-the-same-bridge-inauguration",
+      "title": "Schoolchildren compare two newspaper accounts of the same bridge inauguration",
+      "discipline": "History",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T02:23:00Z",
+      "published_long": "26 December 2026, 02:23 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how schoolchildren compare two newspaper accounts of the same bridge inauguration. The method reviews research on historical thinking, source criticism and press history, then reads declared composite classroom scenes across one lesson sequence. The result shows that disagreement between newspapers is a teaching resource rather than a problem to hide. Evidence shows that headlines, crowd counts, speeches, photographs and silences reveal different audiences, owners and hopes attached to the new bridge. The conclusion is that children learn history best when they ask who produced a source, for whom and with what evidence. Therefore the article contributes a novel reading of the paired newspaper lesson as training in democratic judgement, not only in past facts. It concludes that when classrooms present a single settled account, pupils lose the chance to practise corroboration before they meet contested claims online. The review also compares bridge inaugurations, election reports and disaster coverage, showing why each pairing teaches different lessons about evidence, emotion and public memory.",
+      "keywords": [
+        "newspaper accounts",
+        "bridge inauguration",
+        "historical thinking",
+        "source criticism",
+        "classroom history"
+      ],
+      "code": "GPzDHp1UghOn"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 46332,
+  "batch_inbox_bytes": 98003,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-Qd6YTy3xYl5H"
+    "Dragonfly-5YYjqZllb9FU",
+    "Dragonfly-GPzDHp1UghOn"
   ]
 }
