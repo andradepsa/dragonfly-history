@@ -1,56 +1,20 @@
 {
-  "approved": [
+  "approved": [],
+  "rejected": [
     {
-      "slug": "tupac-amaru-ii-andean-rebellion-bourbon-taxes-1780-1783",
-      "title": "Rebellion in the Andes: Tupac Amaru II, Bourbon Taxes and Indigenous Resistance, 1780-1783",
-      "discipline": "History",
-      "bncc": "",
-      "article_type": "case-study",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T13:15:00Z",
-      "published_long": "23 December 2026, 13:15 UTC (GMT)",
-      "abstract": "The objective of this article is to explain how Tupac Amaru II turned anger over Bourbon taxes and forced trade into a vast Andean rebellion through the decisions of Tupac Amaru II, Micaela Bastidas and Andean communities. The method compares forced distribution, tribute and sales taxes and Inca revival claims between 1776 and 1784, using written records, material evidence and published scholarship on tupac amaru ii. The main result is that the rebellion joined local grievances to an Inca revival claim, forcing Spain to reform administration after brutal repression. Evidence also shows that early demands targeted abuses, yet mobilisation threatened the colonial order. Findings further indicate that promised abolition of abuses, taxes and forced labour to win support. The conclusion is that its defeat did not end Andean politics, since communities kept litigating, remembering and reorganising under colonial rule. Therefore this article contributes a novel interpretation of colonial history and extends debates about tupac amaru ii, andean rebellion and colonial empire and resistance. Spain replaced corregidores with intendants and curbed forced distribution after the revolt. That contribution matters because Andean communities faced taxes, labour drafts and abusive officials, while colonial elites feared a restored Inca order.",
-      "keywords": [
-        "tupac amaru ii",
-        "andean rebellion",
-        "bourbon reforms",
-        "indigenous resistance",
-        "colonial peru"
+      "file": "warsaw-uprising-1944-home-army-destruction-capital.json",
+      "reasons": [
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)"
       ],
-      "code": "oOBTaSlHzPss"
-    },
-    {
-      "slug": "verdun-1916-attrition-artillery-meuse-fortresses",
-      "title": "Verdun 1916: Attrition, Artillery and the French Defence of the Meuse Fortresses",
-      "discipline": "History",
-      "bncc": "",
-      "article_type": "case-study",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T11:20:00Z",
-      "published_long": "23 December 2026, 11:20 UTC (GMT)",
-      "abstract": "The objective of this article is to explain how France held Verdun in 1916 through fortress defence, artillery concentration and the rotation of divisions through the decisions of Philippe Petain, Erich von Falkenhayn and French infantry divisions. The method compares the Voie Sacree supply road, the noria rotation system and massed artillery concentration between 1914 and 1932, using written records, testimony and published scholarship on verdun 1916. The main result is that Verdun was held less by concrete forts than by artillery supply, road logistics and the systematic rotation of exhausted divisions. Evidence also shows that whether he truly planned pure attrition or improvised after breakthrough failed remains disputed. Findings further indicate that held strongpoints that anchored the line even after surface works were pulverised. The conclusion is that the battle shows industrial attrition as an organisational contest in which replacement, not breakthrough, decided outcomes. Therefore this article contributes a novel interpretation of modern history and extends debates about verdun 1916, first world war and twentieth-century power. The ossuary and cemeteries of Verdun still anchor French remembrance of the Great War. That contribution matters because Verdun became a test of national endurance, so its loss or retention carried political weight far beyond its ground.",
-      "keywords": [
-        "verdun 1916",
-        "first world war",
-        "attrition warfare",
-        "french army",
-        "meuse fortresses"
-      ],
-      "code": "28B9JeWRX0Ri"
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: warsaw-uprising-1944-home-army-destruction-capital | discipline: History | article_type: case-study\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)\n=== END OF CORRECTION REPORT ==="
     }
   ],
-  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 95901,
+  "batch_inbox_bytes": 47093,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-oOBTaSlHzPss",
-    "Dragonfly-28B9JeWRX0Ri"
-  ]
+  "code_check": []
 }
