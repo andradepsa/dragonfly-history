@@ -1,40 +1,64 @@
 {
-  "approved": [],
+  "approved": [
+    {
+      "slug": "goa-inquisition-portuguese-asia-surveillance-1560-1812",
+      "title": "Faith under Surveillance: The Goa Inquisition and Portuguese Asia, 1560-1812",
+      "discipline": "History",
+      "bncc": "",
+      "article_type": "case-study",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-23T13:12:00Z",
+      "published_long": "23 December 2026, 13:12 UTC (GMT)",
+      "abstract": "The objective of this article is to explain how the Goa Inquisition policed religion, ancestry and loyalty across Portuguese Asia between 1560 and 1812 through the decisions of inquisitors, New Christian merchants and Goan converts. The method compares denunciation, autos-da-fe and confiscation between 1510 and 1812, using written records, material evidence and published scholarship on goa inquisition. The main result is that the tribunal turned suspicion into government, linking Catholic orthodoxy to property, office and imperial loyalty in Asia. Evidence also shows that confiscations and offices gave material motives beside theological aims. Findings further indicate that controlled books, images and teaching that might sustain forbidden belief. The conclusion is that its long survival shows colonial power working through denunciation and archives as much as through fleets and forts. Therefore this article contributes a novel interpretation of colonial history and extends debates about goa inquisition, portuguese asia and colonial empire and resistance. Trial records became a major archive for family, trade and religious life in Portuguese Asia. That contribution matters because accusation could mean prison, confiscation, exile or death, while families hid ancestry, books, food customs and prayers.",
+      "keywords": [
+        "goa inquisition",
+        "portuguese asia",
+        "estado da india",
+        "religious surveillance",
+        "new christians"
+      ],
+      "code": "MNjFNGAdHtRg"
+    },
+    {
+      "slug": "madres-plaza-de-mayo-1977-1983-motherhood-disappearance",
+      "title": "The Madres de Plaza de Mayo, 1977-1983: Motherhood, Disappearance and Human Rights Protest",
+      "discipline": "History",
+      "bncc": "",
+      "article_type": "case-study",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-23T11:29:00Z",
+      "published_long": "23 December 2026, 11:29 UTC (GMT)",
+      "abstract": "The objective of this article is to explain how mothers of the disappeared in Argentina turned weekly marches in Buenos Aires into a human rights movement through the decisions of the Madres themselves, Azucena Villaflor and the military junta. The method compares weekly plaza marches, white headscarves with names and habeas corpus petitions between 1976 and 2010, using written records, testimony and published scholarship on madres de plaza de mayo. The main result is that the movement endured because weekly ritual, white headscarves and maternal identity made repression of the mothers politically costly. Evidence also shows that estimates near thirty thousand remain contested by denialists. Findings further indicate that carried testimony to embassies, churches and human rights bodies. The conclusion is that the Madres show how kinship, usually confined to private grief, can become a durable language of human rights. Therefore this article contributes a novel interpretation of modern history and extends debates about madres de plaza de mayo, argentina dictatorship and twentieth-century power. The Thursday marches continued for decades after the dictatorship fell. That contribution matters because the Madres broke the silence of terror by naming disappearance as a crime before domestic and foreign audiences.",
+      "keywords": [
+        "madres de plaza de mayo",
+        "argentina dictatorship",
+        "disappeared",
+        "human rights",
+        "motherhood protest"
+      ],
+      "code": "mIIUET2ej3yY"
+    }
+  ],
   "rejected": [
     {
-      "file": "carnation-revolution-1974-portugal-colonial-rule-end.json",
+      "file": "jamaican-maroon-treaties-cockpit-country-1728-1740.json",
       "reasons": [
         "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: carnation-revolution-1974-portugal-colonial-rule-end | discipline: History | article_type: case-study\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "east-timor-occupation-1975-1999-resistance-referendum.json",
-      "reasons": [
-        "already published as Dragonfly-mzWOXHPU9B7P; redundant inbox copy removed"
-      ]
-    },
-    {
-      "file": "encomienda-new-laws-indigenous-labour-spanish-america-1503-1549.json",
-      "reasons": [
-        "theme already published or too similar to published 'spanish-mission-vineyards-and-indigenous-labour-in-colonial-california' title 'Spanish mission vineyards and indigenous labour in colonial California' (title word overlap 57%/31%, must be under 40%; shared words: ['colonial', 'indigenous', 'labour', 'spanish']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: encomienda-new-laws-indigenous-labour-spanish-america-1503-1549 | discipline: History | article_type: case-study\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'spanish-mission-vineyards-and-indigenous-labour-in-colonial-california' title 'Spanish mission vineyards and indigenous labour in colonial California' (title word overlap 57%/31%, must be under 40%; shared words: ['colonial', 'indigenous', 'labour', 'spanish']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "saint-pierre-mount-pelee-eruption-1902.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/8 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text; table indicator error: duplicate row label (swapped/duplicated indicator); fix the table values/labels)"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: saint-pierre-mount-pelee-eruption-1902 | discipline: History | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/8 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text; table indicator error: duplicate row label (swapped/duplicated indicator); fix the table values/labels)\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: jamaican-maroon-treaties-cockpit-country-1728-1740 | discipline: History | article_type: case-study\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 191995,
+  "batch_inbox_bytes": 143621,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-MNjFNGAdHtRg",
+    "Dragonfly-mIIUET2ej3yY"
+  ]
 }
