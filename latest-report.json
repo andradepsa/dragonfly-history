@@ -1,35 +1,44 @@
 {
   "approved": [
     {
-      "slug": "young-turk-revolution-and-ottoman-reform",
-      "title": "Young Turk Revolution and Ottoman Reform: Chronology, Comparison and Nationalism",
+      "slug": "yugoslav-wars-and-ethnic-cleansing",
+      "title": "Yugoslav Wars and Ethnic Cleansing: Actors, Institutions and International Intervention",
       "discipline": "History",
       "bncc": "",
-      "article_type": "review",
+      "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-20T19:23:00Z",
-      "published_long": "20 December 2026, 19:23 UTC (GMT)",
-      "abstract": "The objective of this article is to examine Young Turk Revolution and Ottoman Reform in the Ottoman Empire during the 1908, with attention to nationalism and reform. The approach compares Istanbul with Anatolia, reads administrative decrees against sermons, and reconstructs chronology around 1908 CE. The evidence found here demonstrates that turning points such as 1913 CE mattered differently to Sultan Abdul Hamid II and Arab deputies. Attention centres on Istanbul, Salonica and the actors who connected them, namely Committee of Union and Progress and Sultan Abdul Hamid II. Comparison across the Ottoman Empire guards against generalising from a single town, court or archive. Keywords of the argument, constitutionalism, nationalism and reform, are defined from practice rather than imposed from theory. The chronology runs through 1908 CE, 1909 CE and 1913 CE, each treated as a test of wider claims. The conclusion consequently contributes a new framework for teaching and researching Young Turk Revolution and Ottoman Reform beyond heroic or declinist narratives. Language additionally misleads, because words for province and monument shifted meaning as institutions changed around them.",
+      "published_at": "2026-12-20T12:04:00Z",
+      "published_long": "20 December 2026, 12:04 UTC (GMT)",
+      "abstract": "This article aims to explain how Yugoslav Wars and Ethnic Cleansing reshaped the Balkans through international intervention, ethnic cleansing and everyday negotiation. The analysis follows Slobodan Milosevic and Bosnian civilians through institutions, households and markets, using price series and coin hoards as its evidentiary base. Findings indicate that international intervention varied sharply between Srebrenica and Kosovo, producing uneven shift across the Balkans. Attention centres on Sarajevo, Srebrenica and the actors who connected them, namely Slobodan Milosevic and Bosnian civilians. Keywords of the argument, ethnic cleansing, genocide and international intervention, are defined from practice rather than imposed from theory. The chronology runs through 1991 CE, 1995 CE and 1999 CE, each treated as a test of wider claims. Comparison across the Balkans guards against generalising from a single town, court or archive. The conclusion consequently contributes a novel framework for teaching and researching Yugoslav Wars and Ethnic Cleansing beyond heroic or declinist narratives. A revealing entry point is 1995 CE, when the Srebrenica massacre occurs, an episode that punishes the balance between international intervention and genocide.",
       "keywords": [
-        "young turk revolution and ottoman reform",
-        "constitutionalism",
-        "nationalism",
-        "reform",
-        "the ottoman empire"
+        "yugoslav wars and ethnic cleansing",
+        "ethnic cleansing",
+        "genocide",
+        "international intervention",
+        "the balkans"
       ],
-      "code": "PuPqw9ywLcuI"
+      "code": "AhVHHSxaVKhk"
     }
   ],
-  "rejected": [],
+  "rejected": [
+    {
+      "file": "yuan-china-under-mongol-rule.json",
+      "reasons": [
+        "title too similar to published 'song-dynasty-paper-money-merchants-history-review' (title word overlap 50%/29%, must be under 50%; shared words: ['and', 'china', 'money', 'paper']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'mongol-yuan-census-taxation-household-registers' (title word overlap 50%/31%, must be under 50%; shared words: ['and', 'china', 'mongol', 'rule', 'yuan']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: yuan-china-under-mongol-rule | discipline: History | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'song-dynasty-paper-money-merchants-history-review' (title word overlap 50%/29%, must be under 50%; shared words: ['and', 'china', 'money', 'paper']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'mongol-yuan-census-taxation-household-registers' (title word overlap 50%/31%, must be under 50%; shared words: ['and', 'china', 'mongol', 'rule', 'yuan']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 42472,
+  "batch_inbox_bytes": 85765,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-PuPqw9ywLcuI"
+    "Dragonfly-AhVHHSxaVKhk"
   ]
 }
