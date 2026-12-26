@@ -1,12 +1,77 @@
 {
-  "approved": [],
+  "approved": [
+    {
+      "slug": "american-bison-destruction-great-plains-hides-1800-1884",
+      "title": "Hides, Bones and Empty Prairies: American Bison Destruction on the Great Plains, 1800-1884",
+      "discipline": "History",
+      "bncc": "",
+      "article_type": "case-study",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-23T14:21:00Z",
+      "published_long": "23 December 2026, 14:21 UTC (GMT)",
+      "abstract": "The objective of this article is to explain how American bison herds on the Great Plains were destroyed for hides, meat and military strategy between 1800 and 1884 through the decisions of Indigenous Plains nations, professional hide hunters and railway companies. The method compares hide market demand, railway access and repeating and heavy rifles between 1800 and 1884, using published scholarship, official records, newspapers and contemporary testimony. The main result is that market hunting, railways, repeating rifles and army tolerance turned a renewable commons into a race to kill before rivals did. Evidence also shows that officers encouraged destruction, historians debate how formal the policy was. Findings further indicate that no hunter gained by sparing animals rivals would shoot tomorrow. The conclusion is that remnant herds survived through private ranchers, Indigenous memory and late protection after the ecological and human damage was done. Therefore this article contributes a novel interpretation of environmental history and extends debates about forests, rivers, extraction and the state. Bison restoration now joins tribal nations, parks, ranchers and prairie ecology. That contribution matters because bison loss starved Plains nations, opened grasslands to cattle and farms, and nearly erased a keystone species.",
+      "keywords": [
+        "american bison",
+        "great plains",
+        "hide hunting",
+        "indigenous plains nations",
+        "near extinction"
+      ],
+      "code": "M96ChfJhg1MU"
+    },
+    {
+      "slug": "piraja-da-silva-schistosomiasis-bahia-rivers-snails-1908-1950",
+      "title": "Worms in the Water: Piraja da Silva, Schistosomiasis and Bahia Rivers, 1908-1950",
+      "discipline": "History",
+      "bncc": "",
+      "article_type": "case-study",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-23T13:48:00Z",
+      "published_long": "23 December 2026, 13:48 UTC (GMT)",
+      "abstract": "The objective of this article is to explain how a Bahian physician linked eggs in stools, river bathing and freshwater snails through the decisions of Manuel Augusto Piraja da Silva, medical faculty clinicians and rural families. The method compares microscopy of stools, snail host mapping and clinical staging between 1908 and 1950, using published scholarship, official records, newspapers and contemporary testimony. The main result is that schistosomiasis was understood when microscopy, snail ecology and rural work were read as one transmission system. Evidence also shows that Schistosoma mansoni honoured Manson while Bahian priority was debated. Findings further indicate that drugs killed worms at the cost of toxicity and repeated injections. The conclusion is that control required water, sanitation and treatment together, not drugs alone. Therefore this article contributes a novel interpretation of history of medicine and extends debates about piraja da silva, schistosomiasis and public authority. Brazilian schistosomiasis research joined parasitology to rural public health. That contribution matters because rural workers and children met infected water while washing, fishing, farming and playing.",
+      "keywords": [
+        "piraja da silva",
+        "schistosomiasis",
+        "bahia",
+        "freshwater snails",
+        "tropical medicine"
+      ],
+      "code": "Th9XbPuHU97o"
+    },
+    {
+      "slug": "william-farr-registration-mortality-statistics-england-1837-1883",
+      "title": "Counting the Dead: William Farr, Registration and Mortality Statistics, 1837-1883",
+      "discipline": "History",
+      "bncc": "",
+      "article_type": "case-study",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-23T13:43:00Z",
+      "published_long": "23 December 2026, 13:43 UTC (GMT)",
+      "abstract": "The objective of this article is to explain how death registration became a tool for comparing places, occupations and policies through the decisions of William Farr, local registrars and certifying physicians. The method compares cause-of-death classification, district death rates and life tables between 1837 and 1883, using published scholarship, official records, newspapers and contemporary testimony. The main result is that Farr made mortality comparable by standardising causes, denominators and districts, then used gaps as political evidence. Evidence also shows that Farr long favoured atmospheric explanations against Snow's waterborne account. Findings further indicate that commentary converted tables into narrative, blame and recommendations. The conclusion is that vital statistics turned private bereavement into public accountability. Therefore this article contributes a novel interpretation of history of public health and extends debates about william farr, vital statistics and public authority. Farr's classification fed later international lists of causes of death. That contribution matters because industrial cities buried workers and children at rates that demanded explanation and remedy.",
+      "keywords": [
+        "william farr",
+        "vital statistics",
+        "mortality registration",
+        "epidemiology",
+        "public health"
+      ],
+      "code": "RH9mNglxeFhk"
+    }
+  ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 156068,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-M96ChfJhg1MU",
+    "Dragonfly-Th9XbPuHU97o",
+    "Dragonfly-RH9mNglxeFhk"
+  ]
 }
