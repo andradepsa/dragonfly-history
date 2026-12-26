@@ -1,102 +1,27 @@
 {
-  "approved": [
+  "approved": [],
+  "rejected": [
     {
-      "slug": "chernobyl-reactor-four-evacuation-liquidators-containment-1986-2019",
-      "title": "Reactor four at Chernobyl in 1986: secrecy, evacuation and the long containment of a Soviet disaster",
-      "discipline": "History",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T20:40:00Z",
-      "published_long": "26 December 2026, 20:40 UTC (GMT)",
-      "abstract": "The objective of this study is to explain how the Chernobyl reactor four disaster of 1986 joined reactor design, secrecy, evacuation and long containment within one Soviet institutional crisis. The method compares published historical scholarship, official accident analysis, health assessments and oral testimony, while separating established chronology from disputed dose and mortality estimates. The results show that the explosion during a turbine test exposed design weaknesses in the RBMK reactor, delayed public warning, forced the evacuation of Pripyat, and created a thirty kilometre exclusion zone cleaned by hundreds of thousands of liquidators. Evidence also shows that the hasty sarcophagus of 1986 and the New Safe Confinement completed in 2019 turned containment into a decades long engineering and memory project. The conclusion is that Chernobyl should be read neither as operator error alone nor as abstract technological fate. It therefore contributes a layered account in which secrecy amplified harm, improvisation limited some consequences, and containment preserved both hazard and historical evidence for future generations.",
-      "keywords": [
-        "Chernobyl disaster",
-        "RBMK reactor",
-        "Pripyat evacuation",
-        "liquidators",
-        "nuclear secrecy",
-        "New Safe Confinement"
+      "file": "flood-defence-committee-work-plymouth-1930-1970.json",
+      "reasons": [
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
       ],
-      "code": "z90Yc3zveSiH"
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: flood-defence-committee-work-plymouth-1930-1970 | discipline: History | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "slug": "community-radio-closure-seizure-inventory-programme-log-appeal-audit-history",
-      "title": "The Sealed Transmitter: A Seizure-Inventory, Programme-Log and Appeal Audit of a Closed Community Radio Station",
-      "discipline": "History",
-      "bncc": "EM13CHS602",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T18:39:55Z",
-      "published_long": "26 December 2026, 18:39 UTC (GMT)",
-      "abstract": "A sealed transmitter can silence a town faster than any speech can defend it. The objective of this article is to audit the closure of a community radio station that criticised a mayor presenting himself as the town's sole defender. The method reconstructs a declared composite case from three paper trails. These are the seizure inventory, the programme log of the final twenty-eight days and the appeal file. The result shows a station with an imperfect licence file but a heavily local schedule. It also shows an inventory with missing serial numbers, few photographs and a receipt delivered late. The appeal was filed quickly, yet the equipment returned only after sixty-eight silent days. Four of twenty-three seized items came back damaged or did not come back at all. The conclusion is that procedure is not a technical footnote in such disputes. Inventory quality, reply offers and return deadlines decide whether regulation protects spectrum order or merely removes a critical voice.",
-      "keywords": [
-        "community radio",
-        "seizure inventory",
-        "programme log",
-        "populism",
-        "Brazil",
-        "appeal"
+      "file": "labour-exchange-operation-leeds-1918-1960.json",
+      "reasons": [
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
       ],
-      "code": "Ck6q3Y1LOPsC"
-    },
-    {
-      "slug": "influenza-pandemic-1918-troop-movement-city-closures-mortality",
-      "title": "The influenza pandemic of 1918 and 1919: troop movement, city closures and a forgotten mortality crisis",
-      "discipline": "History",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T20:40:00Z",
-      "published_long": "26 December 2026, 20:40 UTC (GMT)",
-      "abstract": "The objective of this study is to explain how the influenza pandemic of 1918 and 1919 spread through troop movement, crowded cities and wartime censorship, and why its mortality was later forgotten. The method compares historical scholarship, epidemiological reconstruction and city level accounts of closures, masks, nursing and burial during successive waves. The results show that a first spring wave was followed by a far deadlier autumn wave, that young adults died at unusual rates, and that early sustained closures in some cities reduced peak pressure compared with delayed action elsewhere. Evidence from camps, ports, India, Samoa and North American cities also shows that colonial routes and military logistics shaped exposure as much as individual behaviour. The conclusion is that the pandemic was neither a purely natural catastrophe nor a simple failure of medicine. It therefore contributes an account in which war, public health authority, care work and memory together determined who was protected, who was counted and who was mourned.",
-      "keywords": [
-        "1918 influenza pandemic",
-        "troop movement",
-        "city closures",
-        "pandemic mortality",
-        "public health",
-        "historical memory"
-      ],
-      "code": "G7uzLwMul3OR"
-    },
-    {
-      "slug": "mulberry-harbours-normandy-artificial-ports-storm-supply-1944",
-      "title": "Mulberry harbours at Normandy in 1944: artificial ports, the June storm and Allied supply ashore",
-      "discipline": "History",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T20:40:00Z",
-      "published_long": "26 December 2026, 20:40 UTC (GMT)",
-      "abstract": "The objective of this study is to explain how the Mulberry artificial harbours at Normandy in 1944 turned a feared supply problem into an engineering operation, and how the June storm tested that achievement. The method compares operational histories, campaign narratives and technical accounts of Phoenix caissons, Whale roadways, Beetle pontoons, Bombardon breakwaters and Gooseberry blockships. The results show that two harbours, Mulberry A off Omaha and Mulberry B at Arromanches, were towed across the Channel and assembled under fire, that the storm of 19 to 22 June wrecked the American harbour, and that the British harbour and open beaches together sustained the lodgement. Evidence also shows that artificial ports complemented rather than replaced beach supply, captured ports and improvisation by engineers and sailors. The conclusion is that Mulberry was neither a miracle gadget nor a failed curiosity. It therefore contributes an account of logistics as strategy, in which concrete, weather, towing, repair and supply ashore decided whether invasion could become liberation.",
-      "keywords": [
-        "Mulberry harbours",
-        "Normandy invasion",
-        "artificial ports",
-        "Allied logistics",
-        "Arromanches",
-        "June 1944 storm"
-      ],
-      "code": "CFH61veZp8vp"
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: labour-exchange-operation-leeds-1918-1960 | discipline: History | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
     }
   ],
-  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 177399,
+  "batch_inbox_bytes": 97377,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-z90Yc3zveSiH",
-    "Dragonfly-Ck6q3Y1LOPsC",
-    "Dragonfly-G7uzLwMul3OR",
-    "Dragonfly-CFH61veZp8vp"
-  ]
+  "code_check": []
 }
