@@ -1,23 +1,10 @@
 {
   "approved": [],
-  "rejected": [
-    {
-      "file": "railway-station-porters-luggage-tips-brazilian-termini-1870-1960.json",
-      "reasons": [
-        "already published as Dragonfly-RBCiSAy6uaNh; redundant inbox copy removed"
-      ]
-    },
-    {
-      "file": "travelling-circus-families-small-town-audiences-brazil-1870-1960.json",
-      "reasons": [
-        "already published as Dragonfly-I6H7DucLt8IC; redundant inbox copy removed"
-      ]
-    }
-  ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 88535,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
