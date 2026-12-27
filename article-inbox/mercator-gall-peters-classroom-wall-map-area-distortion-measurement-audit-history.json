@@ -1,0 +1,360 @@
+{
+  "title": "Measuring the Wall Map: A Grid-Count Area Audit of Mercator and Gall-Peters in History Teaching",
+  "slug": "mercator-gall-peters-classroom-wall-map-area-distortion-measurement-audit-history",
+  "discipline": "History",
+  "bncc": "EM13CHS101",
+  "journal": "Dragonfly Journal of History",
+  "author": "Paulo Sérgio de Andrade",
+  "orcid": "0009-0007-6299-2008",
+  "language": "en",
+  "published_at": "2026-12-26T23:55:19Z",
+  "article_type": "theoretical",
+  "abstract": "The objective of this article is to audit two classroom wall maps as historical sources. It compares the Mercator projection of 1569 with the Gall-Peters equal-area projection. The method counts printed grid units for seven land areas in a declared invented composite classroom. It compares printed area ratios with ratios from accepted land areas. It also audits twenty-four invented captions and tracks invented student estimates before and after counting. Results show that Africa is about fourteen times larger than Greenland, while Mercator printing makes them look almost equal. Gall-Peters printing preserves that comparison and three others within the declared pass band. Only eleven of twenty-four captions were fully correct against measurement. Student medians moved toward true ratios after hand counting. The conclusion is that neither map is simply true or false. Each preserves something and sacrifices something else. Honest captions must name that trade for students. Grid counting therefore gives history teaching a small, repeatable source-criticism protocol.",
+  "keywords": [
+    "Mercator projection",
+    "Gall-Peters projection",
+    "map area distortion",
+    "source criticism",
+    "history teaching",
+    "grid counting"
+  ],
+  "classification": [
+    "History",
+    "Cartography",
+    "History Education"
+  ],
+  "tables": [
+    {
+      "caption": "Accepted land areas and printed grid counts in the declared composite classroom audit.",
+      "source": "Invented composite stated in this article: transparent centimetre grid counts on two invented wall maps; accepted areas rounded to three significant figures.",
+      "rows": [
+        [
+          "Region",
+          "Accepted area (million km2)",
+          "Mercator grid units",
+          "Gall-Peters grid units"
+        ],
+        [
+          "Africa",
+          "30.3",
+          "48",
+          "96"
+        ],
+        [
+          "Greenland",
+          "2.16",
+          "42",
+          "7"
+        ],
+        [
+          "South America",
+          "17.8",
+          "38",
+          "56"
+        ],
+        [
+          "Europe",
+          "10.2",
+          "34",
+          "32"
+        ],
+        [
+          "Brazil",
+          "8.51",
+          "17",
+          "27"
+        ],
+        [
+          "Alaska",
+          "1.48",
+          "16",
+          "5"
+        ],
+        [
+          "Australia",
+          "7.69",
+          "22",
+          "24"
+        ]
+      ]
+    },
+    {
+      "caption": "Printed ratios, true ratios and distortion factors for four region pairs.",
+      "source": "Invented composite stated in this article: ratios computed from the grid counts and accepted areas in Table 1.",
+      "rows": [
+        [
+          "Pair",
+          "True ratio",
+          "Mercator printed ratio",
+          "Mercator factor",
+          "Gall-Peters printed ratio",
+          "Gall-Peters factor"
+        ],
+        [
+          "Africa / Greenland",
+          "14.03",
+          "1.14",
+          "0.08",
+          "13.71",
+          "0.98"
+        ],
+        [
+          "South America / Europe",
+          "1.75",
+          "1.12",
+          "0.64",
+          "1.75",
+          "1.00"
+        ],
+        [
+          "Brazil / Alaska",
+          "5.75",
+          "1.06",
+          "0.18",
+          "5.40",
+          "0.94"
+        ],
+        [
+          "Australia / Europe",
+          "0.75",
+          "0.65",
+          "0.86",
+          "0.75",
+          "1.00"
+        ]
+      ]
+    },
+    {
+      "caption": "Caption verdicts and invented student median estimates in the composite audit.",
+      "source": "Invented composite stated in this article: twenty-four invented captions and thirty invented students; medians reported, not individual answers.",
+      "rows": [
+        [
+          "Item",
+          "Correct or before",
+          "Partial or after",
+          "Wrong or true",
+          "Indeterminate"
+        ],
+        [
+          "Mercator captions (12)",
+          "4 correct",
+          "3 partial",
+          "4 wrong",
+          "1"
+        ],
+        [
+          "Gall-Peters captions (12)",
+          "7 correct",
+          "3 partial",
+          "1 wrong",
+          "1"
+        ],
+        [
+          "Africa / Greenland median",
+          "1.2 before",
+          "11.5 after",
+          "14.03 true",
+          "-"
+        ],
+        [
+          "Brazil / Alaska median",
+          "1.0 before",
+          "4.8 after",
+          "5.75 true",
+          "-"
+        ]
+      ]
+    }
+  ],
+  "equations": [
+    "True ratio: Africa / Greenland = 30.3 / 2.16 = 14.03",
+    "Mercator printed ratio: Africa / Greenland = 48 / 42 = 1.14",
+    "Mercator distortion factor: 1.14 / 14.03 = 0.08",
+    "Gall-Peters printed ratio: Africa / Greenland = 96 / 7 = 13.71",
+    "Gall-Peters distortion factor: 13.71 / 14.03 = 0.98",
+    "True ratio: South America / Europe = 17.8 / 10.2 = 1.75",
+    "Mercator distortion factor: (38 / 34) / 1.75 = 0.64",
+    "True ratio: Brazil / Alaska = 8.51 / 1.48 = 5.75",
+    "Mercator distortion factor: (17 / 16) / 5.75 = 0.18",
+    "Gall-Peters distortion factor: (27 / 5) / 5.75 = 0.94",
+    "True ratio: Australia / Europe = 7.69 / 10.2 = 0.75",
+    "Correct caption share: 11 / 24 = 0.458, or 45.8 percent"
+  ],
+  "declarations": {
+    "ethics": "No human participants, animals or personal data were involved; the classroom, wall maps, captions, students and all grid counts are invented composite teaching constructions, clearly labelled as such throughout.",
+    "funding": "No external funding was received for this article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All historical sources used are cited in the reference list and are publicly available; the invented composite counts are fully stated in the tables and equations so every calculation can be reproduced.",
+    "author_contributions": "The author conceived the grid-count area audit framework, wrote the article and checked every ratio in the invented composite case.",
+    "ai_use": "Artificial intelligence assistance was used for drafting, structuring and checking calculations; the author reviewed and approved the final text.",
+    "license": "This article is published under a CC BY 4.0 licence."
+  },
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A world map on a classroom wall looks innocent. It hangs above the board, fades in the sun, and waits. Students glance at it during lessons on colonisation, trade and migration. Few of them ask who drew its outlines, or why. Yet every flat world map makes a claim about size. That claim can be measured, checked and sometimes rejected. This article asks a simple historical question with a ruler. What happens when students measure the map instead of trusting it [1]?\n\nThe problem is old, and it is not only technical. Gerardus Mercator published his famous world map in 1569. His projection served sailors who needed constant compass bearings. Straight lines on that map keep a fixed direction at sea. The price is severe distortion of area near the poles. Greenland grows until it rivals a whole continent. Africa shrinks toward the size of a large island. A navigational tool thus became a portrait of the world [2].\n\nThat portrait still teaches, even when nobody mentions projection. Students compare green and brown shapes by eye. They infer that Europe is large and Africa is modest. They may place Brazil beside Alaska and judge them similar. Those judgements feel visual, direct and therefore trustworthy. Historical thinking begins when such feelings meet evidence. A map is a source made by someone, for some purpose. It is not a window opened onto the Earth itself [1].\n\nThe catalogue theme behind this article joins two famous maps. One is the Mercator world map of 1569. The other is the Gall-Peters projection, promoted in the twentieth century. Earlier discussion often asks which map is fair or unfair. The new angle here is narrower and more demanding. It audits printed areas with a transparent grid. It compares those areas with accepted land areas. It then tests the captions that usually accompany each map.\n\nThis shift from opinion to measurement matters for history teaching. Debates about fairness can become slogans within minutes. One side calls Mercator colonial, the other calls Peters ugly. Neither slogan tells students how large the distortion is. A grid count gives them numbers they can dispute. They can recount a coastline, challenge a boundary, or repeat the exercise. Disagreement then has an object, not only a mood [2].\n\nThe objective of this article is therefore an audit. It examines two classroom wall maps as historical sources. It measures seven land areas on each printed map. It compares printed ratios with ratios from accepted areas. It also audits twenty-four invented captions and labels. Those captions imitate phrases found in textbooks and staffrooms. The audit asks which claims survive measurement, and which collapse.\n\nA declared composite case carries the numerical illustration. The classroom, the two wall maps and the students are invented. Their grid counts are stated fully in tables and equations. No real school is described, and no real pupil is judged. The historical facts about projections, however, are not invented. Mercator, Gall and Peters were real makers with real purposes. The composite only supplies a teachable measuring exercise [3].\n\nThree claims organise the argument that follows. First, Mercator area distortion is large enough to measure easily. Second, Gall-Peters preserves area ratios far better in this exercise. Third, neither map is simply true or false overall. Each preserves something and sacrifices something else. Mercator preserves angles and local shapes for navigation. Gall-Peters preserves area while stretching shapes near the equator. Honest teaching names the trade, instead of hiding it [4].\n\nThe contribution claimed here is a small, repeatable protocol. Students state a visual estimate before touching the grid. They count squares, record partial squares, and compute ratios. They compare each ratio with an accepted area ratio. They rewrite the map caption in one honest sentence. That sequence joins source criticism, arithmetic and historical narrative. It also gives the teacher evidence of changed judgement.\n\nConsider the pair that shocks almost every class. Africa covers about 30.3 million square kilometres. Greenland covers about 2.16 million square kilometres. Africa is therefore roughly fourteen times larger. On many Mercator wall maps, the two look almost equal. Students who trust their eyes miss a factor of fourteen. The gap is not a rounding error or a printing flaw. It follows from the mathematics of the projection [3].\n\nOther pairs tell quieter but equally useful stories. South America is about 1.75 times the size of Europe. Brazil is about 5.75 times the size of Alaska. Australia is about three quarters the size of Europe. Each pair crosses latitudes in a different way. Together they show distortion as a pattern, not an anecdote. The pattern grows as land moves away from the equator [5].\n\nMaps also carry arguments about centre, colour and importance. A map centred on Europe tells one story of connection. A map centred on the Pacific tells another story. Colour can make empires look natural and permanent. Blank interiors can make inhabited land look empty. Those choices belong to the history of colonisation and power. Area measurement does not replace that wider criticism. It gives that criticism a firmer floor to stand on [6].\n\nThe sections that follow build the audit step by step. The theoretical background reviews maps as arguments and sources. The approach defines the composite maps, grid and verdict rules. The development reports ratios, caption verdicts and student estimates. The conclusion restates what measurement can and cannot prove. Throughout, citations mark where claims rest on published scholarship. Invented counts are labelled as invented wherever they appear."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Historians have long treated maps as arguments, not mirrors. Brian Harley urged readers to deconstruct the map as text. He asked who commissioned it, who used it, and who vanished. Coastlines, names and colours all carry social meaning. Silence on a map can be as deliberate as ink. A blank interior may erase peoples who lived there. Harley therefore joined cartography to power and ideology [1].\n\nMark Monmonier reached a similar lesson from practical cartography. His famous warning is that all maps lie in some way. Generalisation forces omission, simplification and distortion on every sheet. The ethical question is whether the lie serves the reader. A subway diagram distorts distance to clarify connections. A wall map distorts area while claiming to show the world. Readers deserve to know which bargain they accepted [2].\n\nProjection theory explains why no flat map escapes that bargain. The Earth is curved, and paper is not. Flattening a sphere must stretch, tear or compress something. Map projections choose which property to preserve. Some preserve area, some preserve angles, and some compromise. None preserves area, shape, distance and direction together. That impossibility is geometry, not a failure of effort [3].\n\nMercator chose angles, and his choice suited navigation. His projection is conformal, preserving local angles and shapes. Rhumb lines become straight lines on the chart. A sailor could plot a constant bearing with a ruler. The cost appears in scale, which grows with latitude. Scale inflation follows the secant of the latitude. Area inflation follows roughly the square of that factor. Polar lands therefore swell beyond any honest comparison [3].\n\nThe mathematics is worth stating plainly for students. At the equator, Mercator scale is close to true. At sixty degrees latitude, linear scale roughly doubles. Area scale then grows by about four times. At seventy-five degrees, linear scale approaches four times. Area scale then approaches sixteen times the equatorial value. Greenland sits at high northern latitudes, so it inflates greatly. Africa straddles the equator, so it inflates far less [5].\n\nJames Gall described an equal-area cylindrical projection in 1855. Arno Peters promoted a similar projection from the 1970s. The combined name Gall-Peters honours both contributions. Its standard parallels lie near forty-five degrees north and south. Areas keep their relative sizes across the whole map. Shapes, however, stretch vertically near the equator. Africa looks long and thin to eyes trained on Mercator [7].\n\nPeters presented equal area as a matter of justice. He argued that Mercator flattered Europe and North America. He claimed that the familiar map diminished the southern continents. Critics replied that his history and mathematics overstated the case. Cartographers noted that Gall had preceded him by a century. They also noted that equal area alone does not ensure fairness. Centre, colour, naming and omission still shape the message [8].\n\nThat controversy is itself a rich historical source. It shows how technical choices acquire moral language. It also shows how reformers can simplify their own tools. A projection can correct area while distorting shape badly. It can centre the south while keeping colonial place names. Students should therefore audit claims, not worship replacements. Replacing one unquestioned map with another teaches little [7].\n\nDenis Wood argued that maps create the reality they claim to show. Boundaries on paper help make nations feel natural. Routes on paper help make empires feel inevitable. The map is thus an instrument, not only a record. Classroom walls participate in that quiet instrument work. A map seen daily for years shapes mental geography. Its distortions become common sense unless someone measures them [4].\n\nCritical cartography widened that insight after Harley and Wood. Jeremy Crampton treated mapping as a practice of power and knowledge. He asked how maps classify, count and govern populations. John Pickles and others linked maps to colonial administration. Such work warns against reducing maps to geometry alone. Yet geometry remains part of the political effect. Inflated northern land can support inflated northern importance [5].\n\nHistorical thinking supplies the classroom habits for this audit. Sam Wineburg showed that experts source documents before reading them. They ask about author, date, audience and purpose first. They corroborate claims across independent sources. They contextualise statements within their original setting. A wall map deserves exactly those four habits. Its author, date, audience and purpose change its meaning [9].\n\nPeter Seixas and Tom Morton named similar habits for schools. Their framework stresses evidence, perspective, continuity and significance. Students learn that accounts differ because questions differ. They also learn that evidence can discipline those accounts. A grid count is evidence of a humble, checkable kind. It cannot settle every dispute about representation. It can settle whether Greenland rivals Africa in area [10].\n\nMedia literacy adds a public reason for the same exercise. UNESCO treats critical evaluation of information as civic competence. Citizens meet maps in news, advertising and political argument. Choropleth maps can exaggerate or minimise regional differences. Election maps can make empty land look like votes. Students who audit one wall map gain transferable suspicion. They learn to ask what the graphic preserves and hides [11].\n\nBrazilian curricular guidance supports this source-based approach. The national common curricular base values analysis of historical sources. It expects students to compare narratives and representations. It also expects attention to indigenous and Afro-Brazilian histories. Map centre and naming choices touch those expectations directly. Area audit gives the comparison a measurable starting point. Curriculum alignment, however, is not evidence by itself [12].\n\nRecent scholarship keeps the ideal of the perfect map under pressure. Matthew Edney traced how cartography built its own ideal of accuracy. He showed that the ideal served institutions as much as truth. William Rankin examined mapping after the territorial map lost dominance. Grids, coordinates and data infrastructures now organise space differently. Both works caution against worshipping any single representation. Both also confirm that representations have histories worth teaching [13].\n\nThe theoretical position of this article can now be stated. Maps are historical arguments built from geometric choices. Projection choice is one such argument, measurable in area ratios. Caption language is another argument, testable against those ratios. Student estimates reveal the effect of daily exposure. None of these layers alone explains the whole map. Together they support a disciplined classroom audit [14].\n\nThree distinctions guide the audit that follows. Distortion is not the same as deception. Mercator did not design his map for school walls. Deception begins when sellers hide the distortion from users. Accuracy is not the same as neutrality either. An equal-area map still chooses centre, colour and names. Usefulness is not the same as truth for every purpose. A navigational chart can be excellent and still mislead historians [6].\n\nThose distinctions protect the exercise from easy moralising. Students need not denounce Mercator as a villain. They need not crown Peters as a saviour. They can admire a solution built for sailors in 1569. They can also refuse that solution for comparing continents. Historical judgement improves when purpose and use are separated. That separation is the heart of source criticism [9]."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit, not a field study. It invents one classroom with two large wall maps. The first map uses the Mercator projection. The second map uses the Gall-Peters projection. Both maps show the same seven land areas. Both maps carry short captions beneath their titles. Every count below comes from this invented exercise. The protocol, however, can be repeated on any real wall.\n\nThe seven land areas were chosen for contrast and familiarity. Africa and Greenland form the extreme latitude pair. South America and Europe test a moderate contrast. Brazil and Alaska test a country against a state. Australia and Europe test similar sizes at different latitudes. Each pair crosses the equator or a wide latitude band. Each pair also appears in ordinary history lessons. Colonisation, migration and trade routes touch all seven areas.\n\nAccepted land areas supply the reference ratios. Africa is taken as 30.3 million square kilometres. Greenland is taken as 2.16 million square kilometres. South America is taken as 17.8 million square kilometres. Europe is taken as 10.2 million square kilometres. Brazil is taken as 8.51 million square kilometres. Alaska is taken as 1.48 million square kilometres. Australia is taken as 7.69 million square kilometres. These rounded values are sufficient for a classroom audit [15].\n\nPrinted areas come from a transparent centimetre grid. The invented grid is laid over each wall map in turn. Whole squares inside a coastline count as one unit. Partial squares above half count as one unit. Partial squares below half count as zero units. Two invented counters repeat each count independently. Their counts differ by at most two units per region. The tables report the agreed count for each region.\n\nThe counting rule is deliberately crude and visible. Crude rules suit a first lesson in source criticism. Students can see every judgement at the coastline. They can argue about a bay, a peninsula or an island. That argument teaches that measurement also involves decisions. The Map Reader collects many such mapping decisions. Editors there stress practice, not only finished products [15].\n\nThree ratios are computed for each pair of regions. The true ratio divides accepted areas. The printed ratio divides grid counts on one map. The distortion factor divides printed ratio by true ratio. A factor near one means the map preserves that comparison. A factor far from one means the comparison is bent. Direction matters, so factors below one also signal distortion. The equations list states each formula in plain form.\n\nVerdict rules for ratios were fixed before counting. A printed ratio within ten percent of truth passes. A printed ratio within twenty-five percent counts as partial. A printed ratio beyond twenty-five percent counts as distorted. These thresholds are teaching conventions, not natural laws. They are declared here so readers can challenge them. Stricter thresholds would fail more Mercator comparisons. Looser thresholds would still fail the Greenland comparison badly.\n\nCaption audit follows a separate, stricter rule set. Twenty-four invented captions accompany the two maps. Twelve captions describe the Mercator map. Twelve captions describe the Gall-Peters map. A caption is correct when measurement supports its claim. A caption is partial when it omits a key qualification. A caption is wrong when measurement contradicts its claim. A caption is indeterminate when the grid cannot decide it. Colour, centre and naming claims often fall in that last group.\n\nStudent estimates form the third layer of the composite. Thirty invented students estimate four area ratios by eye. They write estimates before seeing any grid counts. They repeat the estimates after the counting exercise. The article reports invented medians, not individual answers. Medians resist distortion by a few extreme guesses. The point is directional, showing whether measurement moves judgement. No claim is made about real students anywhere.\n\nSelection and exclusion criteria also need stating. Antarctica is excluded because both maps crop it differently. Russia is excluded because it crosses the map edge. Small islands are excluded because grid counting handles them poorly. Ocean areas are excluded because the lesson concerns land. These exclusions favour neither projection systematically. They keep the exercise finishable within two lessons.\n\nAnalysis compares three things in a fixed order. First, printed ratios are set against true ratios. Second, caption verdicts are set against those ratios. Third, student medians are set against both. Each comparison asks whether words match measured evidence. Imperial mapping histories warn that words often outrun evidence. Captions can naturalise what geometry merely suggests [16].\n\nLimitations are declared before results, not after them. Grid counting cannot capture shape distortion well. It says nothing about distance or direction accuracy. It cannot judge colour symbolism or place naming. Accepted areas themselves depend on coastline conventions. Europe and Asia share a conventional, not natural, boundary. The audit therefore tests area claims only. Wider criticism must use wider evidence [6]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results begin with the pair students remember longest. Africa covers about 14.03 times the area of Greenland. The Mercator grid count gives 48 units for Africa. The same count gives 42 units for Greenland. Their printed ratio is therefore only 1.14 to one. The distortion factor is 1.14 divided by 14.03, or 0.08. Put plainly, the comparison is bent by about twelve times. No caption calling the two similar can survive that count [3].\n\nThe Gall-Peters count tells a very different story. Africa receives 96 grid units on that map. Greenland receives 7 grid units on the same map. Their printed ratio is 13.71 to one. The distortion factor is 13.71 divided by 14.03, or 0.98. That value sits well inside the ten percent pass band. Equal-area geometry does exactly what its name promises here. The visual shock students feel is the correction working [7].\n\nSouth America and Europe supply the second comparison. Their true ratio is 17.8 divided by 10.2, or 1.75. Mercator gives 38 units to South America. Mercator gives 34 units to Europe. The printed ratio is therefore 1.12 to one. The distortion factor is 0.64, far outside the pass band. Europe looks almost equal to a much larger continent. That visual near-equality quietly flatters the colonial metropole [1].\n\nGall-Peters again preserves the comparison closely. South America receives 56 grid units there. Europe receives 32 grid units there. The printed ratio is exactly 1.75 to one. The distortion factor is 1.00 to two decimal places. Students often distrust this result at first sight. South America looks stretched, so they suspect exaggeration. The count shows that stretching shape can protect area [8].\n\nBrazil and Alaska form the third comparison. Their true ratio is 8.51 divided by 1.48, or 5.75. Mercator gives 17 units to Brazil. Mercator gives 16 units to Alaska. The printed ratio is 1.06 to one. The distortion factor is 0.18, a fivefold bending. A Brazilian student sees home shrunk beside a northern state. That experience makes abstract distortion suddenly personal [2].\n\nGall-Peters gives 27 units to Brazil. It gives 5 units to Alaska. The printed ratio is 5.40 to one. The distortion factor is 0.94, inside the pass band. The small Alaska count explains the remaining gap. One grid unit matters greatly at that size. Counting error, not projection error, dominates this pair. The protocol thus reveals its own limits honestly [15].\n\nAustralia and Europe form the fourth comparison. Their true ratio is 7.69 divided by 10.2, or 0.75. Mercator gives 22 units to Australia. Mercator gives 34 units to Europe. The printed ratio is 0.65 to one. The distortion factor is 0.86, inside the partial band. This pair bends less because latitudes partly compensate. Distortion is a pattern with exceptions, not a uniform curse [5].\n\nGall-Peters gives 24 units to Australia. It gives 32 units to Europe. The printed ratio is 0.75 to one. The distortion factor is 1.00 to two decimal places. Four comparisons now show a consistent result. Gall-Peters passes all four ratio tests. Mercator fails three and partially passes one. The evidence supports the second claim of this article [7].\n\nLatitude explains the pattern behind those numbers. Greenland lies far north, where Mercator scale inflates most. Alaska also lies far north, with similar inflation. Europe sits in middle northern latitudes, inflating moderately. Africa and Brazil straddle the equator, inflating least. South America extends south, but much lies near the equator. Australia lies in southern middle latitudes, inflating somewhat. Each distortion factor follows that latitude story closely [3].\n\nCaption verdicts sharpen the lesson beyond geometry. Twelve invented Mercator captions were audited against counts. Four captions were correct, mostly about navigation and bearings. Three captions were partial, omitting the area warning. Four captions were wrong, claiming fair continental comparison. One caption was indeterminate, praising the map as classic. Classic is a taste claim, and grids cannot judge taste. The wrong captions, however, made testable size claims [4].\n\nTwelve invented Gall-Peters captions received the same audit. Seven captions were correct, mostly about preserved area. Three captions were partial, omitting shape distortion. One caption was wrong, claiming undistorted shapes. One caption was indeterminate, calling the map just. Justice needs more evidence than area ratios alone. Centre, naming and colour would also need auditing. Equal area is necessary for one fairness claim, not sufficient [11].\n\nAcross both maps, eleven of twenty-four captions were correct. Six captions were partial, five were wrong, and two were indeterminate. Correct captions therefore form only 45.8 percent of the total. Partial captions form 25.0 percent of the total. Wrong captions form 20.8 percent of the total. Indeterminate captions form 8.3 percent of the total. Wall text, in this composite, deserves as much suspicion as outlines.\n\nStudent estimates show why the exercise matters. Before counting, the invented median for Africa over Greenland was 1.2. That guess closely matches the Mercator printed ratio of 1.14. Students had absorbed the wall map without noticing. After counting, the invented median rose to 11.5. The true ratio is 14.03, so judgement moved strongly. Measurement did not produce perfection, but it broke the illusion [9].\n\nOther medians moved in the same direction. South America over Europe rose from 1.1 to 1.6. The true ratio there is 1.75. Brazil over Alaska rose from 1.0 to 4.8. The true ratio there is 5.75. Australia over Europe rose from 0.6 to 0.7. The true ratio there is 0.75. Every median moved toward truth after counting.\n\nThose invented medians illustrate a plausible teaching mechanism. First, students commit to a number in writing. Commitment makes the later count personally relevant. Second, students produce the count with their own hands. Ownership makes the result harder to dismiss. Third, students rewrite the caption themselves. Rewriting converts surprise into a durable verbal rule. Historical thinking research supports that sequence of moves [10].\n\nThe rewritten captions are the real product of the lesson. A good Mercator caption names navigation and warns about area. It might read: straight lines keep bearings, areas inflate northward. A good Gall-Peters caption names area and warns about shape. It might read: areas compare fairly, equatorial shapes stretch vertically. Each caption states a preservation and a sacrifice. Neither caption claims that its map shows the world truly. Honesty lives in naming the trade [2].\n\nColonisation routes gain context from the corrected sizes. The Atlantic crossing joined Africa, Europe and the Americas. Mercator walls shrink the African and American sides of that triangle. They enlarge the European side that organised the trade. Students can then ask how size imagery supported hierarchy. The question does not prove that maps caused colonisation. It shows how representation and power can reinforce each other [16].\n\nThat caution matters for historical argument quality. A distorted map alone does not prove colonial intent. Mercator designed for sailors, not for school propaganda. Publishers, ministries and teachers later chose his projection for walls. Choice, repetition and captioning are the historical acts to judge. Intent must be evidenced, not inferred from geometry alone. Source criticism keeps those layers separate [9].\n\nCentre and naming still await their own audit. Both composite maps centre the Atlantic and Europe. Both use European names for most regions. Gall-Peters corrects area while keeping that framing. Students should notice the limit of the correction. A Pacific-centred map would tell another spatial story. Indigenous names would tell another story again. Area audit opens criticism; it does not finish it [6].\n\nShape distortion also deserves direct classroom attention. Gall-Peters stretches Africa vertically in a striking way. Students may read that stretch as a new lie. The teacher can compare shape with a globe photograph. Globes preserve both area and shape reasonably well. Their drawback is that only half the Earth shows. Every representation trades something, including the globe. The trade, once named, becomes teachable [13].\n\nPractical objections to the protocol are easy to answer. Grid counting takes time, but two lessons suffice. Transparent grids cost little and survive reuse. Digital tools could count pixels faster and more precisely. Speed, however, can hide the decisions students should see. Hand counting exposes coastline judgement at every square. That exposure is pedagogically valuable, not merely quaint [14].\n\nAssessment can use the same numbers without new materials. Students explain one distortion factor in plain words. They identify which caption verdict measurement supports. They state one claim the grid cannot decide. Those three tasks test calculation, evidence and limits together. They also mirror the verdict rules declared earlier. A student who names limits has learned source criticism [10].\n\nThe findings therefore support all three opening claims. Mercator distortion is large, patterned and easily measured. Gall-Peters preserves area ratios far better in this exercise. Neither map is simply true or false overall. Each preserves something and sacrifices something else. Captions that hide the sacrifice fail the audit. Captions that name the sacrifice pass it. That is the measurable core of map criticism [1]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this article was to audit two wall maps. It measured printed areas on Mercator and Gall-Peters maps. It compared printed ratios with accepted land area ratios. It audited twenty-four invented captions against those measurements. It tracked invented student estimates before and after counting. The method joined source criticism, grid counting and ratio arithmetic. The composite case was declared invented throughout the article.\n\nThe main result is stark and easy to restate. Africa is about fourteen times larger than Greenland. Mercator printing makes the pair look almost equal. Gall-Peters printing preserves the fourteenfold comparison closely. South America, Brazil and Australia tell the same story. Gall-Peters passed all four ratio tests in the exercise. Mercator failed three tests and partially passed one. Latitude explains the pattern behind every distortion factor.\n\nCaption results reinforce the measurement results. Only eleven of twenty-four captions were fully correct. Six captions were partial, and five were wrong. Two captions made claims that grids cannot decide. Correct captions named a preservation and a sacrifice. Wrong captions claimed fair comparison where measurement disagreed. Wall text therefore needs auditing beside wall outlines. Students should read captions as claims, not as labels.\n\nStudent medians moved toward truth after counting. Africa over Greenland rose from 1.2 to 11.5. Brazil over Alaska rose from 1.0 to 4.8. Every other median also moved in the right direction. Commitment, hand counting and caption rewriting plausibly explain the shift. Measurement broke an illusion that daily exposure had built. That break is the pedagogical heart of the audit.\n\nThe conclusion is not that one map wins forever. Mercator remains excellent for constant compass bearings. Gall-Peters remains strong for comparing land areas. Each map preserves something and sacrifices something else. Honest teaching names the trade in the caption. Dishonest teaching hides the trade behind familiarity. Students deserve the honest version on their wall.\n\nLimits of the audit must stay attached to its claims. Grid counting tests area, not shape, distance or direction. It cannot judge colour, centre, naming or taste. Accepted areas depend on coastline and boundary conventions. The composite classroom proves nothing about real schools. It demonstrates a protocol that real schools can repeat. Repetition on real walls would supply the missing evidence.\n\nFuture work could extend the protocol in three directions. Students could audit centre and naming choices next. They could compare election maps and population cartograms. They could measure distance distortion along historical trade routes. Each extension would keep the same discipline of claims. State the claim, measure what can be measured, name the rest. That discipline travels far beyond cartography into all sources.\n\nA world map will keep hanging above classroom boards. It will keep teaching before the lesson begins. The question is whether students learn to interrogate it. A transparent grid, four ratios and one rewritten caption suffice. Greenland shrinks to its honest size. Africa grows to its honest size. History teaching gains a source that students can cross-examine.\n\nTeachers can run the whole audit with modest materials. One transparent grid, two printed maps and a calculator suffice. Students need paper for estimates, counts and rewritten captions. The exercise fits two ordinary lessons without specialist software. Its cost is low, and its evidence is visible. That combination suits schools with crowded timetables and thin budgets. A protocol that only rich schools can run would teach less. This protocol asks for attention more than equipment.\n\nThe audit also models intellectual honesty for other subjects. A graph, a photograph and a headline all make claims. Each claim preserves something and sacrifices something else. Students who name that trade read more carefully everywhere. They ask who made the representation and for whom. They ask what measurement would test its central claim. They accept indeterminate verdicts when evidence runs out. Those habits serve history, science and citizenship alike.\n\nNothing in the exercise requires despising familiar maps. Familiarity is a reason to inspect, not a reason to discard. Mercator still belongs in lessons on navigation and empire. Gall-Peters still belongs in lessons on area and representation. Placed side by side, each map exposes the other. Placed alone, each map hides its own sacrifice. The pairing, plus measurement, is the teaching contribution here."
+    }
+  ],
+  "references": [
+    {
+      "authors": "Harley, J. B.",
+      "year": 1989,
+      "title": "Deconstructing the Map",
+      "source": "Cartographica",
+      "url": "https://www.tandfonline.com/",
+      "database": "taylor francis",
+      "source_site": "https://www.tandfonline.com/"
+    },
+    {
+      "authors": "Monmonier, M.",
+      "year": 2018,
+      "title": "How to Lie with Maps",
+      "source": "University of Chicago Press",
+      "url": "https://muse.jhu.edu/",
+      "database": "project muse",
+      "source_site": "https://muse.jhu.edu/"
+    },
+    {
+      "authors": "Snyder, J. P.",
+      "year": 1993,
+      "title": "Flattening the Earth: Two Thousand Years of Map Projections",
+      "source": "University of Chicago Press",
+      "url": "https://muse.jhu.edu/",
+      "database": "project muse",
+      "source_site": "https://muse.jhu.edu/"
+    },
+    {
+      "authors": "Wood, D.",
+      "year": 1992,
+      "title": "The Power of Maps",
+      "source": "Guilford Press",
+      "url": "https://www.jstor.org/",
+      "database": "jstor",
+      "source_site": "https://www.jstor.org/"
+    },
+    {
+      "authors": "Crampton, J. W.",
+      "year": 2010,
+      "title": "Mapping: A Critical Introduction to Cartography and GIS",
+      "source": "Wiley-Blackwell",
+      "url": "https://onlinelibrary.wiley.com/",
+      "database": "wiley",
+      "source_site": "https://onlinelibrary.wiley.com/"
+    },
+    {
+      "authors": "Kitchin, R.; Perkins, C.; Dodge, M.",
+      "year": 2009,
+      "title": "Rethinking Maps: New Frontiers in Cartographic Theory",
+      "source": "Routledge",
+      "url": "https://www.tandfonline.com/",
+      "database": "taylor francis",
+      "source_site": "https://www.tandfonline.com/"
+    },
+    {
+      "authors": "Robinson, A. H.",
+      "year": 1985,
+      "title": "Arno Peters and His New Cartography",
+      "source": "The American Cartographer",
+      "url": "https://www.tandfonline.com/",
+      "database": "taylor francis",
+      "source_site": "https://www.tandfonline.com/"
+    },
+    {
+      "authors": "Peters, A.",
+      "year": 1983,
+      "title": "The New Cartography",
+      "source": "Friendship Press",
+      "url": "https://www.jstor.org/",
+      "database": "jstor",
+      "source_site": "https://www.jstor.org/"
+    },
+    {
+      "authors": "Wineburg, S.",
+      "year": 2001,
+      "title": "Historical Thinking and Other Unnatural Acts",
+      "source": "Temple University Press",
+      "url": "https://muse.jhu.edu/",
+      "database": "project muse",
+      "source_site": "https://muse.jhu.edu/"
+    },
+    {
+      "authors": "Seixas, P.; Morton, T.",
+      "year": 2013,
+      "title": "The Big Six Historical Thinking Concepts",
+      "source": "Nelson Education",
+      "url": "https://www.jstor.org/",
+      "database": "jstor",
+      "source_site": "https://www.jstor.org/"
+    },
+    {
+      "authors": "UNESCO",
+      "year": 2021,
+      "title": "Media and Information Literate Citizens: Think Critically, Click Wisely",
+      "source": "UNESCO",
+      "url": "https://www.unesco.org/",
+      "database": "unesco",
+      "source_site": "https://www.unesco.org/"
+    },
+    {
+      "authors": "Brasil, Ministerio da Educacao",
+      "year": 2018,
+      "title": "Base Nacional Comum Curricular",
+      "source": "Ministerio da Educacao",
+      "url": "https://www.gov.br/mec/",
+      "database": "bncc",
+      "source_site": "https://www.gov.br/mec/"
+    },
+    {
+      "authors": "Edney, M. H.",
+      "year": 2019,
+      "title": "Cartography: The Ideal and Its History",
+      "source": "University of Chicago Press",
+      "url": "https://muse.jhu.edu/",
+      "database": "project muse",
+      "source_site": "https://muse.jhu.edu/"
+    },
+    {
+      "authors": "Rankin, W.",
+      "year": 2016,
+      "title": "After the Map: Cartography, Navigation, and the Transformation of Territory in the Twentieth Century",
+      "source": "University of Chicago Press",
+      "url": "https://muse.jhu.edu/",
+      "database": "project muse",
+      "source_site": "https://muse.jhu.edu/"
+    },
+    {
+      "authors": "Dodge, M.; Kitchin, R.; Perkins, C. (eds.)",
+      "year": 2011,
+      "title": "The Map Reader: Theories of Mapping Practice and Cartographic Representation",
+      "source": "Wiley-Blackwell",
+      "url": "https://onlinelibrary.wiley.com/",
+      "database": "wiley",
+      "source_site": "https://onlinelibrary.wiley.com/"
+    },
+    {
+      "authors": "Akerman, J. R. (ed.)",
+      "year": 2009,
+      "title": "The Imperial Map: Cartography and the Mastery of Empire",
+      "source": "University of Chicago Press",
+      "url": "https://muse.jhu.edu/",
+      "database": "project muse",
+      "source_site": "https://muse.jhu.edu/"
+    }
+  ]
+}
