@@ -1,43 +1,25 @@
 {
-  "approved": [
-    {
-      "slug": "cordel-chapbooks-market-poets-northeast-brazil-1890-1960",
-      "title": "Cordel Chapbooks and Market Poets in Northeast Brazil, 1890-1960",
-      "discipline": "History",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T00:00:55Z",
-      "published_long": "22 December 2026, 00:00 UTC (GMT)",
-      "abstract": "The objective of this review is to explain cordel Chapbooks and Market Poets in Northeast Brazil, 1890-1960 in Brazil between 1890 and 1960, focusing on cordel poets, string-hung chapbooks and market fair. The approach compares surviving chapbooks, printers' catalogues and market photographs through the concepts of popular print culture and verse journalism. The method reads institutional records against lived experience, asking how oral performance and printed text shaped everyday decisions. The main result shows that singing verses to attract buyers created both discipline and room for negotiation, rather than simple compliance or resistance. Evidence from markets of Northeast Brazil indicates that chapbook sellers and market crowds reinterpreted official rules through printing topical folhetos. The finding extends social history by treating woodcut covers as evidence of citizenship, labour and belonging. The comparison also clarifies regional variation, generational memory and the limits of official categories in the surviving record. In conclusion, the article contributes an original account of oral literacy and therefore clarifies how ordinary people experienced modern institutions in Brazil.",
-      "keywords": [
-        "cordel literature",
-        "chapbooks",
-        "Northeast Brazil",
-        "popular poetry",
-        "markets",
-        "print culture"
-      ],
-      "code": "NirGYQ1ZUj4i"
-    }
-  ],
+  "approved": [],
   "rejected": [
     {
-      "file": "pentecostal-assemblies-god-neighbourhoods-brazil-1911-1960.json",
+      "file": "lighthouse-keepers-brazilian-coast-isolation-1850-1950.json",
       "reasons": [
-        "already published as Dragonfly-gEGvf124nMH3; redundant inbox copy removed"
+        "already published as Dragonfly-rX8OUUNdUE7u; redundant inbox copy removed"
+      ]
+    },
+    {
+      "file": "suburban-train-commuters-rio-working-class-1900-1960.json",
+      "reasons": [
+        "already published as Dragonfly-gFUErLw03g5B; redundant inbox copy removed"
       ]
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 95236,
+  "batch_inbox_bytes": 95219,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-NirGYQ1ZUj4i"
-  ]
+  "code_check": []
 }
