@@ -1,117 +1,34 @@
 {
-  "approved": [
-    {
-      "slug": "everest-1953-hillary-tenzing-hunt-oxygen-sherpa-logistics",
-      "title": "Oxygen, Logistics and Sherpa Skill: The First Ascent of Everest in 1953",
-      "discipline": "History",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-27T01:15:02Z",
-      "published_long": "27 December 2026, 01:15 UTC (GMT)",
-      "abstract": "This article examines the first ascent of Mount Everest on 29 May 1953 by Edmund Hillary and Tenzing Norgay, members of the British expedition led by John Hunt. The objective is to explain why this attempt succeeded after three decades of failure on the mountain. The method is a historical analysis of expedition accounts, participant memoirs and later scholarship on physiology, Sherpa labour and commercialisation. The evidence shows that success rested on a system rather than a single climb: a new southern route through Nepal, military-style logistics, physiological research on oxygen and hydration, two summit pairs in sequence, and the experience of Sherpa climbers led by Tenzing himself. Results indicate that the summit day was the final link in a chain of preparation stretching back to the reconnaissance of 1951 and the Swiss attempt of 1952. The conclusion is that Everest in 1953 should be understood as a collective and unequal achievement, in which British organisation, New Zealand strength and Sherpa skill combined, while honours and memory were distributed far less evenly than risk had been.",
-      "keywords": [
-        "Mount Everest",
-        "Edmund Hillary",
-        "Tenzing Norgay",
-        "John Hunt",
-        "supplemental oxygen",
-        "Sherpa"
-      ],
-      "code": "TOzvbUAymzW5"
-    },
-    {
-      "slug": "oxford-penicillin-florey-chain-heatley-production-1940-1945",
-      "title": "From Mould Juice to Medicine: Oxford Penicillin and Wartime Production, 1940-1945",
-      "discipline": "History",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-27T01:15:02Z",
-      "published_long": "27 December 2026, 01:15 UTC (GMT)",
-      "abstract": "This article examines how penicillin changed from a laboratory curiosity in London into a medicine produced at wartime scale between 1940 and 1945. The objective is to explain why the Oxford work of Howard Florey, Ernst Chain and Norman Heatley mattered more than the famous accident of 1928 alone. The method is a historical analysis of the original scientific papers, expedition-style laboratory accounts and later histories of production in Britain and the United States. The evidence shows a sequence of linked problems: measuring an unstable substance, growing enough mould, proving safety and effect in animals and patients, and then finding fermentation capacity abroad. Results indicate that no single discovery explains the outcome, because assay design, extraction craft, clinical judgement and industrial organisation each removed a different bottleneck. The conclusion is that Oxford penicillin became a medicine through a chain of practical decisions under wartime pressure, and that this chain, rather than a lone moment of insight, is the proper unit of historical explanation. This interpretation also clarifies why credit was shared, contested and unevenly remembered after 1945.",
-      "keywords": [
-        "penicillin",
-        "Howard Florey",
-        "Ernst Chain",
-        "Norman Heatley",
-        "wartime production",
-        "Oxford"
-      ],
-      "code": "PrOxzQFjUXlX"
-    },
-    {
-      "slug": "sputnik-1-1957-korolev-r7-beep-shock-nasa-creation",
-      "title": "The Beep Heard Round the World: Sputnik 1 and the Shock of 1957",
-      "discipline": "History",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-27T01:15:02Z",
-      "published_long": "27 December 2026, 01:15 UTC (GMT)",
-      "abstract": "This article examines the launch of Sputnik 1, the first artificial satellite, by the Soviet Union on 4 October 1957 and the political shock that followed in the United States and its alliances. The objective is to explain why a polished metal sphere of 83.6 kilograms, carrying only radio transmitters, changed governments, budgets and education systems. The method is a historical analysis of Soviet and American programme histories, alliance scholarship and recent studies of space policy. The evidence shows that Sputnik mattered less for what it did in orbit than for what it proved on the ground: that Soviet rockets could reach any point on Earth, that American assumptions of technological superiority were unsafe, and that spaceflight had become a measure of national power. Results indicate that the satellite was a deliberately simple instrument launched by a missile programme, whose political effects were amplified by secrecy, media and prior American choices about rockets and reconnaissance. The conclusion is that Sputnik 1 should be understood as a technological demonstration with institutional consequences, creating NASA, reshaping American science education and opening the legal and strategic era of orbital spaceflight.",
-      "keywords": [
-        "Sputnik 1",
-        "Sergei Korolev",
-        "R-7 rocket",
-        "Cold War",
-        "NASA",
-        "International Geophysical Year"
-      ],
-      "code": "7GqzpbgpeZ2p"
-    }
-  ],
+  "approved": [],
   "rejected": [
     {
-      "file": "canudos-war-messianic-community-development-dictatorship-and-democratization.json",
-      "reasons": [
-        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[3]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text; broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)",
-        "theme already published or too similar to published 'bandeirantes-interior-expansion-expeditions-development-dictatorship-and-democratization' title 'Bandeirantes interior expansion expeditions: development dictatorship and democratization' (title word overlap 43%/27%, must be under 40%; shared words: ['democratization', 'development', 'dictatorship']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
-        "abstract too similar to published 'bandeirantes-interior-expansion-expeditions-development-dictatorship-and-democratization' (abstract similarity 0.71, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: canudos-war-messianic-community-development-dictatorship-and-democratization | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[3]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text; broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)\n2. theme already published or too similar to published 'bandeirantes-interior-expansion-expeditions-development-dictatorship-and-democratization' title 'Bandeirantes interior expansion expeditions: development dictatorship and democratization' (title word overlap 43%/27%, must be under 40%; shared words: ['democratization', 'development', 'dictatorship']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n3. abstract too similar to published 'bandeirantes-interior-expansion-expeditions-development-dictatorship-and-democratization' (abstract similarity 0.71, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "national-health-service-britain-founding-1948-bevan-hospitals.json",
-      "reasons": [
-        "PDF missing title: expected text \"Free at the Point of Use: The Founding of Britain's National Health Service in 1\" not found in extracted PDF text"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: national-health-service-britain-founding-1948-bevan-hospitals | discipline: History | article_type: case-study\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF missing title: expected text \"Free at the Point of Use: The Founding of Britain's National Health Service in 1\" not found in extracted PDF text\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "salk-polio-vaccine-field-trial-1954-march-of-dimes-children.json",
-      "reasons": [
-        "already published as Dragonfly-iQnwTlfgeHfa; redundant inbox copy removed"
-      ]
-    },
-    {
-      "file": "telephone-exchange-operation-manila-1780-1880.json",
+      "file": "factory-inspectorate-reporting-buenos-aires-1850-1914.json",
       "reasons": [
         "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: telephone-exchange-operation-manila-1780-1880 | discipline: History | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: factory-inspectorate-reporting-buenos-aires-1850-1914 | discipline: History | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "typewriter-office-employment-batavia-1830-1914.json",
+      "file": "mechanics-institute-lectures-liverpool-1800-1914.json",
       "reasons": [
         "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: typewriter-office-employment-batavia-1830-1914 | discipline: History | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: mechanics-institute-lectures-liverpool-1800-1914 | discipline: History | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "municipal-slaughterhouse-workers-meat-inspection-brazil-1880-1960.json",
+      "reasons": [
+        "PDF missing title: expected text \"Before the Butcher's Counter: Slaughterhouse Workers, Inspection and Urban Meat \" not found in extracted PDF text"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: municipal-slaughterhouse-workers-meat-inspection-brazil-1880-1960 | discipline: History | article_type: case-study\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF missing title: expected text \"Before the Butcher's Counter: Slaughterhouse Workers, Inspection and Urban Meat \" not found in extracted PDF text\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 367878,
+  "batch_inbox_bytes": 144871,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-TOzvbUAymzW5",
-    "Dragonfly-PrOxzQFjUXlX",
-    "Dragonfly-7GqzpbgpeZ2p"
-  ]
+  "code_check": []
 }
