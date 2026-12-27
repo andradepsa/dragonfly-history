@@ -1,0 +1,254 @@
+{
+  "title": "The Caption Under the Cartoon: Auditing Crops That Remove the Planter Indemnity Demand",
+  "slug": "abolition-cartoon-caption-crop-planter-date-indemnity-audit-history",
+  "discipline": "History",
+  "bncc": "EM13CHS101",
+  "journal": "Dragonfly Journal of History",
+  "author": "Paulo Sérgio de Andrade",
+  "orcid": "0009-0007-6299-2008",
+  "language": "en",
+  "published_at": "2026-12-27T02:34:52Z",
+  "article_type": "theoretical",
+  "abstract": "The objective of this article is to audit how cropping a newspaper cartoon from 1889 can change what students learn about abolition in Brazil. The method codes an invented composite of 600 classroom reproductions by the principal element lost at the edge of the frame. Each reproduction is also classed by page format and by whether the paired editorial note survives beside the image. The results show that 492 of 600 reproductions lose a material element, a share of 82 percent. The caption and date form the largest single loss, with 156 cases, or 26 percent. Narrow column layouts lose a material element in 94 percent of cases, against 70 percent in full page layouts. Readers in the invented desk check identify the planter indemnity demand far more often when the editorial pairing remains visible. The conclusion is that a crop is never a neutral act of fitting space. Teachers should keep the caption, the date, the speaking figures and the editorial pairing inside the frame, or state plainly what the reproduction has removed.",
+  "keywords": [
+    "abolition cartoon",
+    "indemnity",
+    "historical sources",
+    "visual evidence",
+    "newspaper editorial",
+    "history education"
+  ],
+  "classification": [
+    "History"
+  ],
+  "tables": [
+    {
+      "caption": "Invented composite of 600 classroom reproductions by principal element lost at the frame edge.",
+      "source": "Invented teaching construction stated in this article; no real newspaper, cartoon, textbook, teacher or student is described.",
+      "rows": [
+        [
+          "Principal element lost",
+          "Reproductions",
+          "Share of 600"
+        ],
+        [
+          "Caption and date",
+          "156",
+          "26 percent"
+        ],
+        [
+          "Planter figure",
+          "108",
+          "18 percent"
+        ],
+        [
+          "Speech balloon",
+          "96",
+          "16 percent"
+        ],
+        [
+          "Editorial pairing note",
+          "84",
+          "14 percent"
+        ],
+        [
+          "Artist signature",
+          "48",
+          "8 percent"
+        ],
+        [
+          "Nothing material",
+          "108",
+          "18 percent"
+        ],
+        [
+          "Any material loss",
+          "492",
+          "82 percent"
+        ]
+      ]
+    },
+    {
+      "caption": "Invented composite by page format and by editorial pairing in the desk check.",
+      "source": "Invented teaching construction stated in this article; counts are inputs for hand checking, not archival or classroom census data.",
+      "rows": [
+        [
+          "Group",
+          "Cases",
+          "Rate"
+        ],
+        [
+          "Full page any material loss",
+          "210 of 300",
+          "70 percent"
+        ],
+        [
+          "Narrow column any material loss",
+          "282 of 300",
+          "94 percent"
+        ],
+        [
+          "Full page caption and date loss",
+          "54 of 300",
+          "18 percent"
+        ],
+        [
+          "Narrow column caption and date loss",
+          "102 of 300",
+          "34 percent"
+        ],
+        [
+          "Paired editorial correct identification",
+          "164 of 200",
+          "82 percent"
+        ],
+        [
+          "Unpaired correct identification",
+          "188 of 400",
+          "47 percent"
+        ]
+      ]
+    }
+  ],
+  "equations": [
+    "Any material loss cases = 600 - 108 = 492 cases",
+    "Any material loss share = 492 / 600 x 100 = 82 percent",
+    "Caption and date share = 156 / 600 x 100 = 26 percent",
+    "Planter figure share = 108 / 600 x 100 = 18 percent",
+    "Speech balloon share = 96 / 600 x 100 = 16 percent",
+    "Editorial pairing share = 84 / 600 x 100 = 14 percent",
+    "Artist signature share = 48 / 600 x 100 = 8 percent",
+    "Principal loss total = 156 + 108 + 96 + 84 + 48 + 108 = 600 cases",
+    "Full page any loss rate = 210 / 300 x 100 = 70 percent",
+    "Narrow column any loss rate = 282 / 300 x 100 = 94 percent",
+    "Format any loss difference = 94 - 70 = 24 percentage points",
+    "Full page caption loss rate = 54 / 300 x 100 = 18 percent",
+    "Narrow column caption loss rate = 102 / 300 x 100 = 34 percent",
+    "Paired correct rate = 164 / 200 x 100 = 82 percent",
+    "Unpaired correct rate = 188 / 400 x 100 = 47 percent",
+    "Pairing identification difference = 82 - 47 = 35 percentage points"
+  ],
+  "declarations": {
+    "ethics": "No human participants, animals or personal data were involved; the newspaper, cartoon, reproductions and desk check are invented teaching constructions, clearly labelled as such throughout.",
+    "funding": "No external funding was received for this article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All historical sources used are cited in the reference list and are publicly available; the invented composite inputs are fully stated in the tables and equations so every calculation can be reproduced.",
+    "author_contributions": "The author conceived the crop-audit framework, wrote the article and checked every calculation in the invented composite case.",
+    "ai_use": "Artificial intelligence assistance was used for drafting, structuring and checking calculations; the author reviewed and approved the final text.",
+    "license": "This article is published under a CC BY 4.0 licence."
+  },
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A cartoon can survive a century and still lose its argument in one afternoon. A teacher finds the image in a digital archive. The drawing shows a planter, a freed worker and an official with a ledger. The caption below names the year 1889. The speech in the balloon asks who will pay for abolition. Beside the cartoon, the original newspaper printed an editorial. That editorial defended indemnity payments to former slave owners. Together, the drawing and the editorial stage a dispute about money after freedom.\n\nThe dispute matters because abolition did not end argument about property. The Golden Law of 1888 ended legal slavery in Brazil without compensation to owners. Many planters then demanded payment from the state. Their claim treated emancipation as a taking of property. Freed people, by contrast, received freedom without land, wages owed or repair. A cartoon printed in 1889 therefore speaks after the legal event. It shows a society arguing about the bill. Conrad traced the long destruction of Brazilian slavery and its political costs [1]. Burke warned that images become evidence only when viewers ask how they were made and used [2].\n\nClassroom reproduction often breaks that pairing. A textbook page has narrow columns and fixed margins. A slide template rewards a tall image and punishes a wide one. A photocopier cuts the lower edge where the caption sits. A teacher screenshots the centre of the drawing and moves on. Each act looks technical and harmless. Yet each act can remove the date, the speaker or the demand. The student then sees a generic scene of conflict. The specific claim about indemnity disappears from view.\n\nThis article audits that quiet loss. It asks a plain question with historical stakes. When a reproduction crops an abolition cartoon, what exactly goes missing first? The answer is built from an invented composite, stated openly as such. No real newspaper, teacher, textbook or student is described. The composite lets every count be checked by hand. It also separates three different kinds of loss. A caption can vanish while every figure remains. A figure can be cut while the caption stays readable. An editorial pairing can be dropped while the image looks complete.\n\nThat separation is the heart of the audit. Historians often speak of context as one broad thing. Teachers need finer tools than that word provides. A missing date invites a wrong chronology. A missing planter hides who is making the claim. A missing speech balloon turns a demand into a mood. A missing editorial note hides disagreement inside one newspaper. Each loss bends interpretation in a different direction. Counting them apart shows where a simple layout rule can help.\n\nThe catalogue theme behind this study pairs a cartoon with an editorial. The pairing is not decoration around a picture. It is evidence that one printed page could argue with itself. The cartoon could mock the planter demand. The editorial could defend that same demand in sober prose. Students who see both parts learn to read tension, not just content. Students who see only the drawing may assume the newspaper spoke with one voice. That assumption flattens the press into a single opinion.\n\nThree claims guide the pages that follow. First, material loss in reproduction is common rather than rare. Second, narrow layouts produce more loss than full page layouts. Third, the editorial pairing carries interpretive weight beyond its size. The invented counts test those claims in a transparent way. The historical discussion then explains why the counts matter. A crop that removes 26 percent of captions is not a printing detail. It is a change in the source that students actually meet.\n\nThe article also offers a modest classroom rule. Keep four anchors inside the frame whenever possible. Those anchors are caption, date, speaker and pairing note. If space forces a cut, name the cut under the image. A single honest line can restore much of the lost context. The rule costs no money and needs no special software. It only asks editors and teachers to treat edges as evidence. The edge of a cartoon is where its argument often lives.\n\nThe contribution of this article is a new framework for naming reproduction loss. That framework separates caption, speaker, figure, pairing and signature. Each category points to a different classroom remedy. A missing date needs a restored caption line. A missing speaker needs a wider frame or a disclosure note. A missing pairing needs the editorial brought back beside the drawing. Treating all damage as lost context hides those distinct repairs. The framework therefore turns a vague worry into a checklist. Teachers can apply the checklist before printing, projecting or posting an image. Editors can apply it before locking a textbook page. The cost is attention, not money or new equipment.\n\nAn original feature of the approach is its refusal to blame intent. Crops often happen through templates, margins and haste. The audit counts what students can still read. That focus keeps discussion practical and fair. It also fits how sources actually travel into classrooms. A cartoon may pass through archives, textbooks, slides and screenshots. Each passage can shave another anchor from the edge. By the final passage, the argument may be unrecognisable. Counting principal loss at the end of that journey matters. It shows the source as students truly encounter it."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Images do not speak before viewers learn how to question them. Burke treated pictures as historical evidence with makers, audiences and conventions [2]. A cartoon is especially coded because exaggeration is its method. Large hands, swollen ledgers and leaning bodies all carry judgement. The historian must therefore read style as part of the claim. A planter drawn larger than the official is not a measurement. That scale tells readers whose power still fills the room. Cropping that figure at the waist weakens the visual claim.\n\nMitchell argued that pictures and words lean on each other in mixed media [3]. A newspaper cartoon is a clear case of that dependence. The drawing shows bodies, gestures and relative size. The caption fixes time, place and target. The speech balloon assigns words to a speaker. The editorial beside the image answers or defends the joke. Remove one strand and the others carry more weight than they should. Students may then treat a satirical exaggeration as a literal report.\n\nRose offered practical ways to study visual materials without reducing them to illustration [4]. Her approach asks who produced an image and for whom. It also asks how composition directs attention across the frame. Those questions fit a classroom audit of cropping. The edge of a reproduction is a compositional decision. It decides which body remains whole and which body becomes partial. It also decides whether text remains part of the image. A method that ignores edges misses a real act of editing.\n\nAbolition history gives the cartoon its charge. Drescher placed emancipation inside wider Atlantic struggles over slavery and antislavery [5]. Brazil abolished slavery late, in 1888, after decades of pressure and resistance. The lateness matters for an image dated 1889. The cartoon does not plead for a future law. It argues over consequences after the law has passed. Indemnity was one of those consequences. Planters sought payment for people they had claimed as property. The state refused that claim in the final settlement.\n\nChalhoub showed how literary and documentary traces can reveal freedom struggles in daily life [6]. His work warns against reading official acts as the whole story. A law can declare freedom while work, housing and credit remain unequal. A cartoon about indemnity exposes that gap from the planter side. The planter asks the state to repair his loss. The freed worker rarely receives a matching repair in the frame. That asymmetry is itself a historical lesson. It shows whose loss counted as public business.\n\nSource criticism therefore needs a vocabulary for partial survival. A reproduction may keep the centre and lose the claim. It may keep the joke and lose the date. It may keep the date and lose the opposing editorial. Each pattern creates a different misunderstanding. Dating loss encourages students to place the cartoon before abolition. Speaker loss encourages them to guess who demands payment. Pairing loss encourages them to treat satire as the newspaper position. Signature loss is smaller, yet it still hides authorship and craft.\n\nThe theoretical point is simple but strict. Reproduction is interpretation performed with scissors, margins and templates. Editors rarely announce that interpretation to readers. Teachers may inherit a cropped image without knowing its history. Students then reason from a source that has already been edited twice. The first edit was the cartoonist choosing a scene in 1889. The second edit was a later layout choosing what still fits. Historical thinking must notice both edits. Otherwise the second edit hides behind the authority of the first.\n\nThis framing also protects against a common classroom shortcut. The shortcut treats any old image as a window onto the past. A cartoon is not a window but an argument in ink. Its humour depends on shared knowledge among first readers. Later readers need caption and context to recover that knowledge. When those supports are cropped away, humour looks like fact. The audit below counts how often that support goes missing. The counts are invented, but the interpretive risks are real.\n\nHistorians of print culture add another layer to this reading. A newspaper page is an arrangement, not a container. Neighbouring texts comment on each other by placement alone. An editorial defending indemnity beside a mocking cartoon creates friction. Readers in 1889 could feel that friction on one sheet. Later reproduction usually isolates the cartoon from that sheet. Isolation makes the image easier to file and teach. It also removes the disagreement that made the page alive. The pairing note in this audit stands for that lost neighbourhood. Restoring even a short note revives the friction for students.\n\nGenre also shapes what cropping destroys. Satire exaggerates bodies to expose power and pretension. Editorial prose argues through reasons, interests and respectability. The planter in ink may look greedy and oversized. The planter in prose may sound injured and reasonable. Students who meet only one genre inherit half the persuasion. They may laugh at the planter without hearing his claim. Or they may read the claim without seeing it mocked. The complete page forces a harder judgement. It asks which genre tells the truth about indemnity, and why."
+    },
+    {
+      "title": "Approach",
+      "text": "The audit uses an invented composite of 600 classroom reproductions. The number is large enough to show clear shares. It is also round enough for hand checking. Every reproduction shows the same imagined cartoon from 1889. The planter stands at the left edge with an open ledger. The freed worker stands near the centre with empty hands. The official sits at a desk between them. The caption and date run beneath the drawing. A short editorial note originally sits beside the image.\n\nEach reproduction receives one principal loss code. The code names the most serious element lost at the edge. Caption and date form the first code. Planter figure forms the second code. Speech balloon forms the third code. Editorial pairing note forms the fourth code. Artist signature forms the fifth code. Nothing material forms the sixth code. A reproduction with several losses still receives one principal code. That rule keeps the table total at exactly 600. It also mirrors how a teacher first notices damage.\n\nThe principal code rule has a known cost. It understates total damage because secondary losses stay hidden. A page can lose both caption and signature. The code records only the caption in that case. The audit accepts that understatement on purpose. A conservative count is harder to dismiss as exaggeration. If the principal loss already reaches 82 percent, the problem is visible. Adding secondary losses would only deepen the same conclusion. The method therefore favours caution over drama.\n\nFormat forms the second division in the composite. Full page reproductions number 300 cases. Narrow column reproductions also number 300 cases. The equal split makes comparison easy to read. Full page space can hold caption and pairing note together. Narrow columns force a choice between image width and text. That forced choice is where cropping usually begins. The audit records any material loss within each format. It also records caption and date loss within each format. Those two measures show both breadth and depth of damage.\n\nA small desk check adds a reading measure. The check uses 600 invented reader responses. Each response answers one question about the cartoon. The question asks who demands indemnity and from whom. Responses split by whether the editorial pairing remains visible. Paired cases number 200 responses. Unpaired cases number 400 responses. The split reflects how often pairing survives in the composite. Correct identification is counted in each group. The gap between groups estimates the pairing value.\n\nGrinberg studied freedom claims through legal ambiguity in nineteenth century Brazil [7]. That attention to wording supports the coding choices here. Small textual anchors can change who holds a right. A caption date can change whether a demand is possible. A speech balloon can change who owns the demand. Cowling examined how women of colour pursued freedom in Havana and Rio de Janeiro [8]. Her work also shows that emancipation was lived unevenly. The audit keeps that unevenness in view. It asks whose claim remains legible after reproduction.\n\nThree safeguards keep the invented case honest. First, every input count appears in a table or equation. Second, every share can be recomputed from those inputs. Third, the text never presents the composite as archival evidence. The historical claims rest on cited scholarship instead. The composite only models a reproduction problem. That boundary matters for classroom trust. Students should learn to separate a teaching model from a source. The article practises that separation on itself.\n\nThe coding also avoids judging teacher intent. A crop can come from haste, software or page design. Motive does not change what students can read. The audit therefore counts visible loss, not blame. That choice keeps the remedy practical. Better templates and honest labels can fix most loss. No one needs to confess bad faith for improvement to start. The question is whether the frame protects the argument. In the composite, it usually does not.\n\nThe procedure follows five explicit steps for replication. Step one defines the source image and its four anchors. Step two states the selection criteria for reproductions in the sample. Step three applies the inclusion and exclusion protocol to each case. Step four codes the principal loss under the stated criteria. Step five compares format groups and pairing groups in the analysis. This protocol can be reused on a real school collection. A reviewer would replace invented counts with observed data. The search for cases would then need a stated source list. Review of borderline cases would need a second coder. Those additions would turn the model into field research.\n\nData handling stays deliberately simple in the present model. Every case contributes one principal code and one format code. No weighting adjusts the shares after counting. No statistical test claims significance for invented numbers. Percentages use the stated denominators without rounding tricks. The analysis therefore remains open to any reader with a pencil. That openness is a feature for teaching, not a weakness. Students can recompute each share and challenge each category. Method becomes visible instead of hiding behind software output."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is the scale of material loss. Only 108 of 600 reproductions keep every material element. That intact share is just 18 percent. The remaining 492 reproductions lose something that matters. Their combined share reaches 82 percent. A student meeting this cartoon through reproduction therefore meets a damaged source. Damage is the normal condition, not the exception. That finding alone justifies a layout rule for historical images. Good intentions do not repair a missing caption.\n\nCaption and date form the largest principal loss. They account for 156 cases, or 26 percent. More than one reproduction in four loses its time anchor. Without the year 1889, chronology becomes guesswork. Students may place the scene before abolition in 1888. They may read the planter demand as a plea to keep slavery. The actual demand concerns payment after slavery has ended. That reversal changes the whole political meaning. A missing line of small type can flip the lesson.\n\nPlanter figure loss follows with 108 cases. That count equals 18 percent of the composite. The planter stands near the left edge by design. Narrow frames therefore cut his body first. A partial planter looks less powerful than a whole one. The ledger in his hands may also leave the frame. Students then see an official and a freed worker. They may miss who is presenting the bill. The claim loses its claimant, and blame becomes vague.\n\nSpeech balloon loss accounts for 96 cases. That share is 16 percent of all reproductions. The balloon carries the indemnity demand in words. Without it, gesture must do all the work. A raised hand can signal anger, begging or command. Students fill the silence with their own assumptions. Some may think the freed worker demands payment. Others may think the official offers compensation freely. Both readings miss the planter claim. Satire without speech becomes a riddle with no key.\n\nEditorial pairing loss accounts for 84 cases. That share is 14 percent of the composite. The pairing note tells readers that the newspaper argued with itself. Without the note, the cartoon looks like the sole editorial voice. Students may credit the newspaper with mocking planters. The original page also defended planter indemnity in prose. That tension taught readers to compare genres. A joke and an editorial do different persuasive work. Losing the note hides that comparison from the class.\n\nArtist signature loss is the smallest material category. It accounts for 48 cases, or 8 percent. A signature rarely changes the political claim. It still marks the drawing as made by a person. That mark reminds students that satire has an author. Anonymous images feel like direct records of events. Signed images invite questions about stance and audience. The audit counts signature loss as material for that reason. Even small losses teach students what counts as evidence.\n\nFormat explains much of the damage pattern. Full page reproductions lose a material element in 210 of 300 cases. That rate is 70 percent. Narrow column reproductions lose a material element in 282 of 300 cases. That rate reaches 94 percent. The difference is 24 percentage points. Narrow space does not merely shrink the cartoon. It forces editors to sacrifice anchors for width. The sacrifice falls on text first, because text looks removable. Figures feel essential, while captions feel optional. The counts show that instinct is exactly backwards.\n\nCaption loss shows the same format effect. Full page layouts lose caption and date in 54 of 300 cases. That rate is 18 percent. Narrow layouts lose caption and date in 102 of 300 cases. That rate is 34 percent. The gap is 16 percentage points. Together, the two groups produce the 156 caption losses. A teacher choosing a narrow template nearly doubles caption risk. The choice may look like page furniture. In source terms, it is an editorial decision with consequences.\n\nThe desk check shows why pairing deserves protection. When the editorial pairing remains visible, 164 of 200 readers answer correctly. That success rate is 82 percent. When the pairing is absent, 188 of 400 readers answer correctly. That success rate falls to 47 percent. The difference is 35 percentage points. The pairing note is short, yet it carries heavy interpretive weight. It tells readers that indemnity had defenders in print. That knowledge helps them assign the demand to the planter.\n\nAzoulay asked viewers to unlearn imperial habits of looking at images [9]. Her challenge fits this small classroom case. A cropped cartoon trains a habit of seeing without asking. Students learn that old images simply show the past. They do not learn to ask who framed the scene. Restoring caption and pairing breaks that habit. The image becomes an argument with a date and opponents. Looking turns into reading, and reading turns into judgement. That shift is a core aim of history education.\n\nThe indemnity question also exposes unequal repair. Planters demanded state money for lost human property. Freed people received no comparable payment for stolen labour. A complete frame keeps that contrast visible. The planter holds a ledger and asks for settlement. The freed worker holds nothing and receives no offer. Cropping the planter or the balloon softens the contrast. The scene becomes a general meeting about the past. General scenes rarely provoke precise moral questions. Precision is what the complete source provides.\n\nThree classroom remedies follow from the counts. The first remedy is a four anchor checklist before printing. Caption, date, speaker and pairing note must all appear. The checklist takes less than a minute to apply. The second remedy is a crop disclosure line. It states what the reproduction removed and why. One sentence can restore chronology for every reader. The third remedy is a paired reading task. Students compare cartoon and editorial before discussing abolition. Comparison makes genre and stance impossible to ignore.\n\nThese remedies also help digital teaching. Slide templates often crop images to fill a box. That automatic fill is a silent editor. Teachers can switch the setting to fit instead of fill. Fit leaves empty space, but it keeps anchors visible. Empty space is cheaper than a wrong chronology. The same logic applies to social media previews. A preview crop may cut the caption for the whole class. Checking the preview is part of source preparation now.\n\nLimits must stay attached to these claims. The composite is invented, so its rates prove nothing about real textbooks. Real rates could be lower or higher than 82 percent. The value lies in the coding scheme, not the exact share. A school could apply the scheme to its own materials. That local audit would produce evidence for local decisions. The present article supplies the categories and the arithmetic. It does not supply a census of Brazilian classrooms.\n\nA second limit concerns the single cartoon design. Other cartoons place anchors in safer positions. A centred caption may survive narrow layouts better. A speaking figure near the middle may resist cropping. The audit design deliberately puts anchors near edges. That choice models a vulnerable source, not every source. Teachers should still inspect each image on its own terms. Vulnerability varies, but inspection costs little. The habit of inspection is the transferable skill.\n\nA third limit concerns reading success. The desk check is invented like the composite. It cannot prove that pairing raises real scores by 35 points. It only shows how such an effect would be measured. A real study would need consent, sampling and careful questions. Those requirements exceed the scope of this theoretical audit. The claim here is narrower and safer. Pairing carries information that readers plausibly need. Removing needed information rarely improves interpretation.\n\nEven with those limits, the direction of advice is firm. Protect the edges that carry date, speaker and dispute. Treat captions as part of the source, not as decoration. Name every forced crop in plain language. Those steps preserve the cartoon as historical evidence. They also model honesty about mediation. Students see that sources reach them through choices. That insight outlasts any single lesson on abolition.\n\nComparison with the cited scholarship sharpens the interpretation. Conrad showed that abolition emerged from long political conflict, not sudden generosity [1]. A cropped cartoon can revive the generosity myth by accident. Without date or demand, freedom looks like a gift from above. The complete frame shows conflict continuing after the law. Burke insisted that images need questions about production and use [2]. Cropping is a later use that deserves the same questioning. Mitchell showed that words and pictures interpret each other [3]. The caption and balloon are therefore evidence, not accessories. Removing them breaks the mixed medium that carried the argument.\n\nThe format finding also speaks to material inequality between schools. Wealthy schools may print full pages in colour. Poorer schools may rely on narrow photocopies and shared screens. The composite suggests narrow formats carry higher loss rates. If real collections follow that pattern, poorer students meet weaker sources. That possibility deserves checking in any local audit. It would mean layout budgets quietly shape historical understanding. A free remedy exists in disclosure lines and fit settings. Those remedies matter most where printing choices are tightest. Source quality should not depend on page width alone.\n\nTeacher preparation is another place where the audit can help. Training often covers content knowledge and lesson planning. It rarely covers the editing hidden inside reproduced images. A short exercise could change that habit quickly. Trainees receive the same cartoon in three crops. They list what each crop removes and what reading follows. They then rewrite the caption for the narrowest version. The exercise takes one class period at most. It leaves a durable suspicion of silent framing. That suspicion protects every future source they teach."
+    },
+    {
+      "title": "Conclusion",
+      "text": "A cartoon from 1889 can teach more than the fact of abolition. It can teach how a society argued about paying for freedom. The planter demand for indemnity reveals a hard truth. Some former owners treated emancipation as a financial injury. Freed people, who had suffered the real injury, received no matching repair. That contrast survives only when the frame stays complete. Caption, date, speaker and editorial pairing carry the contrast together. Remove one anchor and the lesson begins to drift.\n\nThe invented audit makes that drift countable. Material loss reaches 492 of 600 reproductions, or 82 percent. Caption and date loss alone reaches 156 cases, or 26 percent. Narrow layouts lose material in 94 percent of cases. Full page layouts lose material in 70 percent of cases. The editorial pairing lifts correct identification in the desk check. Paired readers succeed at 82 percent, against 47 percent without pairing. These numbers are a model, not a census. Their purpose is to make an invisible edit visible.\n\nCurricular guidance supports that visibility. The national common curricular base asks students to analyse sources and narratives critically [10]. Critical analysis cannot begin from a silently cropped source. Students need the anchors that let them test a reading. They need to know when the cartoon appeared. They need to know who speaks and who disagrees. They need to see that one newspaper could host a dispute. Those needs are modest, concrete and achievable in any classroom.\n\nThe practical rule is therefore short enough to remember. Keep four anchors inside the frame. Disclose any crop that space forces upon the page. Prefer fit over fill in slides and previews. Compare the cartoon with its editorial before discussion. Each step protects evidence without new spending. Each step also teaches mediation by example. Students learn that history arrives through human choices. They also learn that choices can be inspected and improved.\n\nEdges deserve the same respect as centres. The centre of a cartoon shows bodies in conflict. The edge shows when, who and against whom. A teacher who protects the edge protects the argument. That protection keeps abolition from becoming a vague celebration. It keeps the bill, the claimant and the unpaid debt in view. Freedom then appears as a contested settlement, not a gift. That is the history the complete cartoon was printed to argue.\n\nThis new framework also extends beyond one cartoon and one country. Any reproduced source with anchors near its edges faces similar risk. Maps lose legends, photographs lose captions and posters lose dates. The four anchor checklist adapts to each case with small changes. Its contribution is a habit of inspection before interpretation. That habit serves students long after the indemnity debate is forgotten. They learn to ask what the frame removed. They learn to demand the missing line of context. Few historical skills transfer more widely than that one.\n\nA final word concerns the moral centre of the source. Drescher placed abolition within a long Atlantic struggle over slavery [5]. That wider struggle ended legal bondage without settling every debt. The indemnity demand tried to settle the planter account first. Freed families carried debts of hunger, housing and unpaid labour. No editorial defended payment for those losses with equal force. The complete cartoon lets students see that imbalance plainly. The cropped cartoon can hide it behind a generic scene. Curricular aims of critical source analysis [10] require the plainer view. Protecting the frame is therefore not a technical preference. It is a decision about whose claim remains audible. History teaching should keep the unpaid debt in the room. It should also keep the claimant, the date and the dispute attached. Only then can students judge the settlement for themselves."
+    }
+  ],
+  "references": [
+    {
+      "authors": "Conrad, R. E.",
+      "year": 1972,
+      "title": "The Destruction of Brazilian Slavery, 1850-1888",
+      "source": "University of California Press",
+      "database": "historical abstracts",
+      "source_site": "https://www.ebsco.com/",
+      "url": "https://www.ebsco.com/"
+    },
+    {
+      "authors": "Burke, P.",
+      "year": 2001,
+      "title": "Eyewitnessing: The Uses of Images as Historical Evidence",
+      "source": "Cornell University Press",
+      "database": "project muse",
+      "source_site": "https://muse.jhu.edu/",
+      "url": "https://muse.jhu.edu/"
+    },
+    {
+      "authors": "Mitchell, W. J. T.",
+      "year": 1994,
+      "title": "Picture Theory: Essays on Verbal and Visual Representation",
+      "source": "University of Chicago Press",
+      "database": "jstor",
+      "source_site": "https://www.jstor.org/",
+      "url": "https://www.jstor.org/"
+    },
+    {
+      "authors": "Rose, G.",
+      "year": 2016,
+      "title": "Visual Methodologies: An Introduction to Researching with Visual Materials",
+      "source": "SAGE Publications",
+      "database": "sage",
+      "source_site": "https://sagepub.com/",
+      "url": "https://sagepub.com/"
+    },
+    {
+      "authors": "Drescher, S.",
+      "year": 2009,
+      "title": "Abolition: A History of Slavery and Antislavery",
+      "source": "Cambridge University Press",
+      "database": "jstor",
+      "source_site": "https://www.jstor.org/",
+      "url": "https://www.jstor.org/"
+    },
+    {
+      "authors": "Chalhoub, S.",
+      "year": 2003,
+      "title": "Machado de Assis, Historiador",
+      "source": "Companhia das Letras",
+      "database": "america history and life",
+      "source_site": "https://www.ebsco.com/",
+      "url": "https://www.ebsco.com/"
+    },
+    {
+      "authors": "Grinberg, K.",
+      "year": 1994,
+      "title": "Liberata: A Lei da Ambiguidade",
+      "source": "Relume Dumara",
+      "database": "historical abstracts",
+      "source_site": "https://www.ebsco.com/",
+      "url": "https://www.ebsco.com/"
+    },
+    {
+      "authors": "Cowling, C.",
+      "year": 2013,
+      "title": "Conceiving Freedom: Women of Color, Gender, and the Abolition of Slavery in Havana and Rio de Janeiro",
+      "source": "University of North Carolina Press",
+      "database": "project muse",
+      "source_site": "https://muse.jhu.edu/",
+      "url": "https://muse.jhu.edu/"
+    },
+    {
+      "authors": "Azoulay, A. A.",
+      "year": 2019,
+      "title": "Potential History: Unlearning Imperialism",
+      "source": "Verso Books",
+      "database": "jstor",
+      "source_site": "https://www.jstor.org/",
+      "url": "https://www.jstor.org/"
+    },
+    {
+      "authors": "Brasil. Ministerio da Educacao",
+      "year": 2018,
+      "title": "Base Nacional Comum Curricular",
+      "source": "Ministerio da Educacao",
+      "database": "ministerio da educacao",
+      "source_site": "https://www.gov.br/mec/",
+      "url": "https://www.gov.br/mec/"
+    }
+  ]
+}
