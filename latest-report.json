@@ -1,35 +1,10 @@
 {
   "approved": [],
-  "rejected": [
-    {
-      "file": "geneva-accords-1954-vietnam-partition-elections-dien-bien-phu.json",
-      "reasons": [
-        "already published as Dragonfly-m2Qk75etjPKB; redundant inbox copy removed"
-      ]
-    },
-    {
-      "file": "match-factory-workers-phosphorus-child-labour-brazil-1880-1950.json",
-      "reasons": [
-        "already published as Dragonfly-C4kDWNdM0XFZ; redundant inbox copy removed"
-      ]
-    },
-    {
-      "file": "rome-statute-1998-permanent-international-criminal-court.json",
-      "reasons": [
-        "already published as Dragonfly-Z5Dv0XsRIGYm; redundant inbox copy removed"
-      ]
-    },
-    {
-      "file": "vienna-convention-diplomatic-relations-embassy-immunity-1961.json",
-      "reasons": [
-        "already published as Dragonfly-jarMryMx1npn; redundant inbox copy removed"
-      ]
-    }
-  ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 192555,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
