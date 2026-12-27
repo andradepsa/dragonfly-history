@@ -1,102 +1,32 @@
 {
-  "approved": [
-    {
-      "slug": "franklin-expedition-erebus-terror-inuit-testimony-wrecks-1845",
-      "title": "The Franklin Expedition, 1845-1848: Ice, Inuit Testimony, the Victory Point Note, and the Wrecks of Erebus and Terror",
-      "discipline": "History",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T21:59:46Z",
-      "published_long": "26 December 2026, 21:59 UTC (GMT)",
-      "abstract": "This article examines the lost Franklin expedition of 1845, the abandonment of HMS Erebus and HMS Terror in 1848, and the discoveries of both wrecks in 2014 and 2016. Its objective is to explain how naval ambition, Arctic ice, provisions, disease, leadership loss, and retreat interacted, and how Inuit testimony preserved knowledge that British searches long discounted. The method is a critical synthesis of Admiralty records, search narratives, Inuit accounts, skeletal evidence, underwater archaeology, and DNA identification. The results show that no single cause explains the loss of all one hundred and twenty-nine men, and that the Victory Point note, graves, bones, and wrecks each answer different questions. Evidence also shows that modern identifications of John Gregory in 2021 and James Fitzjames in 2024 restored individual names to a collective disaster. The conclusion is that the expedition is best understood through combined archives, in which Indigenous knowledge and material evidence correct an imperial record that was never complete.",
-      "keywords": [
-        "Franklin expedition",
-        "HMS Erebus",
-        "HMS Terror",
-        "Northwest Passage",
-        "Inuit testimony",
-        "Arctic archaeology"
-      ],
-      "code": "sdO2ykcQqK61"
-    },
-    {
-      "slug": "sahara-pastoralist-gps-signal-mobile-money-seasonal-route-audit-history",
-      "title": "Signal on the Move: GPS, Mobile Money and the Price of Distance for Saharan Pastoralists",
-      "discipline": "History",
-      "bncc": "EM13CHS105",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-27T00:30:18Z",
-      "published_long": "27 December 2026, 00:30 UTC (GMT)",
-      "abstract": "The objective of this article is to audit how satellite positioning and mobile money change the cost of remaining mobile. Saharan pastoralist households are often described through a false choice. They must either settle and become modern, or move and remain traditional. The method builds a declared invented composite of twelve households over one hundred and eighty days. Each household has a stated distance from a market town, signal days, transactions and avoided cash trips. Travel speed, trip cost, transfer fees and charging cost are fixed openly for every calculation. The results show that signal quality falls steadily with distance from town. The nearest household has signal on ninety three percent of days. The farthest has signal on only forty four percent. Yet avoided trips save far households more travel days, because each avoided journey is longer. Net money saved peaks in the middle distance group, not beside the town. Remaining cash trips still rise from two to eight across the composite. The conclusion is that digital tools neither end mobility nor erase distance. They reprice movement, unevenly, and that repricing is historically intelligible. The contribution is a new framework for auditing connectivity through signal, substitution, fixed costs and remaining burden together.",
-      "keywords": [
-        "Saharan pastoralism",
-        "mobile money",
-        "satellite positioning",
-        "mobility",
-        "dichotomies",
-        "distance"
-      ],
-      "code": "boE20FrI3Pvj"
-    },
-    {
-      "slug": "vasa-warship-stockholm-1628-stability-salvage-conservation",
-      "title": "The Vasa Warship at Stockholm, 1628: Stability, Royal Ambition, Salvage, and Conservation of a Seventeenth-Century Hull",
-      "discipline": "History",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T21:59:46Z",
-      "published_long": "26 December 2026, 21:59 UTC (GMT)",
-      "abstract": "This article examines the Swedish warship Vasa, which capsized in Stockholm harbour on 10 August 1628 and was raised almost intact in 1961. Its objective is to explain the sinking through hull form, armament, ballast, shipbuilding practice, and command decisions, then trace salvage and conservation as a second historical life. The method is a critical synthesis of archaeological measurement, naval administrative history, inquest testimony, conservation chemistry, and structural research. The results show that Vasa was not doomed by one simple error, but by a narrow stability margin created by high works, heavy guns, limited hull volume below the waterline, and pressure to sail. Evidence also shows that a quay-side stability test warned of danger before departure. The conclusion is that Vasa links early modern state ambition with modern heritage science, because the preserved hull lets historians test explanations against material evidence rather than legend alone. It also shows how conservation choices continue to shape the evidence available to historians and the public today.",
-      "keywords": [
-        "Vasa warship",
-        "Stockholm 1628",
-        "naval stability",
-        "Gustavus Adolphus",
-        "ship archaeology",
-        "waterlogged wood conservation"
-      ],
-      "code": "jxPT2KesFlq0"
-    }
-  ],
+  "approved": [],
   "rejected": [
     {
-      "file": "bletchley-park-enigma-bombe-cribs-ultra-secrecy-1939-1945.json",
+      "file": "copper-coinage-counterfeiting-monetary-disorder-brazil-1820-1835.json",
       "reasons": [
-        "theme already published or too similar to published 'bletchley-park-enigma-codebreaking-ultra-intelligence-war' title 'Bletchley Park and Enigma: Codebreaking, Ultra Intelligence and Secrecy in the Second World War' (title word overlap 40%/25%, must be under 40%; shared words: ['bletchley', 'enigma', 'park', 'ultra']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: bletchley-park-enigma-bombe-cribs-ultra-secrecy-1939-1945 | discipline: History | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'bletchley-park-enigma-codebreaking-ultra-intelligence-war' title 'Bletchley Park and Enigma: Codebreaking, Ultra Intelligence and Secrecy in the Second World War' (title word overlap 40%/25%, must be under 40%; shared words: ['bletchley', 'enigma', 'park', 'ultra']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+        "already published as Dragonfly-INZNcpGcx9eS; redundant inbox copy removed"
+      ]
     },
     {
-      "file": "motor-bus-licensing-ayr-1930-1970.json",
+      "file": "first-bank-of-brazil-liquidation-public-credit-1808-1853.json",
       "reasons": [
-        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: motor-bus-licensing-ayr-1930-1970 | discipline: History | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+        "already published as Dragonfly-bOjPW7lb8scA; redundant inbox copy removed"
+      ]
     },
     {
-      "file": "public-analyst-laboratory-work-devon-1830-1914.json",
+      "file": "valve-radio-1955-repair-bench-valve-credit-silent-days-audit-history.json",
       "reasons": [
-        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 5/14 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[3]', '[5]', '[6]', '[7]', '[8]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: public-analyst-laboratory-work-devon-1830-1914 | discipline: History | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: valve-radio-1955-repair-bench-valve-credit-silent-days-audit-history | discipline: History | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 5/14 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[3]', '[5]', '[6]', '[7]', '[8]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 283414,
+  "batch_inbox_bytes": 137161,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-sdO2ykcQqK61",
-    "Dragonfly-boE20FrI3Pvj",
-    "Dragonfly-jxPT2KesFlq0"
-  ]
+  "code_check": []
 }
