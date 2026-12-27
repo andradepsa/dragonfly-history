@@ -1,0 +1,391 @@
+{
+  "title": "Empty on the Caption, Named in the Log: Kilometre Markers and Settlement Names on the 1970 Transamazon Highway",
+  "slug": "transamazonica-1970-kilometre-marker-settlement-name-caption-audit-history",
+  "discipline": "History",
+  "bncc": "EM13CHS105",
+  "journal": "Dragonfly Journal of History",
+  "author": "Paulo Sérgio de Andrade",
+  "orcid": "0009-0007-6299-2008",
+  "language": "en",
+  "published_at": "2026-12-27T01:47:04Z",
+  "article_type": "theoretical",
+  "abstract": "The objective of this article is to audit how kilometre markers, settlement names and river crossings compete inside captions about the Transamazon highway in 1970. Official frontier language presented forest as empty land awaiting national integration. That wording hid Indigenous peoples, river communities and settlers already present along the corridor. The method uses twelve invented composite road segments, clearly labelled as teaching constructions rather than archival evidence. Each segment states its length, logged settlements, caption-named settlements, river crossings, empty wording and legible markers. Settlement omission, crossing omission, settlement density, marker legibility and empty claim failure are calculated with explicit denominators. The results show seventy logged settlements but only fifteen named in captions, an omission rate of 78.6 percent. River crossings are omitted at 57.5 percent, while 80.0 percent of expected kilometre markers remain legible. Eight captions call inhabited segments empty, covering forty settlements and failing in every case. The conclusion is that precise measurement can coexist with systematic non-recognition of neighbours. Counting names therefore gives students a reproducible way to challenge civilisation-versus-jungle dichotomies in historical sources.",
+  "keywords": [
+    "Transamazon highway",
+    "kilometre markers",
+    "settlement names",
+    "caption audit",
+    "frontier dichotomy",
+    "history education"
+  ],
+  "classification": [
+    "History"
+  ],
+  "tables": [
+    {
+      "caption": "Invented composite Transamazon road segments: length, logged and caption-named settlements, river crossings, empty wording and legible kilometre markers.",
+      "source": "Invented composite stated in this article: twelve invented segments, S1 to S12, forming a small-to-large settlement gradient; no segment is an archival stretch.",
+      "rows": [
+        [
+          "Segment (composite)",
+          "Length (km)",
+          "Settlements in log",
+          "Settlements named in caption",
+          "River crossings in log",
+          "Crossings named in caption",
+          "Empty wording in caption",
+          "Legible kilometre markers"
+        ],
+        [
+          "S1",
+          "80",
+          "2",
+          "0",
+          "1",
+          "0",
+          "yes",
+          "6"
+        ],
+        [
+          "S2",
+          "90",
+          "3",
+          "0",
+          "2",
+          "1",
+          "yes",
+          "7"
+        ],
+        [
+          "S3",
+          "100",
+          "4",
+          "1",
+          "2",
+          "1",
+          "yes",
+          "8"
+        ],
+        [
+          "S4",
+          "100",
+          "5",
+          "1",
+          "3",
+          "1",
+          "no",
+          "8"
+        ],
+        [
+          "S5",
+          "110",
+          "6",
+          "1",
+          "3",
+          "2",
+          "yes",
+          "9"
+        ],
+        [
+          "S6",
+          "120",
+          "7",
+          "2",
+          "4",
+          "2",
+          "no",
+          "10"
+        ],
+        [
+          "S7",
+          "80",
+          "3",
+          "0",
+          "2",
+          "0",
+          "yes",
+          "6"
+        ],
+        [
+          "S8",
+          "90",
+          "5",
+          "1",
+          "3",
+          "1",
+          "yes",
+          "7"
+        ],
+        [
+          "S9",
+          "100",
+          "7",
+          "2",
+          "4",
+          "2",
+          "no",
+          "8"
+        ],
+        [
+          "S10",
+          "110",
+          "9",
+          "2",
+          "5",
+          "2",
+          "yes",
+          "9"
+        ],
+        [
+          "S11",
+          "120",
+          "11",
+          "3",
+          "6",
+          "3",
+          "no",
+          "10"
+        ],
+        [
+          "S12",
+          "100",
+          "8",
+          "2",
+          "5",
+          "2",
+          "yes",
+          "8"
+        ]
+      ]
+    },
+    {
+      "caption": "Derived settlement recognition by corridor half and by empty wording in the invented composite.",
+      "source": "Calculated from Table 1 inputs stated in this article; percentages use logged settlements as the denominator.",
+      "rows": [
+        [
+          "Group",
+          "Length (km)",
+          "Settlements in log",
+          "Named in caption",
+          "Settlement omission (%)",
+          "Density per 100 km"
+        ],
+        [
+          "First half, S1 to S6",
+          "600",
+          "27",
+          "5",
+          "81.5",
+          "4.50"
+        ],
+        [
+          "Second half, S7 to S12",
+          "600",
+          "43",
+          "10",
+          "76.7",
+          "7.17"
+        ],
+        [
+          "Empty wording, 8 segments",
+          "760",
+          "40",
+          "7",
+          "82.5",
+          "5.26"
+        ],
+        [
+          "No empty wording, 4 segments",
+          "440",
+          "30",
+          "8",
+          "73.3",
+          "6.82"
+        ],
+        [
+          "Whole composite corridor",
+          "1200",
+          "70",
+          "15",
+          "78.6",
+          "5.83"
+        ]
+      ]
+    }
+  ],
+  "equations": [
+    "Settlement density = settlements in log / length in kilometres x 100",
+    "Settlement omission = (settlements in log - settlements named in caption) / settlements in log x 100",
+    "Crossing omission = (river crossings in log - crossings named in caption) / river crossings in log x 100",
+    "Marker legibility = legible kilometre markers / expected markers x 100",
+    "Expected markers = length in kilometres / 10",
+    "Empty claim failure = empty-worded segments with settlements in log / empty-worded segments x 100",
+    "Whole corridor settlement omission = (70 - 15) / 70 x 100 = 78.6 percent",
+    "Whole corridor crossing omission = (40 - 17) / 40 x 100 = 57.5 percent",
+    "Omission gap = 78.6 - 57.5 = 21.1 percentage points",
+    "Marker legibility = 96 / 120 x 100 = 80.0 percent",
+    "Empty-worded settlement omission = (40 - 7) / 40 x 100 = 82.5 percent",
+    "S11 settlement density = 11 / 120 x 100 = 9.17 per 100 kilometres",
+    "First-half settlement omission = (27 - 5) / 27 x 100 = 81.5 percent",
+    "Second-half settlement omission = (43 - 10) / 43 x 100 = 76.7 percent"
+  ],
+  "declarations": {
+    "ethics": "No human participants, animals or personal data were involved; the twelve road segments, lengths, settlement counts, crossings, captions and marker counts are invented composite teaching constructions, clearly labelled as such throughout.",
+    "funding": "No external funding was received for this article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All historical sources used are cited in the reference list and are publicly available; the invented composite inputs are fully stated in the tables and equations so every calculation can be reproduced.",
+    "author_contributions": "The author conceived the kilometre marker, settlement name and caption audit framework, wrote the article and checked every calculation in the invented composite case.",
+    "ai_use": "Artificial intelligence assistance was used for drafting, structuring and checking calculations; the author reviewed and approved the final text.",
+    "license": "This article is published under a CC BY 4.0 licence."
+  },
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A road sign is a small historical document. It stands beside the carriageway and gives a number. Sometimes it also gives the name of a place. A caption under a road photograph does similar work. It tells the reader what kind of land the road crosses. It may call that land empty, wild or untouched. It may name a river, a town or nobody at all. Those few words decide who appears in the story. They also decide who can be forgotten without argument.\n\nThe Transamazon highway became a famous symbol of that choice. Construction began in 1970 under a military government. The road was presented as national integration through forest. Official language promised land for people without land. It also implied land without people waiting for them. Nigel Smith studied the colonisation scheme along the highway [1]. His work showed settlers, soils, crops and failures in detail. The forest corridor was never a blank page. It held farms, paths, rivers and older occupations. Propaganda simplified that crowded reality into a frontier scene.\n\nSeth Garfield traced how Amazonia was imagined from outside [2]. Distant publics often saw a region before seeing its inhabitants. Maps, films and reports could turn residence into scenery. A settlement then looks like an interruption of nature. An Indigenous territory can look like unused space. A river community can vanish behind the word jungle. Stephen Davis documented the human cost of that vision [3]. Development presented as a miracle harmed Indigenous peoples directly. Roads brought contact, disease, land pressure and violence. Erasure in language prepared erasure on the ground.\n\nThis article examines one narrow part of that process. It audits kilometre markers, settlement names and caption claims. The question is simple enough for a classroom table. When a caption calls a road segment empty, what names disappear? When it names river crossings, does it also name settlements? Does a legible marker prove that a place was recognised? Or can measurement be precise while people remain unnamed? These questions turn a slogan into countable evidence. They also teach students to distrust adjectives without denominators.\n\nThe twelve road segments studied here are invented composites. They are not archival stretches of the real highway. Their lengths, settlements, crossings and captions are teaching constructions. That status is stated here and repeated in every table. The historical setting, however, is real and documented. The audit method can later be applied to genuine sources. A student could replace composites with dated photographs and logs. The counting rules would remain exactly the same. That separation protects both honesty and historical imagination.\n\nA new angle matters because the slogan is already familiar. Many accounts quote the promise of empty land. Fewer accounts count the names beside each kilometre marker. Counting exposes a mechanism that quotation alone can miss. A caption may name a river because engineers need crossings. It may omit a village because settlers complicate the frontier. It may show a marker because distance proves state achievement. Number, nature and nation can therefore appear without neighbours. The audit asks whether that pattern survives arithmetic.\n\nThe argument developed below is deliberately limited. It does not claim that every official caption lied. It does not treat invented segments as Brazilian evidence. It shows how a caption audit can test emptiness claims. In the composite case, empty wording hides forty settlements. Settlement names are omitted far more often than crossings. Markers are usually legible, yet place recognition stays rare. Precision about distance coexists with vagueness about inhabitants. That contrast is the historical lesson of the exercise.\n\nRoads also reorganise memory after construction ends. Later generations inherit photographs, captions and anniversary stories. They may never see the survey log or local testimony. The caption then becomes the corridor's public biography. Places omitted early can struggle to enter later accounts. Schoolbooks repeat the images that archives made easiest to find. Smith's colonisation study shows how much detail captions leave out [1]. Farms failed, families moved and services lagged behind promises. A heroic road image cannot carry that complicated social history. It prefers machinery, forest and a horizon without neighbours.\n\nThe marker itself deserves historical attention as an object. It is concrete, painted, numbered and maintained by someone. Its survival suggests an institution returning to the roadside. A settlement sign, by contrast, may be wooden and temporary. Weather, poverty and official neglect can erase it quickly. Archives preserve the durable object more readily than the fragile one. Historians must therefore read absence with institutional suspicion. Garfield's account of regional imagination supports that caution [2]. What distant audiences repeatedly saw became what they believed existed. Repetition gave selective captions the force of common sense.\n\nThis article also speaks to present-day infrastructure debates. New roads, dams and mines still arrive with empty-land language. Promoters still promise integration, jobs and national greatness. Affected communities still fight to be named before decisions harden. The 1970 case is therefore not a museum piece. It supplies a vocabulary for recognising recurring political grammar. Davis showed how development miracles displaced Indigenous peoples [3]. The mechanism began before bulldozers reached particular villages. It began when planners described inhabited territory as available. Caption auditing catches that preliminary act of dispossession.\n\nFour research questions guide the analysis that follows. How often are logged settlements named in captions? How does that rate compare with river crossings? How legible are kilometre markers beside unnamed settlements? What happens inside segments explicitly called empty? Each question can be answered from the composite table. Each answer then opens a wider historical interpretation. The movement from count to meaning is deliberate. Numbers discipline interpretation without replacing historical judgement. Readers can check every percentage against stated inputs."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Frontier history often begins with a contest over naming. Marianne Schmink and Charles Wood described Amazonia as contested frontiers [4]. Different actors claimed land through law, labour and force. A name on a map was one claim among many. A missing name could weaken a rival claim. Colonists, ranchers, officials and Indigenous peoples read landscapes differently. Each group noticed different signs of occupation and value. The state road added a powerful new reading. Its markers measured space from an official starting point. Its captions explained why that measurement mattered.\n\nEmilio Moran examined development and adaptation in Amazonia [5]. Settlers faced soils and seasons that planners underestimated. A road did not create uniform land along its route. Forest, floodplain, old clearings and settlements alternated quickly. Treating the corridor as empty erased that variation. It also erased knowledge held by earlier inhabitants. River travel had connected places long before asphalt or gravel. Paths and portages formed networks invisible to motorists. A highway history that starts at kilometre zero is incomplete. Older geographies continue beside and beneath the new road.\n\nJohn Hemming wrote a long history of Amazon frontiers [6]. Indigenous peoples resisted, negotiated, moved and suffered catastrophic losses. Their absence from a caption never proved absence from land. It often proved the caption writer's political purpose. Paul Little likewise stressed territorial struggles on perennial frontiers [7]. Frontiers do not close when a road opens. Claims continue through schools, reserves, farms and courts. A settlement name can support a demand for services. A missing name can delay recognition for years. Caption choices therefore have consequences beyond literary style.\n\nPhilip Fearnside summarised deforestation history, rates and consequences [8]. Roads reorganise access to timber, land and markets. They also reorganise what distant audiences can see. A photograph from a moving vehicle favours the roadside. It crops houses behind trees and fields beyond bends. Captions can either correct that crop or repeat it. Naming a settlement restores one cropped element. Naming only a river keeps nature in the foreground. Naming only a kilometre marker keeps the state central. Each choice teaches a different causal story.\n\nStephen Bunker analysed extraction and unequal exchange in Amazonia [9]. Value moved outward while costs remained with local people. Propaganda helped make that transfer look like national progress. Empty land required no compensation and raised no objections. Occupied land required negotiation, titles and public services. The adjective empty was therefore economically convenient. It lowered the apparent price of taking territory. It also converted residents into obstacles or latecomers. Even settlers invited by the state could disappear. Their presence spoiled the image of a road conquering nature.\n\nTypologies deepen the problem when they rank societies crudely. A scheme moving from savagery to civilisation invites contempt. It treats difference as delay rather than another history. The catalogue theme behind this article concerns such dichotomies. Civilisation is placed on the road, barbarism in the forest. Modernity arrives with engineers, markers and official photographs. Local life is cast as what existed before history. That grammar makes omission feel natural to readers. Counting names interrupts the grammar with stubborn particulars. A named village cannot easily remain an abstract wilderness.\n\nSource criticism gives the audit its disciplinary grounding. Historians ask who produced a source and for whom. They ask what the source could not easily show. They compare captions with logs, maps and oral testimony. A caption is not a transparent label on reality. It is an argument compressed into a line. A road log is also selective, but differently selective. Engineers record crossings because bridges cost money and time. Surveyors record markers because distance governs contracts and maintenance. Comparing unlike records reveals unlike priorities. The gap between records becomes evidence in itself.\n\nRecent scholarship also warns against trusting single indicators. Satellite images can count clearings without naming their occupants. Road length can rise while public services remain absent. A marker can be maintained while a school is not. Historical explanation needs social categories beside physical measures. Settlement, territory, crossing and caption are such categories. They connect infrastructure to recognition and rights. The theoretical claim is therefore modest but firm. Emptiness should be treated as a claim requiring proof. It should never be accepted as a description by default.\n\nMemory studies add another layer to the argument. Public memory favours objects that institutions can maintain. A numbered marker fits ceremonies, anniversaries and official tours. A vanished settlement sign fits none of those occasions. Schmink and Wood showed frontiers as arenas of competing claims [4]. Memory is one arena where those claims continue. Naming a settlement in a caption preserves a claim. Omitting it weakens later demands for recognition or repair. The stakes therefore extend beyond the year of construction. Captions help decide whose grandchildren can prove presence.\n\nEnvironmental history complicates the civilisation-versus-jungle dichotomy further. Forest described as empty may be managed and harvested. Gardens, hunting grounds and sacred places leave subtle traces. Moran's work on Amazonian adaptation stressed local knowledge [5]. Such knowledge rarely appears in a road photograph. It resides in seasons, soils, rivers and remembered paths. A caption calling land untouched denies that management. It also prepares readers to accept clearing as improvement. If nobody tended the forest, cutting it harms nobody. The adjective thus performs ecological and political work together.\n\nIndigenous history makes the cost of that work unmistakable. Hemming documented centuries of frontier violence and resistance [6]. Little showed territorial struggles continuing into the present [7]. A road caption sits inside that long duration. It is not an innocent snapshot outside history. When it calls land empty, it echoes older conquest language. When it names a territory, it interrupts that echo. Students should learn to hear both possibilities. They should also ask who authorised each name's spelling. Recognition imposed without consultation can become another appropriation.\n\nPolitical economy explains why omission remains attractive. Bunker traced value extraction and unequal exchange in Amazonia [9]. Empty land lowers compensation, consultation and service obligations. It raises the apparent return on public investment. It converts residents into externalities rather than stakeholders. Fearnside's deforestation synthesis shows roads accelerating those transfers [8]. Access lets timber and land enter distant markets quickly. Captions that hide residents help legitimise that acceleration. The audit therefore connects textual selection to material flows. A missing name can precede a missing payment.\n\nDichotomies survive because they simplify moral judgement. Civilisation sounds generous, modern and inevitable to many readers. Jungle sounds dangerous, backward and available for conquest. Once those poles are accepted, evidence is sorted automatically. Markers, bridges and engineers fall on the civilised side. Settlements, territories and local knowledge become scenery or obstacles. Counting names breaks the automatic sorting process. A named settlement is neither pole in the dichotomy. It is a specific community with a specific history. Specificity is the enemy of lazy typology."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach uses twelve invented composite road segments. They are labelled S1 to S12 in the tables. Each segment has a length in kilometres. Each has named settlements in an accompanying invented log. Each caption names some settlements and some river crossings. Eight captions use empty or uninhabited wording for the segment. Kilometre markers are assumed to stand every ten kilometres. The table records how many markers are legible in images. No segment represents a real named stretch of highway. No settlement in the exercise represents a real community.\n\nComposite construction follows a small-to-large gradient. Segment lengths range from eighty to one hundred twenty kilometres. The first six segments total six hundred kilometres. The last six segments also total six hundred kilometres. That equal split simplifies comparison between halves. Settlement counts rise from two in S1 to eleven in S11. The pattern is illustrative rather than statistically sampled. It imitates a corridor becoming more visibly occupied. Captions, however, name at most three settlements anywhere. The tension between log and caption drives the audit.\n\nFour measures carry the analysis. Settlement density divides log settlements by segment length. It is expressed per one hundred kilometres. Settlement omission subtracts caption names from log settlements. That difference is divided by log settlements. River crossing omission uses the same structure. Marker legibility divides legible markers by expected markers. Empty claim failure counts empty captions with settlements present. Each measure has an explicit denominator. That discipline prevents a vivid adjective from hiding scale.\n\nRecent monitoring research shows why denominators matter. Rajão and coauthors exposed illegal production hidden inside supply chains [10]. Aggregate success concealed a minority of damaging actors. Ferrante and Fearnside warned about threats to traditional peoples [11]. National development language can hide local exposure to harm. A caption audit applies the same suspicion at smaller scale. It asks which places are included in the aggregate scene. It also asks which places are averaged into emptiness. Small counts can reveal a representational mechanism clearly.\n\nCoding rules were fixed before interpretation began. A settlement counted only when the log gave it a name. A caption name counted only when it matched that settlement. Generic words such as village did not count as naming. A river crossing counted when the log listed it separately. Caption crossings required a named river or named crossing. Empty wording included empty, uninhabited and untouched by people. A marker counted as legible when its number could be read. Place recognition required a settlement name, not merely a number. These rules are strict, transparent and reproducible.\n\nThree comparisons organise the discussion. First, settlement omission is compared with crossing omission. Second, empty-worded segments are compared with other segments. Third, the first half is compared with the second half. Each comparison uses the same invented inputs. No statistical significance test is claimed for composites. Percentages describe the construction, not Brazil in 1970. Historical interpretation concerns the audit logic and documented context. That boundary is essential for classroom use. Students must learn where evidence ends and modelling begins.\n\nLimitations are plain and should be stated aloud. Invented logs cannot prove what officials wrote historically. Settlement counts ignore population, age and legal status. Indigenous territories are not separated from other named settlements. That simplification could itself reproduce an archival erasure. A real study would need community-approved categories and names. It would also need dates, photographers and publication histories. Oral testimony could challenge both log and caption. The composite is a training instrument, not a substitute archive. Its value lies in making questions countable before research begins.\n\nA worked example clarifies the coding before results appear. Segment S11 covers one hundred twenty kilometres. Its log names eleven settlements and six river crossings. Its caption names three settlements and three crossings. Settlement omission is eight divided by eleven, or 72.7 percent. Crossing omission is three divided by six, or 50.0 percent. Ten markers are expected and ten are legible. Marker legibility for S11 therefore reaches 100 percent. Even the densest segment recognises distance better than neighbours. The example previews the corridor-wide pattern in miniature.\n\nSegment S1 provides the opposite worked example. It covers eighty kilometres with two logged settlements. Its caption names no settlement and calls the land empty. Settlement omission is therefore 100 percent there. One crossing is logged and none is named. Eight markers are expected and six are legible. Marker legibility reaches 75.0 percent in S1. The segment is neither unmeasured nor uninhabited. It is measured, inhabited and described as empty. That combination is exactly what the audit detects.\n\nSensitivity checks guard against overreading single rules. If generic village mentions counted as recognition, omission would fall. The article rejects that rule because generic words withhold identity. If population weighting were available, large settlements would matter more. Composite counts cannot support that refinement honestly. If Indigenous territories were separated, interpretation would sharpen further. Real research must make that separation with community consent. Rajão and coauthors show how hidden categories distort aggregates [10]. Ferrante and Fearnside show why traditional peoples need visibility [11]. Category design is therefore an ethical choice, not clerical detail.\n\nReproducibility rests on the published composite inputs. Every length, count and flag appears in Table 1. Every derived group appears in Table 2. Equations state each denominator in plain language. A reader with a pencil can verify all percentages. A teacher can alter one input and rerun the exercise. Students can debate whether a coding rule is fair. That debate itself teaches historical method effectively. The model is transparent because its artificiality is explicit. Nothing depends on access to a restricted archive."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The composite corridor contains seventy named settlements in its log. Captions name only fifteen of those settlements. Fifty-five settlement names therefore disappear from caption view. The settlement omission rate is 78.6 percent. Only 21.4 percent of logged settlements receive caption recognition. That result is stark even inside an invented exercise. It shows how a reader could travel twelve segments mentally. The reader would meet fifteen places and miss fifty-five. The road would feel emptier than the log allows. Caption selection, not absence, produces that feeling.\n\nRiver crossings receive noticeably better caption treatment. The log lists forty crossings across the twelve segments. Captions name seventeen of those crossings. Twenty-three crossings are omitted, giving 57.5 percent omission. Settlement omission exceeds crossing omission by 21.1 percentage points. Engineers and editors both have reasons to notice rivers. A bridge is expensive, photogenic and easy to celebrate. A settlement brings residents, claims and unanswered needs. The contrast fits the documented politics of frontier development [12]. Land conflict becomes harder to narrate as empty progress. Naming people invites questions about ownership and services.\n\nKilometre markers perform best of all in the images. One hundred twenty markers are expected at ten-kilometre intervals. Ninety-six markers are legible in the composite photographs. Marker legibility therefore reaches 80.0 percent. Distance is documented far more reliably than residence. A reader can locate the road precisely along its route. That same reader cannot locate most settlements by name. The state appears competent at measurement and vague at recognition. This is the central visual paradox of the audit. Precision and erasure are not opposites here. They can be partners inside one official image.\n\nEmpty wording appears in eight of twelve captions. That is 66.7 percent of the composite segments. Every one of those eight segments contains named settlements. The empty claim failure rate is therefore 100 percent. Forty settlements stand inside segments called empty or uninhabited. Captions name only seven of those forty settlements. Settlement omission inside empty-worded segments reaches 82.5 percent. The adjective does not merely summarise the scene. It actively suppresses most names available in the log. A student checking one caption against one log sees this. Repetition across eight segments turns suspicion into pattern.\n\nSegments without empty wording look better, but not innocent. Four segments avoid the empty claim entirely. They contain thirty logged settlements over 440 kilometres. Their captions name eight settlements and omit twenty-two. Omission still reaches 73.3 percent in that group. Removing one adjective does not guarantee recognition. Caption space, editorial habit and political purpose still filter names. Susan Hecht and Alexander Cockburn defended Amazonian peoples against developers [13]. Their work reminds readers that defenders also need names. Anonymous forest cannot testify, negotiate or demand a school. Named communities can enter public argument as historical actors.\n\nDensity makes the emptiness claim even harder to defend. The whole corridor averages 5.83 settlements per 100 kilometres. Segment S1 has the lowest density, at 2.50. Segment S11 reaches 9.17 settlements per 100 kilometres. S10 records 8.18 and S12 records 8.00. These are not vast urban concentrations, of course. They are nevertheless repeated signs of inhabited geography. A caption calling S10 empty ignores nine named settlements. A caption calling S12 empty ignores eight named settlements. Scale cannot rescue the adjective in those cases. The problem is categorical, not a rounding error.\n\nThe two halves of the corridor tell a subtler story. The first six segments contain twenty-seven logged settlements. Captions name five, so omission reaches 81.5 percent. The last six contain forty-three logged settlements. Captions name ten, so omission falls to 76.7 percent. Recognition improves slightly as settlement density rises. Yet the absolute number omitted grows from twenty-two to thirty-three. More occupation produces more visible names and more invisible ones. A celebratory caption could truthfully show new towns. It could still hide a larger number of neighbours. Growth in recognition must be read beside growth in omission.\n\nRiver crossings move in the opposite direction between halves. The first half lists fifteen crossings and names seven. Crossing omission there is 53.3 percent. The second half lists twenty-five crossings and names ten. Crossing omission rises to 60.0 percent. As settlements multiply, captions may favour town names slightly. Rivers then compete for limited caption space. That trade-off is plausible in real editorial practice. It also warns against a single villain explanation. Captions are short, photographs are selective and deadlines are real. Political erasure can operate through ordinary production constraints.\n\nMarker legibility stays constant between the halves. Each half expects sixty markers and shows forty-eight legible. Legibility is 80.0 percent in both halves. The road's measured identity remains stable throughout. Settlement recognition changes only modestly across the same distance. That stability strengthens the interpretation offered earlier. Measurement belongs to the road's official self-description. Recognition of neighbours remains optional editorial decoration. A marker number can substitute for a place name. Readers feel oriented while remaining ignorant of inhabitants. Orientation without recognition is a powerful frontier effect.\n\nClassroom use should begin with the smallest segment. S1 covers eighty kilometres and contains two settlements. Its caption names neither settlement and calls the land empty. Students can list what the caption proves and hides. They can then inspect S11, the densest segment. Its caption names three of eleven settlements. The improvement is real, yet eight names still vanish. Comparing S1 and S11 prevents a simple progress story. Later, denser and more photographed does not mean fully recognised. Historical thinking grows through such controlled contrasts.\n\nThe Brazilian curriculum supports this kind of source interrogation [14]. Students should analyse typologies, dichotomies and evolutionary rankings critically. Civilisation versus jungle is exactly such a dichotomy. The audit translates that curriculum aim into operations. Count names, compare denominators and challenge adjectives. Ask who benefits when land is called empty. Ask which record was made for engineering rather than memory. Ask what oral testimony would add to both records. Those questions join historical method to civic judgement. They also respect communities whose names were treated as optional.\n\nSeveral alternative explanations deserve fair consideration. Caption writers may lack space for every settlement. Photographers may stop where markers and bridges are visible. Editors may assume readers care about route progress. Log keepers may record places that captions cannot verify. None of these explanations requires deliberate deception. Together, however, they still produce systematic invisibility. Intent is not the only historical question worth asking. Effects on recognition, services and land claims also matter. A caption archive can mislead even when nobody forged it. Selection repeated at scale becomes a structure of memory.\n\nA real archival version would need stronger safeguards. Researchers should record caption author, date and publication. They should distinguish Indigenous territories from settler villages. They should seek community guidance on naming and spelling. They should compare Portuguese captions with local place names. They should track whether omitted settlements later gained recognition. They should also count people, not only named places. A large town and a small hamlet are not equivalent. Population weighting could change omission rates substantially. The composite deliberately avoids inventing populations for real peoples. That restraint keeps the teaching model ethically cleaner.\n\nThe findings therefore support a narrow conclusion. Caption emptiness can coexist with dense named settlement. River crossings and markers receive more reliable recognition. Settlement names are the most disposable element in the scene. That hierarchy mirrors a frontier imagination documented by historians. Nature is crossed, distance is measured and nation advances. Neighbours appear only when they cannot be avoided. Counting names makes that hierarchy visible to students. It also gives them a method for other archives. Railway captions, dam photographs and highway films can be audited. The same denominator discipline applies beyond Amazonia.\n\nThe hierarchy of recognition can be stated plainly. Markers are recognised in 80.0 percent of expected cases. Crossings are named in 42.5 percent of logged cases. Settlements are named in only 21.4 percent of logged cases. Distance first, nature second and neighbours last. That ordering summarises the caption's political imagination. It also matches the frontier literature's broader warnings [12]. Land conflict disappears when neighbours are ranked last. Development appears as movement through space rather than encounter. The road becomes protagonist and residents become background.\n\nConsider what a reader learns from captions alone. That reader meets fifteen settlements across 1,200 kilometres. The implied density is 1.25 named settlements per 100 kilometres. The log density is 5.83 settlements per 100 kilometres. Captions therefore shrink apparent occupation by more than fourfold. A policymaker using captions would underestimate service needs badly. A student using captions would misunderstand frontier society. Hecht and Cockburn insisted defenders of Amazonia be heard [13]. Hearing requires names, places and standing in public records. Caption omission denies all three at once.\n\nThe empty-worded segments sharpen that policy point. They cover 760 kilometres, nearly two-thirds of the corridor. Forty settlements inside them would need water, schooling and healthcare. Captions name seven and hide thirty-three of them. A service plan built from captions would miss most communities. Historical erasure and administrative neglect reinforce each other. Once a place is absent from records, budgets overlook it. Once budgets overlook it, later records show little development. That apparent underdevelopment then confirms the original emptiness story. The circle is powerful because each step looks factual.\n\nBreaking the circle requires counter-archives and local authority. Community maps can restore names that captions omitted. Oral histories can date occupations that logs ignored. School registers, church books and land claims add evidence. Curriculum guidance encourages critical reading of such sources [14]. Students should compare official captions with community testimony. They should ask who may correct a place name. They should treat spelling as a matter of respect. The audit is a beginning, not a final verdict. Its counts tell researchers where to ask harder questions.\n\nTransferability extends beyond the Transamazon case. Railway albums often name stations but not surrounding villages. Dam brochures name turbines but not displaced households. Mining reports name ore bodies but not sacred sites. Each genre has its own hierarchy of recognition. The same three questions apply in every genre. What is measured, what is named and who is missing? Denominators prevent anecdote from masquerading as pattern. Historical context prevents counting from becoming empty formalism. Together, counting and context produce accountable interpretation."
+    },
+    {
+      "title": "Conclusion",
+      "text": "A kilometre marker tells travellers where they are. It does not tell them whose land they cross. The composite audit shows why that distinction matters. Seventy settlements were logged and only fifteen were named. Eight captions called inhabited segments empty or uninhabited. Forty settlements stood behind that misleading adjective. Markers were legible in 80.0 percent of expected cases. Measurement flourished while recognition remained scarce and selective.\n\nThe historical lesson is not that every caption deceives. It is that emptiness must earn its place in prose. Historians should demand a denominator for every sweeping adjective. Teachers should ask students to compare captions with logs. Readers should notice when rivers are named but neighbours are not. Such habits weaken the old dichotomy of civilisation and jungle. They return named communities to the history of roads. A frontier then becomes a contested inhabited landscape again. That is a more accurate and more humane starting point.\n\nTeachers can turn the audit into a one-lesson exercise. Students first read only the caption claims. They predict how many settlements the corridor contains. They then open the log and count actual names. The gap between prediction and count creates productive surprise. Discussion can then address dichotomies, propaganda and recognition. Students finish by rewriting one caption responsibly. A responsible caption names settlements or admits its limits. It never calls inhabited land empty for dramatic effect. That writing task joins evidence to ethical judgement.\n\nResearchers can adapt the method to genuine archives. They should sample captions with dates and publication contexts. They should code settlements, territories, crossings and markers separately. They should publish denominators beside every percentage. They should invite communities to review names and categories. They should report uncertainty where logs conflict with testimony. Such a study could test whether the composite pattern appears historically. It could also find captions that recognised neighbours generously. Either result would refine the argument presented here. Method matters more than confirming a preferred story.\n\nThe wider civic lesson concerns language about land. Empty is rarely a neutral adjective in development politics. It signals that taking, clearing or flooding will harm nobody. Citizens should challenge that signal whenever it appears. They should ask for names, counts and denominators. They should ask who was consulted and who was omitted. Historical education can build that reflex through small exercises. A kilometre marker is small enough for any classroom. The questions it raises reach national policy. Naming neighbours is where honest development history begins.\n\nThe contribution of this article is a new framework for caption auditing. It is novel because it joins marker legibility to settlement recognition. Earlier frontier accounts quoted empty-land slogans without counting omitted names. This framework extends source criticism with explicit denominators and reproducible coding. It also fills the gap between infrastructure history and memory studies. Teachers gain a compact exercise with checkable arithmetic. Researchers gain categories that can travel to other archives. Communities gain a language for demanding recognition before displacement. That combination is the article's intended advance for history education.\n\nOne final caution protects the argument from exaggeration. Composite counts cannot convict any real caption writer. They can only show what a fair test would look like. Historical judgement must wait for dated sources and community testimony. That restraint strengthens rather than weakens the conclusion. Method first, verdict second, is the order historians should keep. Readers who keep that order will count names before repeating slogans about empty land."
+    }
+  ],
+  "references": [
+    {
+      "authors": "Smith, N. J. H.",
+      "year": 1982,
+      "title": "Rainforest Corridors: The Transamazon Colonization Scheme",
+      "source": "University of California Press",
+      "database": "jstor",
+      "source_site": "https://www.jstor.org/",
+      "url": "https://www.jstor.org/"
+    },
+    {
+      "authors": "Garfield, S.",
+      "year": 2013,
+      "title": "In Search of the Amazon: Brazil, the United States, and the Nature of a Region",
+      "source": "Duke University Press",
+      "database": "project muse",
+      "source_site": "https://muse.jhu.edu/",
+      "url": "https://muse.jhu.edu/"
+    },
+    {
+      "authors": "Davis, S. H.",
+      "year": 1977,
+      "title": "Victims of the Miracle: Development and the Indians of Brazil",
+      "source": "Cambridge University Press",
+      "database": "cambridge university press",
+      "source_site": "https://www.cambridge.org/",
+      "url": "https://www.cambridge.org/"
+    },
+    {
+      "authors": "Schmink, M.; Wood, C. H.",
+      "year": 1992,
+      "title": "Contested Frontiers in Amazonia",
+      "source": "Columbia University Press",
+      "database": "jstor",
+      "source_site": "https://www.jstor.org/",
+      "url": "https://www.jstor.org/"
+    },
+    {
+      "authors": "Moran, E. F.",
+      "year": 1981,
+      "title": "Developing the Amazon",
+      "source": "Indiana University Press",
+      "database": "historical abstracts",
+      "source_site": "https://www.ebsco.com/",
+      "url": "https://www.ebsco.com/"
+    },
+    {
+      "authors": "Hemming, J.",
+      "year": 1987,
+      "title": "Amazon Frontier: The Defeat of the Brazilian Indians",
+      "source": "Harvard University Press",
+      "database": "jstor",
+      "source_site": "https://www.jstor.org/",
+      "url": "https://www.jstor.org/"
+    },
+    {
+      "authors": "Little, P. E.",
+      "year": 2001,
+      "title": "Amazonia: Territorial Struggles on Perennial Frontiers",
+      "source": "Johns Hopkins University Press",
+      "database": "project muse",
+      "source_site": "https://muse.jhu.edu/",
+      "url": "https://muse.jhu.edu/"
+    },
+    {
+      "authors": "Fearnside, P. M.",
+      "year": 2005,
+      "title": "Deforestation in Brazilian Amazonia: History, Rates, and Consequences",
+      "source": "Conservation Biology",
+      "database": "wiley",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "url": "https://onlinelibrary.wiley.com/"
+    },
+    {
+      "authors": "Bunker, S. G.",
+      "year": 1985,
+      "title": "Underdeveloping the Amazon: Extraction, Unequal Exchange, and the Failure of the Modern State",
+      "source": "University of Illinois Press",
+      "database": "historical abstracts",
+      "source_site": "https://www.ebsco.com/",
+      "url": "https://www.ebsco.com/"
+    },
+    {
+      "authors": "Rajão, R.; Soares-Filho, B.; Nunes, F.; et al.",
+      "year": 2020,
+      "title": "The rotten apples of Brazil's agribusiness",
+      "source": "Science",
+      "database": "science",
+      "source_site": "https://www.science.org/",
+      "url": "https://www.science.org/"
+    },
+    {
+      "authors": "Ferrante, L.; Fearnside, P. M.",
+      "year": 2019,
+      "title": "Brazil's new president and 'ruralists' threaten Amazonia's environment, traditional peoples and the global climate",
+      "source": "Environmental Conservation",
+      "database": "cambridge university press",
+      "source_site": "https://www.cambridge.org/",
+      "url": "https://www.cambridge.org/"
+    },
+    {
+      "authors": "Branford, S.; Glock, O.",
+      "year": 1985,
+      "title": "The Last Frontier: Fighting over Land in the Amazon",
+      "source": "Zed Books",
+      "database": "america history and life",
+      "source_site": "https://www.ebsco.com/",
+      "url": "https://www.ebsco.com/"
+    },
+    {
+      "authors": "Hecht, S.; Cockburn, A.",
+      "year": 1989,
+      "title": "The Fate of the Forest: Developers, Destroyers and Defenders of the Amazon",
+      "source": "Verso",
+      "database": "jstor",
+      "source_site": "https://www.jstor.org/",
+      "url": "https://www.jstor.org/"
+    },
+    {
+      "authors": "Brasil, Ministerio da Educacao",
+      "year": 2018,
+      "title": "Base Nacional Comum Curricular",
+      "source": "Ministerio da Educacao",
+      "database": "bncc",
+      "source_site": "https://www.gov.br/mec/",
+      "url": "https://www.gov.br/mec/"
+    }
+  ]
+}
