@@ -1,12 +1,122 @@
 {
-  "approved": [],
-  "rejected": [],
+  "approved": [
+    {
+      "slug": "bayeux-tapestry-embroidery-odo-hastings-narrative-conservation-1070s",
+      "title": "Stitching a conquest: embroidery, patronage and contested memory in the Bayeux Tapestry",
+      "discipline": "History",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-27T00:13:00Z",
+      "published_long": "27 December 2026, 00:13 UTC (GMT)",
+      "abstract": "The objective of this study is to explain how embroidery, patronage and contested memory shaped the Bayeux Tapestry as an argument about the Norman Conquest. The method combines visual sequence analysis, textile technique, chronicle comparison and elementary measurements of length, height and scene width. The result shows a legal-moral narrative running from Harold's oath through coronation, comet, invasion fleet and Hastings, probably stitched in England and plausibly commissioned by Odo of Bayeux. Evidence from borders, repairs, ambiguous scenes and later display demonstrates that the cloth is neither transparent reportage nor simple propaganda. The conclusion therefore treats seams, labour and afterlives as historical evidence, and contributes a transferable rule for reading famous images of conquest. Additional evidence from shipbuilding, castles, feasting, borders, colour and digital display strengthens the interpretation while preserving uncertainty about patron, workshop and lost ending. The study contributes a method for separating material accuracy from moral claim in famous narrative images.",
+      "keywords": [
+        "Bayeux Tapestry",
+        "Norman Conquest",
+        "embroidery",
+        "Odo of Bayeux",
+        "visual narrative"
+      ],
+      "code": "egWwnuAqbCyA"
+    },
+    {
+      "slug": "colonial-blacksmith-tool-mark-repair-ledger-audit-history",
+      "title": "The Mark Is Not the Maker: Auditing Blacksmith Tools, Hammer Marks and Repair Ledgers in Colonial Minas",
+      "discipline": "History",
+      "bncc": "EM13CHS104",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-27T03:00:57Z",
+      "published_long": "27 December 2026, 03:00 UTC (GMT)",
+      "abstract": "The objective of this article is to audit what hammer marks and repair entries can prove about a colonial blacksmith workshop in a Minas mining town. The method codes an invented teaching composite of 640 tool entries by the principal attribution error each entry invites. Each entry joins a described tool, a visible mark, a wear pattern and, in half the cases, a short repair ledger line. The result is that 576 entries, or 90 percent, invite a material error when the mark is read alone. Reading an owner mark as a maker mark is the largest single trap, at 192 entries or 30 percent. Pairing the mark with a repair ledger lowers any material error from 95 percent to 85 percent in the composite. The conclusion is that blacksmith tools record hierarchy, skill and repair labour together. A mark names a claim about a tool before it names the hands that made or mended it.",
+      "keywords": [
+        "blacksmith tools",
+        "hammer marks",
+        "repair ledger",
+        "material culture",
+        "colonial Minas",
+        "mechanical trades"
+      ],
+      "code": "VLvQ9qViqFNC"
+    },
+    {
+      "slug": "forth-bridge-cantilever-steel-wind-pressure-tay-aftermath-1883-1890",
+      "title": "Cantilevers after catastrophe: steel, wind pressure and trust in the Forth Bridge, 1883-1890",
+      "discipline": "History",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-27T00:07:21Z",
+      "published_long": "27 December 2026, 00:07 UTC (GMT)",
+      "abstract": "The objective of this study is to explain how the Forth Bridge restored confidence in long-span railway engineering after the Tay Bridge disaster of 1879. The method combines the published engineering record of John Fowler and Benjamin Baker with dimensional analysis of the cantilever spans, steel tonnage, riveted connections and the wind pressure that official inquiry imposed on designers. The analysis shows that safety was pursued through redundancy and legibility: balanced cantilevers carried loads to three great towers, steel replaced cast iron in primary members, pneumatic caissons founded piers in the estuary, and a famous human demonstration made the structural principle visible to a sceptical public. Evidence from opening in 1890, continuous railway service, repainting with modern coatings and World Heritage inscription in 2015 supports reading the bridge as a system of calculation, manufacture, inspection and maintenance. The conclusion contributes an account of how catastrophe changes design codes and public trust together. Therefore the Forth Bridge marks a turning point not only in span length, but in the obligation to prove safety before asking passengers to cross.",
+      "keywords": [
+        "Forth Bridge",
+        "cantilever design",
+        "Benjamin Baker",
+        "wind pressure",
+        "railway engineering"
+      ],
+      "code": "ElhjC8kPFGkO"
+    },
+    {
+      "slug": "hagia-sophia-dome-pendentives-liturgy-conversion-museum-537-2020",
+      "title": "A dome kept standing: structure, liturgy and contested sovereignty in Hagia Sophia",
+      "discipline": "History",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-27T00:14:00Z",
+      "published_long": "27 December 2026, 00:14 UTC (GMT)",
+      "abstract": "The objective of this study is to explain how structure, liturgy and contested sovereignty remade Hagia Sophia from Justinian's consecration in 537 to reconversion in 2020. The method combines phase mapping, textual comparison, archaeological context and elementary calculations of dome span and phase duration. The result shows a daring domed basilica whose collapse, rebuilding, Byzantine mosaics, Ottoman buttresses and calligraphy, museum uncovering and renewed mosque use all required active maintenance. Evidence from pendentives, windows, processions, repairs and access rules demonstrates that preservation and appropriation repeatedly coincided. The conclusion therefore reads Hagia Sophia neither as frozen church nor timeless mosque, but as fragile heritage kept standing by successors who changed its meaning. Keywords and evidence alike point to maintenance as continuity beneath changing sovereignty, worship, museum display and renewed prayer in Istanbul today. Additional evidence from thresholds, marbles, galleries, calligraphy, seismic monitoring, tourism and legal instruments strengthens the interpretation. The study contributes a framework separating fabric, function, memory and law in contested sacred heritage.",
+      "keywords": [
+        "Hagia Sophia",
+        "Byzantine architecture",
+        "Ottoman conversion",
+        "liturgy",
+        "contested heritage"
+      ],
+      "code": "wos3PfIHeM5e"
+    }
+  ],
+  "rejected": [
+    {
+      "file": "marxist-historiography-class-struggle-interpretations-archives-silence-and-representation.json",
+      "reasons": [
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text; broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)",
+        "abstract too similar to published 'bandeirantes-interior-expansion-expeditions-development-dictatorship-and-democratization' (abstract similarity 0.60, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: marxist-historiography-class-struggle-interpretations-archives-silence-and-representation | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text; broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)\n2. abstract too similar to published 'bandeirantes-interior-expansion-expeditions-development-dictatorship-and-democratization' (abstract similarity 0.60, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "mauryan-ashoka-rock-edicts-sources-chronology-and-material-evidence.json",
+      "reasons": [
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: mauryan-ashoka-rock-edicts-sources-chronology-and-material-evidence | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "mercator-gall-peters-tissot-circle-area-rank-audit-history.json",
+      "reasons": [
+        "theme already published or too similar to published 'mercator-gall-peters-colonization-routes-world-map-history-review' title 'Mercator and Gall-Peters World Maps as Sources for Reading Colonization Routes' (title word overlap 44%/22%, must be under 40%; shared words: ['gall', 'maps', 'mercator', 'peters']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: mercator-gall-peters-tissot-circle-area-rank-audit-history | discipline: History | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'mercator-gall-peters-colonization-routes-world-map-history-review' title 'Mercator and Gall-Peters World Maps as Sources for Reading Colonization Routes' (title word overlap 44%/22%, must be under 40%; shared words: ['gall', 'maps', 'mercator', 'peters']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 319125,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-egWwnuAqbCyA",
+    "Dragonfly-VLvQ9qViqFNC",
+    "Dragonfly-ElhjC8kPFGkO",
+    "Dragonfly-wos3PfIHeM5e"
+  ]
 }
