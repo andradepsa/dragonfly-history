@@ -1,12 +1,120 @@
 {
-  "approved": [],
-  "rejected": [],
+  "approved": [
+    {
+      "slug": "bronze-age-collapse-eastern-mediterranean-drought-migration-1200-bce",
+      "title": "When Palaces Fell Together: Drought, Migration and Systems Collapse in the Eastern Mediterranean, c. 1200 BCE",
+      "discipline": "History",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T23:01:39Z",
+      "published_long": "26 December 2026, 23:01 UTC (GMT)",
+      "abstract": "The objective of this study is to explain why several eastern Mediterranean palace states failed within roughly two generations around 1200 BCE. Its method is a comparative review of archaeological, textual, and palaeoclimatic evidence for drought, migration, warfare, trade disruption, and internal revolt. The result is that no single cause fits the regional pattern, because destruction dates, settlement survival, and political outcomes differed sharply between Egypt, Hatti, Ugarit, Cyprus, and Mycenaean Greece. Evidence instead supports a systems collapse in which tightly coupled palaces amplified local shocks. Drought reduced grain surpluses, shrinking revenues weakened armies and fleets, and displaced people moved along old trade routes as raiders, mercenaries, and settlers. The conclusion is that interconnection was both the strength and the vulnerability of the Late Bronze Age world. This original synthesis contributes a new framework linking climate stress, fiscal fragility, and migration without treating the Sea Peoples as a sufficient explanation for regional political transformation.",
+      "keywords": [
+        "Bronze Age collapse",
+        "Sea Peoples",
+        "drought",
+        "Hittite Empire",
+        "systems collapse",
+        "eastern Mediterranean"
+      ],
+      "code": "rGnoaMFjcsSi"
+    },
+    {
+      "slug": "salt-march-gandhi-dandi-civil-disobedience-india-1930",
+      "title": "A Handful of Salt Against an Empire: Gandhi, the Dandi March and Civil Disobedience in India, 1930",
+      "discipline": "History",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T23:01:39Z",
+      "published_long": "26 December 2026, 23:01 UTC (GMT)",
+      "abstract": "The objective of this study is to explain why a march to make salt at Dandi in 1930 became a turning point in India's struggle against British rule. Its method is a comparative review of scholarship on Gandhi, colonial taxation, civil disobedience, media, and mass mobilisation. The result is that salt succeeded as a symbol because it joined daily necessity, unjust taxation, and an act of disobedience that ordinary people could repeat without weapons. Evidence shows the 241-mile march, the breaking of salt laws, mass arrests, boycotts, and international reporting transforming a local protest into a national crisis of legitimacy. The conclusion is that nonviolent action worked by exposing the moral and administrative costs of empire. This original synthesis contributes a new framework linking material grievance, disciplined spectacle, replication by ordinary participants, women and regional movements, and political negotiation with an empire facing economic depression, constitutional deadlock, and a deepening crisis of legitimacy across India.",
+      "keywords": [
+        "Salt March",
+        "Gandhi",
+        "civil disobedience",
+        "British India",
+        "Dandi",
+        "nonviolence"
+      ],
+      "code": "al5KsU94YzR8"
+    }
+  ],
+  "rejected": [
+    {
+      "file": "abolition-cartoon-1889-editorial-indemnification-named-voices-compensation-audit-history.json",
+      "reasons": [
+        "theme already published or too similar to published 'abolition-cartoon-1889-planter-indemnity-editorial-history-review' title 'An 1889 Abolition Cartoon Against an Indemnity Editorial: Satire, Property and Memory in Brazil' (title word overlap 44%/27%, must be under 40%; shared words: ['1889', 'abolition', 'cartoon', 'editorial']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: abolition-cartoon-1889-editorial-indemnification-named-voices-compensation-audit-history | discipline: History | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'abolition-cartoon-1889-planter-indemnity-editorial-history-review' title 'An 1889 Abolition Cartoon Against an Indemnity Editorial: Satire, Property and Memory in Brazil' (title word overlap 44%/27%, must be under 40%; shared words: ['1889', 'abolition', 'cartoon', 'editorial']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "animal-game-ticket-sellers-clandestine-lottery-rio-1892-1940.json",
+      "reasons": [
+        "already published as Dragonfly-NoXXbJxc5hZp; redundant inbox copy removed"
+      ]
+    },
+    {
+      "file": "bank-employees-six-hour-campaign-sectoral-unionism-brazil-1933.json",
+      "reasons": [
+        "already published as Dragonfly-mBZskO4vhfUW; redundant inbox copy removed"
+      ]
+    },
+    {
+      "file": "barber-surgeons-bleeding-shaving-shops-brazilian-port-cities-1808-1900.json",
+      "reasons": [
+        "already published as Dragonfly-wNswlKq3JfwC; redundant inbox copy removed"
+      ]
+    },
+    {
+      "file": "cedro-dam-drought-relief-public-works-ceara-1890-1906.json",
+      "reasons": [
+        "already published as Dragonfly-vKFiJxqEb6y1; redundant inbox copy removed"
+      ]
+    },
+    {
+      "file": "domesday-book-1086-survey-taxation-conquest-england.json",
+      "reasons": [
+        "theme already published or too similar to published 'domesday-survey-commissioners-and-geld-assessments-in-norman-england' title 'Domesday survey commissioners and geld assessments in Norman England' (title word overlap 43%/23%, must be under 40%; shared words: ['domesday', 'england', 'survey']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: domesday-book-1086-survey-taxation-conquest-england | discipline: History | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'domesday-survey-commissioners-and-geld-assessments-in-norman-england' title 'Domesday survey commissioners and geld assessments in Norman England' (title word overlap 43%/23%, must be under 40%; shared words: ['domesday', 'england', 'survey']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "landless-workers-movement-mst-occupations-development-dictatorship-and-democratization.json",
+      "reasons": [
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[3]', '[5]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text; broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)",
+        "theme already published or too similar to published 'bandeirantes-interior-expansion-expeditions-development-dictatorship-and-democratization' title 'Bandeirantes interior expansion expeditions: development dictatorship and democratization' (title word overlap 43%/25%, must be under 40%; shared words: ['democratization', 'development', 'dictatorship']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "abstract too similar to published 'bandeirantes-interior-expansion-expeditions-development-dictatorship-and-democratization' (abstract similarity 0.68, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: landless-workers-movement-mst-occupations-development-dictatorship-and-democratization | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[3]', '[5]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text; broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)\n2. theme already published or too similar to published 'bandeirantes-interior-expansion-expeditions-development-dictatorship-and-democratization' title 'Bandeirantes interior expansion expeditions: development dictatorship and democratization' (title word overlap 43%/25%, must be under 40%; shared words: ['democratization', 'development', 'dictatorship']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n3. abstract too similar to published 'bandeirantes-interior-expansion-expeditions-development-dictatorship-and-democratization' (abstract similarity 0.68, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "postal-route-organisation-buckinghamshire-1550-1750.json",
+      "reasons": [
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: postal-route-organisation-buckinghamshire-1550-1750 | discipline: History | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "tithe-collection-disputes-bohemia-1500-1700.json",
+      "reasons": [
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: tithe-collection-disputes-bohemia-1500-1700 | discipline: History | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 517788,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-rGnoaMFjcsSi",
+    "Dragonfly-al5KsU94YzR8"
+  ]
 }
