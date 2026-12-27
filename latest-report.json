@@ -1,8 +1,8 @@
 {
   "approved": [
     {
-      "slug": "amundsen-framheim-dogs-depots-south-pole-1911",
-      "title": "Dogs, Depots and Discipline: How Amundsen Reached the South Pole in 1911",
+      "slug": "joan-of-arc-rouen-trial-abjuration-rehabilitation-1431",
+      "title": "Voices before Judges: Joan of Arc, the Rouen Trial and Rehabilitation",
       "discipline": "History",
       "bncc": "",
       "article_type": "research",
@@ -10,47 +10,39 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-27T01:06:48Z",
       "published_long": "27 December 2026, 01:06 UTC (GMT)",
-      "abstract": "This article examines how Roald Amundsen reached the geographic South Pole on 14 December 1911 and returned safely with all four companions. The objective is to explain the Norwegian success through dogs, depots and discipline rather than through heroic endurance alone. The method compares expedition narratives, later polar histories and recent studies of innovation, weather and animal management. The evidence shows that Amundsen built one integrated sledging system around trained dog teams, marked supply depots, skis, fur clothing and carefully rationed food. It also shows that Robert Falcon Scott divided effort among ponies, motor sledges, dogs and man-hauling, leaving thinner margins when transport failed. Weather helped and harmed both parties, so climate alone cannot explain the different outcomes. Therefore the conclusion is that preparation converted uncertainty into manageable risk, while improvisation consumed reserves that Scott could not replace. This novel contribution reframes the South Pole race as a contest between organisational systems. It also clarifies why Amundsen's secrecy, route choice and willingness to slaughter dogs belonged to one coherent plan.",
+      "abstract": "This article examines Joan of Arc's trial at Rouen in 1431 and the rehabilitation process that annulled her condemnation in 1456. The objective is to explain how voices, clothing, obedience and political loyalty became legal evidence against a young woman who had helped crown Charles VII. The method compares the trial record in modern translation, source collections and recent studies of gender, sanctity and memory. The evidence shows that the Rouen court followed recognisable heresy procedures while serving English and Burgundian political interests. It also shows that Joan answered theologians with striking confidence, refused simple submission and later withdrew her abjuration. The rehabilitation trial used witness testimony and procedural criticism to declare the first judgement corrupt and invalid. Therefore the conclusion is that two legal archives created two opposed Joans. This novel contribution links courtroom language, bodily presentation and later national memory. It clarifies why Joan remains a saint, soldier and symbol of contested authority.",
       "keywords": [
-        "Roald Amundsen",
-        "South Pole",
-        "Framheim",
-        "sled dogs",
-        "polar exploration"
+        "Joan of Arc",
+        "Rouen trial",
+        "rehabilitation",
+        "heresy",
+        "Hundred Years War"
       ],
-      "code": "AsPvak5qlL8V"
-    },
-    {
-      "slug": "tutankhamun-kv62-carter-carnarvon-archive-1922",
-      "title": "Wonderful Things in KV62: Carter, Carnarvon and the Archive of Tutankhamun",
-      "discipline": "History",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-27T01:06:48Z",
-      "published_long": "27 December 2026, 01:06 UTC (GMT)",
-      "abstract": "This article examines the discovery of Tutankhamun's tomb, KV62, in Egypt's Valley of the Kings in November 1922. The objective is to explain how Howard Carter, Lord Carnarvon, Egyptian excavators and later archivists turned a sealed burial into a global historical event. The method compares excavation narratives, photographic studies, museum histories and scientific research on the king's body and family. The evidence shows that KV62 survived because its entrance was buried beneath later debris and because ancient robbers were detected before emptying the chambers. It also shows that Carter's numbering, photography and conservation slowed clearance for almost a decade. Press exclusivity, colonial politics and the alleged curse then shaped public memory as powerfully as gold. Therefore the conclusion is that Tutankhamun's fame rests on an archive as much as on treasure. This novel contribution links discovery, documentation and reception in one account. It clarifies why a minor pharaoh became ancient Egypt's most recognisable king.",
-      "keywords": [
-        "Tutankhamun",
-        "KV62",
-        "Howard Carter",
-        "Valley of the Kings",
-        "Egyptology"
-      ],
-      "code": "kd4WGOR5Vv8y"
+      "code": "qyEDICq67CND"
     }
   ],
-  "rejected": [],
+  "rejected": [
+    {
+      "file": "bus-fare-collectors-turnstiles-urban-mobility-brazil-1927-2000.json",
+      "reasons": [
+        "already published as Dragonfly-CxbgsppAJEnJ; redundant inbox copy removed"
+      ]
+    },
+    {
+      "file": "sewing-machines-installment-credit-crediario-brazil-1888-1960.json",
+      "reasons": [
+        "already published as Dragonfly-7Q75kK9ACicQ; redundant inbox copy removed"
+      ]
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 90385,
+  "batch_inbox_bytes": 135876,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-AsPvak5qlL8V",
-    "Dragonfly-kd4WGOR5Vv8y"
+    "Dragonfly-qyEDICq67CND"
   ]
 }
