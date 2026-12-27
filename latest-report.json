@@ -1,23 +1,10 @@
 {
   "approved": [],
-  "rejected": [
-    {
-      "file": "antarctic-treaty-1959-science-sovereignty-frozen-claims-peace.json",
-      "reasons": [
-        "already published as Dragonfly-8vQhCKh6IDCa; redundant inbox copy removed"
-      ]
-    },
-    {
-      "file": "refugee-convention-1951-nonrefoulement-colonial-limits-protection.json",
-      "reasons": [
-        "already published as Dragonfly-ACA1lCxCSoxN; redundant inbox copy removed"
-      ]
-    }
-  ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 92051,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
