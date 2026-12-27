@@ -1,10 +1,23 @@
 {
   "approved": [],
-  "rejected": [],
+  "rejected": [
+    {
+      "file": "japanese-immigrant-schools-language-brazil-1908-1945.json",
+      "reasons": [
+        "already published as Dragonfly-sYUsmGVTAJXV; redundant inbox copy removed"
+      ]
+    },
+    {
+      "file": "kardecist-spiritism-mediums-healing-brazil-1865-1930.json",
+      "reasons": [
+        "already published as Dragonfly-NnCfTScj8Vyd; redundant inbox copy removed"
+      ]
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 95922,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
