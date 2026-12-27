@@ -1,66 +1,36 @@
 {
   "approved": [
     {
-      "slug": "montreux-convention-1936-turkish-straits-warships-navigation",
-      "title": "The Montreux Convention of 1936: Turkish Straits, Warship Passage and the Diplomacy of Controlled Openness",
+      "slug": "indus-waters-treaty-1960-river-partition-irrigation-diplomacy",
+      "title": "The Indus Waters Treaty of 1960: River Partition, Irrigation, Dams and India-Pakistan Diplomacy",
       "discipline": "History",
       "bncc": "",
       "article_type": "research",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T20:40:00Z",
-      "published_long": "21 December 2026, 20:40 UTC (GMT)",
-      "abstract": "The objective of this article is to explain how the Montreux Convention of 1936 governed the Turkish Straits by combining Turkish control, Black Sea privilege and limits on outside warships. The method compares episodes from the Lausanne demilitarisation regime, Turkish revision diplomacy, the Montreux conference, wartime neutrality, Cold War transit disputes and recent Black Sea crises. The result shows that controlled openness endured because tonnage ceilings, advance notification and wartime closure rights gave every major actor predictability without surrendering core security claims. The conclusion argues that Montreux was durable not because it settled rivalry, but because it proceduralised rivalry at a chokepoint where geography made improvisation dangerous. Turkish Straits, warship passage, Black Sea diplomacy and freedom of navigation therefore require joint analysis of law, naval planning and commerce. The article contributes a mechanism-level account of gatekeeping, showing how counting ships and filing notices became instruments of crisis management across nine decades. Evidence, sequence and the distribution of costs anchor every major claim made here.",
+      "published_at": "2026-12-21T21:00:00Z",
+      "published_long": "21 December 2026, 21:00 UTC (GMT)",
+      "abstract": "The objective of this article is to explain how the Indus Waters Treaty of 1960 divided rivers between India and Pakistan and why that division survived wars, dam disputes and political rupture. The method compares episodes from canal-colony irrigation, partition in 1947, the 1948 water stoppage, World Bank mediation, replacement works, commission inspections and later arbitration over dams. The result shows that allocating eastern and western rivers, financing substitute storage and canals, and creating a permanent commission reduced daily interdependence while giving disputes a technical forum. The conclusion argues that durability came from separability plus paid adjustment, not from reconciliation, because farmers and ecosystems bore costs that interstate stability concealed. River partition, irrigation, dams and India-Pakistan diplomacy therefore belong in one frame with development finance and climate risk. The article contributes a mechanism-level account of how engineering categories, inspection routines and arbitral clauses kept a hostile water bargain usable for more than six decades. Evidence, sequence and the distribution of costs anchor every major claim made here.",
       "keywords": [
-        "montreux convention",
-        "turkish straits",
-        "warship passage",
-        "black sea",
-        "diplomacy",
-        "turkey"
+        "indus waters treaty",
+        "river partition",
+        "irrigation",
+        "dams",
+        "india pakistan",
+        "world bank"
       ],
-      "code": "IcgqOl8WdbFl"
-    },
-    {
-      "slug": "svalbard-treaty-1920-arctic-sovereignty-coal-science-access",
-      "title": "The Svalbard Treaty of 1920: Arctic Sovereignty, Coal Mining, Science and Equal Access under Norwegian Rule",
-      "discipline": "History",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T20:20:00Z",
-      "published_long": "21 December 2026, 20:20 UTC (GMT)",
-      "abstract": "The objective of this article is to explain how the Svalbard Treaty of 1920 created Norwegian sovereignty over an Arctic archipelago while preserving equal access for signatories and banning militarisation. The method compares episodes from whaling and coal rushes, wartime diplomacy, the Paris negotiations, mining settlements, scientific stations and later environmental regulation. The result shows that sovereignty, economic access and military use were deliberately unbundled, so Norway gained title and administration while rivals kept mining, research and navigation rights. The conclusion argues that this unbundling explains both durability and recurring dispute, because coal decline, tourism, climate research and shelf claims keep testing a bargain drafted for another economy. Arctic sovereignty, coal mining, polar science and equal access therefore belong in one historical frame. The article contributes a mechanism-level account of how law, extraction and research jointly governed a resource frontier without a permanent military presence or a large settled population. Evidence, sequence and the distribution of costs anchor every major claim made here.",
-      "keywords": [
-        "svalbard treaty",
-        "arctic sovereignty",
-        "coal mining",
-        "polar science",
-        "equal access",
-        "norway"
-      ],
-      "code": "ZQbr7GDrWJYA"
+      "code": "1ef2wEXcRrUm"
     }
   ],
-  "rejected": [
-    {
-      "file": "hague-peace-conferences-1899-1907-arbitration-disarmament-diplomacy.json",
-      "reasons": [
-        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: table indicator error: duplicate row label (swapped/duplicated indicator); fix the table values/labels)"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: hague-peace-conferences-1899-1907-arbitration-disarmament-diplomacy | discipline: History | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: table indicator error: duplicate row label (swapped/duplicated indicator); fix the table values/labels)\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 153148,
+  "batch_inbox_bytes": 50252,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-IcgqOl8WdbFl",
-    "Dragonfly-ZQbr7GDrWJYA"
+    "Dragonfly-1ef2wEXcRrUm"
   ]
 }
