@@ -1,27 +1,56 @@
 {
-  "approved": [],
-  "rejected": [
+  "approved": [
     {
-      "file": "listeners-research-department-work-york-1900-1945.json",
-      "reasons": [
-        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+      "slug": "amundsen-framheim-dogs-depots-south-pole-1911",
+      "title": "Dogs, Depots and Discipline: How Amundsen Reached the South Pole in 1911",
+      "discipline": "History",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-27T01:06:48Z",
+      "published_long": "27 December 2026, 01:06 UTC (GMT)",
+      "abstract": "This article examines how Roald Amundsen reached the geographic South Pole on 14 December 1911 and returned safely with all four companions. The objective is to explain the Norwegian success through dogs, depots and discipline rather than through heroic endurance alone. The method compares expedition narratives, later polar histories and recent studies of innovation, weather and animal management. The evidence shows that Amundsen built one integrated sledging system around trained dog teams, marked supply depots, skis, fur clothing and carefully rationed food. It also shows that Robert Falcon Scott divided effort among ponies, motor sledges, dogs and man-hauling, leaving thinner margins when transport failed. Weather helped and harmed both parties, so climate alone cannot explain the different outcomes. Therefore the conclusion is that preparation converted uncertainty into manageable risk, while improvisation consumed reserves that Scott could not replace. This novel contribution reframes the South Pole race as a contest between organisational systems. It also clarifies why Amundsen's secrecy, route choice and willingness to slaughter dogs belonged to one coherent plan.",
+      "keywords": [
+        "Roald Amundsen",
+        "South Pole",
+        "Framheim",
+        "sled dogs",
+        "polar exploration"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: listeners-research-department-work-york-1900-1945 | discipline: History | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+      "code": "AsPvak5qlL8V"
     },
     {
-      "file": "water-rights-adjudication-bedfordshire-1400-1580.json",
-      "reasons": [
-        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+      "slug": "tutankhamun-kv62-carter-carnarvon-archive-1922",
+      "title": "Wonderful Things in KV62: Carter, Carnarvon and the Archive of Tutankhamun",
+      "discipline": "History",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-27T01:06:48Z",
+      "published_long": "27 December 2026, 01:06 UTC (GMT)",
+      "abstract": "This article examines the discovery of Tutankhamun's tomb, KV62, in Egypt's Valley of the Kings in November 1922. The objective is to explain how Howard Carter, Lord Carnarvon, Egyptian excavators and later archivists turned a sealed burial into a global historical event. The method compares excavation narratives, photographic studies, museum histories and scientific research on the king's body and family. The evidence shows that KV62 survived because its entrance was buried beneath later debris and because ancient robbers were detected before emptying the chambers. It also shows that Carter's numbering, photography and conservation slowed clearance for almost a decade. Press exclusivity, colonial politics and the alleged curse then shaped public memory as powerfully as gold. Therefore the conclusion is that Tutankhamun's fame rests on an archive as much as on treasure. This novel contribution links discovery, documentation and reception in one account. It clarifies why a minor pharaoh became ancient Egypt's most recognisable king.",
+      "keywords": [
+        "Tutankhamun",
+        "KV62",
+        "Howard Carter",
+        "Valley of the Kings",
+        "Egyptology"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: water-rights-adjudication-bedfordshire-1400-1580 | discipline: History | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+      "code": "kd4WGOR5Vv8y"
     }
   ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 97139,
+  "batch_inbox_bytes": 90385,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-AsPvak5qlL8V",
+    "Dragonfly-kd4WGOR5Vv8y"
+  ]
 }
