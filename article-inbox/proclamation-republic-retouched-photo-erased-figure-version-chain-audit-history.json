@@ -1,0 +1,257 @@
+{
+  "title": "The Empty Space Is Not a Name: Auditing a Retouched Proclamation Photograph and Its Version Chain",
+  "slug": "proclamation-republic-retouched-photo-erased-figure-version-chain-audit-history",
+  "discipline": "History",
+  "bncc": "EM13CHS101",
+  "journal": "Dragonfly Journal of History",
+  "author": "Paulo Sérgio de Andrade",
+  "orcid": "0009-0007-6299-2008",
+  "language": "en",
+  "published_at": "2026-12-27T03:06:48Z",
+  "article_type": "theoretical",
+  "abstract": "The objective of this article is to audit how a retouched official photograph of the Proclamation of the Republic can be read without turning an empty space into a name. The method builds a version chain for every print, caption, crop and reproduction, then codes an invented teaching composite of 480 version records by the principal error each record invites. The result shows that the most dangerous step is rarely the retouching itself, because later captions often convert a missing figure, a cropped edge or a damaged corner into a confident story about political erasure. In the composite, 456 of 480 records invite at least one material error, and adding a checked version chain cuts the naming of an erased figure without proof from 40 percent to 10 percent. The conclusion is that an empty space is evidence of an intervention only after the chain excludes cropping, damage, copying and caption drift. Therefore the audit protects both sides of the question. It refuses to call an official image neutral, and it also refuses to invent the person who supposedly disappeared from it.",
+  "keywords": [
+    "retouched photograph",
+    "Proclamation of the Republic",
+    "version chain",
+    "official image",
+    "erased figure",
+    "source criticism"
+  ],
+  "classification": [
+    "History"
+  ],
+  "tables": [
+    {
+      "caption": "Invented teaching composite of 480 version records by principal error invited.",
+      "source": "Invented teaching construction stated in this article; no real photograph, archive or erased person is described.",
+      "rows": [
+        [
+          "Principal error",
+          "Records",
+          "Share of 480"
+        ],
+        [
+          "Crop read as retouching",
+          "120",
+          "25 percent"
+        ],
+        [
+          "Caption date read as exposure date",
+          "96",
+          "20 percent"
+        ],
+        [
+          "Erased figure named without a chain",
+          "72",
+          "15 percent"
+        ],
+        [
+          "Later print read as original negative",
+          "72",
+          "15 percent"
+        ],
+        [
+          "Official label read as neutrality",
+          "48",
+          "10 percent"
+        ],
+        [
+          "Damage read as deliberate erasure",
+          "48",
+          "10 percent"
+        ],
+        [
+          "Nothing material",
+          "24",
+          "5 percent"
+        ],
+        [
+          "Any material error",
+          "456",
+          "95 percent"
+        ]
+      ]
+    },
+    {
+      "caption": "Invented teaching composite by caption alone against caption plus checked version chain.",
+      "source": "Invented teaching construction stated in this article; counts are inputs for hand checking, not archive data.",
+      "rows": [
+        [
+          "Group",
+          "Cases",
+          "Rate"
+        ],
+        [
+          "Caption alone any material error",
+          "228 of 240",
+          "95 percent"
+        ],
+        [
+          "Caption plus chain any material error",
+          "180 of 240",
+          "75 percent"
+        ],
+        [
+          "Caption alone erased figure named",
+          "96 of 240",
+          "40 percent"
+        ],
+        [
+          "Caption plus chain erased figure named",
+          "24 of 240",
+          "10 percent"
+        ]
+      ]
+    }
+  ],
+  "equations": [
+    "Any material error cases = 480 - 24 = 456 cases",
+    "Any material error share = 456 / 480 x 100 = 95 percent",
+    "Crop as retouching share = 120 / 480 x 100 = 25 percent",
+    "Caption date share = 96 / 480 x 100 = 20 percent",
+    "Named without chain share = 72 / 480 x 100 = 15 percent",
+    "Later print share = 72 / 480 x 100 = 15 percent",
+    "Official label share = 48 / 480 x 100 = 10 percent",
+    "Damage as erasure share = 48 / 480 x 100 = 10 percent",
+    "Principal error total = 120 + 96 + 72 + 72 + 48 + 48 + 24 = 480 cases",
+    "Caption alone any error rate = 228 / 240 x 100 = 95 percent",
+    "Caption plus chain any error rate = 180 / 240 x 100 = 75 percent",
+    "Chain any error difference = 95 - 75 = 20 percentage points",
+    "Caption alone named rate = 96 / 240 x 100 = 40 percent",
+    "Caption plus chain named rate = 24 / 240 x 100 = 10 percent",
+    "Chain named difference = 40 - 10 = 30 percentage points"
+  ],
+  "declarations": {
+    "ethics": "No human participants, animals or personal data were involved; the version records are invented teaching constructions, clearly labelled as such throughout, and no real photograph, archive or erased person is described.",
+    "funding": "No external funding was received for this article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All historical sources used are cited in the reference list and are publicly available; the invented composite inputs are fully stated in the tables and equations so every calculation can be reproduced.",
+    "author_contributions": "The author conceived the version chain audit framework, wrote the article and checked every calculation in the invented composite case.",
+    "ai_use": "Artificial intelligence assistance was used for drafting, structuring and checking calculations; the author reviewed and approved the final text.",
+    "license": "This article is published under a CC BY 4.0 licence."
+  },
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A photograph of a founding moment carries a special temptation. It seems to place the viewer inside the square, the barracks yard or the palace room. Faces appear to testify without speaking. Uniforms, flags and raised arms seem to settle who acted and who merely watched. When one figure seems missing, the temptation grows stronger. The blank patch begins to look like a confession. Students may ask who was removed, who ordered the removal and what the regime feared. Those are good historical questions, but they arrive too early. Before a missing person can be named, the historian must prove that a person was present, that a later hand removed that person, and that no simpler process explains the gap. This article treats that order of proof as the central problem. Its question is not whether official images can lie. They can, and archives of state power have long sorted bodies into honoured and suspect kinds [1]. The harder question is how a reader separates deliberate erasure from the ordinary accidents of reproduction.\n\nThe Brazilian case gives the problem a sharp setting. The Republic was proclaimed on 15 November 1889, after military pressure ended the imperial government. Later memory needed a founding scene that looked orderly, patriotic and inevitable. Paintings, prints, schoolbook illustrations and photographs were copied, cropped and captioned for new publics. Each copy could quietly change the cast of the scene. A figure near an edge could vanish through cropping alone. A pale face could fade in a cheap halftone. A caption written decades later could move a name from one body to another. None of those changes needs a censor with a brush. Yet a censor with a brush also remains possible in official image making. The audit must therefore hold two suspicions at once. It must distrust the official caption, and it must also distrust the dramatic counter caption that claims to expose it.\n\nPhotography theory warns against treating the camera as a transparent window. Allan Sekula showed how photographic archives classify people and make state power look like neutral filing [1]. John Tagg argued that a photograph gains authority from the institutions that commission, caption and circulate it [2]. Elizabeth Edwards added that prints are material objects with biographies, handled, mounted, damaged and reordered over time [3]. Together, those arguments change the unit of analysis. The unit is not one image frozen in 1889. The unit is a chain of versions, each with a maker, a date, a format and a caption. A retouched patch belongs to one link in that chain. It cannot speak for every earlier or later link without comparison. This article calls that comparison a version chain audit. The name is deliberately plain, because the procedure must be usable in a classroom with printed copies and a ruler.\n\nThe contribution claimed here is a new framework for a familiar classroom object. Many lessons ask learners to spot manipulation and denounce it. That exercise can reward speed over proof. A learner who shouts that a figure was erased may sound critical while repeating an unverified caption. The opposite learner, who trusts the word official, may sound naive while asking for the negative. The audit proposed here rewards a third habit. It asks what changed, between which versions, by what visible trace, and with what alternative explanation still alive. That habit is original in its classroom form, even though its parts come from established work on archives, captions and material prints [1][2][3]. It extends source criticism from written documents to the edges, backs, mounts and reprint histories of images. It also gives the teacher a fair way to mark uncertainty. A cautious answer can score higher than a theatrical one when the evidence is thin.\n\nAn invented teaching composite carries the numerical argument. The composite contains 480 version records, divided evenly for hand checking. No record describes a real photograph, a real archive box or a real erased person. The numbers are inputs chosen to expose error patterns, not measurements of Brazilian collections. That declaration matters, because invented numbers can otherwise harden into false facts. Each record invites one principal error, such as reading a crop as retouching. The audit then compares caption alone against caption plus a checked version chain. The comparison shows where the chain helps most and where it still fails. A chain cannot restore a lost negative. It cannot read the mind of a retoucher. It can, however, stop a caption from claiming more than the surviving versions allow. That modest gain is the point. In founding scenes, modest proof protects memory from both official innocence and oppositional invention.\n\nThe article proceeds in four moves. First, it reviews theories of photographic authority, material prints and republican memory. Second, it states the audit protocol, including inclusion rules and error codes. Third, it works through the composite numbers and three reading traps: the cropped edge, the faded face and the migrating caption. Fourth, it sets limits for classroom use, museum labels and digital reproductions. The conclusion returns to the empty space. An empty space may record violence, embarrassment or political fear. It may also record a scissors cut, a torn mount or a printer saving ink. History begins when those possibilities are separated in public, with the chain shown. Until then, the empty space is not a name.\n\nA final introductory caution concerns scale. A founding scene compresses a city, an army and a political crisis into one rectangle. That compression is already an argument about who counts as the nation. The audit does not ask learners to abandon the image for that reason. It asks them to read the rectangle as a selected stage, with wings, backdrop and excluded street. Once the stage is visible, a missing figure becomes one question among several. Who built the stage, who paid for the print and who wrote the caption also matter. Those questions keep the inquiry historical when the visual evidence runs out. They also prevent a single dramatic gap from swallowing the whole proclamation. The Republic was made by institutions, soldiers, parties, newspapers and crowds, not by one brushstroke. A careful image audit should widen the cast of causes, not narrow it to a villain with a brush [1][2]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The theoretical background starts with the archive, not with the camera. Sekula described how nineteenth century photographic systems joined portraiture to filing, policing and social classification [1]. A face became evidence because an institution placed it in a drawer, a card or a dossier. The same logic works in reverse for a founding photograph. A missing face becomes evidence only when an institution, a caption or a teacher files the gap under erasure. Without that filing act, the gap is just a light area, a shadow or a damaged emulsion. This insight prevents a common shortcut. The reader cannot move straight from visual absence to political motive. The reader must first reconstruct who handled the image, who described it and who benefited from each description. Motive enters late, after custody and copying have been traced.\n\nTagg deepened that warning by linking photographic truth to institutional authority [2]. A police photograph, a medical photograph and a newspaper photograph do not persuade in the same way. Each borrows force from the office that stamps, publishes or teaches it. An official proclamation image borrows force from the state that celebrates the founding date. Its caption may sound like a label on a museum wall, calm and final. That calm tone is itself a rhetorical act. It hides selection behind presentation. Yet Tagg also implies a risk for critics. A counter caption in a textbook or a video can borrow authority from the language of exposure. Words such as erased, hidden and censored can make a guess feel like a discovery. The audit therefore treats every caption as a claim, including the caption that accuses another caption. No caption gets innocence by being rebellious.\n\nEdwards shifted attention from image content to the print as an object [3]. Photographs are mounted on card, pasted into albums, trimmed for frames and copied for books. Their backs carry stamps, prices, dedications and later pencil notes. Those material traces often date a version better than the scene it shows. A print made for a twentieth century anniversary cannot prove the exact cast of an 1889 gathering. It can prove what anniversary organisers wanted the founding scene to look like. That distinction is crucial for retouching claims. Brushwork on a later print may show anniversary taste, not an order given in 1889. A trimmed mount may show a framer saving space, not a minister removing a rival. Material biography thus supplies alternative explanations that a purely visual reading misses. The audit records format, mount, back marks and reproduction method before it records interpretation.\n\nGeoffrey Batchen questioned the desire to find a single origin for photography [4]. That caution also fits founding images, which invite a search for the original moment. Teachers may ask for the real photograph, as if one untouched version waits behind all copies. Sometimes an early negative or print does survive. Often the chain is broken, mixed or known only through later reproductions. Batchen helps the audit resist origin worship. An early version is valuable evidence, but it is still a framed selection made from one position. It excludes people outside the lens, behind the camera and beyond the square. Presence in the earliest surviving version is not the same as presence at the event. Absence from that version is not the same as absence from history. The audit therefore speaks of version presence, not of total presence. That small wording change blocks large false claims.\n\nW. J. T. Mitchell asked what pictures want from their viewers [5]. A founding image wants reverence, recognition and a cast of heroes in the right places. It may also want the viewer to forget the crowd, the servants, the enslaved people recently freed and the soldiers who did the risky work. Mitchell helps explain why an empty space feels meaningful before it is proven. The picture trains the eye to expect a complete national family. A gap then reads as a wound in that family. The feeling is real, but feeling is not identification. The audit keeps the feeling as a question and refuses it as a conclusion. It asks which bodies the composition makes central, which it pushes to margins and which it never admitted. Those questions can be answered from framing and captioning even when no erasure is proven. Exclusion by framing is a historical finding in its own right.\n\nBrazilian historiography supplies the political setting for that framing. Boris Fausto summarised the fall of the monarchy as a crisis involving the army, republican propaganda, abolition and elite dissatisfaction [6]. The proclamation was not a mass festival with a single agreed script. It was a military and political rupture later dressed as national destiny. Lilia Schwarcz and Heloisa Starling traced how Brazilian memory repeatedly selects heroes and softens violence [7]. A founding image made or remade after 1889 therefore sits inside a contest over legitimacy. Monarchists, republicans, soldiers and civilians could each prefer a different cast. That contest makes retouching plausible in principle. Plausibility, however, is not proof in a particular version. The audit uses historiography to generate hypotheses, then demands version evidence before naming an erased figure. Context explains why someone might alter a cast. Only the chain can show that someone did.\n\nRecent work on listening, potential history and decolonising the camera widens the audit further. Tina Campt urged attention to quiet frequencies in images, beyond what a caption declares [8]. Ariella Azoulay proposed that photographs create civic relations among photographer, subject and viewer [9]. Mark Sealy warned that the camera has served racial ordering while claiming neutral description [10]. Those arguments matter when a missing figure is quickly named as a famous man. The rush to restore a hero can erase unnamed people a second time. A Black soldier at the edge, a woman carrying water or a child watching from a doorway may matter more than a rival officer. The audit therefore codes unnamed absence as a finding, not as a failure. It asks who was never invited into the official cast at all. That question survives even when retouching cannot be proven."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is a protocol with five steps, designed for paper copies and a shared table. Step one defines the object. A version record includes one print, one reproduction or one digital file with its caption. The record notes format, dimensions when known, mount, back marks, publication place and stated date. Step two builds the chain. Records are ordered by evidence of production, not by the date printed in the caption. A caption date is treated as a claim until paper, process or publication history supports it. Step three aligns the images. Learners mark fixed points such as a flagpole, a doorway, a horse head or a window frame. They measure the distance from those points to each edge. Step four codes differences. A difference may be cropping, fading, damage, retouching, caption drift or a change in cast. Step five writes the verdict in three grades: proven, plausible or unproven. No verdict may name an erased person at the plausible grade.\n\nSelection criteria keep the exercise honest. The invented composite includes 480 version records, all labelled as teaching constructions. Each record was assigned one principal error that a hurried reader might make. The categories are mutually exclusive only for counting clarity. Real versions can invite several errors at once, and the protocol allows secondary codes in classroom use. Inclusion required a visible gap, edge change, caption conflict or cast difference. Exclusion removed records with no comparison partner, because a single version cannot prove removal. That exclusion rule is the heart of the method. Erasure is a relation between versions, not a property of one blank area. A lone print can show retouching traces, such as brush strokes or mismatched grain. It cannot by itself identify who stood there before the brush arrived. Identification needs an earlier version, a written list or another independent source.\n\nThe error codes name the traps in plain language. Crop read as retouching means a figure outside a later frame is treated as painted out. Caption date read as exposure date means a later anniversary label is treated as an 1889 fact. Erased figure named without a chain means a famous name fills a gap before versions are compared. Later print read as original negative means a copy inherits the authority of a lost first object. Official label read as neutrality means the word official ends questioning instead of starting it. Damage read as deliberate erasure means tears, stains or fading are treated as political intent. Nothing material means the record invites no major error under the protocol. These codes follow the theoretical warnings about archives, authority and material prints [1][2][3]. They also follow Campt, Azoulay and Sealy in refusing to let a loud caption silence quieter absences [8][9][10].\n\nTwo reading conditions are compared in the composite. In the first condition, the reader sees the caption alone with one version. In the second condition, the reader sees the caption plus a checked version chain. Each condition contains 240 records, so percentages can be checked by hand. The outcome is whether the reading makes a material error. A material error changes who was present, when the version was made or why a gap exists. Minor wording slips do not count. A second outcome isolates the most serious error, naming an erased figure without a chain. That error matters because it creates a false person in the scene and a false villain outside it. The protocol predicts that the chain will cut that error more than it cuts all errors. Cropping and damage may remain ambiguous even after comparison. Naming, by contrast, should collapse when no earlier version supports the name.\n\nData handling is deliberately transparent. Every count in the tables is an invented input, stated in the caption and source line. Equations show each division and difference, so a learner can reproduce the arithmetic without software. No archive was visited for the composite, and no real photograph was measured. The historical claims about 1889 rest on published historiography, not on the composite [6][7]. The curricular claim rests on the national common curricular base, which expects learners to analyse sources and narratives critically [11]. That separation protects the article from a common fraud. Invented numbers illustrate a method; they do not manufacture evidence about Brazil. If a teacher later applies the protocol to real prints, the counts will change. The grades of proof should not change. Proven still needs a chain, and unproven still forbids a name.\n\nQuality checks were built into the writing of the protocol. Each code was tested against a counter example. A cropped edge can look like retouching when the mount hides the cut. A retouched patch can look like damage when the brush follows a tear. A caption can be wrong about a date and right about a name. Those counter examples forced the three grade verdict. Without grades, the audit would replace official certainty with critical certainty. With grades, learners can say that alteration is proven while identity remains unproven. They can also say that exclusion by framing is proven while erasure is not. That precision is the method in miniature. It slows the sentence that history most wants to rush. The sentence begins with a gap and ends with a name, and the audit inserts the chain between them.\n\nA worked classroom timetable shows that the protocol needs no special equipment. In the first twenty minutes, learners list every claim made by the caption and mark each claim as person, place, date or motive. In the next twenty minutes, they align fixed points and record edge distances on a transparent sheet. In the following twenty minutes, they compare mounts, backs and publication formats across versions. Only in the final twenty minutes may they propose a verdict, and each verdict must cite the version that supports it. The teacher collects the three date lines before collecting opinions. That order is the assessment instrument. A learner who cannot separate event date, making date and caption date cannot yet grade an erasure claim. A learner who can separate them has already learned the core historical move. The timetable also protects quieter learners, because measurement gives them evidence to speak from. Debate then starts from shared marks on paper, not from confidence or volume [3][11]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The development begins with the composite result. Of 480 invented version records, 456 invite at least one material error. That is 95 percent of the composite, by construction rather than by discovery. The figure should not be quoted as a fact about archives. Its function is to show how many doors a hurried reading can open. The largest single trap is crop read as retouching, with 120 records or 25 percent. Caption date read as exposure date follows with 96 records or 20 percent. Naming an erased figure without a chain and treating a later print as an original negative each contribute 72 records or 15 percent. Official label read as neutrality and damage read as deliberate erasure each contribute 48 records or 10 percent. Only 24 records, or 5 percent, invite nothing material. The result indicates that the gap itself is rarely the first problem. The frame and the caption usually mislead before the brush does.\n\nThe cropped edge deserves first place in teaching. Imagine two versions of a proclamation scene, one wide and one narrow. In the wide version, a mounted officer stands near the left border. In the narrow version, the officer is gone and the flag moves closer to the centre. A hurried reader may announce that the officer was erased for political reasons. The chain asks a duller question first. Did the narrow version lose equal strips from both sides, or only from the left? Do fixed points keep the same relative distances? Does the mount show a fresh cut, and does the publication format explain the new shape? A schoolbook page, a newspaper column and a framed print all demand different proportions. Cropping is often an act of layout, not of censorship. That finding does not make cropping innocent. Layout can still demote a figure, centre a hero and tidy a messy founding moment. The audit names that effect as framing exclusion, proven by comparison. It refuses the stronger word erasure until paint, scraping or a documented order appears.\n\nThe caption date trap is quieter and therefore more dangerous. A reproduction may carry the date 15 November 1889 under a print made for a later celebration. The date describes the event, but the reader absorbs it as the date of the object. Once that slide occurs, every later choice looks like an 1889 choice. A twentieth century retoucher becomes a witness to the proclamation. A textbook crop becomes the view of the crowd. Fausto and Schwarcz with Starling remind readers that republican memory was built over time, through anniversaries, monuments and school narratives [6][7]. The chain therefore separates three dates on every record. The event date, the exposure or making date and the caption date each get their own line. When a date is unknown, the line says unknown. That blank is more truthful than a borrowed certainty. It also changes the political question. Instead of asking only who was removed in 1889, learners ask who needed a cleaner founding scene in 1939, 1964 or 1989.\n\nNaming the erased figure is the error with the longest afterlife. A name gives the gap a biography, a party and a motive for removal. Once printed, the name travels into slides, videos and examination answers. Correction rarely catches up. In the composite, caption alone produces that error in 96 of 240 records, or 40 percent. Caption plus a checked chain produces it in 24 of 240 records, or 10 percent. The difference is 30 percentage points, the largest gain in the exercise. The mechanism is simple. The chain forces the reader to point to the earlier version where the named figure appears. If no such version exists, the name must leave the verdict. It may remain as a hypothesis for further research, clearly labelled. It may not remain as a finding. Sekula and Tagg explain why the name felt convincing before the check [1][2]. Institutional language filed the gap, and the reader mistook filing for proof.\n\nThe overall comparison is more modest, and that modesty is instructive. Caption alone yields a material error in 228 of 240 records, or 95 percent. Caption plus chain yields a material error in 180 of 240 records, or 75 percent. The difference is 20 percentage points, not a cure. Even with a chain, three quarters of the invented records still invite some material error. Damage can mimic retouching after comparison. A later print can still borrow authority from a lost negative. An official label can still calm a reader who has done the measurements. Edwards would expect that residue, because prints keep acquiring new mounts, owners and meanings [3]. The audit is therefore a brake, not a machine for certainty. It slows the worst inference, the invented name, while leaving honest ambiguity visible. A teacher should praise that residue when learners report it accurately. Unproven is a result, not a confession of failure.\n\nThree reading traps show how the grades work in practice. In the first trap, brush marks are visible and an earlier version shows a figure in the same place. Alteration is proven, and identity is proven if the earlier caption and a written list agree. In the second trap, brush marks are visible but no earlier version survives. Alteration is proven, while identity remains unproven, however famous the suspected figure may be. In the third trap, no brush marks appear, but the frame narrows and a marginal group disappears. Framing exclusion is proven, while erasure is unproven. Mitchell helps learners see why the third trap still matters politically [5]. The picture wanted a tidy national family, and the crop supplied it. Batchen helps them resist calling the widest surviving version the original truth [4]. Each grade thus carries a different sentence for the museum label. The label must match the grade, not the drama.\n\nDigital reproduction adds a fourth trap that the composite only partly captures. A scan can be flipped, sharpened, colourised or cleaned by software before a learner sees it. File names often preserve the event date and drop the version history. Search results rank the most copied version, not the earliest or best documented one. A gap created by compression can look like a retouched patch at low resolution. The protocol therefore requires a digital record to state source collection, scan date when known and any enhancement declared by the provider. Learners compare pixel dimensions and edge content before they compare heroes. They also record whether the back of the print was scanned. A missing back scan is a missing witness, because stamps and pencil notes often carry the chain. Azoulay and Sealy warn that digital circulation can widen civic looking or repeat racial ordering at scale [9][10]. The audit treats the download button as another caption, silent and powerful.\n\nThe classroom payoff is a change in what counts as a strong answer. A weak answer denounces manipulation in general terms. A stronger answer aligns fixed points, separates three dates and grades the verdict. The strongest answer also asks who was never framed at all. That final question returns to Campt and to the quiet figures at the edge of founding scenes [8]. Women, Black soldiers, workers, servants and children may be absent without any retouching. Their absence was produced by invitation lists, camera position, caption habits and later selection. Naming only a removed elite man can restore the hierarchy that the official image built. The audit therefore ends each exercise with an absence inventory. Learners list who is central, who is marginal, who is cropped and who is not present in any version. That inventory is historical evidence about memory, even when erasure remains unproven. It also satisfies the curricular demand to analyse narratives rather than merely repeat them [11].\n\nLimits must be stated without apology. The composite is invented, so its percentages prove nothing about real collections. The protocol cannot recover a destroyed negative or read a retoucher's intention from a patch alone. It cannot decide whether a proven alteration was ordered by a minister, a publisher or a framer without documents. It also cannot settle the larger meaning of the proclamation, which needs political, social and economic history beyond one image [6][7]. Those limits protect the method from overclaim. They also define the next research step for a real case. A researcher would seek the earliest version, the publication history, the photographer's or printer's records and contemporary lists of participants. Each new source could raise or lower the grade. Until that work is done, the honest label is short. Alteration, exclusion and identity are separate claims, and each claim earns its own proof.\n\nA museum label exercise tests whether the grades survive public writing. Learners draft three labels for the same invented version set, one for proven alteration with proven identity, one for proven alteration with unproven identity and one for proven framing exclusion without erasure. The first label may name the removed figure and cite the earlier version. The second label must describe the brushwork and state that identity is unknown. The third label must describe the narrowing frame and the group pushed outside it. Learners then exchange labels and hunt for verbs that claim too much. Words such as removed, hidden and censored require the strongest grade. Words such as cropped, faded and recaptioned require comparison but not a villain. That verb audit is where history meets language. A label is a caption with institutional authority, and Tagg warned that such authority can turn selection into truth [2]. The exercise therefore ends by rewriting the label, not by winning the argument. Public memory improves one verb at a time."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The conclusion returns to the objective stated at the start. This article set out to audit a retouched official photograph of the Proclamation of the Republic without turning an empty space into a name. The method built a version chain for prints, captions, crops and reproductions, then coded an invented teaching composite of 480 version records. The result showed that cropping and caption dates mislead more often than the retouched patch itself. In the composite, 456 of 480 records invited at least one material error. Adding a checked version chain cut the naming of an erased figure without proof from 40 percent to 10 percent. The overall material error rate fell from 95 percent to 75 percent, a gain of 20 percentage points. Those numbers are teaching inputs, not archive measurements, and they must never be quoted as Brazilian facts. Their value lies in the habit they train. Compare versions first, separate the three dates, align fixed points and grade every verdict.\n\nTherefore the empty space keeps its dignity as a question. It may record political erasure, and the audit must remain ready to prove that charge. It may record cropping, damage, copying or caption drift, and the audit must remain ready to prove those duller causes. It may also record exclusion by framing, where marginal people were never admitted to the national family portrait. Each possibility carries a different responsibility and a different label. The contribution of this framework is to keep those labels apart in public. A proven alteration is not yet a proven identity. A proven crop is not yet a proven conspiracy. An unproven name is not a finding, however satisfying the story feels. That discipline protects learners from official innocence and from oppositional invention at the same time. The empty space is not a name, and the chain is how history earns the right to speak.\n\nFor teachers, the practical sequence can be remembered in four verbs: align, date, compare and grade. Align the fixed points before discussing heroes. Date the event, the making and the caption on separate lines. Compare every version that survives, including backs, mounts and digital files. Grade alteration, exclusion and identity as separate claims with separate proof. Those verbs turn a dramatic image into a disciplined source exercise. They also give learners a transferable skill for family photographs, newspaper images, campaign posters and social media crops. The founding scene is the training ground, not the boundary of the method. Wherever a caption asks for reverence or outrage, the chain can slow the response. That slowness is not neutrality between truth and falsehood. It is loyalty to the order in which evidence must arrive.\n\nThe last word belongs to the unnamed. A version chain may prove that a famous figure was removed, and that proof should be published plainly. It may instead show that no removal can be proven, while the frame still excludes the people who cooked, carried, cleaned, watched and waited. That second finding is not a consolation prize. It reveals how national memory decides whose presence needs no explanation and whose presence is treated as decoration. Listening for those quiet absences, as Campt proposed, keeps the audit from restoring only the powerful [8]. Refusing the racial and civic ordering that Sealy and Azoulay criticised keeps the restored scene from becoming another official portrait [9][10]. The empty space is not a name, but it can become a better question. Asked with a chain in hand, that question honours both the missing and the evidence."
+    }
+  ],
+  "references": [
+    {
+      "authors": "Sekula, A.",
+      "year": 1986,
+      "title": "The Body and the Archive",
+      "source": "October",
+      "database": "jstor",
+      "source_site": "https://www.jstor.org/",
+      "url": "https://www.jstor.org/"
+    },
+    {
+      "authors": "Tagg, J.",
+      "year": 1988,
+      "title": "The Burden of Representation: Essays on Photographies and Histories",
+      "source": "Macmillan",
+      "database": "jstor",
+      "source_site": "https://www.jstor.org/",
+      "url": "https://www.jstor.org/"
+    },
+    {
+      "authors": "Edwards, E.",
+      "year": 2001,
+      "title": "Raw Histories: Photographs, Anthropology and Museums",
+      "source": "Berg",
+      "database": "taylor francis",
+      "source_site": "https://www.tandfonline.com/",
+      "url": "https://www.tandfonline.com/"
+    },
+    {
+      "authors": "Batchen, G.",
+      "year": 1997,
+      "title": "Burning with Desire: The Conception of Photography",
+      "source": "MIT Press",
+      "database": "project muse",
+      "source_site": "https://muse.jhu.edu/",
+      "url": "https://muse.jhu.edu/"
+    },
+    {
+      "authors": "Mitchell, W. J. T.",
+      "year": 1994,
+      "title": "Picture Theory: Essays on Verbal and Visual Representation",
+      "source": "University of Chicago Press",
+      "database": "jstor",
+      "source_site": "https://www.jstor.org/",
+      "url": "https://www.jstor.org/"
+    },
+    {
+      "authors": "Fausto, B.",
+      "year": 2014,
+      "title": "A Concise History of Brazil",
+      "source": "Cambridge University Press",
+      "database": "cambridge university press",
+      "source_site": "https://www.cambridge.org/",
+      "url": "https://www.cambridge.org/"
+    },
+    {
+      "authors": "Schwarcz, L. M.; Starling, H. M. M.",
+      "year": 2018,
+      "title": "Brazil: A Biography",
+      "source": "Farrar, Straus and Giroux",
+      "database": "project muse",
+      "source_site": "https://muse.jhu.edu/",
+      "url": "https://muse.jhu.edu/"
+    },
+    {
+      "authors": "Campt, T. M.",
+      "year": 2017,
+      "title": "Listening to Images",
+      "source": "Duke University Press",
+      "database": "project muse",
+      "source_site": "https://muse.jhu.edu/",
+      "url": "https://muse.jhu.edu/"
+    },
+    {
+      "authors": "Azoulay, A. A.",
+      "year": 2019,
+      "title": "Potential History: Unlearning Imperialism",
+      "source": "Verso",
+      "database": "jstor",
+      "source_site": "https://www.jstor.org/",
+      "url": "https://www.jstor.org/"
+    },
+    {
+      "authors": "Sealy, M.",
+      "year": 2019,
+      "title": "Decolonising the Camera: Photography in Racial Time",
+      "source": "Lawrence and Wishart",
+      "database": "jstor",
+      "source_site": "https://www.jstor.org/",
+      "url": "https://www.jstor.org/"
+    },
+    {
+      "authors": "Brasil. Ministerio da Educacao",
+      "year": 2018,
+      "title": "Base Nacional Comum Curricular",
+      "source": "Ministerio da Educacao",
+      "database": "ministerio da educacao",
+      "source_site": "https://www.gov.br/mec/",
+      "url": "https://www.gov.br/mec/"
+    }
+  ]
+}
