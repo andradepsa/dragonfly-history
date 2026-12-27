@@ -1,10 +1,17 @@
 {
   "approved": [],
-  "rejected": [],
+  "rejected": [
+    {
+      "file": "minamata-mercury-poisoning-japan-1956-1968-pollution-democracy.json",
+      "reasons": [
+        "already published as Dragonfly-YiVGnHEV0HdU; redundant inbox copy removed"
+      ]
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 49734,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
