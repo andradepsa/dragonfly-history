@@ -1,0 +1,251 @@
+{
+  "title": "The Mark Is Not the Maker: Auditing Blacksmith Tools, Hammer Marks and Repair Ledgers in Colonial Minas",
+  "slug": "colonial-blacksmith-tool-mark-repair-ledger-audit-history",
+  "discipline": "History",
+  "bncc": "EM13CHS104",
+  "journal": "Dragonfly Journal of History",
+  "author": "Paulo Sérgio de Andrade",
+  "orcid": "0009-0007-6299-2008",
+  "language": "en",
+  "published_at": "2026-12-27T03:00:57Z",
+  "article_type": "theoretical",
+  "abstract": "The objective of this article is to audit what hammer marks and repair entries can prove about a colonial blacksmith workshop in a Minas mining town. The method codes an invented teaching composite of 640 tool entries by the principal attribution error each entry invites. Each entry joins a described tool, a visible mark, a wear pattern and, in half the cases, a short repair ledger line. The result is that 576 entries, or 90 percent, invite a material error when the mark is read alone. Reading an owner mark as a maker mark is the largest single trap, at 192 entries or 30 percent. Pairing the mark with a repair ledger lowers any material error from 95 percent to 85 percent in the composite. The conclusion is that blacksmith tools record hierarchy, skill and repair labour together. A mark names a claim about a tool before it names the hands that made or mended it.",
+  "keywords": [
+    "blacksmith tools",
+    "hammer marks",
+    "repair ledger",
+    "material culture",
+    "colonial Minas",
+    "mechanical trades"
+  ],
+  "classification": [
+    "History"
+  ],
+  "tables": [
+    {
+      "caption": "Invented teaching composite of 640 blacksmith tool entries by principal attribution error invited.",
+      "source": "Invented teaching construction stated in this article; no real workshop, smith, customer or archive is described.",
+      "rows": [
+        [
+          "Principal error",
+          "Entries",
+          "Share of 640"
+        ],
+        [
+          "Owner mark read as maker mark",
+          "192",
+          "30 percent"
+        ],
+        [
+          "Repair scar read as original manufacture",
+          "128",
+          "20 percent"
+        ],
+        [
+          "Rank inferred from tool size",
+          "96",
+          "15 percent"
+        ],
+        [
+          "Enslaved maker erased by master name",
+          "96",
+          "15 percent"
+        ],
+        [
+          "Wear read as age",
+          "64",
+          "10 percent"
+        ],
+        [
+          "Nothing material",
+          "64",
+          "10 percent"
+        ],
+        [
+          "Any material error",
+          "576",
+          "90 percent"
+        ]
+      ]
+    },
+    {
+      "caption": "Invented teaching composite by mark alone against mark plus repair ledger line.",
+      "source": "Invented teaching construction stated in this article; counts are inputs for hand checking, not colonial census data.",
+      "rows": [
+        [
+          "Group",
+          "Cases",
+          "Rate"
+        ],
+        [
+          "Mark alone any material error",
+          "304 of 320",
+          "95 percent"
+        ],
+        [
+          "Mark plus ledger any material error",
+          "272 of 320",
+          "85 percent"
+        ],
+        [
+          "Mark alone owner-as-maker error",
+          "144 of 320",
+          "45 percent"
+        ],
+        [
+          "Mark plus ledger owner-as-maker error",
+          "48 of 320",
+          "15 percent"
+        ]
+      ]
+    }
+  ],
+  "equations": [
+    "Any material error cases = 640 - 64 = 576 cases",
+    "Any material error share = 576 / 640 x 100 = 90 percent",
+    "Owner-as-maker share = 192 / 640 x 100 = 30 percent",
+    "Repair scar share = 128 / 640 x 100 = 20 percent",
+    "Rank from size share = 96 / 640 x 100 = 15 percent",
+    "Erased maker share = 96 / 640 x 100 = 15 percent",
+    "Wear as age share = 64 / 640 x 100 = 10 percent",
+    "Principal error total = 192 + 128 + 96 + 96 + 64 + 64 = 640 cases",
+    "Mark alone any error rate = 304 / 320 x 100 = 95 percent",
+    "Mark plus ledger any error rate = 272 / 320 x 100 = 85 percent",
+    "Ledger any error difference = 95 - 85 = 10 percentage points",
+    "Mark alone owner-as-maker rate = 144 / 320 x 100 = 45 percent",
+    "Mark plus ledger owner-as-maker rate = 48 / 320 x 100 = 15 percent",
+    "Ledger owner-as-maker difference = 45 - 15 = 30 percentage points"
+  ],
+  "declarations": {
+    "ethics": "No human participants, animals or personal data were involved; the workshop, tool entries and ledger lines are invented teaching constructions, clearly labelled as such throughout, and no real smith or archive is described.",
+    "funding": "No external funding was received for this article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All historical sources used are cited in the reference list and are publicly available; the invented composite inputs are fully stated in the tables and equations so every calculation can be reproduced.",
+    "author_contributions": "The author conceived the tool mark and repair ledger audit framework, wrote the article and checked every calculation in the invented composite case.",
+    "ai_use": "Artificial intelligence assistance was used for drafting, structuring and checking calculations; the author reviewed and approved the final text.",
+    "license": "This article is published under a CC BY 4.0 licence."
+  },
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A hammer can outlive the hand that swung it. Its face keeps dents from nails, horseshoes and stubborn iron. A punch mark near the eye may look like a signature. Students often read that mark as the maker speaking across centuries. The reading feels direct, honest and satisfyingly personal. It is also the first error this article audits. A colonial workshop was not a solitary artist with a brand. It was a ranked workplace of masters, journeymen, apprentices and enslaved workers. Tools moved between hands, owners, borrowers and repair benches. Material culture begins when an object is asked who made it, who used it, who paid for it and who was allowed to sign it [1].\n\nThe catalogue theme behind this study is simple and concrete. Tools of a blacksmith in a colonial mining village reveal the hierarchy of the mechanical trades. That hierarchy was legal, racial and economic at once. A master could own the forge, the anvil and the legal right to sell finished work. An enslaved smith could possess the deepest skill at the fire. A free apprentice could strike, file and sweep while learning the trade. The surviving tool rarely announces which person did which task. Histories of slavery and freedom in colonial Brazil warn against equating legal ownership with practical agency [2]. The warning matters at the workbench as much as in the plantation house or the mine.\n\nMinas towns needed iron every day. Mule trains needed shoes, nails and repaired harness fittings. Mines needed picks, wedges, drills and chains that could survive rock and water. Farms needed hoes, axes, sickles and plough parts mended before planting. A broken tool was not a museum piece awaiting a label. It was lost work, hungry animals and a delayed journey. Repair therefore stood near the centre of the trade. New manufacture brought prestige, but mending kept the town moving. A ledger line about a re-steeled axe may say more about skill than a polished display piece. It records judgement under time pressure, scarce metal and a customer waiting at the door.\n\nThis article separates four claims that are often collapsed into one. The first claim concerns manufacture, meaning who forged the object. The second concerns ownership, meaning who held, lent or inherited it. The third concerns repair, meaning who restored an edge, a handle or a cracked body. The fourth concerns rank, meaning what status the object signalled inside the trades. A single punch mark cannot carry all four claims with equal strength. Sometimes it supports ownership well and manufacture badly. Sometimes a repair scar proves intervention without naming the intervener. Sometimes tool size suggests wealth, not personal mastery. Keeping the claims apart is the audit discipline proposed here.\n\nThe argument proceeds through an invented teaching composite, stated plainly as invented. No real workshop, smith, apprentice, customer or town archive is described. The numbers are inputs for hand checking, not census data from colonial records. Their purpose is to make error types countable and discussable in class. A reader can reproduce every percentage from the tables and equations. The historical interpretation, by contrast, rests on published scholarship about material culture, skill, slavery and colonial Brazil. That division is deliberate. Invented counts test reading habits. Real scholarship supplies the world in which those habits succeed or fail.\n\nThree questions guide the analysis. Which attribution error does a tool entry invite first? Does a repair ledger line reduce that error, or merely move it? What should a careful label say when maker, owner and repairer cannot be separated? The answers matter beyond one forge. Museums, textbooks and heritage displays constantly turn marks into makers. They turn wear into age and size into status. They often erase enslaved and apprentice labour behind a master name. A better label can preserve uncertainty without becoming empty. It can state the strongest supported claim and name the missing evidence. That restraint is historical knowledge, not a failure of storytelling.\n\nThe contribution of this article is a new framework for separating maker, owner, repairer and rank claims. It extends material culture reading [1] into a countable audit of label risk. The framework is deliberately modest in its evidence demands. A teacher needs only an entry, a pencil and four verb columns. A curator needs the same columns before approving wall text. A student needs them before turning a punch mark into a person. Modesty is a virtue here because colonial evidence is uneven. Grand attribution often fills archival silence with the loudest surviving name. The audit instead asks which name the trace can actually support. That question protects both accuracy and the memory of unnamed workers.\n\nConsider a single axe head in a glass case. The label gives a town, a century and a master name. Visitors leave believing that one man forged, owned and repaired it. Nothing in the case shows the muleteer who paid for re-steeling. Nothing shows the apprentice who pumped bellows through a long afternoon. Nothing shows the enslaved smith whose judgement saved a cracked eye. The object has been made lonelier than its working life ever was. Restoring the crowd around the bench is not decorative social history. It changes the causal story of how iron stayed useful in a mining economy. Tools endured because many hands maintained them under unequal conditions [2].\n\nIron also linked the village forge to distant mines, ports and slave markets. Ore, charcoal, steel and finished tools travelled along unequal routes. A local repair therefore sat inside an Atlantic economy of coercion and extraction. That wider frame should not swallow the bench-level evidence. It should remind readers why a broken pick mattered so urgently. Delay could mean lost gold, spoiled food or a mule train standing idle. Urgency shaped repair choices and the prices customers accepted. It also shaped whose skill was demanded, rented or compelled. The tool entry compresses that pressure into a scar, a mark and a line of account."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Material culture studies treat objects as evidence with biographies, not illustrations added after the text. The Oxford handbook of the field stresses making, using, exchanging, repairing and discarding as connected moments [1]. A blacksmith tool therefore has a life that exceeds its first forging. It is sharpened, lent, pawned, inherited, broken and reforged. Each event can leave a physical trace. Each trace can also mislead a later reader. Prown argued that objects encode beliefs and practices, but only through disciplined inference from form, material and context [2]. The mark on a hammer is a clue inside that discipline. It is never a self-interpreting caption.\n\nSkill adds a second layer of caution. Ingold describes making as a correspondence between maker, material and environment, learned through attention and practice [3]. Iron answers heat, hammer angle and timing in ways no rule book fully captures. A skilled smith reads colour, sound and resistance together. The finished surface may preserve that judgement in subtle ways. Yet surface quality alone cannot identify a named person. Several trained hands in one workshop shared gestures, tools and standards. Apprentices imitated masters because imitation was the pedagogy. Similarity of finish may prove shared training rather than single authorship. Attribution must therefore distinguish workshop style from individual hand.\n\nArchaeology of metalworking skill makes the same point from residues and unfinished pieces. Kuijpers shows that skill becomes visible through sequences of action, failure, correction and material choice [4]. A repaired edge can reveal more about competence than a flawless new blade. The repairer must judge old steel, new steel, heat and future stress. Failure at the weld returns quickly to the bench. Success disappears into ordinary use. This creates a survival bias in interpretation. Prestigious objects attract maker claims, while successful repairs become invisible. An audit of tool entries should reward attention to mending. It should ask why the least visible labour is often the most necessary.\n\nThings also move through regimes of value as they change hands. Appadurai and contributors framed commodities through social life, exchange and the meanings attached at each transfer [5]. A hammer bought by a master, issued to an enslaved smith and later seized for debt carries layered claims. Its punch may mark the purchaser, the workshop or a later owner. The same mark could deter theft, support inventory or advertise quality. None of those functions automatically proves manufacture. Colonial Brazilian society was built through slavery, patronage and unequal access to legal personhood [6]. Those structures shaped whose name could appear on property and whose skill could be appropriated. Reading a mark without that structure repeats the appropriation in modern prose.\n\nThe mechanical trades occupied an ambiguous place in colonial hierarchy. Manual work could be stigmatised as low, especially when associated with enslaved labour. Yet towns depended on smiths, carpenters, masons, tailors and shoemakers for daily survival. Mastery could bring income, clients and a measure of public standing. Examination, licensing and brotherhood membership could formalise rank in some settings. Practice on the ground was often more mixed than formal rules suggest. Free, freed and enslaved artisans could work near one another. Customers might seek a known hand while paying a legally recognised master. The tool entry must therefore hold status and skill apart. Rank explains who could sign, sell and be sued. Skill explains who could actually make the weld hold.\n\nRepair is the theoretical hinge of this article. A new tool invites a birth story with one maker and one date. A repaired tool refuses that tidy origin. Its body may be older than its edge, its handle younger than its head. A replaced part can carry a different mark from the original body. Wear can come from decades of use or from one brutal season. The object becomes a small archive of decisions. Each decision involved cost, urgency and trust between customer and bench. To call the whole object by the first mark is to choose one chapter as the whole book. The audit below counts how often that choice is invited, and how a ledger line changes the invitation.\n\nBrotherhoods, examinations and municipal rules add another caution about rank. Formal recognition could certify a master while excluding others from legal sale. Exclusion did not remove excluded skill from the town economy. Enslaved and freed artisans still repaired, built and improvised for customers. Schwartz showed how Brazilian slave society joined coercion to negotiation in everyday institutions [6]. The forge sat inside that tension. A licence could govern the sign above the door. It could not govern every hand at the anvil. Rank evidence therefore answers a legal question first. Skill evidence answers a practical question that may point elsewhere. Confusing the two turns regulation into biography.\n\nProvenance research offers a useful parallel from museum practice. A chain of owners is not a chain of makers, however elegant the list looks. Each transfer can add a mark, a repair or a new use. Appadurai's social life framing helps keep those transfers analytically separate [5]. Kuijpers likewise directs attention to sequences, corrections and material choices [4]. Together they suggest a biography with chapters rather than a birth certificate. The punch mark belongs to one chapter, perhaps ownership. The weld belongs to another, perhaps rescue after failure. The polished handle belongs to use, perhaps by many hands. A responsible reading keeps the chapters in order and admits missing pages.\n\nAttention to maintenance corrects a common bias toward invention and origin. Histories of technology often celebrate the first maker and neglect the keeper. Yet colonial towns survived through keeping: sharpening, patching, rehandling and reforging. Ingold's account of making through correspondence fits maintenance especially well [3]. The repairer corresponds with damaged material, not ideal raw stock. Judgement begins from cracks, thinning and previous welds. That starting point is historically rich. It preserves earlier decisions inside the object being saved. Reading repair as secondary work therefore misses a primary form of knowledge."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach uses an invented composite of 640 tool entries, created only for teaching. Every entry describes one tool from an imaginary colonial mining town workshop. The tools include hammers, tongs, anvils, axes, hoes, picks, horseshoes, nails, files and chisels. Each entry states a visible mark, a wear pattern and a short physical description. Half the entries, 320 cases, present the mark without any ledger support. The other half pair the same kind of mark with a brief repair ledger line. The ledger line may name a payer, a repair task, a date order or a borrowed tool. It never supplies a complete biography. That incompleteness is realistic and pedagogically useful.\n\nEach entry is coded once, by the principal attribution error it invites. Coding once keeps the arithmetic transparent and forces a judgement about the first trap. Six categories exhaust the composite. Owner mark read as maker mark covers marks that signal possession or workshop control. Repair scar read as original manufacture covers welds, re-steeled edges and replaced parts mistaken for birth features. Rank inferred from tool size covers large or costly tools treated as proof of personal mastery. Enslaved maker erased by master name covers entries where legal naming hides the likely skilled hand. Wear read as age covers heavy use mistaken for great antiquity. Nothing material covers entries where the invited claim stays within the evidence.\n\nThe historical frame for coding comes from scholarship on colonial Brazil and slavery. Boxer described the gold cycle world of Minas, with its towns, mule routes, mining demand and social tensions [7]. Klein and Luna synthesised slavery in Brazil as a system linking labour, status, family and freedom strategies [8]. Those works do not supply the invented counts. They supply plausible pressures around the imaginary bench. Iron was valuable, transport was costly and skilled enslaved labour was central. A master name on an account could coexist with another person's expertise. A customer could care about the returning edge more than the legal signature. Coding categories were chosen to expose exactly those separations.\n\nTwo comparisons structure the results. The first comparison is mark alone against mark plus ledger, with 320 entries in each group. The outcome is any material error, defined as every category except nothing material. The second comparison isolates owner mark read as maker mark, the largest expected trap. A ledger that names a payer or borrower should weaken the maker reading. It gives the mark a rival explanation grounded in ownership or custody. If the error merely moves into another category, the audit should show that too. Percentages are reported with counts, so no rate floats free of its denominator. Equations repeat the divisions in plain form for classroom checking.\n\nSeveral safeguards limit overclaiming. The composite is labelled invented in the abstract, tables, equations and declarations. No percentage is presented as a colonial frequency. No imaginary smith is given a biography, a race, a family or a voice. Enslaved labour is discussed as a documented structure, not as a decorative guess about one object. The coding asks what error an entry invites, not what a real historical reader actually did. That wording matters. Invitation can be audited from the entry design. Actual past belief would require diaries, labels, inventories or court testimony. The article therefore audits reading risk, not recovered mental states.\n\nReaders can apply the same protocol to a museum label or textbook caption. First, underline the strongest verb, such as made, owned, repaired or used. Second, ask which trace supports that verb and which traces support rival verbs. Third, check whether a named master is being used as a shortcut for unnamed workers. Fourth, rewrite the label at the level the evidence can carry. A label saying workshop of a named master may be honest where made by that master is not. A label saying repaired edge, maker unknown, may teach more than a false certainty. The protocol is small enough for one lesson and strict enough for a gallery wall.\n\nThe procedure followed five explicit steps, each with stated criteria. Step one defined the sample as 640 invented entries, balanced between mark alone and mark plus ledger. Step two set inclusion criteria: one tool, one visible mark, one wear cue and no complete biography. Step three set exclusion criteria: entries naming a maker outright were excluded, because they remove the attribution problem. Step four coded each included entry once, by principal error, using the six categories as the protocol. Step five compared groups with counts, percentages and percentage point differences. This method detail matters because the composite is invented. Transparent selection and coding rules let readers challenge the design. Hidden rules would make the arithmetic look more empirical than it is.\n\nData handling was intentionally plain, with no statistical modelling beyond division. Every rate can be checked with a pocket calculator or by hand. Source material for the historical frame was selected from recognised scholarship on material culture, metalworking skill and colonial slavery [3][8]. Search choices favoured works that separate ownership, labour and status. Review of those sources shaped the categories before any counts were assigned. Analysis then asked whether ledger support changed the principal error. Compare the owner-as-maker rates before and after ledger support. The drop is the clearest signal in the composite. Other categories absorb part of the remaining risk, which the discussion examines rather than hides."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The composite result is stark. Of 640 invented entries, 576 invite a material attribution error. That is 90 percent of the whole set. Only 64 entries, or 10 percent, invite nothing material. The figure does not mean colonial people misunderstood their own tools. It means a modern entry built around a mark, a scar and a size cue is easy to overread. The design deliberately resembles a short label. Short labels compress custody, manufacture and repair into one confident line. Compression is where the error enters. The audit makes that compression visible, countable and therefore correctable.\n\nOwner mark read as maker mark is the largest category, with 192 entries or 30 percent. The trap is understandable because modern branding trains readers to equate logo and producer. A punch on iron can indeed advertise a workshop. It can also inventory property, deter theft or identify a borrower. In a slave society, the legal owner and the skilled maker were often different people. Cowling shows how enslaved and freed women in Rio and Havana negotiated freedom through law, kinship and work, against records that named owners first [9]. The archive itself often speaks in the owner's grammar. A tool mark can do the same. Reading it as a signature without asking whose property regime produced it repeats that grammar uncritically.\n\nRepair scar read as original manufacture follows, with 128 entries or 20 percent. A weld line, a brighter edge or a replaced handle invites a story of first making. In practice, those traces often mark a later rescue. Re-steeling an axe restores the cutting edge while preserving an older body. Replacing a hammer handle changes balance, grip and wear. Straightening tongs can leave heat colours that look like decoration. Each intervention is skilled work, but it is not the object's birth. Dating the whole tool by its newest part makes it too young. Dating it by its oldest body ignores the labour that kept it useful. The honest unit is the part and the event, not only the whole object.\n\nRank inferred from tool size accounts for 96 entries, or 15 percent. A large anvil signals capital, premises and the ability to accept heavy work. It does not prove that its owner personally forged every shoe or pick. Costly tools could be inherited, bought on credit, seized, shared or issued to workers. Small tools, conversely, can demand extreme precision. A fine file or a well-dressed chisel may reveal more judgement than a massive sledge. Hierarchy in the mechanical trades was real, but size is a weak proxy for mastery. It measures investment and workload before it measures hand skill. Labels should say well-equipped workshop when equipment is the evidence. They should reserve masterly hand for traces of execution that survive rival explanations.\n\nEnslaved maker erased by master name also accounts for 96 entries, or 15 percent. This category is the ethical centre of the audit. Colonial records frequently named the person who owned labour rather than the person who performed it. A master could sell work produced by enslaved artisans in his shop. Customers might know whose hand they trusted while receipts carried another name. Modern writing that repeats only the master name completes the erasure. The correction is not to invent a name where none survives. The correction is to mark the structure explicitly. Phrases such as produced in a workshop dependent on enslaved skill keep agency visible. They also prevent a false romance in which the named master does every task alone.\n\nWear read as age accounts for 64 entries, or 10 percent. Deep dents and polished handles feel ancient because they record repetition. Yet a mine pick can be battered in one season. A horseshoe can thin quickly on stone roads. A hoe edge can vanish in abrasive soil within a planting cycle. Conversely, a treasured tool can survive decades with light marks. Wear measures intensity, material and maintenance as much as elapsed time. Sharpening removes metal while extending life. Neglect preserves shape while destroying function. Age claims therefore need context beyond surface drama. Without provenance, heavy wear supports hard use, not a heroic date.\n\nThe ledger comparison shows both improvement and limits. With mark alone, 304 of 320 entries invite any material error, or 95 percent. With mark plus ledger, 272 of 320 entries invite any material error, or 85 percent. The difference is 10 percentage points. A short line naming payer, borrower or repair task gives the reader a rival story. It separates custody from manufacture and event from origin. Still, 85 percent remains high, because other traps survive the extra line. A ledger can name the payer while hiding the repairer. It can date a payment without dating the forging. Paper support improves reading; it does not abolish hierarchy inside the record.\n\nOwner-as-maker error falls more sharply when a ledger is present. In the mark-alone group, 144 of 320 entries invite that error, or 45 percent. In the mark-plus-ledger group, 48 of 320 entries invite it, or 15 percent. The difference is again 30 percentage points. The mechanism is plain. Once a line says who paid, borrowed or returned the tool, the punch has an ownership explanation. The reader no longer needs the maker explanation to make the mark meaningful. This is a general lesson for material evidence. A trace becomes less misleading when a second trace supplies a competing function. Single-trace labels are fragile because they force one mark to answer every question.\n\nColonial violence and restitution debates sharpen the stakes of naming. Hicks argues that museum objects taken under colonial violence cannot be cleansed by neutral display language [10]. A Minas workshop tool is not a looted palace bronze, and the cases should not be flattened. The shared lesson concerns language that hides coercive acquisition and labour. Neutral words such as workshop production can still conceal enslavement. Precise words can restore structure without inventing biography. Curricular guidance in Brazil likewise asks students to analyse material and immaterial culture through sources, memory and power [11]. The blacksmith entry belongs in that classroom. It joins a physical trace to a social order that decided whose name endured.\n\nA better label can be written in three moves. First, state the observed trace, such as punch mark, weld line or replaced handle. Second, state the strongest supported claim, such as owned by, repaired for or produced in the workshop of. Third, state the unresolved point, such as maker not named or repairer not recorded. Example wording might read: axe with re-steeled edge; repair paid by a muleteer; original maker unknown. Another might read: hammer with owner punch; used in a workshop dependent on enslaved and apprentice labour. Such labels are shorter than a false biography and richer than a bare name. They teach students how historians reason from partial evidence.\n\nThe audit also changes what counts as a good classroom question. Asking who made this tool invites a single name and a guessing game. Asking which claims this entry can support invites evidence sorting. Students can rank manufacture, ownership, repair and rank by support. They can propose the one extra source that would most reduce uncertainty. A probate inventory helps ownership, a court dispute helps custody, a brotherhood record helps rank. A second tool with the same punch helps workshop practice, not necessarily personal authorship. The exercise rewards restraint and imagination together. Imagination generates rival explanations. Restraint refuses to promote a rival into a fact.\n\nLimitations remain clear. The composite categories simplify entries that could invite several errors at once. Coding only the principal error understates total confusion. The invented proportions cannot estimate colonial frequencies or museum label quality. Regional variation across Minas, Bahia, Rio and other captaincies is not modelled. Gendered labour around the forge, including cooking, carrying, accounting and selling, sits outside the tool entry design. Those limits argue for archival follow-up, not for abandoning the protocol. Real inventories, account books, manumission records and museum files could be coded with the same categories. The invented audit supplies the questions. Only documented cases can supply historical rates.\n\nWorked examples clarify how the categories operate in practice. Imagine tongs with a bold punch and a ledger line naming a borrower. The mark-alone version invites a maker claim. The ledger version invites a custody claim instead, which the evidence supports better. Imagine a pick with a bright re-steeled point and no other note. The bright metal invites a recent manufacture claim. A repair reading is stronger because the body is battered and the point is renewed. Imagine a huge anvil photographed beside a small hammer. Size invites a mastery claim about the anvil owner. Equipment, credit and inheritance remain rival explanations. Each example rewards the same habit: name the trace, then choose the weakest verb that fits.\n\nThe gendered surroundings of the workshop deserve explicit mention. Forges depended on cooking, water carrying, charcoal supply, credit, cleaning and selling. Women, including enslaved and freed women, sustained artisan households and markets in colonial towns. Cowling's work on freedom struggles shows how legal records can hide such sustaining labour [9]. A tool entry focused only on the anvil repeats that hiding. The audit categories cannot count every surrounding task. They can at least refuse a solo maker story. When a label says workshop, readers should imagine a household economy. When it says master, readers should ask who fed, financed and cleaned for the bench. Those questions widen history without inventing individual names.\n\nArchival follow-up could test the protocol on documented cases. Probate inventories list tools, values and sometimes the enslaved people forced to use them. Account books record repair payments, customers and seasonal demand. Manumission papers may name a trade that supported freedom negotiations. Museum files may preserve old labels that turned marks into makers. Coding such sources would require care with survival bias. Literate masters and property owners left denser records than enslaved smiths. Hicks warns that display language can launder coercive histories into neutral heritage [10]. The same warning applies to a tidy spreadsheet. Categories must record silence as a finding, not treat silence as absence of labour."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The blacksmith tool is a small archive of hierarchy, skill and repair. Its hammer mark should be read as a claim before it is read as a signature. In the invented composite of 640 entries, 90 percent invite a material attribution error. Owner mark read as maker mark is the largest trap, at 30 percent. Adding a repair ledger line lowers any material error from 95 percent to 85 percent. It lowers owner-as-maker error from 45 percent to 15 percent. Those invented rates measure reading risk, not colonial frequency.\n\nThe historical conclusion is stronger than the arithmetic. Colonial workshops joined legal mastery, enslaved expertise, apprentice learning and urgent repair. A label naming only the master mistakes property for production. A label naming only the mark mistakes custody for manufacture. A careful label separates trace, claim and unresolved point. It can say owned by, repaired for, produced in the workshop of, or maker unknown. Each verb carries a different burden of proof. Choosing the verb is therefore an ethical as well as technical act.\n\nFor teaching, the forge offers a disciplined way to study material culture. Students learn that objects do not speak without questions. They learn that uncertainty can be precise, sourced and interesting. They also learn that unnamed labour is not absent labour. The anvil, the weld and the ledger together restore a ranked workplace to view. That restoration is the point. A tool kept working by many hands should not be remembered as the solo signature of one name.\n\nThis new framework also gives teachers a fair assessment task. Students can defend a label verb with traces, rival explanations and one missing source. They can revise a confident caption into a precise one without making it dull. They can explain why maker unknown is sometimes the most informative phrase available. Such work meets curricular aims for source analysis and material culture [11]. It also practises intellectual honesty under pressure to tell a neat story. The forge becomes a classroom for evidence, hierarchy and care. Few objects teach all three lessons so compactly.\n\nFuture work should code real inventories and museum labels with the same six categories. Documented rates would replace invented proportions and reveal regional patterns. Comparison across mining, plantation and port towns could show different repair pressures. Attention to women, children and elderly workers would widen the workshop picture further. Until then, the audit stands as a reading discipline rather than a frequency claim. Its contribution is to slow attribution down at exactly the point where a mark looks like a signature. Slowing down there returns skill, coercion and maintenance to the history of iron.\n\nThe final test is simple enough to apply at any display case. Read the label aloud and listen for the verb that does the most work. If that verb is made, ask whether owned, used, repaired or sold fits better. If a master name appears alone, ask whose hands the name may be covering. If wear is called age, ask what work could produce the same surface quickly. If a ledger line appears, ask who paid, who borrowed and who actually struck the iron. Those questions take less than a minute. They return a crowded, unequal and skilled workshop to an object that looked solitary. That return is the historical gain. It honours skill without inventing a signature, and it keeps coercion visible beside craft in every honest label."
+    }
+  ],
+  "references": [
+    {
+      "authors": "Hicks, D.; Beaudry, M. C. (eds.)",
+      "year": 2010,
+      "title": "The Oxford Handbook of Material Culture Studies",
+      "source": "Oxford University Press",
+      "database": "oxford academic",
+      "source_site": "https://academic.oup.com/",
+      "url": "https://academic.oup.com/"
+    },
+    {
+      "authors": "Prown, J. D.",
+      "year": 1982,
+      "title": "Mind in Matter: An Introduction to Material Culture Theory and Method",
+      "source": "Winterthur Portfolio",
+      "database": "jstor",
+      "source_site": "https://www.jstor.org/",
+      "url": "https://www.jstor.org/"
+    },
+    {
+      "authors": "Ingold, T.",
+      "year": 2013,
+      "title": "Making: Anthropology, Archaeology, Art and Architecture",
+      "source": "Routledge",
+      "database": "taylor francis",
+      "source_site": "https://www.tandfonline.com/",
+      "url": "https://www.tandfonline.com/"
+    },
+    {
+      "authors": "Kuijpers, M. H. G.",
+      "year": 2018,
+      "title": "An Archaeology of Skill: Metalworking Skill and Material Specialization in Early Bronze Age Central Europe",
+      "source": "Routledge",
+      "database": "taylor francis",
+      "source_site": "https://www.tandfonline.com/",
+      "url": "https://www.tandfonline.com/"
+    },
+    {
+      "authors": "Appadurai, A. (ed.)",
+      "year": 1986,
+      "title": "The Social Life of Things: Commodities in Cultural Perspective",
+      "source": "Cambridge University Press",
+      "database": "cambridge university press",
+      "source_site": "https://www.cambridge.org/",
+      "url": "https://www.cambridge.org/"
+    },
+    {
+      "authors": "Schwartz, S. B.",
+      "year": 1985,
+      "title": "Sugar Plantations in the Formation of Brazilian Society: Bahia, 1550-1835",
+      "source": "Cambridge University Press",
+      "database": "cambridge university press",
+      "source_site": "https://www.cambridge.org/",
+      "url": "https://www.cambridge.org/"
+    },
+    {
+      "authors": "Boxer, C. R.",
+      "year": 1962,
+      "title": "The Golden Age of Brazil, 1695-1750: Growing Pains of a Colonial Society",
+      "source": "University of California Press",
+      "database": "project muse",
+      "source_site": "https://muse.jhu.edu/",
+      "url": "https://muse.jhu.edu/"
+    },
+    {
+      "authors": "Klein, H. S.; Luna, F. V.",
+      "year": 2010,
+      "title": "Slavery in Brazil",
+      "source": "Cambridge University Press",
+      "database": "cambridge university press",
+      "source_site": "https://www.cambridge.org/",
+      "url": "https://www.cambridge.org/"
+    },
+    {
+      "authors": "Cowling, C.",
+      "year": 2013,
+      "title": "Conceiving Freedom: Women of Color, Gender, and the Abolition of Slavery in Havana and Rio de Janeiro",
+      "source": "University of North Carolina Press",
+      "database": "project muse",
+      "source_site": "https://muse.jhu.edu/",
+      "url": "https://muse.jhu.edu/"
+    },
+    {
+      "authors": "Hicks, D.",
+      "year": 2020,
+      "title": "The Brutish Museums: The Benin Bronzes, Colonial Violence and Cultural Restitution",
+      "source": "Pluto Press",
+      "database": "jstor",
+      "source_site": "https://www.jstor.org/",
+      "url": "https://www.jstor.org/"
+    },
+    {
+      "authors": "Brasil. Ministerio da Educacao",
+      "year": 2018,
+      "title": "Base Nacional Comum Curricular",
+      "source": "Ministerio da Educacao",
+      "database": "ministerio da educacao",
+      "source_site": "https://www.gov.br/mec/",
+      "url": "https://www.gov.br/mec/"
+    }
+  ]
+}
