@@ -1,25 +1,43 @@
 {
-  "approved": [],
+  "approved": [
+    {
+      "slug": "san-francisco-peace-treaty-1951-japan-sovereignty-okinawa-bases",
+      "title": "The San Francisco Peace Treaty of 1951: Japan, Sovereignty, Okinawa and Bases",
+      "discipline": "History",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T14:11:00Z",
+      "published_long": "22 December 2026, 14:11 UTC (GMT)",
+      "abstract": "The objective of this review is to explain how the San Francisco Peace Treaty of 1951 restored Japanese sovereignty while binding Japan to the United States. The approach compares American, Japanese and wider Asian evidence about territory, reparations, Okinawa and security. It asks why a generous peace was offered, who was excluded from signing and what disputes the treaty left unresolved. The main result is that San Francisco ended occupation by creating a client security order in the Pacific. Japan regained independence, renounced empire and accepted American bases under a separate security treaty. Korea, China and the Soviet Union were absent or refused to sign, leaving borders and claims contested. Okinawa remained under American administration until 1972. The conclusion is that San Francisco made peace for some and postponed justice for others. Territorial ambiguity, victim claims and base burden are treated as central evidence, not as later accidents. This original synthesis joins sovereignty, bases and exclusion in one account.",
+      "keywords": [
+        "San Francisco Peace Treaty",
+        "Japan",
+        "Okinawa",
+        "Yoshida",
+        "Dulles",
+        "United States bases"
+      ],
+      "code": "ZhTIxk0dIffm"
+    }
+  ],
   "rejected": [
     {
-      "file": "bretton-woods-1944-imf-world-bank-dollar-gold-exchange-order.json",
+      "file": "hat-makers-milliners-fashion-workshops-brazilian-cities-1880-1950.json",
       "reasons": [
-        "already published as Dragonfly-zkGfwjZsy8iY; redundant inbox copy removed"
-      ]
-    },
-    {
-      "file": "cinema-ushers-torchlight-audience-order-brazil-1907-1970.json",
-      "reasons": [
-        "already published as Dragonfly-gbDRfGNHuhoh; redundant inbox copy removed"
+        "already published as Dragonfly-Z6Gi1l58IDKB; redundant inbox copy removed"
       ]
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 91781,
+  "batch_inbox_bytes": 92500,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-ZhTIxk0dIffm"
+  ]
 }
