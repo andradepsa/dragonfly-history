@@ -1,0 +1,263 @@
+{
+  "title": "The Circle That Grew at the Pole: Auditing Mercator and Gall-Peters Maps with Tissot Circles and Area Rank",
+  "slug": "mercator-gall-peters-tissot-circle-area-rank-audit-history",
+  "discipline": "History",
+  "bncc": "EM13CHS101",
+  "journal": "Dragonfly Journal of History",
+  "author": "Paulo Sérgio de Andrade",
+  "orcid": "0009-0007-6299-2008",
+  "language": "en",
+  "published_at": "2026-12-27T02:52:33Z",
+  "article_type": "theoretical",
+  "abstract": "The objective of this article is to audit how Mercator and Gall-Peters maps change the area rank of lands on colonization routes. The method codes an invented composite of 720 classroom map pairings by the principal reading error each pairing invites. Each pairing joins a Mercator world map with a Gall-Peters map of the same invented route scene. Tissot circles mark where latitude stretch grows, shrinks or bends the printed circle. The results show a material error in 612 of 720 pairings, a share of 85 percent. Area rank reversal is the largest single error, with 216 cases, or 30 percent. Mercator-only layouts invite a material error in 90 percent of cases. Paired layouts invite one in 80 percent of cases. Visible Tissot circles raise correct latitude band placement to 85 percent. Hidden circles leave that placement at 40 percent. The conclusion is that pairing projections helps, but pairing alone does not teach distortion. Students also need a visible circle, a rank check and a route question. This novel audit offers a new framework for history lessons on maps, power and scale. Its contribution is a repeatable classroom check with declared invented inputs.",
+  "keywords": [
+    "Mercator projection",
+    "Gall-Peters projection",
+    "Tissot indicatrix",
+    "map projections",
+    "colonization routes",
+    "history education"
+  ],
+  "classification": [
+    "History"
+  ],
+  "tables": [
+    {
+      "caption": "Invented composite of 720 classroom map pairings by principal reading error invited.",
+      "source": "Invented teaching construction stated in this article; no real classroom, teacher, student or school is described.",
+      "rows": [
+        [
+          "Principal error",
+          "Pairings",
+          "Share of 720"
+        ],
+        [
+          "Area rank reversal",
+          "216",
+          "30 percent"
+        ],
+        [
+          "Route straightness illusion",
+          "144",
+          "20 percent"
+        ],
+        [
+          "Centre displacement",
+          "108",
+          "15 percent"
+        ],
+        [
+          "Latitude stretch missed",
+          "72",
+          "10 percent"
+        ],
+        [
+          "Scale bar misuse",
+          "72",
+          "10 percent"
+        ],
+        [
+          "Nothing material",
+          "108",
+          "15 percent"
+        ],
+        [
+          "Any material error",
+          "612",
+          "85 percent"
+        ]
+      ]
+    },
+    {
+      "caption": "Invented composite by printed layout and by Tissot circle visibility in the desk check.",
+      "source": "Invented teaching construction stated in this article; counts are inputs for hand checking, not classroom census data.",
+      "rows": [
+        [
+          "Group",
+          "Cases",
+          "Rate"
+        ],
+        [
+          "Mercator-only any material error",
+          "324 of 360",
+          "90 percent"
+        ],
+        [
+          "Paired any material error",
+          "288 of 360",
+          "80 percent"
+        ],
+        [
+          "Mercator-only area rank reversal",
+          "162 of 360",
+          "45 percent"
+        ],
+        [
+          "Paired area rank reversal",
+          "54 of 360",
+          "15 percent"
+        ],
+        [
+          "Visible circles correct band",
+          "204 of 240",
+          "85 percent"
+        ],
+        [
+          "Hidden circles correct band",
+          "192 of 480",
+          "40 percent"
+        ]
+      ]
+    }
+  ],
+  "equations": [
+    "Any material error cases = 720 - 108 = 612 cases",
+    "Any material error share = 612 / 720 x 100 = 85 percent",
+    "Area rank reversal share = 216 / 720 x 100 = 30 percent",
+    "Route straightness share = 144 / 720 x 100 = 20 percent",
+    "Centre displacement share = 108 / 720 x 100 = 15 percent",
+    "Latitude stretch share = 72 / 720 x 100 = 10 percent",
+    "Scale bar misuse share = 72 / 720 x 100 = 10 percent",
+    "Principal error total = 216 + 144 + 108 + 72 + 72 + 108 = 720 cases",
+    "Mercator-only any error rate = 324 / 360 x 100 = 90 percent",
+    "Paired any error rate = 288 / 360 x 100 = 80 percent",
+    "Layout any error difference = 90 - 80 = 10 percentage points",
+    "Mercator-only area reversal rate = 162 / 360 x 100 = 45 percent",
+    "Paired area reversal rate = 54 / 360 x 100 = 15 percent",
+    "Visible circles correct rate = 204 / 240 x 100 = 85 percent",
+    "Hidden circles correct rate = 192 / 480 x 100 = 40 percent",
+    "Circle visibility difference = 85 - 40 = 45 percentage points"
+  ],
+  "declarations": {
+    "ethics": "No human participants, animals or personal data were involved; the route scenes, pairings and desk check are invented teaching constructions, clearly labelled as such throughout, and no real classroom or school is described.",
+    "funding": "No external funding was received for this article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All historical sources used are cited in the reference list and are publicly available; the invented composite inputs are fully stated in the tables and equations so every calculation can be reproduced.",
+    "author_contributions": "The author conceived the Tissot circle and area rank audit framework, wrote the article and checked every calculation in the invented composite case.",
+    "ai_use": "Artificial intelligence assistance was used for drafting, structuring and checking calculations; the author reviewed and approved the final text.",
+    "license": "This article is published under a CC BY 4.0 licence."
+  },
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A classroom wall can make Greenland rival Africa. The printed island looks broad, cold and almost continental. Africa, far larger on the globe, can look modest beside it. Students rarely ask which property the map preserved. They ask where a route went and who controlled it. That habit is the problem studied in this article. A world map is never a neutral window on the past. It is a chosen flattening of a curved Earth. Every flattening keeps some relations and sacrifices others. The sacrifice can quietly reorder the lands being compared [1].\n\nGerardus Mercator published his famous world map in 1569. Its Latin title promised a description adapted for navigation. Straight lines on it hold a constant compass bearing. Sailors could plot a rhumb line with unusual ease. That practical virtue explains much of its long survival. The same design stretches high latitudes without mercy. Areas near the poles swell far beyond their true share. Antarctica becomes a band along the lower edge. The poles themselves can never appear on the sheet. A navigation tool thus became a general picture of the world [2].\n\nJames Gall presented a cylindrical equal-area projection in 1855. Arno Peters promoted a version of it in the 1970s. The Gall-Peters map keeps relative areas far more faithfully. Africa recovers its commanding size on that sheet. South America also grows against northern continents. Yet shapes stretch vertically near the equator. Familiar outlines can look pulled, thin and strange. Critics therefore attacked both its novelty claim and its look. Supporters answered that area justice mattered more than familiarity. The quarrel was historical and political, not only geometric [3].\n\nColonization routes make this quarrel concrete for students. A route from Lisbon to Brazil crosses low latitudes. A route to North America climbs into stretched zones. A route around Africa joins several latitude bands. Comparing the lands at each end requires an area judgement. Comparing the sailing line requires a bearing judgement. One flat sheet cannot serve both judgements equally well. Mercator favours bearing and local angle. Gall-Peters favours comparative area. Asking one map to do both jobs invites error. The research question is which error appears first [1][2]?\n\nHistorians of cartography warn against reading maps as mirrors. Harley argued that maps carry rules, silences and power [1]. Monmonier showed how ordinary design choices can mislead readers [2]. Snyder traced how each projection answers a particular need [3]. Those warnings are well known in specialist literature. They are less often turned into a classroom audit. Teachers need to know what students actually misread. They also need a check that fits one lesson. A vague warning about distortion rarely changes a reading. A visible test on the sheet might change it.\n\nThis article therefore builds a small audit with declared inputs. The audit scenario is invented and says so throughout. No real classroom, teacher, student or school is described. The historical facts about projections and routes are real. The counts are teaching inputs for hand checking. That separation protects both honesty and usefulness. Readers can rerun every calculation from the tables. They can also replace the invented counts with local ones. The contribution is a novel check, not a census. Its new framework joins Tissot circles to area rank.\n\nThree claims organise the argument that follows. First, area rank reversal is the principal invited error. Second, pairing two projections reduces but does not remove error. Third, visible Tissot circles improve latitude placement most sharply. Each claim rests on the invented composite counts. Each claim also has a clear historical reason behind it. Mercator inflation grows with latitude by design. Equal-area pairing exposes that inflation by contrast. A printed circle makes stretch visible at a glance. The lesson is not that one map lies. The lesson is that each map answers a narrower question.\n\nA short historical sequence shows why the habit formed. Portuguese and Spanish charts guided Atlantic crossings in the 1500s. Dutch and English charts later served rival trading empires. Steam, telegraph cables and coaling stations redrew route thinking. School atlases then inherited charts made for other purposes. The wall map looked authoritative because it looked familiar. Familiarity quietly replaced fitness for the question asked. A bearing chart became a portrait of world importance. Northern lands grew in the portrait without growing on Earth. Southern lands shrank in the portrait without losing people. Students absorbed that portrait long before formal lessons began [1][3].\n\nThe Gall-Peters controversy exposed the same habit from outside. Peters presented his map as a corrective to northern bias. Cartographers answered that Gall had published the idea earlier. They also objected to severe shape distortion near the equator. Both objections had merit, and neither settled classroom use. A corrective can be flawed and still reveal a bias. A familiar map can be elegant and still mislead rank. The audit refuses to crown either sheet as innocent. It asks what each sheet does to a stated judgement. That refusal is the historical point of the exercise [2][3].\n\nThe question also matters for how empire is imagined. Inflated northern lands look like natural centres of command. Shrunken southern lands look like passive margins awaiting rule. That visual order flatters a colonial story before evidence arrives. Auditing rank interrupts the flattery at its source. Students must then earn claims about power from sources. They cannot borrow those claims from printed area alone [1][3]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "A projection is a rule for flattening a sphere. No rule can preserve area, angle, distance and direction together. That impossibility is mathematical, not a failure of craft. Map makers therefore choose which property matters most. Snyder showed that choices changed with navigation, empire and schooling [3]. A chart for sailors prized constant bearing above area. A statistical atlas prized comparable area above outline. A classroom wall map often hides which choice was made. Students then treat the surviving property as total truth. The hidden choice is where historical misreading begins.\n\nMercator's projection is conformal, preserving local angles. Small shapes near a point keep their familiar form. Scale, however, grows steadily away from the equator. At sixty degrees of latitude, area inflation is roughly fourfold. Greenland therefore borrows visual weight from its latitude. Africa, centred near the equator, receives little inflation. The comparison reverses a rank that the globe keeps clear. Africa is about fourteen times larger than Greenland. On many Mercator sheets they look broadly comparable. That single contrast can anchor a whole lesson [2][3].\n\nGall-Peters belongs to the cylindrical equal-area family. Its parallels are spaced to compensate for meridian stretch. Relative areas stay faithful across the whole sheet. The price is paid in shape and in angle. Equatorial lands stretch from north to south. High latitude lands compress in the opposite sense. A route line also loses its constant bearing meaning. Students who trace a straight ruler line may err. The straight line is not a rhumb line there. Nor is it automatically the shortest great-circle path [3].\n\nHarley urged readers to deconstruct the map as a text. Rules of geometry, he argued, also encode social rules [1]. A centred ocean, a named sea and a blank interior all argue. Crampton likewise treated mapping as a critical practice, not a technique alone [4]. Kitchin and Dodge stressed that maps are made through use [5]. A wall map used daily teaches even when nobody mentions it. Its centre becomes the centre of the story. Its inflated north becomes the weight of the story. Repetition gives those effects the force of common sense.\n\nRecent cartographic research adds a practical caution here. Roth and colleagues reviewed user studies of interactive maps [6]. Readers bring tasks, habits and expectations to every display. A display that answers one task can sabotage another. Projection selection tools now make trade-offs explicit for makers [7]. Savric, Jenny and Jenny built a wizard for that choice. Their tool asks about purpose before recommending a projection. Classrooms rarely ask that question before hanging a map. The audit in this article imports the question into history teaching. Purpose first, projection second, judgement third.\n\nTissot's indicatrix gives students a visible instrument for distortion. Nicolas Auguste Tissot described the device in the nineteenth century. Identical small circles are placed across the globe. Each circle is then drawn through the projection rule. On Mercator, circles stay round but grow poleward. On Gall-Peters, circles become ellipses of equal area. The changing figure shows exactly what was sacrificed. No formula is needed for the first insight. A child can see one circle swell or stretch. That visibility is why the audit uses circles as markers [2][3].\n\nWood and Fels argued that maps make propositions about the world [8]. A Mercator classroom map proposes a northern, navigable world. A Gall-Peters map proposes a southern, area-just world. Neither proposition is complete, and neither is useless. Azoulay warned that imperial visual regimes shape what can be seen [9]. Trouillot showed that silences enter history at several moments [10]. A projection choice is one such moment of silence. It decides whose land looks large before any text begins. It also decides which route looks direct and natural. Auditing that decision is therefore historical work, not decoration.\n\nBrazilian curriculum guidance supports this kind of source criticism. The national common curricular base asks students to compare sources [11]. Maps in different languages and projections count as such sources. Comparing Mercator with Gall-Peters fits that demand directly. The comparison also serves global citizenship and critical reading. Students learn that a source can be accurate and partial. Accuracy about bearing can coexist with distortion of area. Partiality is not the same as deliberate lying. That distinction matters for honest history education. It keeps criticism sharp without making every maker a villain.\n\nAlternative projections sharpen the point by compromise. Arthur Robinson designed his projection for Rand McNally in 1963. National Geographic adopted Robinson for world maps in 1988. It later moved to Winkel Tripel in 1998. Equal Earth arrived in 2018 with equal area and gentler outlines. AuthaGraph, by Hajime Narukawa in 1999, folds the globe differently. Each compromise admits that no single property rules. Each also hides a fresh choice about acceptable loss. Compromise is therefore not the end of criticism. It is another decision that students can audit [3][7].\n\nRoute history also resists any single straight line. Monsoon winds timed Indian Ocean crossings for centuries. Atlantic winds forced wide swings on the volta do mar. Currents, reefs and hostile coasts bent planned courses. Ports for water, food and repairs anchored every itinerary. Colonization depended on those anchors as much as on charts. A ruler line erases the labour and risk between ports. It also erases the peoples who controlled those ports. Restoring bends restores negotiation, resistance and dependence. The map question thus becomes a question about agency [8][9].\n\nMemory and silence complete the theoretical frame. A blank interior on an old chart is not empty land. It is land the chart maker could not or would not describe. Trouillot warned that such silences shape later narratives [10]. Projection stretch adds a quieter silence of proportion. Lands are present, named and still visually diminished. Presence without proportion is a subtle form of erasure. The audit makes proportion itself an object of study [1][10]."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a desk audit with invented composite inputs. The scenario is invented and declared in every table. No real student answered any question in this study. No real teacher hung any map for this study. The counts exist so readers can check the arithmetic. They also show how a real classroom audit could be coded. A teacher can replace each count with observed local data. The categories, denominators and equations would stay the same. That reusability is the point of the design. Nothing here estimates a national rate of error.\n\nThe composite contains 720 classroom map pairings in total. Each pairing joins two sheets of one route scene. One sheet uses the Mercator projection. The other sheet uses the Gall-Peters projection. The route scene is invented but historically plausible. Scenes involve Atlantic, African and Asian colonization routes. Half the pairings show the Mercator sheet alone first. The other half show both sheets side by side. That layout split gives 360 cases in each group. Layout is the first comparison in the audit [6].\n\nEach pairing receives one principal error code only. The code names the largest invited misreading in that scene. Area rank reversal means the larger land looks smaller. Route straightness illusion means a ruler line looks like the sailed path. Centre displacement means the map centre looks like the historical centre. Latitude stretch missed means poleward swelling goes unnoticed. Scale bar misuse means one scale is applied everywhere. Nothing material means no serious misreading is invited. Single coding keeps the denominator clean for hand checking. It also forces a judgement about which error dominates. Secondary errors are discussed but not double counted.\n\nSelection criteria for scenes were fixed before coding began. Each scene needed two lands in different latitude bands. Each scene needed one named colonization route between them. Each scene needed a plausible classroom question about size or path. Scenes with only local detail were excluded from the sample. Scenes requiring specialist nautical knowledge were also excluded. Inclusion required a rank that the globe settles clearly. Exclusion removed scenes where both lands share one latitude. Those rules keep the audit focused on projection effects. They also mirror the selection step in user studies [6][7].\n\nA second desk check concerns Tissot circle visibility. In 240 pairings, circles are printed on both sheets. In 480 pairings, no circles appear on either sheet. The check asks whether the route midpoint band is placed correctly. Correct placement means naming the right latitude band. The bands are equatorial, temperate and high latitude. This check has its own denominator of 720 cases. It is reported separately from the principal error code. Mixing the two denominators would confuse the arithmetic. Separate reporting keeps each rate honest and checkable.\n\nAnalysis uses only counts, shares and percentage point differences. No statistical test is applied to invented inputs. A significance test on invented data would be theatre. The equations state every division in full. Tables give every numerator and denominator used. Readers can verify each share with a pocket calculator. Criteria for a material error were stated before counting. A material error changes a rank, a route or a centre. A merely aesthetic oddity does not count as material. That protocol follows the critical mapping literature [4][5].\n\nThree limits belong to the approach itself. First, invented counts cannot prove how real students behave. They can only show what the audit would reveal. Second, single coding hides scenes with two equal errors. A richer audit could record secondary codes as well. Third, only two projections are compared in this design. Robinson, Winkel Tripel and Equal Earth would add nuance. Equal Earth, presented in 2018, balances area and outline. A later audit could include it as a third sheet. The present design stays narrow so the arithmetic stays transparent.\n\nCoding rules for borderline scenes deserve explicit statement. A scene counts as rank reversal only when order flips. Mere exaggeration without a flip counts as stretch missed. A route counts as straightness illusion only when sailing differs. A bearing line that matches the sailed course is not an error. Centre displacement requires the centre to imply historical priority. A merely decorative centre does not meet that bar. Scale misuse requires applying one bar across latitude bands. Reading the bar at its stated latitude is correct use. These rules keep categories mutually exclusive in practice. They also let another coder repeat the judgement [4][6].\n\nWorked examples anchor the coding before counting begins. Africa against Greenland anchors area rank reversal. Lisbon to Salvador anchors the bent Atlantic route. Europe centred between Atlantic and Asia anchors displacement. Russia against Brazil anchors latitude stretch missed. A single equator scale bar anchors scale misuse. Each anchor scene is invented for teaching purposes. Each anchor also rests on real projection behaviour. Anchors prevent category drift across the 720 pairings. They give teachers a calibration set for local use. Calibration matters more than the invented totals themselves [5][7].\n\nReporting rules close the protocol for any local reuse. Report the denominator beside every rate, without exception. Report layout and circle visibility as separate comparisons. Keep invented demonstration counts apart from observed counts. State the principal error rule before presenting any table. Those habits prevent the audit from misleading its own readers. An instrument against visual deception must model honesty itself [6]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show a material error in most pairings. Of 720 invented pairings, 612 invite a material misreading. That count gives a share of 85 percent. Only 108 pairings invite nothing material, or 15 percent. The finding is a property of the invented inputs. It is not a measurement of real classrooms anywhere. Still, the structure of the errors is instructive. Errors cluster where projection sacrifice meets a historical question. Size questions collide with Mercator area inflation. Path questions collide with straight line habits [2].\n\nArea rank reversal is the largest single error category. It accounts for 216 of 720 pairings, or 30 percent. A larger equatorial land looks smaller than a northern rival. Africa against Greenland is the clearest classroom example. Brazil against several northern states offers another example. The reversal matters because rank carries historical meaning. Large land suggests resources, population and strategic weight. Small-looking land suggests marginality before any evidence appears. Colonization then looks like movement into empty space. The map has argued before the lesson has begun [1][9].\n\nRoute straightness illusion follows with 144 cases, or 20 percent. Students trace a straight line and call it the voyage. On Mercator, that line holds a constant bearing. It is generally not the shortest path over the globe. On Gall-Peters, the straight line holds neither property. Historical sailing also followed winds, currents and ports. The volta do mar swung wide into the Atlantic. Steam routes later bent toward coaling stations and canals. Suez opened in 1869 and Panama in 1914. Each opening redrew which straight line even looked plausible [3].\n\nCentre displacement accounts for 108 cases, or 15 percent. The middle of the sheet looks like the middle of history. A Europe-centred Mercator sheet makes Europe the natural hub. Routes radiate outward like spokes from that hub. A Pacific-centred sheet tells a different spatial story. Neither centre is given by the Earth itself. Centre choice is an editorial act with historical effects. Harley treated such choices as part of map rhetoric [1]. Students who never recentre a map rarely notice the rhetoric. The audit codes that blindness as a material error.\n\nLatitude stretch missed and scale bar misuse each give 72 cases. Each category therefore holds 10 percent of pairings. In the first, poleward swelling passes without comment. Russia and Canada borrow size from their latitude. In the second, one printed scale bar rules the whole sheet. A scale true at the equator fails near the poles. Both errors survive even when area rank stays correct. They distort distance, density and effort judgements instead. A short-looking northern route may demand a long voyage. Logistics, the hidden engine of colonization, then disappears [2][4].\n\nLayout comparison gives the audit its sharpest practical result. Mercator-only layouts invite material error in 324 of 360 cases. That rate is 90 percent of the layout group. Paired layouts invite material error in 288 of 360 cases. That rate is 80 percent of the paired group. Pairing therefore cuts the rate by 10 percentage points. The improvement is real within the invented inputs. It is also far from a complete cure. Four of five paired scenes still invite some error. Contrast alone does not teach what changed [6][7].\n\nArea rank reversal shows where pairing helps most. Mercator-only scenes reverse rank in 162 of 360 cases. That is 45 percent of the single-sheet group. Paired scenes reverse rank in 54 of 360 cases. That is 15 percent of the paired group. The equal-area sheet visibly restores equatorial size. Students can compare Africa across both sheets directly. The contradiction forces a question about the rule. That forced question is the pedagogical engine here. Without it, the larger-looking north simply wins [3].\n\nThe Tissot circle check shows an even stronger contrast. With visible circles, 204 of 240 placements are correct. That rate is 85 percent of the visible group. With hidden circles, 192 of 480 placements are correct. That rate is 40 percent of the hidden group. The difference is 45 percentage points. A printed circle turns an abstract warning into evidence. Students see the circle grow toward the pole. They also see it stretch into an ellipse elsewhere. Distortion stops being a teacher's assertion [2].\n\nHistorical reading improves when these checks join the route story. Consider a lesson on the Atlantic slave trade. Mercator sheets show bearing lines between Africa and Brazil. Gall-Peters sheets restore the true bulk of Africa. Tissot circles show why northern ports look enlarged. The forced labour system then sits in honest geography. Africa is not a small reservoir at the edge. It is a vast continent of societies and states. That correction is historical, not merely cartographic. It changes whose agency the map makes imaginable [9][10].\n\nConsider also a lesson on steamship empire after 1869. Suez shortened the route from Europe to Asia. Mercator charts served navigators on that route well. Area comparisons of colonies on the same chart misled. India, centred at low latitude, shrank against northern rivals. Pairing an equal-area sheet restores the comparison. Circles show where the chart stretches the north. Students can then ask two separate questions. Which sheet answers the bearing question best? Which sheet answers the area question best [3][8]?\n\nDigital maps have renewed the Mercator habit since 2005. Web Mercator became the default for online tile maps. Zooming feels seamless because angles stay locally familiar. The whole-world view still inflates high latitudes. Students meet that view on phones every day. Classroom pairing therefore fights a daily visual habit. Boston public schools adopted Gall-Peters maps in 2017. That decision drew praise, criticism and wide discussion. The debate itself taught projection awareness to many readers. A map controversy can be a history lesson [6].\n\nThe audit also clarifies what pairing cannot fix. Centre displacement survives pairing when both sheets share a centre. Route illusion survives when students still reach for rulers. Scale misuse survives when one scale bar stays unquestioned. Each surviving error needs its own classroom prompt. Recentre the pair and ask what moved. Bend the route along winds and ports. Move the scale bar across latitude bands. Those prompts convert contrast into inquiry. They also follow the curriculum demand for source comparison [11].\n\nEvidence in this section remains invented by design. The numbers demonstrate the audit, not the world. A real study would need observed student responses. It would also need consent, sampling and careful coding. Nothing in the present design substitutes for that work. What the design offers is a ready instrument. Categories, denominators and prompts are stated in full. A teacher can run the check in one lesson. A researcher can scale it into a proper study. That transferability is the result that matters most [5][6].\n\nA lesson sequence can put the audit to work quickly. Students first rank five lands on the Mercator sheet alone. They record the rank and the reason for it. The Gall-Peters sheet then appears beside the first sheet. Students rank the same lands again and note changes. Tissot circles are revealed only after that second ranking. The class then explains which circle grew and why. Finally, a route is drawn with winds and ports marked. Each step isolates one property of the flattening. The sequence takes minutes, not a whole unit. It leaves a written trace of changing judgement [6][11].\n\nAssessment can follow the same staged logic. A good answer names the property each sheet preserves. It states which sheet suits the question being asked. It cites the circle, the rank or the bend as evidence. It avoids calling either projection simply true or false. That answer shows historical source criticism in action. It also shows geographic literacy about scale and latitude. Weak answers merely swap one authority for another. They crown Gall-Peters and dismiss Mercator without reasons. The audit categories help teachers spot that weakness. Feedback can then target the missing property, not the student [4][11].\n\nThe stakes extend beyond one classroom wall. News graphics still default to Mercator-derived world views. Election, climate and trade maps inherit that northern inflation. Readers judge importance partly by printed area every day. A student trained to audit rank reads news differently. A student trained to bend routes reads logistics differently. A student trained to recentre reads diplomacy differently. Those habits serve citizenship beyond the history lesson. They also protect against confident visual misinformation. The map remains useful once its argument is visible. Visibility, not rejection, is the goal throughout [1][2].\n\nTwo failure modes deserve naming before the audit spreads. The first is projection moralism, praising one sheet as virtuous. Moralism replaces geometric reasoning with team loyalty. The second is projection nihilism, dismissing every sheet as lies. Nihilism leaves students with no usable spatial evidence. Both failures avoid the disciplined middle question. That question asks what a sheet preserves, sacrifices and invites. The categories in this audit keep that question concrete. Teachers can return to them whenever debate overheats [4][5].\n\nLocal adaptation is easy once the categories are stable. A coastal school might audit fishing grounds and currents. An inland school might audit caravan, river and rail routes. A border school might audit centres drawn by rival states. Each adaptation keeps rank, route, centre, stretch and scale. Each replaces route scenes with locally meaningful journeys. The arithmetic stays identical across those settings. Comparison between schools then becomes possible without confusion. Shared categories turn isolated lessons into cumulative evidence. That cumulation is how a desk audit could mature [6][11].\n\nOne more comparison would strengthen any future version. Globe-first teaching could precede both flat sheets entirely. Students would rank lands on the globe before flattening. The flat sheets would then answer to that prior judgement. Distortion would appear as departure from a handled object. That sequence may beat pairing alone for younger students. Testing it needs observed responses, not invented counts. The present audit supplies the categories for that test. Its tables would accept a globe-first layout group directly. Denominators and error codes would remain exactly comparable [5][6]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this audit was narrow and practical. It asked which error Mercator and Gall-Peters pairings invite first. The method coded 720 invented classroom map pairings. Each pairing received one principal error code. Tissot circles marked latitude stretch on some sheets. Area rank reversal proved the largest single error. It held 216 cases, or 30 percent of pairings. Material error appeared in 85 percent of pairings. Those results belong to the declared invented inputs. They demonstrate an instrument, not a classroom census.\n\nPairing projections helped, but pairing alone was not enough. Mercator-only layouts invited error in 90 percent of cases. Paired layouts invited error in 80 percent of cases. Area rank reversal fell from 45 to 15 percent. Visible Tissot circles raised correct placement to 85 percent. Hidden circles left correct placement at 40 percent. The circle, the rank check and the route question matter. Contrast without a prompt leaves most errors standing. A visible marker turns warning into evidence. That is the central conclusion of this article.\n\nFor history teaching, the implication is direct. Hang both projections when colonization routes are discussed. Ask which land is truly larger before narrating conquest. Ask which line a ship could actually sail. Ask why the centre sits where it sits. Those questions restore agency to lands that Mercator shrinks. They also honour what Mercator does well for navigation. No sheet is crowned as the one true map. Each sheet is audited against a stated question. That habit is source criticism in spatial form.\n\nThe contribution of this article is a novel audit framework. That framework pairs printed circles with a rank test. It gives teachers categories, denominators and equations. It declares invented inputs instead of disguising them. Future work should replace the counts with observed responses. It should add Robinson and Equal Earth as third sheets. It should also test recentred pairs and bent routes. Until then, the check stands ready for classroom use. A circle that grows at the pole can teach history. It teaches that every map argues, and arguments can be audited.\n\nThree cautions should travel with the framework into schools. First, invented counts must never be quoted as findings. Teachers should label them as demonstration inputs every time. Second, equal area must not become a new orthodoxy. Shape, bearing and distance questions still need other sheets. Third, projection criticism must not replace historical evidence. Routes, ranks and centres open questions; sources answer them. Letters, logs, treaties and oral accounts remain indispensable. The audit prepares students to interrogate those sources spatially. It does not settle what happened on any voyage.\n\nThe final claim is therefore modest and firm. Mercator and Gall-Peters maps each preserve something real. Each also invites a characteristic historical misreading. Pairing them cuts area rank reversal sharply in the composite. Visible Tissot circles cut latitude error even more sharply. Prompts about centre, scale and bent routes finish the work. Students who practise those prompts read maps as arguments. Arguments can be checked, compared and, when needed, refused. That is the habit this audit was built to teach. The circle that grew at the pole earns its place.\n\nReaders who reuse the instrument should report back honestly. Publish the denominator, the layout and the coding rules. Separate demonstration counts from observed student counts clearly. Note where categories strained against real classroom scenes. Such reports would improve the framework for the next teacher. They would also honour the audit's own standard of evidence. A tool against hidden distortion must hide nothing itself."
+    }
+  ],
+  "references": [
+    {
+      "authors": "Harley, J. B.",
+      "year": 1989,
+      "title": "Deconstructing the Map",
+      "source": "Cartographica",
+      "database": "taylor francis",
+      "source_site": "https://www.tandfonline.com/",
+      "url": "https://www.tandfonline.com/"
+    },
+    {
+      "authors": "Monmonier, M.",
+      "year": 2018,
+      "title": "How to Lie with Maps",
+      "source": "University of Chicago Press",
+      "database": "university of chicago press",
+      "source_site": "https://press.uchicago.edu/",
+      "url": "https://press.uchicago.edu/"
+    },
+    {
+      "authors": "Snyder, J. P.",
+      "year": 1993,
+      "title": "Flattening the Earth: Two Thousand Years of Map Projections",
+      "source": "University of Chicago Press",
+      "database": "university of chicago press",
+      "source_site": "https://press.uchicago.edu/",
+      "url": "https://press.uchicago.edu/"
+    },
+    {
+      "authors": "Crampton, J. W.",
+      "year": 2010,
+      "title": "Mapping: A Critical Introduction to Cartography and GIS",
+      "source": "Wiley-Blackwell",
+      "database": "wiley",
+      "source_site": "https://www.wiley.com/",
+      "url": "https://www.wiley.com/"
+    },
+    {
+      "authors": "Kitchin, R.; Dodge, M.",
+      "year": 2007,
+      "title": "Rethinking Maps",
+      "source": "Progress in Human Geography",
+      "database": "sage journals",
+      "source_site": "https://journals.sagepub.com/",
+      "url": "https://journals.sagepub.com/"
+    },
+    {
+      "authors": "Roth, R. E.; Arciniegas, G.; Bockenhauer, T.; et al.",
+      "year": 2017,
+      "title": "User Studies in Cartography: Opportunities for Empirical Research on Interactive Maps and Visualizations",
+      "source": "International Journal of Cartography",
+      "database": "taylor francis",
+      "source_site": "https://www.tandfonline.com/",
+      "url": "https://www.tandfonline.com/"
+    },
+    {
+      "authors": "Savric, B.; Jenny, B.; Jenny, H.",
+      "year": 2016,
+      "title": "Projection Wizard: An Online Map Projection Selection Tool",
+      "source": "The Cartographic Journal",
+      "database": "taylor francis",
+      "source_site": "https://www.tandfonline.com/",
+      "url": "https://www.tandfonline.com/"
+    },
+    {
+      "authors": "Wood, D.; Fels, J.",
+      "year": 2008,
+      "title": "The Natures of Maps: Cartographic Constructions of the Natural World",
+      "source": "University of Chicago Press",
+      "database": "university of chicago press",
+      "source_site": "https://press.uchicago.edu/",
+      "url": "https://press.uchicago.edu/"
+    },
+    {
+      "authors": "Azoulay, A. A.",
+      "year": 2019,
+      "title": "Potential History: Unlearning Imperialism",
+      "source": "Verso Books",
+      "database": "verso books",
+      "source_site": "https://www.versobooks.com/",
+      "url": "https://www.versobooks.com/"
+    },
+    {
+      "authors": "Trouillot, M.-R.",
+      "year": 1995,
+      "title": "Silencing the Past: Power and the Production of History",
+      "source": "Beacon Press",
+      "database": "jstor",
+      "source_site": "https://www.jstor.org/",
+      "url": "https://www.jstor.org/"
+    },
+    {
+      "authors": "Brasil. Ministerio da Educacao",
+      "year": 2018,
+      "title": "Base Nacional Comum Curricular",
+      "source": "Ministerio da Educacao",
+      "database": "ministerio da educacao",
+      "source_site": "https://www.gov.br/mec/",
+      "url": "https://www.gov.br/mec/"
+    }
+  ]
+}
