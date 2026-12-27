@@ -1,66 +1,51 @@
 {
   "approved": [
     {
-      "slug": "emily-hobhouse-boer-concentration-camps-inspection-report-1901-1902",
-      "title": "Emily Hobhouse and the Boer Camps: Inspection, Mortality and Imperial Accountability, 1901-1902",
+      "slug": "abolition-cartoon-caption-crop-planter-date-indemnity-audit-history",
+      "title": "The Caption Under the Cartoon: Auditing Crops That Remove the Planter Indemnity Demand",
       "discipline": "History",
-      "bncc": "",
-      "article_type": "research",
+      "bncc": "EM13CHS101",
+      "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T23:55:00Z",
-      "published_long": "26 December 2026, 23:55 UTC (GMT)",
-      "abstract": "The objective of this study is to explain how Emily Hobhouse turned suffering in Boer concentration camps into imperial accountability during 1901 and 1902. Its method compares her inspection report, camp mortality, military policy, parliamentary controversy and the Ladies' Commission. The results show that Hobhouse succeeded because she joined eyewitness detail, named places, ration scales and child deaths to a language of British responsibility that ministers could not dismiss as enemy propaganda. Evidence also shows that Black South African camps received less attention, revealing racial limits within humanitarian protest. The conclusion therefore treats inspection as a political technology linking visibility, statistics and shame. This original contribution extends humanitarian history by showing how a woman without office forced reform inside a wartime empire while exposing whose suffering counted. The study also distinguishes relief from accountability, showing how private charity could ease individual suffering while leaving state policy unexamined. By tracing evidence from camp tents to newspapers, Parliament and commission procedure, it identifies the institutional chain through which shame became reform. Hobhouse thus becomes evidence about gender, race and the unequal distribution of recognition inside humanitarian politics.",
+      "published_at": "2026-12-27T02:34:52Z",
+      "published_long": "27 December 2026, 02:34 UTC (GMT)",
+      "abstract": "The objective of this article is to audit how cropping a newspaper cartoon from 1889 can change what students learn about abolition in Brazil. The method codes an invented composite of 600 classroom reproductions by the principal element lost at the edge of the frame. Each reproduction is also classed by page format and by whether the paired editorial note survives beside the image. The results show that 492 of 600 reproductions lose a material element, a share of 82 percent. The caption and date form the largest single loss, with 156 cases, or 26 percent. Narrow column layouts lose a material element in 94 percent of cases, against 70 percent in full page layouts. Readers in the invented desk check identify the planter indemnity demand far more often when the editorial pairing remains visible. The conclusion is that a crop is never a neutral act of fitting space. Teachers should keep the caption, the date, the speaking figures and the editorial pairing inside the frame, or state plainly what the reproduction has removed.",
       "keywords": [
-        "Emily Hobhouse",
-        "Boer War",
-        "concentration camps",
-        "humanitarian inspection",
-        "South Africa",
-        "mortality"
+        "abolition cartoon",
+        "indemnity",
+        "historical sources",
+        "visual evidence",
+        "newspaper editorial",
+        "history education"
       ],
-      "code": "xxJwdS1jiwF2"
-    },
-    {
-      "slug": "rebecca-riots-tollgates-wales-lime-carts-disguise-1839-1844",
-      "title": "Rebecca at the Tollgate: Lime Carts, Disguise and Rural Protest in Wales, 1839-1844",
-      "discipline": "History",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T23:54:00Z",
-      "published_long": "26 December 2026, 23:54 UTC (GMT)",
-      "abstract": "The objective of this study is to explain why Welsh farmers attacked tollgates between 1839 and 1844 and why the Rebecca Riots won reform without a formal organisation. Its method compares turnpike finance, farm costs, ritual disguise, repression and the 1844 settlement across Carmarthenshire, Cardiganshire and Pembrokeshire. The results show that tolls on lime carts turned an everyday input into a visible tax on improvement, while Rebecca costume, Welsh language networks and chapel sociability coordinated crowds and concealed leaders. Evidence also shows that escalation beyond gates, including workhouse attacks and extortion, narrowed sympathy and invited troops. The conclusion therefore treats Rebecca as disciplined bargaining by destruction rather than blind riot. This original contribution extends protest history by linking tollgate geography, lime carts and disguise to the statutory reform of 1844 in rural Wales. The study also distinguishes early gate-breaking from later extortion, showing how a shared fiscal grievance could sustain discipline before imitation weakened it. By following lime from kiln to field and from field to market, it makes visible the repeated small charges that annual accounts conceal. Rebecca thus becomes evidence about infrastructure legitimacy, rural authority and the politics of movement in nineteenth-century Wales.",
-      "keywords": [
-        "Rebecca Riots",
-        "tollgates",
-        "Wales",
-        "rural protest",
-        "lime carts",
-        "turnpike trusts"
-      ],
-      "code": "rB3NeZv2OVmW"
+      "code": "L9U6fL3R64r4"
     }
   ],
   "rejected": [
     {
-      "file": "insulin-toronto-banting-best-collip-elizabeth-hughes-1921-1923.json",
+      "file": "lead-mining-regulation-staffordshire-1580-1780.json",
       "reasons": [
-        "theme already published or too similar to published 'insulin-discovery-toronto-1921-1923-patent-connaught-laboratories' title 'From Dog Pancreas to Drug Factory: Insulin in Toronto, 1921-1923, and the Birth of a Manufactured Hormone' (title word overlap 44%/25%, must be under 40%; shared words: ['1921', '1923', 'insulin', 'toronto']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: insulin-toronto-banting-best-collip-elizabeth-hughes-1921-1923 | discipline: History | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'insulin-discovery-toronto-1921-1923-patent-connaught-laboratories' title 'From Dog Pancreas to Drug Factory: Insulin in Toronto, 1921-1923, and the Birth of a Manufactured Hormone' (title word overlap 44%/25%, must be under 40%; shared words: ['1921', '1923', 'insulin', 'toronto']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: lead-mining-regulation-staffordshire-1580-1780 | discipline: History | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "shoe-making-workshops-cambridgeshire-1500-1700.json",
+      "reasons": [
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: shoe-making-workshops-cambridgeshire-1500-1700 | discipline: History | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 141237,
+  "batch_inbox_bytes": 137523,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-xxJwdS1jiwF2",
-    "Dragonfly-rB3NeZv2OVmW"
+    "Dragonfly-L9U6fL3R64r4"
   ]
 }
