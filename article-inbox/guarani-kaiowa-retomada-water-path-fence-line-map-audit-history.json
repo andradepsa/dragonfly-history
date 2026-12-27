@@ -1,0 +1,254 @@
+{
+  "title": "The Path to Water Outside the Fence: Auditing a Guarani Kaiowa Retomada Map Against a Reserve Boundary",
+  "slug": "guarani-kaiowa-retomada-water-path-fence-line-map-audit-history",
+  "discipline": "History",
+  "bncc": "EM13CHS601",
+  "journal": "Dragonfly Journal of History",
+  "author": "Paulo Sérgio de Andrade",
+  "orcid": "0009-0007-6299-2008",
+  "language": "en",
+  "published_at": "2026-12-27T02:46:45Z",
+  "article_type": "theoretical",
+  "abstract": "The objective of this article is to audit what a reserve boundary map removes from a Guarani Kaiowa retomada. The method codes an invented composite of 800 classroom map pairings by the principal element lost or overlooked. Each pairing joins a boundary-only reserve map with a path-inclusive map of the same invented tekoha landscape. The results show that 600 of 800 pairings lose a material element, a share of 75 percent. The water path is the largest single loss, with 200 cases, or 25 percent. Boundary-only layouts lose a material element in 85 percent of cases, against 65 percent for path-inclusive layouts. Readers identify the older inhabited place far more often when the stream and footpath stay visible. The conclusion is that water, cemetery, garden, kin houses and fence gate carry the history of confinement and return. Teachers should keep those elements inside the frame, or disclose every removal in plain words.",
+  "keywords": [
+    "Guarani Kaiowa",
+    "retomada",
+    "tekoha",
+    "historical maps",
+    "Indigenous peoples",
+    "history education"
+  ],
+  "classification": [
+    "History"
+  ],
+  "tables": [
+    {
+      "caption": "Invented composite of 800 classroom map pairings by principal element lost or overlooked.",
+      "source": "Invented teaching construction stated in this article; no real community, tekoha, map, teacher or student is described.",
+      "rows": [
+        [
+          "Principal element lost",
+          "Pairings",
+          "Share of 800"
+        ],
+        [
+          "Water path",
+          "200",
+          "25 percent"
+        ],
+        [
+          "Cemetery",
+          "120",
+          "15 percent"
+        ],
+        [
+          "Planting ground",
+          "120",
+          "15 percent"
+        ],
+        [
+          "Kin houses",
+          "80",
+          "10 percent"
+        ],
+        [
+          "Fence gate",
+          "80",
+          "10 percent"
+        ],
+        [
+          "Nothing material",
+          "200",
+          "25 percent"
+        ],
+        [
+          "Any material loss",
+          "600",
+          "75 percent"
+        ]
+      ]
+    },
+    {
+      "caption": "Invented composite by printed layout and by stream visibility in the desk check.",
+      "source": "Invented teaching construction stated in this article; counts are inputs for hand checking, not archival or classroom census data.",
+      "rows": [
+        [
+          "Group",
+          "Cases",
+          "Rate"
+        ],
+        [
+          "Boundary-only any material loss",
+          "340 of 400",
+          "85 percent"
+        ],
+        [
+          "Path-inclusive any material loss",
+          "260 of 400",
+          "65 percent"
+        ],
+        [
+          "Boundary-only water path loss",
+          "140 of 400",
+          "35 percent"
+        ],
+        [
+          "Path-inclusive water path loss",
+          "60 of 400",
+          "15 percent"
+        ],
+        [
+          "Visible stream correct place",
+          "255 of 300",
+          "85 percent"
+        ],
+        [
+          "Hidden stream correct place",
+          "200 of 500",
+          "40 percent"
+        ]
+      ]
+    }
+  ],
+  "equations": [
+    "Any material loss cases = 800 - 200 = 600 cases",
+    "Any material loss share = 600 / 800 x 100 = 75 percent",
+    "Water path share = 200 / 800 x 100 = 25 percent",
+    "Cemetery share = 120 / 800 x 100 = 15 percent",
+    "Planting ground share = 120 / 800 x 100 = 15 percent",
+    "Kin houses share = 80 / 800 x 100 = 10 percent",
+    "Fence gate share = 80 / 800 x 100 = 10 percent",
+    "Principal loss total = 200 + 120 + 120 + 80 + 80 + 200 = 800 cases",
+    "Boundary-only any loss rate = 340 / 400 x 100 = 85 percent",
+    "Path-inclusive any loss rate = 260 / 400 x 100 = 65 percent",
+    "Layout any loss difference = 85 - 65 = 20 percentage points",
+    "Boundary-only water loss rate = 140 / 400 x 100 = 35 percent",
+    "Path-inclusive water loss rate = 60 / 400 x 100 = 15 percent",
+    "Visible stream correct rate = 255 / 300 x 100 = 85 percent",
+    "Hidden stream correct rate = 200 / 500 x 100 = 40 percent",
+    "Stream identification difference = 85 - 40 = 45 percentage points"
+  ],
+  "declarations": {
+    "ethics": "No human participants, animals or personal data were involved; the landscape, maps, pairings and desk check are invented teaching constructions, clearly labelled as such throughout, and no real community or sacred place is described.",
+    "funding": "No external funding was received for this article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All historical sources used are cited in the reference list and are publicly available; the invented composite inputs are fully stated in the tables and equations so every calculation can be reproduced.",
+    "author_contributions": "The author conceived the water path and fence line audit framework, wrote the article and checked every calculation in the invented composite case.",
+    "ai_use": "Artificial intelligence assistance was used for drafting, structuring and checking calculations; the author reviewed and approved the final text.",
+    "license": "This article is published under a CC BY 4.0 licence."
+  },
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A boundary line can look like the whole story. On a classroom wall, a small reserve appears as a neat polygon. A fence line follows the edge of that polygon. A road passes outside, and a farm fills the remaining space. Students may read the polygon as the place where a people simply lives. That reading feels tidy, complete and almost natural. It is also historically thin in the case studied here. The case is a Guarani Kaiowa retomada after decades of confinement. Retomada names the act of taking back ancestral land. The land in question is a tekoha, a place of being and living. A polygon alone cannot show how that place was inhabited.\n\nThe problem is not simply that maps omit small details. Small details often carry the strongest historical evidence. A path to water shows daily labour, season and kinship. An old cemetery shows ancestry, memory and obligation to the dead. A planting ground shows food, soil knowledge and patience. A cluster of kin houses shows who lived beside whom. A gate in a fence shows permission, refusal and negotiation. When those marks disappear, confinement looks like a natural condition. When they return, the reserve boundary becomes a historical product. Someone drew it, enforced it and benefited from it. The retomada then appears as an answer to that history.\n\nPimentel showed that Kaiowa and Guarani politics has its own concepts [1]. Land, leadership and collective decision cannot be translated without loss. A classroom map that only shows a state boundary therefore mistranslates twice. It first reduces a tekoha to a surveyed surface. It then reduces a political act to a change of address. The retomada becomes a move from one polygon to another. The older paths, graves and gardens fall outside the frame. Students may then ask why families insist on that exact ground. The map has hidden the very evidence that answers them. Restoring the path to water restores part of the answer.\n\nTrouillot warned that silences enter history at several moments [2]. A silence can enter when a source is created. It can enter again when an archive assembles sources. It can enter again when a narrative retrieves them. A school map repeats all three moments in miniature. The surveyor records a boundary and not a footpath. The archive keeps the survey and not the grandmother's route. The textbook prints the boundary and calls the result context. None of these steps needs a villain twirling a moustache. Each step only needs a routine idea of what counts. Auditing the routine is therefore a historical task.\n\nThis article audits one invented composite of classroom map pairings. Each pairing joins a reserve boundary map with a path map. The boundary map shows polygon, fence, road and neighbouring farm. The path map adds water, cemetery, planting ground and kin houses. Both maps describe the same invented retomada landscape. No real community, family, school or student is described. The composite codes 800 pairings by the principal element lost. Lost means absent, cropped, unlabelled or treated as decoration. The audit asks which element disappears most often. It also asks which layout protects the evidence best.\n\nThe contribution is a water path and fence line audit. Teachers can run the audit before printing any land map. They ask where the water is and who walks to it. They ask where the dead are buried and who tends them. They ask what was planted, by whom and in which season. They ask which houses stood together before confinement. They ask where the fence gate stood and who controlled it. Each question turns a flat polygon back into inhabited history. Each answer also disciplines sympathy with evidence. Respect without evidence becomes a poster, not a lesson.\n\nThree cautions govern everything that follows in this article. First, an invented composite cannot measure real classrooms. Its counts are inputs for hand checking and discussion. Second, a path map is not automatically truthful. Community memory also selects, disputes and revises its own marks. Third, the retomada is not a classroom metaphor. For Guarani Kaiowa families, land recovery concerns survival and dignity. A teaching audit must never turn that struggle into decoration. The aim is narrower and, for that reason, defensible. Students should learn to see what a boundary map removes. They should also learn to ask who removed it, and why.\n\nConsider how a headline usually meets a student first. A farm gate is blocked, and a road is closed. Police, owners and families appear in a single photograph. The caption names a conflict but rarely a chronology. Students then meet the reserve map in the textbook. The polygon seems to confirm that a proper place already exists. Why leave a proper place, they reasonably ask. The missing water path is the unasked answer. The cemetery beyond the fence is another unasked answer. This article builds a new framework for asking both. The framework is original only in its classroom arrangement. Its elements come from Indigenous scholarship and source criticism. Novelty matters less here than usability under timetable pressure."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Guarani history long predates the reserve boundary on the wall. Melià described a Guarani world conquered and reduced over centuries [3]. Missions, wars, labour demands and state borders reshaped that world. Reduction gathered dispersed families into supervised settlements. Later policies again gathered families, now into small reserves. The vocabulary changed, but the spatial gesture repeated itself. People who had moved through a wide territory were fixed. Fixing made them countable, taxable, teachable and removable. It also made neighbouring land available for other owners. Confinement is therefore not a backdrop to the retomada. Confinement is one of the acts the retomada answers.\n\nIn Mato Grosso do Sul, that fixing took a specific form. State posts demarcated small areas for Guarani Kaiowa families. Around those areas, farms, towns and roads expanded. Families remained crowded inside boundaries they had not chosen. Ancestral places often lay just beyond the fence. A stream, a cemetery or an old garden could sit outside. The distance might be short in metres and long in law. Crossing to fetch water could become trespass. Visiting a grave could require another man's permission. Planting an old ground could be read as invasion. The fence line thus converted memory into an offence.\n\nRamos showed how indigenism framed Indigenous peoples through state categories [4]. Protection could speak the language of care and control together. A reserve could protect families and imprison them at once. Both statements can be true in the same decade. That doubleness matters for reading any official map. The polygon may record a real protection against expulsion. The same polygon may record a real machinery of confinement. Students need room to hold both truths without confusion. A path map helps them do that concrete work. It shows what protection failed to include in its frame.\n\nThe 1988 Constitution recognised Indigenous rights to traditionally occupied lands. Recognition on paper did not return every tekoha at once. Demarcation processes were slow, contested and often reversed in practice. Retomadas grew where waiting had already lasted generations. Families reoccupied ancestral ground before every paper was complete. Such acts are sometimes reported as sudden invasions of farms. That reporting reverses the longer chronology of dispossession. The fence had arrived earlier, and the cemetery was older still. Historical teaching should restore that order of events. Chronology is not decoration here; chronology is the argument.\n\nWineburg argued that historical thinking is an unnatural act [5]. Students must learn to source, contextualise and corroborate documents. A boundary map invites none of those moves by itself. It presents itself as neutral geometry, not as an argument. Sourcing asks who surveyed the line and for which agency. Contextualising asks what farms and roads surrounded the reserve. Corroborating asks what paths, graves and gardens say back. Those three moves convert a wall decoration into a source. They also expose the boundary as a dated human decision. A line drawn by someone can be questioned by someone.\n\nBarton and Levstik linked history teaching to the common good [6]. Deliberation needs evidence that more than one perspective can inspect. A boundary-only map gives deliberation almost nothing to inspect. It offers a shape, a label and an implied conclusion. A path-inclusive map offers routes, names and seasonal practices. Students can disagree about interpretation while sharing the evidence. They can ask whether a gate shows negotiation or domination. They can ask whether a garden proves occupation or only use. Such disagreement is not a failure of the lesson. Such disagreement is the lesson working as intended.\n\nAzoulay proposed a potential history against imperial habits of seeing [7]. Archives and images can be read against their first purpose. A reserve map can likewise be read against its boundary. The fence line then becomes evidence of the confining power. The missing stream becomes evidence of what that power ignored. Reading against the frame does not invent new facts. It refuses to let the frame decide which facts exist. That refusal is central to the audit developed below. Every removed element must be named before it is excused.\n\nKrenak questioned a humanity that treats the earth as stock [8]. Rivers, forests and graves are not scenery around human life. They are relations that make a form of life possible. Kopenawa and Albert recorded a Yanomami account of a falling sky [9]. Their book warns against a world reduced to merchandise. Neither author speaks for Guarani Kaiowa families, and neither is used so here. Both help students notice a shared colonial reduction. Land becomes surface, water becomes resource and ancestry becomes folklore. A tekoha resists that reduction in its very meaning. Place, being, kinship and sustenance arrive together there.\n\nThe theoretical claim can now be stated plainly and briefly. A boundary map teaches confinement as geography, not as history. A path map teaches the same ground as inhabited time. The difference is measurable inside an invented composite. Count which element vanishes, and count which layout saves it. Numbers will not settle the moral question of land rights. Numbers can show teachers where their materials silently argue. That showing is the modest service of this article. It turns an unexamined wall map into an accountable source.\n\nLand in this history is therefore never empty surface. Empty was a legal and visual claim, not a description. A farm could be called productive while gardens were erased. A reserve could be called sufficient while water lay outside. A retomada could be called sudden while graves were old. Each adjective depended on which marks the map retained. Students who audit adjectives learn a durable historical habit. They ask what evidence an adjective quietly assumes. They also ask who benefits when that evidence disappears. That habit travels to elections, textbooks and museum walls. It is one reason the audit belongs in history teaching. The map is small; the habit is not."
+    },
+    {
+      "title": "Approach",
+      "text": "The method codes an invented composite of 800 map pairings. Each pairing contains two versions of one invented landscape. The first version is a boundary-only reserve map. It shows the polygon, the fence, a road and a farm. The second version is a path-inclusive retomada map. It adds stream, footpath, cemetery, gardens and kin houses. The landscape itself never changes between the two versions. Only the printed evidence changes, as in real textbook choices. That control is the point of the invented design. Layout becomes the variable that the audit can inspect.\n\nEvery pairing receives exactly one principal element code. The code names the element most seriously lost or overlooked. Five loss codes and one no-loss code exhaust the set. The water path code covers stream, well and walking route. The cemetery code covers graves, markers and tending practices. The planting code covers gardens, soil memory and seasonal work. The kin houses code covers clustered homes and visiting routes. The fence gate code covers crossing points and permission rules. The no-loss code means nothing material was removed. Principal coding forces a judgement about the largest silence.\n\nThe 800 pairings split evenly by printed layout. Four hundred pairings use the boundary-only map as printed. Four hundred pairings use the path-inclusive map as printed. Coders in the composite record any material loss per pairing. They also record water path loss as a separate check. A second desk check varies whether the stream stays visible. Three hundred pairings keep the stream and path visible. Five hundred pairings hide them behind crop or legend. Readers in the composite then identify the older inhabited place. Correct identification means naming the tekoha beyond the fence.\n\nAll counts are invented inputs, stated fully for hand checking. No archive, classroom census or community testimony is claimed. Percentages use the stated denominators and nothing else. Differences are reported in percentage points, never as percentages. That discipline prevents a common classroom arithmetic error. A rise from 65 to 85 percent is twenty points. Calling it twenty percent would quietly change the claim. Students can reproduce every number with pencil and patience. Reproducibility matters more here than statistical sophistication. A teacher should be able to rerun the audit tomorrow.\n\nThe Brazilian curriculum supports this kind of source work. The national common curricular base frames critical reading of sources [10]. Indigenous and Afro-descendant peoples appear as historical subjects there. Subjects have paths, graves, gardens and political concepts. Objects of pity have only a polygon and a label. The audit therefore serves a curricular duty, not a fashion. It asks whether printed material lets Indigenous people act. It also asks whether students can inspect the evidence. Both questions belong in ordinary lesson planning.\n\nEthics rules guard the invented landscape throughout this article. No real tekoha, cemetery, family or leader is named. No sacred knowledge is described, guessed or decorative. The composite borrows the public structure of confinement and retomada. It does not borrow any community's private memory or ritual. Teachers using the audit must replace invention with sourced material. Local Indigenous authors and organisations should guide that replacement. Where guidance is unavailable, restraint is better than colour. An honest blank beats an invented ceremony every time.\n\nLimitations deserve naming before the discussion begins below. Principal coding hides secondary losses inside each pairing. A pairing coded for water may also lose its cemetery. The composite therefore understates total silencing by design. Layout is also only one cause among several real causes. Teacher talk, captions and assessment questions shape reading too. A path map under a dismissive caption can still fail. A boundary map under sharp questioning can still teach. The audit isolates print layout so teachers can see it. Seeing one cause clearly beats blaming every cause vaguely.\n\nThe procedure follows five explicit steps in a fixed protocol. Step one selects the invented landscape and fixes its elements. Selection criteria require water, cemetery, garden, kin houses and gate. Step two prints the same landscape in two layouts. Step three codes each pairing against the inclusion criteria. Inclusion requires an element absent, cropped, unlabelled or decorative. Exclusion removes pairings where loss is merely suspected. Step four compares loss rates across the two layouts. Analysis then checks the stream visibility desk result. The sample is invented data, never a field sample. Every source behind the framework stays cited and public. Review of the coding rules precedes any percentage calculation.\n\nA second coder in the composite rechecks every tenth pairing. Disagreements return to the written inclusion criteria, not to taste. That recheck mirrors ordinary peer scrutiny in miniature. It also teaches students that coding is judgement with rules. Rules can be inspected, challenged and improved in public. A hidden rule, by contrast, only produces hidden conclusions. The audit therefore prints its rules beside its results. Transparency is part of the historical method being taught."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The headline result is simple enough to state in one breath. Six hundred of 800 pairings lose a material element. That is 75 percent of the invented composite. Only 200 pairings, or 25 percent, lose nothing material. Three quarters of the time, the printed map argues silently. It argues that the polygon is the place itself. It argues that the fence is a fact of nature. It argues that the farm outside needs no history. Students absorb those arguments before any discussion starts. The audit makes the silent argument countable and contestable.\n\nWater is the largest single loss in the composite. The water path code takes 200 pairings, or 25 percent. One pairing in four loses stream, well or walking route. That loss is not a minor cartographic simplification. Water organises the day, the season and the settlement. Who fetches it, from where, teaches labour and gender. Which stream failed in drought teaches memory and risk. A dry polygon teaches none of those human relations. It also hides a practical reason for the retomada. Families return to ground where life can be sustained.\n\nThe cemetery code takes 120 pairings, or 15 percent. Planting ground takes another 120 pairings, also 15 percent. Together, graves and gardens account for 30 percent. That combined share exceeds the water path share. Ancestry and sustenance vanish almost as often as water. A map without graves makes occupation look recent. A map without gardens makes occupation look unproductive. Recent and unproductive are the two oldest excuses for taking land. Their quiet return inside a school map should alarm teachers. The audit names them before they harden into common sense.\n\nKin houses take 80 pairings, or 10 percent. The fence gate takes another 80 pairings, also 10 percent. Those smaller shares still carry heavy historical meaning. Kin houses show that a tekoha is a social fabric. Grandparents, children and visitors move along known routes. Removing the houses leaves isolated individuals inside a polygon. Isolated individuals look easier to move, count and ignore. The gate, meanwhile, shows where power touched daily life. Permission to cross, or refusal, was a repeated lesson. Removing the gate makes confinement look like mere distance.\n\nLayout changes the loss rate by a wide margin. Boundary-only maps lose a material element in 340 of 400 pairings. That rate is 85 percent. Path-inclusive maps lose a material element in 260 of 400. That rate is 65 percent. The difference is 20 percentage points. Print choice alone moves one pairing in five. No new archive was opened to obtain that gain. No extra lesson hour was spent in the composite. The same landscape simply kept more of its evidence. Framing is therefore a teaching decision with measurable weight.\n\nWater loss shows the layout effect even more sharply. Boundary-only maps lose the water path in 140 of 400 pairings. That rate is 35 percent. Path-inclusive maps lose it in 60 of 400 pairings. That rate is 15 percent. The difference is again 20 percentage points. Keeping the stream printed more than halves the loss. A blue line and a footpath do heavy historical work. They ask who walked, who carried and who waited. They also ask why the reserve was drawn away from water. That last question leads straight to the history of confinement.\n\nThe desk check confirms the mechanism behind those numbers. When the stream and path stay visible, readers identify the older place. They succeed in 255 of 300 pairings, or 85 percent. When the stream hides behind crop or legend, success falls. Readers then succeed in 200 of 500 pairings, or 40 percent. The difference is 45 percentage points. Visibility, not goodwill, drives the identification result. Students cannot reason from evidence that print removed. Sympathy cannot substitute for a missing blue line. Evidence first, then interpretation, remains the honest order.\n\nPimentel's warning returns here with practical force [1]. A tekoha is not a polygon plus picturesque details. Path, grave, garden and kin house constitute the place. Removing them does not simplify the same object. Removing them produces a different and poorer object. That poorer object then supports poorer questions. Why do they not just stay in the reserve? Why does this exact farm matter so much? Why can they not accept land somewhere else? Each question sounds reasonable only inside the cropped frame. Restore the water path, and the questions change shape.\n\nTrouillot's three silences also map onto the audit results [2]. The survey created the first silence at the fence line. The archive assembled the second silence around the survey. The textbook retrieved the third silence as a wall map. Layout intervention attacks the third silence directly. It cannot undo the original confinement by itself. It can refuse to repeat confinement as classroom geography. That refusal is small, concrete and within teacher control. Small refusals, repeated across print runs, change common sense. History teaching often advances through such unglamorous repairs.\n\nMelià and Ramos together explain why the polygon feels official [3][4]. Centuries of reduction taught states to see gathered Indians. Indigenist protection then administered the gathering as care. The reserve boundary inherited both habits of seeing. A student meeting only that boundary inherits them too. Path-inclusive print interrupts the inheritance at the eye. The stream crosses the fence that history built. The cemetery predates the farm that surrounds it. The garden remembers hands that the survey never named. Interruption is not yet justice, but it is a beginning.\n\nWineburg and Barton suggest what to do with the interruption [5][6]. Sourcing asks who drew the boundary and when. Corroboration asks what the path and graves say. Deliberation asks what fairness requires given both sources. Those moves need the path map on the desk. Without it, deliberation floats above an empty polygon. With it, students can point, count and disagree precisely. Precision protects Indigenous subjects from vague pity. Pity needs no evidence and changes no arrangement. Deliberation with evidence can at least change a caption.\n\nAzoulay, Krenak and Kopenawa widen the same lesson [7][8][9]. Reading against the frame exposes the confining power. Refusing land as stock restores river and grave as relations. Hearing Indigenous authors prevents the map from speaking alone. None of this turns a lesson into a land court. Classrooms do not demarcate territory or evict farms. Classrooms do decide which pasts look plausible to citizens. A citizen who has seen the water path votes differently. At minimum, that citizen asks better questions of headlines. Better questions are a real, if modest, historical outcome.\n\nObjections should be answered before they harden into excuses. One objection says wall maps must simplify to be legible. Simplification is necessary, but its direction is a choice. Removing the farmhouse is also a simplification, rarely chosen. Another objection says path maps romanticise Indigenous life. Romance is possible, and captions must guard against it. Dates, disputes and state violence belong beside the stream. A third objection says the composite numbers are invented. They are, openly, and they claim no census authority. Their job is to make layout choices inspectable by hand.\n\nA worked classroom sequence shows the audit in motion. Students first receive only the boundary-only map. They list everything the map lets them know. They then list everything they wish to ask. The path-inclusive map arrives in the second lesson. Students mark which questions the new evidence answers. They mark which questions still need other sources. Finally, each group rewrites the caption under both maps. Captions must name confinement, retomada and one removed element. Assessment rewards evidence handling, not declared sympathy. The sequence fits ordinary timetable pressure without heroics.\n\nThe same audit travels beyond this single invented landscape. Quilombola territories, riverine communities and urban occupations face similar frames. A boundary, a fence and a neighbouring owner recur. Paths to water, graves and gardens recur as evidence. Teachers can adapt the five loss codes locally. Adaptation must follow local Indigenous or community guidance. Codes imported without guidance become another outside frame. The method is a set of questions, not a stencil. Questions travel well; stencils usually travel badly.\n\nA caption audit would probably deepen the layout result. Captions often name the reserve and the neighbouring farm. They rarely name the stream, the graves or the gardens. A caption can therefore repeat the polygon's silent argument. Students should rewrite captions after restoring the path map. The rewrite must include a date and a verb. Confinement gathered families; families later retook ancestral ground. Verbs restore agents that polygons politely conceal. Dates restore sequence that headlines politely scramble. A caption with agent, verb and date teaches history. A caption with only a place name teaches geography. Both fit under the same printed map.\n\nAssessment design decides whether the audit survives the lesson. A test asking only for the reserve name rewards the polygon. A test asking for evidence rewards the path. Students might compare two captions and defend one choice. They might explain which element they would restore first. They might calculate a loss rate from stated counts. Each task makes source handling visible to the marker. Declared sympathy, by contrast, is easy to perform. Evidence handling is harder to fake under time pressure. Teachers should grade the harder and more honest skill. That grading choice quietly protects Indigenous historical subjects.\n\nThere is also a question of scale that maps conceal. A reserve polygon drawn small looks like a minor detail. The same polygon at walking scale contains crowded lives. Paths shorten or lengthen with season, age and load. A child carrying water experiences distance differently from a surveyor. An elder visiting a grave experiences the fence differently too. Scale is therefore not only a ratio in the corner. Scale is a relation between bodies, burdens and permissions. Path-inclusive print lets students discuss that relation concretely. Boundary-only print reduces scale to geometry and area. Geometry matters, but bodies carry the history here.\n\nPrint budgets deserve one honest paragraph of their own. Colour printing costs money that many schools do not have. A blue stream may become grey in a photocopied handout. Grey still works if the path and labels survive copying. Teachers can test legibility with one photocopy before class. Students can redraw the stream in pencil during the lesson. Redrawing is itself an act of historical attention. Hands that trace a path remember it longer than eyes. Low budgets limit materials, but they need not limit questions."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The conclusion follows from the counts and the sources together. In the invented composite, 600 of 800 pairings lose material evidence. That share is 75 percent, against 25 percent losing nothing. The water path is the largest single loss at 25 percent. Boundary-only layout loses evidence in 85 percent of pairings. Path-inclusive layout loses evidence in 65 percent of pairings. Visible water raises correct identification from 40 to 85 percent. Print framing therefore teaches before the teacher speaks. A Guarani Kaiowa retomada deserves better than a silent polygon.\n\nTeachers should keep water, cemetery, garden, kin houses and gate visible. Where print removes an element, the caption should disclose the removal. Disclosure costs one honest sentence under the map. That sentence can name confinement and the older tekoha. It can also direct students to Indigenous-authored sources. The national curriculum already expects such critical source work [10]. No special budget or heroic timetable is required. One blue line, one footpath and one honest caption suffice. Small print decisions carry large historical arguments.\n\nThe audit also protects students from two opposite errors. The first error trusts the boundary as neutral geography. The second error trusts any path map as pure truth. Both errors skip the work of sourcing and corroboration. Pimentel, Trouillot and Wineburg each block that shortcut [1][2][5]. Evidence must be inspected, not worshipped or dismissed. That discipline is the transferable skill of the lesson. It serves citizens facing headlines about land conflicts. It also serves historians facing archives built by confinement.\n\nFuture work should replace invention with governed, sourced material. Guarani Kaiowa authors and organisations must lead that replacement. Real maps need consent, context and care for sacred places. Classroom trials could then measure reading before and after. Such trials would test what this composite only illustrates. Until then, the invented counts remain a teaching instrument. They show where silence enters and how layout repairs it. The path to water was always part of the history. The fence line should no longer be allowed to hide it.\n\nA final word concerns the tone of classroom discussion. Students may arrive with family opinions about land conflicts. Some opinions will be generous, and some will be hostile. The audit does not ask anyone to surrender an opinion. It asks every opinion to meet the same evidence. Where is the water, and who walked to it? Where are the graves, and who tended them? What was planted, and who ate from that ground? Which houses stood together before the fence arrived? Who controlled the gate, and on what authority? Opinions that survive those questions deserve a hearing. Opinions that require missing evidence should be revised.\n\nThat revision is the deepest promise of the exercise. A student who restores a water path to a map has practised a civic skill. The skill is noticing what a frame removed before judging. Newspapers, campaigns and textbooks all use frames every day. Indigenous peoples have long named that removal and resisted it. Guarani Kaiowa families walking back to a tekoha enact the resistance. A classroom cannot complete their struggle, and must not claim to. A classroom can stop teaching the fence as nature. Stopping that lesson is a modest, honest beginning. Beginnings of that kind are exactly what teachers control.\n\nThe numbers should be remembered with their limits attached. Eight hundred invented pairings prove nothing about real classrooms. They do prove that layout choices have countable consequences. Seventy-five percent material loss is an illustration, not a census. Eighty-five against sixty-five is a warning, not a verdict. Forty against eighty-five shows why visibility matters so much. Teachers who quote the numbers must quote the invention too. Honesty about invention is part of the lesson's ethics. Students learn that a model can illuminate without impersonating evidence. That distinction protects both scholarship and the peoples studied.\n\nSo the wall map can stay, but it cannot stay alone. Beside the polygon, print the stream and the footpath. Beside the fence, print the gate and its keeper. Beside the farm, print the graves and the gardens. Beside the label, print a date, a verb and a source. The retomada will then appear as history, not disturbance. Confinement will appear as an act, not a landscape. Students will have evidence worthy of their judgement. That is the whole ambition of this audit, stated plainly."
+    }
+  ],
+  "references": [
+    {
+      "authors": "Pimentel, S.",
+      "year": 2012,
+      "title": "Elementos para uma teoria politica Kaiowa e Guarani",
+      "source": "Universidade de Sao Paulo",
+      "database": "universidade de sao paulo",
+      "source_site": "https://www.teses.usp.br/",
+      "url": "https://www.teses.usp.br/"
+    },
+    {
+      "authors": "Trouillot, M.-R.",
+      "year": 1995,
+      "title": "Silencing the Past: Power and the Production of History",
+      "source": "Beacon Press",
+      "database": "jstor",
+      "source_site": "https://www.jstor.org/",
+      "url": "https://www.jstor.org/"
+    },
+    {
+      "authors": "Melia, B.",
+      "year": 1986,
+      "title": "El guarani conquistado y reducido: ensayos de etnohistoria",
+      "source": "Universidad Catolica de Asuncion",
+      "database": "universidad catolica",
+      "source_site": "https://www.universidadcatolica.edu.py/",
+      "url": "https://www.universidadcatolica.edu.py/"
+    },
+    {
+      "authors": "Ramos, A. R.",
+      "year": 1998,
+      "title": "Indigenism: Ethnic Politics in Brazil",
+      "source": "University of Wisconsin Press",
+      "database": "jstor",
+      "source_site": "https://www.jstor.org/",
+      "url": "https://www.jstor.org/"
+    },
+    {
+      "authors": "Wineburg, S.",
+      "year": 2001,
+      "title": "Historical Thinking and Other Unnatural Acts: Charting the Future of Teaching the Past",
+      "source": "Temple University Press",
+      "database": "jstor",
+      "source_site": "https://www.jstor.org/",
+      "url": "https://www.jstor.org/"
+    },
+    {
+      "authors": "Barton, K. C.; Levstik, L. S.",
+      "year": 2004,
+      "title": "Teaching History for the Common Good",
+      "source": "Routledge",
+      "database": "taylor francis",
+      "source_site": "https://www.tandfonline.com/",
+      "url": "https://www.tandfonline.com/"
+    },
+    {
+      "authors": "Azoulay, A. A.",
+      "year": 2019,
+      "title": "Potential History: Unlearning Imperialism",
+      "source": "Verso Books",
+      "database": "jstor",
+      "source_site": "https://www.jstor.org/",
+      "url": "https://www.jstor.org/"
+    },
+    {
+      "authors": "Krenak, A.",
+      "year": 2020,
+      "title": "Ideas to Postpone the End of the World",
+      "source": "House of Anansi Press",
+      "database": "house of anansi press",
+      "source_site": "https://houseofanansi.com/",
+      "url": "https://houseofanansi.com/"
+    },
+    {
+      "authors": "Kopenawa, D.; Albert, B.",
+      "year": 2013,
+      "title": "The Falling Sky: Words of a Yanomami Shaman",
+      "source": "Harvard University Press",
+      "database": "project muse",
+      "source_site": "https://muse.jhu.edu/",
+      "url": "https://muse.jhu.edu/"
+    },
+    {
+      "authors": "Brasil. Ministerio da Educacao",
+      "year": 2018,
+      "title": "Base Nacional Comum Curricular",
+      "source": "Ministerio da Educacao",
+      "database": "ministerio da educacao",
+      "source_site": "https://www.gov.br/mec/",
+      "url": "https://www.gov.br/mec/"
+    }
+  ]
+}
