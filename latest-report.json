@@ -1,86 +1,12 @@
 {
-  "approved": [
-    {
-      "slug": "boston-tea-party-1773-east-india-company-taxation-representation",
-      "title": "The Boston Tea Party of 1773: East India Company Tea, Taxation and Representation in the Atlantic Empire",
-      "discipline": "History",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T22:22:00Z",
-      "published_long": "26 December 2026, 22:22 UTC (GMT)",
-      "abstract": "The objective of this study is to explain the Boston Tea Party of 1773 as a dispute over taxation, representation, monopoly, and imperial authority rather than a protest against the price of tea alone. The method compares the Tea Act, the East India Company, British fiscal policy, Boston merchants and artisans, Governor Thomas Hutchinson, Samuel Adams and the Sons of Liberty, the ships Dartmouth, Eleanor, and Beaver, and Parliament's response through the Coercive Acts. The results show that cheaper legal tea threatened colonial merchants while preserving a parliamentary tax that many colonists considered unconstitutional. Evidence indicates that destroying 342 chests was a disciplined political act designed to prevent landing, sale, and precedent. The conclusion is that the Tea Party did not make independence inevitable, but it forced a crisis in which compromise became harder. This original synthesis contributes a distinction between consumer protest, constitutional resistance, and revolutionary escalation. It also shows how global trade, corporate rescue, local crowds, print, and imperial law converged on one December night in Boston Harbor.",
-      "keywords": [
-        "Boston Tea Party",
-        "Tea Act",
-        "East India Company",
-        "taxation without representation",
-        "Coercive Acts"
-      ],
-      "code": "h0mRADJswyI6"
-    },
-    {
-      "slug": "hastings-1066-harold-godwinson-william-normandy-shield-wall",
-      "title": "The Battle of Hastings in 1066: Harold Godwinson, William of Normandy and the Broken Shield Wall",
-      "discipline": "History",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T22:21:00Z",
-      "published_long": "26 December 2026, 22:21 UTC (GMT)",
-      "abstract": "The objective of this study is to explain the Battle of Hastings in 1066 as the product of succession politics, invasion logistics, exhaustion, terrain, and tactical adaptation. The method compares Harold Godwinson and William of Normandy, their claims to the English throne, the Norwegian invasion defeated at Stamford Bridge, the march south, the shield wall on Senlac Hill, Norman archers, infantry, cavalry, feigned retreats, and Harold's death. The results show that the English position was strong for hours and that Norman victory was not inevitable. Evidence indicates that repeated attacks, missile fire, local pursuits downhill, casualties among housecarls, and command loss gradually broke a formation that had resisted frontal assault. The conclusion is that Hastings decided a crown in one day, while conquest required years of castles, revolts, land redistribution, and coercion. This original synthesis contributes a distinction between winning the battle, taking London, and transforming England. It also shows how weather, ships, horses, food, oaths, and legitimacy shaped a famous encounter often reduced to arrows and a falling king.",
-      "keywords": [
-        "Battle of Hastings",
-        "Harold Godwinson",
-        "William of Normandy",
-        "Norman Conquest",
-        "shield wall"
-      ],
-      "code": "oT2lx7ZB3gcx"
-    },
-    {
-      "slug": "presidential-weekly-live-chat-question-selection-correction-latency-audit-history",
-      "title": "The Questions Not Read Aloud: Chat Selection, Enemy Mentions and Correction Latency in a Presidential Weekly Live",
-      "discipline": "History",
-      "bncc": "EM13CHS602",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-27T01:35:47Z",
-      "published_long": "27 December 2026, 01:35 UTC (GMT)",
-      "abstract": "The objective of this article is to audit a presidential weekly live broadcast through chat selection, enemy mentions and correction latency. A president who speaks directly every week, calling Congress and the press enemies of the people, claims an unfiltered bond with citizens. This article asks what the filter actually does before any question reaches the microphone. The method is a transparent composite analysis of twelve invented broadcasts, L1 to L12, with every input and formula stated openly. Submitted questions, questions read aloud, critical questions, enemy mentions, flagged claims and corrections are counted on one shared ledger. The results show submitted questions rising from 800 to 3,900 while questions read aloud rise only from 12 to 19. The overall read rate therefore falls from 1.50 percent to 0.49 percent across the gradient. Critical questions fall further, from a 1.67 percent read rate to 0.26 percent, while enemy mentions per ten minutes nearly triple. Correction coverage drops from 50.0 percent to 12.5 percent, and first correction latency grows from two to seven days. The conclusion is that directness can coexist with tight selection, and that historians should audit the questions not read aloud. Counting selection, naming and correction together turns a familiar political performance into checkable historical evidence.",
-      "keywords": [
-        "presidential weekly live",
-        "chat question selection",
-        "enemy mentions",
-        "correction latency",
-        "populism",
-        "history education"
-      ],
-      "code": "OxDTtcz6Y9VL"
-    }
-  ],
-  "rejected": [
-    {
-      "file": "lepanto-1571-holy-league-galleasses-ottoman-fleet-cyprus.json",
-      "reasons": [
-        "repeated series theme: title starts with 'the battle' like 2 already published in this discipline ['battle-of-the-somme-1916-attrition-artillery-infantry-memory', 'hastings-1066-harold-godwinson-william-normandy-shield-wall']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: lepanto-1571-holy-league-galleasses-ottoman-fleet-cyprus | discipline: History | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. repeated series theme: title starts with 'the battle' like 2 already published in this discipline ['battle-of-the-somme-1916-attrition-artillery-infantry-memory', 'hastings-1066-harold-godwinson-william-normandy-shield-wall']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "approved": [],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 177480,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-h0mRADJswyI6",
-    "Dragonfly-oT2lx7ZB3gcx",
-    "Dragonfly-OxDTtcz6Y9VL"
-  ]
+  "code_check": []
 }
