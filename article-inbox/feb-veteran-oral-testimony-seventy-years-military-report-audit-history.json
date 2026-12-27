@@ -1,0 +1,350 @@
+{
+  "title": "Seventy Years Later: Auditing FEB Veteran Testimony Against the Military Report",
+  "slug": "feb-veteran-oral-testimony-seventy-years-military-report-audit-history",
+  "discipline": "History",
+  "bncc": "EM13CHS101",
+  "journal": "Dragonfly Journal of History",
+  "author": "Paulo Sérgio de Andrade",
+  "orcid": "0009-0007-6299-2008",
+  "language": "en",
+  "published_at": "2026-12-27T02:15:40Z",
+  "article_type": "theoretical",
+  "abstract": "The objective of this article is to audit FEB veteran testimony recorded seventy years after the Italian campaign against a contemporary military report. The method separates twelve invented composite testimony claims into checkable details and codes each detail as exact, shifted or unverifiable. It also counts sensory details, named comrades and emotion terms across the interview sequence. The results show a clear gradient rather than simple decay. Exact agreement falls from 61.9 percent in the first six claims to 21.8 percent in the last six. Shifted details rise from 21.4 percent to 49.1 percent across the same halves. Sensory and emotion language grows while named comrades nearly disappear. The conclusion is that disagreement does not make testimony worthless. It marks a change in what memory is doing, from reporting logistics toward carrying fear, cold, loss and meaning. The contribution is a classroom audit framework that tests every claim without treating the military report as neutral truth. Students learn to ask who produced each source, for whom, and with what silence built inside it.",
+  "keywords": [
+    "FEB",
+    "oral history",
+    "veteran testimony",
+    "military report",
+    "memory",
+    "history education"
+  ],
+  "classification": [
+    "History"
+  ],
+  "tables": [
+    {
+      "caption": "Invented composite FEB testimony audit: twelve claims by checkable, exact and shifted details, sensory details, named comrades and emotion terms.",
+      "source": "Invented composite stated in this article: twelve imagined interview claims checked against an imagined battalion report; no claim quotes a real veteran or archival report.",
+      "rows": [
+        [
+          "Case",
+          "Checkable details",
+          "Exact",
+          "Shifted",
+          "Sensory details",
+          "Named comrades",
+          "Emotion terms"
+        ],
+        [
+          "C1",
+          "6",
+          "5",
+          "0",
+          "2",
+          "3",
+          "0"
+        ],
+        [
+          "C2",
+          "6",
+          "5",
+          "1",
+          "2",
+          "3",
+          "1"
+        ],
+        [
+          "C3",
+          "7",
+          "5",
+          "1",
+          "3",
+          "2",
+          "1"
+        ],
+        [
+          "C4",
+          "7",
+          "4",
+          "2",
+          "3",
+          "2",
+          "1"
+        ],
+        [
+          "C5",
+          "8",
+          "4",
+          "2",
+          "4",
+          "2",
+          "2"
+        ],
+        [
+          "C6",
+          "8",
+          "3",
+          "3",
+          "4",
+          "1",
+          "2"
+        ],
+        [
+          "C7",
+          "8",
+          "3",
+          "3",
+          "5",
+          "1",
+          "3"
+        ],
+        [
+          "C8",
+          "9",
+          "3",
+          "4",
+          "5",
+          "1",
+          "3"
+        ],
+        [
+          "C9",
+          "9",
+          "2",
+          "4",
+          "6",
+          "1",
+          "3"
+        ],
+        [
+          "C10",
+          "9",
+          "2",
+          "5",
+          "6",
+          "0",
+          "4"
+        ],
+        [
+          "C11",
+          "10",
+          "1",
+          "5",
+          "7",
+          "0",
+          "4"
+        ],
+        [
+          "C12",
+          "10",
+          "1",
+          "6",
+          "7",
+          "0",
+          "5"
+        ]
+      ]
+    },
+    {
+      "caption": "Derived exact, shifted, sensory, naming and emotion totals by composite half and for the whole composite.",
+      "source": "Calculated from Table 1 inputs stated in this article; exact and shifted shares use checkable details in each half as the denominator.",
+      "rows": [
+        [
+          "Group",
+          "Checkable",
+          "Exact share",
+          "Shifted share",
+          "Sensory",
+          "Named comrades",
+          "Emotion terms"
+        ],
+        [
+          "First six claims",
+          "42",
+          "61.9 percent",
+          "21.4 percent",
+          "20",
+          "13",
+          "7"
+        ],
+        [
+          "Last six claims",
+          "55",
+          "21.8 percent",
+          "49.1 percent",
+          "34",
+          "3",
+          "22"
+        ],
+        [
+          "Whole composite",
+          "97",
+          "39.2 percent",
+          "37.1 percent",
+          "54",
+          "16",
+          "29"
+        ]
+      ]
+    }
+  ],
+  "equations": [
+    "Exact agreement = exact details / checkable details x 100",
+    "Shifted share = shifted details / checkable details x 100",
+    "Unverifiable details = checkable details - exact details - shifted details",
+    "Whole exact agreement = 38 / 97 x 100 = 39.2 percent",
+    "First-half exact agreement = 26 / 42 x 100 = 61.9 percent",
+    "Second-half exact agreement = 12 / 55 x 100 = 21.8 percent",
+    "First-half shifted share = 9 / 42 x 100 = 21.4 percent",
+    "Second-half shifted share = 27 / 55 x 100 = 49.1 percent",
+    "Unverifiable details = 97 - 38 - 36 = 23 details",
+    "Unverifiable share = 23 / 97 x 100 = 23.7 percent",
+    "First-half sensory density = 20 / 6 = 3.33 per claim",
+    "Second-half sensory density = 34 / 6 = 5.67 per claim",
+    "Named comrades change = 3 - 13 = -10 named comrades",
+    "Emotion terms change = 22 - 7 = 15 emotion terms"
+  ],
+  "declarations": {
+    "ethics": "No human participants, animals or personal data were involved; the twelve testimony claims, composite report and counts are invented teaching constructions, clearly labelled as such throughout.",
+    "funding": "No external funding was received for this article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All historical sources used are cited in the reference list and are publicly available; the invented composite inputs are fully stated in the tables and equations so every calculation can be reproduced.",
+    "author_contributions": "The author conceived the testimony and report audit framework, wrote the article and checked every calculation in the invented composite case.",
+    "ai_use": "Artificial intelligence assistance was used for drafting, structuring and checking calculations; the author reviewed and approved the final text.",
+    "license": "This article is published under a CC BY 4.0 licence."
+  },
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "An old soldier remembers snow entering his boots. He remembers a friend laughing before an attack. He remembers hunger, wet wool and a mountain name. The military report remembers something else. It records an objective, a start time and a unit boundary. It lists casualties in a column. It rarely records laughter or wet wool. Seventy years separate the battlefield from the interview room. That distance tempts readers toward two lazy verdicts. One verdict worships the veteran and doubts every document. The other worships the document and doubts every memory. Both verdicts waste historical evidence.\n\nBrazil entered the Second World War after German submarines attacked Brazilian ships. The declaration of war came in August 1942. The Brazilian Expeditionary Force, known as the FEB, was created in 1943. Its first echelon reached Naples in July 1944. Brazilian troops then served in Italy under the United States Fifth Army [1]. They fought through the Apennines toward the Gothic Line. Monte Castello resisted repeated attacks during late 1944. Brazilian forces finally took that position on 21 February 1945. Montese fell during the spring offensive in April 1945. German and Italian forces surrendered near Fornovo di Taro soon afterwards. These fixed points anchor any later testimony.\n\nThe soldiers were popularly called pracinhas. Their smoking snake emblem turned an old taunt into pride. People had said Brazil would fight when snakes smoked. The emblem answered that scepticism with humour. Yet public pride did not guarantee lasting recognition. The FEB was dissolved after returning home. Getulio Vargas, whose Estado Novo had sent them, fell in October 1945. Veterans then carried their campaign into civilian life. Some spoke often at ceremonies and schools. Others stayed silent for decades. An interview recorded seventy years later therefore meets a layered past. It contains combat, homecoming, neglect, commemoration and old age.\n\nOral history begins with that layering, not despite it. A testimony is evidence about an event. It is also evidence about remembering that event. Thompson and Bornat insist that oral sources need the same criticism as documents [2]. They also warn against treating written records as automatically superior. A report has an author, a purpose and an audience. A veteran has a body, a biography and an interviewer. Each source selects. Each source omits. Each source can mislead in a characteristic way. The historical task is to compare those selections claim by claim.\n\nThis article offers a new framework for that comparison. It audits twelve invented composite claims from one imagined veteran interview. The claims move from embarkation and training toward combat and bereavement. Each claim is checked against an invented composite military report. The composite status matters and remains explicit throughout. No sentence here impersonates a real pracinha. No invented detail is presented as an archival discovery. Real campaign facts provide the frame. Invented claims provide a transparent teaching instrument. The audit asks where agreement holds, where details shift, and where checking becomes impossible. It also asks what the report cannot say. That second question protects testimony from a purely forensic reading.\n\nThe FEB was never only riflemen on a ridge. Nurses, drivers, engineers, cooks, signallers and clerks sustained the division. Brazilian women served as nurses in the Italian theatre. Their work rarely dominates heroic narration. Italian civilians also inhabited every supposedly empty battlefield. They hid in cellars, shared food and buried their own dead. A veteran may remember a civilian doorway more than a map coordinate. A report may record the village without recording its inhabitants. Audit must therefore ask whose presence each genre normalises. It must also ask whose absence each genre quietly produces. Those questions widen source criticism beyond factual matching.\n\nBrazilian classrooms often meet the FEB through a short heroic paragraph. Students memorise Monte Castello and move on. They rarely learn how historians know what happened there. They rarely ask why some veterans spoke and others refused. BNCC skill EM13CHS101 asks learners to analyse sources and narratives. This audit turns that requirement into visible operations. Students separate claims, compare records and justify judgements. They also confront commemoration as a historical force. The pracinha becomes neither statue nor suspect. He becomes a witness whose words require care. Care includes correction, context and restraint.\n\nOther sources complicate the pair without replacing it. Letters home passed through censorship and family preservation. Photographs show poses chosen for cameras and relatives. Newspapers turned distant combat into patriotic reassurance. Maps simplify slopes that exhausted men carrying ammunition. Medals compress conduct into metal and ribbon. Each artefact answers some questions and refuses others. The interview and report remain the central pair here. Their contrast is sharp enough to teach method. Later research can triangulate with letters, images and Italian records. Triangulation should follow claim coding, not precede it blindly. Otherwise attractive artefacts merely decorate an unexamined story."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Portelli transformed how historians judge mistaken memory. In his Italian oral history work, factual displacement itself carried meaning [3]. A wrong date could reveal how a community reorganised suffering. A merged episode could show which event absorbed later grief. Error was therefore not only noise around a signal. Error sometimes was the signal. Applied to a FEB veteran, a shifted attack date need not end inquiry. It may show Monte Castello swallowing smaller winter actions. The famous victory can attract memories from failed assaults. Historians must still correct the chronology. They should also explain why memory moved the detail.\n\nAbrams adds subjectivity and intersubjectivity to that insight. An interview is not a container opened by a neutral question [4]. Narrator and interviewer produce the account together. A grandchild holding a photograph prompts one kind of story. A uniformed officer holding a microphone prompts another. A school audience may invite heroic composure. A fellow veteran may permit fear and obscenity. Seventy years later, the setting includes cameras and commemorative expectations. Those conditions shape sequence, emphasis and silence. Coding testimony without coding the interview situation would hide half the evidence. The audit therefore records prompting and topic movement beside factual agreement.\n\nRitchie supplies the practical discipline behind that theory. Good oral history requires preparation, informed consent and careful archiving [5]. Interviewers should know the campaign chronology before asking questions. They should avoid correcting every slip during the recording. They should preserve pauses, laughter and self-corrections in transcription. They should also document equipment, place, date and participants. Such metadata lets later researchers judge the encounter. A polished quotation without metadata looks stronger than it is. A messy transcript with honest context may be more trustworthy. Method thus protects both narrator dignity and evidentiary value.\n\nHalbwachs explains why private recall is never purely private. People remember within social frameworks supplied by groups [6]. A regiment, a family and a veterans association offer different frameworks. Each framework preserves some episodes and lets others fade. Reunions rehearse shared stories until wording becomes familiar. Families preserve the photograph on the wall, not the patrol route. National ceremonies elevate Monte Castello above routine suffering. The veteran speaking at ninety therefore speaks with several choruses behind him. That does not make his voice fake. It makes his voice social, like every historical voice.\n\nNora distinguishes memory from history through sites of remembrance. Monuments, anniversaries and museums crystallise memory when living milieux weaken [7]. A FEB memorial can preserve names that families might lose. It can also freeze one heroic storyline. The veteran interviewed beside a monument may align his account with stone. The same man at a kitchen table may mention desertion fears or bad food. Neither setting guarantees truth. Each setting activates a different duty. Public settings demand gratitude and exemplarity. Domestic settings permit ambivalence and bodily detail. Source criticism must name the setting before ranking the statements.\n\nThomson studied how Australian veterans negotiated a national legend. His work on Anzac memory shows composure as an active achievement [8]. Men fitted painful experience into stories they could inhabit. Some memories threatened that composure and returned as fragments. The FEB veteran faces a smaller but similar legend. Smoking snakes, Monte Castello and liberation ceremonies offer a proud script. Fear, confusion and friendly fire fit that script poorly. A claim may shift because the script needs a cleaner sequence. Another claim may break the script and reveal unresolved pain. The audit treats both movements as historically informative. It never treats composure as deceit.\n\nTranscription is another act of interpretation. Portuguese spoken in old age carries regional rhythm and military slang. A transcriber may standardise grammar and erase class markers. Pauses may vanish because clean prose looks professional. Laughter may become a bracketed stage direction. Tears may be omitted to protect dignity or readability. Each choice alters what later historians can analyse. Abrams warns that oral history is crafted at every stage [4]. The audit therefore treats transcript and recording as related but distinct. Coding should note where transcription decisions affect emotion counts. A silent pause can carry more grief than an explicit adjective.\n\nSilence itself requires disciplined interpretation. A veteran may skip an episode because it still hurts. He may skip it because the interviewer never asked. He may assume everyone already knows the famous battle. He may protect a dead friend from an unflattering detail. He may simply be tired after two hours. Historians cannot choose among these explanations by intuition. They can compare prompts, earlier interviews and family accounts. They can mark the silence and leave its cause open. Openness is not analytical failure. It is respect for evidence that refuses confession.\n\nMemory also works through rehearsal. A story told at reunions gains polished turning points. Jokes land where they have landed for forty years. A painful scene may acquire a protective punchline. Rehearsal can preserve detail through repetition. It can also harden an early mistake into certainty. Thompson and Bornat treat such shaping as part of oral evidence [2]. The question is not whether rehearsal occurred. Almost every public memory has rehearsed elements. The question is what rehearsal preserved, softened or displaced. Claim coding makes those alternatives discussable without accusing the narrator.\n\nAgeing changes narration without simply damaging it. Older narrators may summarise decades into emblematic scenes. They may also recall sensory fragments with startling clarity. Remote memory and recent memory follow different paths. A name from yesterday may vanish while a wartime nickname remains. Historians should avoid amateur neurology in either direction. Neither decline nor wisdom should be assumed from age alone. The transcript must show what this narrator does here. Claim coding keeps attention on observable performance. It refuses both sentimental reverence and casual dismissal."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach uses twelve invented composite claims, coded C1 to C12. They follow the order of one imagined interview. Early claims concern embarkation, Naples, training and first patrols. Middle claims concern winter positions and repeated mountain attacks. Late claims concern Montese, surrender, dead friends and homecoming. This order imitates a common life-story movement. It is a teaching gradient, not a sample of real veterans. Every count can be checked from the table. No statistical inference about all pracinhas is attempted. The value lies in making judgement visible and repeatable.\n\nEach claim is broken into checkable details. A checkable detail is a date, place, unit, person, object or sequence. Sensory impressions are counted separately because reports seldom verify them. Named comrades are counted separately because reports often list casualties without friendship. Emotion terms are counted separately because official prose suppresses feeling. A detail is exact when testimony and composite report agree. A detail is shifted when both sources address it but disagree. A detail is unverifiable when the report offers no counterpart. Unverifiable never means false. It means this particular comparison cannot decide the point.\n\nThe composite report imitates a battalion operations record. It contains objectives, timings, boundaries, weather notes and casualty totals. It does not contain invented quotations from a real archive. Its silences are deliberate and declared. Real histories of Brazil in the war supply the campaign frame [9]. Barone connects national participation with family memory and public forgetting. Bonalume Neto reconstructs Brazilian combat operations between 1942 and 1945 [10]. Those works help distinguish plausible context from documented fact. They do not authenticate any composite claim. Students must keep that boundary bright and visible.\n\nThree rules govern interpretation. First, agreement is not proof when both sources share one origin. A veteran may have read the report or a regimental history. Second, disagreement is not proof of lying. Reports also contain errors, delays and euphemisms. Third, meaning is not a substitute for chronology. A moving story cannot move Monte Castello to December. These rules prevent two common classroom failures. One failure turns source criticism into a courtroom ambush. The other turns empathy into exemption from evidence. Historical thinking needs correction and compassion in the same hand.\n\nThe equations summarise four movements. Exact agreement measures documentary fit. Shifted details measure visible friction between sources. Sensory density measures bodily presence in narration. Named comrades and emotion terms measure relational and affective presence. Comparing the first six claims with the last six exposes change. The halves differ in topic, so topic itself becomes part of the finding. Logistics are easier to verify than bereavement. That banal fact carries a methodological warning. A single reliability score for a whole interview would conceal topic effects. Claim-level auditing keeps those effects in view.\n\nThe protocol follows six explicit steps. Step one transcribes the imagined interview with prompts retained. Step two segments the transcript into twelve claims. Step three extracts checkable details using written criteria. Step four compares each detail with the composite report. Step five codes sensory, naming and emotion data separately. Step six reviews shifted details for plausible memory processes. Selection favours claims spanning logistics, combat and aftermath. Inclusion requires at least one checkable detail per claim. Exclusion removes greetings, scheduling talk and repeated ceremonial phrases. This procedure makes the teaching sample reproducible.\n\nA second coder would test the analysis. Independent coding reveals where definitions remain ambiguous. Is a village name shifted when pronunciation merely differs? Is fear an emotion term when expressed through a joke? Is a nickname a named comrade or a collective label? Such disagreements improve the codebook. They should be reported rather than hidden behind percentages. Percentages look exact even when categories involve judgement. The audit therefore presents counts as transparent decisions. Another class may code slightly differently and defend its choices. Methodological maturity means showing where reasonable coders diverge.\n\nSensitivity checks protect the conclusion from one dramatic claim. Removing C12 still leaves exact agreement far lower late. Removing C1 still leaves early agreement comparatively high. The gradient does not depend on a single endpoint. Topic remains a confounder throughout the design. Late claims concern death and homecoming, not routine movement. A fairer test would compare similar topics across time. Real research could compare several interviews about one operation. It could also compare one veteran speaking in different decades. The composite design teaches the logic before such research begins.\n\nThe codebook also records who asks each question. A prompt about Monte Castello invites a famous-battle script. A prompt about food invites logistics and friendship. A prompt about fear may produce denial or confession. Prompt wording therefore belongs in the data file. Students should never analyse answers stripped from questions. That rule sounds elementary and is constantly broken. Quotation collections often hide the interviewer completely. The audit restores the interviewer as a historical actor. Intersubjectivity then becomes observable rather than decorative theory.\n\nEthical review belongs inside the method, not after it. Real interviews require consent for recording, quotation and archiving [5]. Narrators should know how corrections will be presented. Families may hold rights and feelings about sensitive episodes. Researchers should plan withdrawal and anonymisation options beforehand. Composite teaching avoids those risks by inventing its narrator. That safety is another reason for explicit labelling. Students learn technique without practising on a real survivor. Later fieldwork can then begin with respect already trained. Method and ethics rise or fall together."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first claims sound almost clerical. C1 contains six checkable details and five exact matches. Embarkation, shipboard routine and arrival details align closely. Two sensory details appear, mainly heat and crowding. Three comrades are named with evident affection. No explicit emotion term is coded. C2 repeats that pattern with one shifted detail. The veteran misplaces a training location by one stop. The report corrects the geography without damaging the larger account. Early memory here behaves like an itinerary. Places and companions organise recall more than danger does.\n\nC3 and C4 introduce patrols and first contact. Exact matches remain five and four respectively. Shifted details rise only modestly. Sensory language grows through mud, rain and distant artillery. Named comrades begin to thin out. The report verifies routes and timings better than fear. Lochery places such local actions inside Brazil's wider wartime transformation [11]. That wider frame matters because small patrols rarely enter national memory. A veteran may remember a flooded ditch more clearly than a divisional objective. The report reverses that hierarchy. Neither hierarchy is complete. Together they show scale moving between body and command.\n\nBy C5 and C6, winter dominates the narration. Each claim contains eight checkable details. Exact matches fall to four and then three. Shifted details reach two and then three. Cold, hunger, lice and sleeplessness multiply. The composite report confirms snow and supply difficulty in general terms. It cannot confirm whose socks froze or who shared coffee. Those unverifiable details are not decorative filler. They explain endurance, resentment and solidarity. A purely operational history would miss why men kept functioning. A purely experiential history might miss why the position mattered.\n\nThe middle claims also expose the gravitational pull of Monte Castello. Failed attacks in November and December blur into the successful February assault. The veteran compresses waiting, withdrawal and renewed advance. His sequence makes emotional sense. Suffering seeks a victorious ending. The report separates each attempt with dates and boundaries. Correction is essential for operational truth. Yet compression itself documents how memory repairs humiliation. Portelli's lesson becomes concrete here [3]. The shifted detail points toward meaning, not merely malfunction. Students should annotate both the correct date and the narrative merger.\n\nC7 and C8 move toward heavier combat. Exact agreement stays at three details in each claim. Shifted details rise to four in C8. Sensory details reach five in both claims. Only one comrade is named in each. Emotion terms climb as death enters the story. The report records artillery support and casualty totals. It does not record the sound a man made when hit. Testimony fills that silence, sometimes unbearably. Verification becomes ethically delicate at this point. Asking for proof can sound like accusing the survivor. The audit therefore separates checking a detail from doubting a person.\n\nNumbers clarify the gradient without flattening it. Across all ninety-seven checkable details, thirty-eight are exact. That gives an overall exact agreement rate of 39.2 percent. Thirty-six details are shifted, or 37.1 percent. Twenty-three details remain unverifiable, or 23.7 percent. The first half reaches 61.9 percent exact agreement. The second half reaches only 21.8 percent. Shifted details rise from 21.4 percent to 49.1 percent. The interview does not simply deteriorate. It changes subject, stakes and narrative function. Topic explains part of the numerical fall.\n\nSensory density tells the complementary story. The first six claims contain twenty sensory details. That averages 3.33 sensory details per claim. The last six contain thirty-four sensory details. That averages 5.67 sensory details per claim. Emotion terms rise from seven to twenty-two. Their average climbs from 1.17 to 3.67 per claim. Named comrades fall from thirteen to three. Their average drops from 2.17 to 0.50 per claim. As bodily and emotional presence intensifies, social naming recedes. The dead may become too many, too painful or too sacred to list.\n\nThat disappearance of names deserves special attention. Early claims name friends who joke, share food and write letters. Late claims often say the boys, everyone or nobody. Collective words can protect the narrator from reopening each loss. They can also reflect commemorative language learned later. Winter shows how war remembrance organises grief through public forms [12]. Public forms honour sacrifice while sometimes anonymising intimacy. A casualty list restores names without restoring relationships. Testimony restores relationships while sometimes losing names. The historian needs both restorations. Neither source alone returns a whole person.\n\nC9 and C10 concern Montese and the final advance. Each claim has nine checkable details and two exact matches. Shifted details number four and five respectively. Streets, houses and surrendering soldiers merge across days. The report fixes the sequence more reliably. Testimony conveys urban fear and sudden quiet more reliably. A wrong street name should be corrected in a footnote. A remembered silence after firing should not be discarded. Different details carry different evidentiary strengths. Claim-level coding prevents one error from contaminating every sentence. It also prevents one vivid truth from canonising every date.\n\nC11 and C12 turn toward surrender and homecoming. Exact matches fall to one detail in each claim. Shifted details reach five and six. Sensory details peak at seven in both claims. Emotion terms reach four and five. No comrade is named. The veteran remembers bells, wine, tears and an empty place at table. The composite report ends with prisoners, vehicles and route clearance. Both endings are true to their genres. One closes an operation. The other opens a lifetime of aftermath. Comparing them reveals why archives feel cold and interviews feel warm.\n\nThe report must also be audited, not merely used as ruler. Its timings may reflect when headquarters received information. Its casualty totals may lag behind aid stations. Its word objective may hide a failed patrol. Its silence about fear reflects genre, not absence of fear. Its silence about Brazilian nurses and support troops reflects command priorities. Testimony can expose those institutional blind spots. Conversely, testimony may borrow heroic phrases from later ceremonies. It may omit shameful episodes that reports accidentally preserve. Reciprocal auditing is therefore the central rule. Each source interrogates the other, and neither receives immunity.\n\nFor classroom use, students should mark claims in four colours. Exact details receive one colour, shifted details another. Unverifiable details receive a third, meaning-bearing displacements a fourth. Students then write two sentences for every shifted detail. The first sentence states the correction and its evidence. The second sentence explains a plausible memory process. Plausible must remain labelled as interpretation, not diagnosis. Students should never psychoanalyse a real veteran from a transcript alone. They can discuss compression, rehearsal, commemoration and topic change. Those processes are observable in sources. Inner motives usually are not.\n\nConsider a shifted date beside an exact place. The veteran places a patrol two days late. He nevertheless names the correct bridge and farmhouse. A reliability score would average those outcomes into mush. Claim coding preserves the difference. Spatial memory may remain anchored by bodily movement. Calendar memory may depend on documents he never saw. Soldiers often knew dawn, rain and orders better than dates. Headquarters knew dates because clerks maintained them. Each source is strongest where its production process was strongest. That principle generalises far beyond the FEB.\n\nThe composite gradient also warns against averaging whole lives. A veteran may be precise about embarkation and vague about surrender. Another may remember combat clearly and forget training entirely. Age alone predicts neither pattern. Rehearsal, trauma, documents and audience intervene. Some men kept diaries or annotated photographs. Others avoided every reunion and newspaper. Interviewing survivors seventy years later adds selection bias. The living are not a random sample of the division. Their health, class and family support shape availability. Any real study must state that survivorship filter plainly.\n\nFinally, the audit changes how quotations should be published. A vivid sentence should not float without date or context. Editors should state when the interview occurred. They should identify the interviewer and setting when known. They should mark corrections without mocking the narrator. They should avoid splicing separate answers into false continuity. They should preserve uncertainty words such as perhaps and I think. Removing hedges makes memory sound more certain than it was. Ethical quotation is therefore also accurate quotation. The reader deserves the seams.\n\nConsider next an exact date beside a missing motive. The report fixes an attack at dawn. It does not explain why men advanced despite exhaustion. Testimony mentions a sergeant sharing cigarettes and joking. That small scene may explain cohesion better than doctrine. It cannot be verified from the operations record. Calling it unverifiable is technically correct and historically insufficient. Students should seek letters, memoirs or another witness. Until then, they should label the scene as testimony-only evidence. Testimony-only does not mean unusable. It means the claim carries one visible support.\n\nItalian civilians expose another limit in both sources. The report may call a village cleared or occupied. Testimony may remember soup, gestures and a borrowed blanket. Neither vocabulary captures civilian fear under shellfire. Italian municipal records and oral histories could restore that perspective. Liberation meant different things to liberators and inhabitants. Gratitude and resentment could coexist in one household. A Brazilian-centred audit should acknowledge its partial viewpoint. Otherwise national pride quietly becomes the measure of truth. Widening the archive is an ethical as well as evidentiary move.\n\nNurses and support troops similarly disturb the heroic frame. A rifleman may remember evacuation through pain and morphine. A nurse may remember triage, shortages and repeated names. The report may reduce both experiences to casualty flow. Comparing their testimonies would reveal institutional position. Rank, gender and task shape what each witness could see. No single veteran speaks for the whole FEB. The composite narrator is deliberately one infantryman. His limits are part of the lesson. Students should ask which Brazilian voices remain outside the interview room.\n\nWeather deserves the same double reading. The report notes rain, snow or poor visibility for operations. Testimony remembers soaked blankets and boots that never dried. Meteorological fact becomes bodily duration in memory. A single rainy night can expand across several remembered days. That expansion is a shifted detail with experiential truth. Correction should restore the calendar without mocking the expansion. Students can annotate both layers in different colours. The exercise teaches that duration is historical evidence too. Armies move through weather, but bodies endure it."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit FEB veteran testimony seventy years after Italy against a military report. The method separated twelve invented composite claims into checkable details. It coded exact, shifted and unverifiable details across the interview sequence. It also counted sensory details, named comrades and emotion terms. The results show exact agreement falling from 61.9 percent to 21.8 percent. Shifted details rise from 21.4 percent to 49.1 percent. Bodily detail and feeling intensify as personal naming fades from view. That pattern is the article's central finding.\n\nThe conclusion is not that old testimony fails. The conclusion is that testimony changes function as topic and stakes change. Early claims report embarkation, training and companions with documentary precision. Late claims carry cold, fear, loss and homecoming with bodily precision. A military report reverses those strengths. It fixes objectives and timings while thinning human experience. Reading only the report produces operations without endurance. Reading only testimony produces endurance without reliable chronology. Historical understanding needs the friction between both records.\n\nThe contribution is a transparent audit framework for history education. Students test every claim without treating the report as neutral truth. They correct dates and places while explaining meaningful displacement. They distinguish unverifiable from false and disagreement from deceit. They also audit institutional silence inside official prose. That discipline honours pracinhas better than uncritical celebration does. It takes their words seriously enough to examine them. It also takes documents seriously enough to question them. Respect and criticism belong together.\n\nSeventy years is therefore not only a problem of decay. It is also a source of knowledge about survival and remembrance. The veteran remembers Italy through homecoming, neglect, ceremonies and ageing. Those later layers shape which details remain exact. They also reveal what Brazilian society asked him to carry. A careful audit keeps event, memory and commemoration distinct. Then it shows how they continually reshape one another. That is the historical lesson inside the gradient. Evidence becomes stronger when its limits are named.\n\nThe framework has clear limits. Twelve invented claims cannot describe real FEB memory. One composite report cannot represent every archival genre. Coding categories simplify speech that often resists categories. Percentages summarise decisions, not natural quantities. Those limits are acceptable because the purpose is methodological. The article demonstrates an audit, not a census of veterans. Real research would need consent, provenance and archival comparison. It would also need Italian and Brazilian records in dialogue. Composite teaching must never masquerade as that research.\n\nFor students, the lasting habit is simple to state. Break the story into claims before judging the storyteller. Ask what each source was built to record. Correct what evidence can correct. Preserve what only testimony can carry. Explain displacement without inventing motives. Name silence without forcing it to confess. Those habits serve every historical topic, not only war. They turn reverence into inquiry and suspicion into method. They also return the pracinha to history as a person. A person can err, remember, grieve and still tell truth.\n\nFuture work could apply the protocol to authorised interviews. Researchers should compare claims about one operation across witnesses. They should track how the same narrator speaks over time. They should include nurses, support troops and Italian civilians. They should publish codebooks beside interpretations. They should return transcripts to families where agreements require it. Such care would strengthen both scholarship and public trust. It would also preserve voices now rapidly disappearing. Urgency must not excuse haste or extraction. Dying witnesses deserve more rigour, not less.\n\nTeachers can assess the audit without rewarding theatrical certainty. A strong answer quotes a claim and names its coding. It shows the report detail used for comparison. It explains one shifted detail through an observable process. It also states what remains unverifiable and why that matters. Weak answers merely declare memory unreliable or documents cold. The rubric therefore rewards separation, comparison and restraint. Those virtues transfer to photographs, newspapers and family stories. They also prepare students for archives beyond the classroom. Historical literacy becomes a practice, not a slogan recited before examinations."
+    }
+  ],
+  "references": [
+    {
+      "authors": "McCann, F. D.",
+      "year": 2018,
+      "title": "Brazil and the United States during World War II and Its Aftermath: Negotiating Alliance and Balancing Giants",
+      "source": "Palgrave Macmillan",
+      "database": "springer nature",
+      "source_site": "https://link.springer.com/",
+      "url": "https://link.springer.com/book/10.1007/978-3-319-92910-1",
+      "doi": "10.1007/978-3-319-92910-1"
+    },
+    {
+      "authors": "Thompson, P.; Bornat, J.",
+      "year": 2017,
+      "title": "The Voice of the Past: Oral History",
+      "source": "Oxford University Press",
+      "database": "oxford academic",
+      "source_site": "https://academic.oup.com/",
+      "url": "https://academic.oup.com/"
+    },
+    {
+      "authors": "Portelli, A.",
+      "year": 1991,
+      "title": "The Death of Luigi Trastulli and Other Stories: Form and Meaning in Oral History",
+      "source": "State University of New York Press",
+      "database": "jstor",
+      "source_site": "https://www.jstor.org/",
+      "url": "https://www.jstor.org/"
+    },
+    {
+      "authors": "Abrams, L.",
+      "year": 2016,
+      "title": "Oral History Theory",
+      "source": "Routledge",
+      "database": "taylor francis",
+      "source_site": "https://www.tandfonline.com/",
+      "url": "https://www.tandfonline.com/"
+    },
+    {
+      "authors": "Ritchie, D. A.",
+      "year": 2015,
+      "title": "Doing Oral History",
+      "source": "Oxford University Press",
+      "database": "oxford academic",
+      "source_site": "https://academic.oup.com/",
+      "url": "https://academic.oup.com/"
+    },
+    {
+      "authors": "Halbwachs, M.",
+      "year": 1992,
+      "title": "On Collective Memory",
+      "source": "University of Chicago Press",
+      "database": "project muse",
+      "source_site": "https://muse.jhu.edu/",
+      "url": "https://muse.jhu.edu/"
+    },
+    {
+      "authors": "Nora, P.",
+      "year": 1989,
+      "title": "Between Memory and History: Les Lieux de Memoire",
+      "source": "Representations",
+      "database": "jstor",
+      "source_site": "https://www.jstor.org/",
+      "url": "https://www.jstor.org/stable/2928520",
+      "doi": "10.2307/2928520"
+    },
+    {
+      "authors": "Thomson, A.",
+      "year": 1994,
+      "title": "Anzac Memories: Living with the Legend",
+      "source": "Oxford University Press",
+      "database": "historical abstracts",
+      "source_site": "https://www.ebsco.com/",
+      "url": "https://www.ebsco.com/"
+    },
+    {
+      "authors": "Barone, J.",
+      "year": 2013,
+      "title": "1942: O Brasil e Sua Guerra Quase Desconhecida",
+      "source": "Nova Fronteira",
+      "database": "america history and life",
+      "source_site": "https://www.ebsco.com/",
+      "url": "https://www.ebsco.com/"
+    },
+    {
+      "authors": "Bonalume Neto, R.",
+      "year": 1995,
+      "title": "A Nossa Segunda Guerra: Os Brasileiros em Combate, 1942-1945",
+      "source": "Expressao e Cultura",
+      "database": "historical abstracts",
+      "source_site": "https://www.ebsco.com/",
+      "url": "https://www.ebsco.com/"
+    },
+    {
+      "authors": "Lochery, N.",
+      "year": 2014,
+      "title": "Brazil: The Fortunes of War",
+      "source": "Basic Books",
+      "database": "historical abstracts",
+      "source_site": "https://www.ebsco.com/",
+      "url": "https://www.ebsco.com/"
+    },
+    {
+      "authors": "Winter, J.",
+      "year": 2006,
+      "title": "Remembering War: The Great War Between Memory and History in the Twentieth Century",
+      "source": "Yale University Press",
+      "database": "project muse",
+      "source_site": "https://muse.jhu.edu/",
+      "url": "https://muse.jhu.edu/"
+    }
+  ]
+}
