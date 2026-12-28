@@ -2,22 +2,22 @@
   "approved": [],
   "rejected": [
     {
-      "file": "petrobras-refining-distribution-monopoly-practice-1954-1964.json",
+      "file": "bndes-development-financing-industrialisation-brazil-1952-1964.json",
       "reasons": [
-        "already published as Dragonfly-F8uhAiGkDEh8; redundant inbox copy removed"
+        "already published as Dragonfly-nQvTLb0BhE3w; redundant inbox copy removed"
       ]
     },
     {
-      "file": "sudene-northeast-development-planning-furtado-brazil-1959-1964.json",
+      "file": "correios-telegrafos-postal-telegraph-integration-brazil-1931-1960.json",
       "reasons": [
-        "already published as Dragonfly-Fgm1TjYqvuQV; redundant inbox copy removed"
+        "already published as Dragonfly-JrcB1yT8moqQ; redundant inbox copy removed"
       ]
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 98919,
+  "batch_inbox_bytes": 98946,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
