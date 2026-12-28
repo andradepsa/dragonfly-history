@@ -2,16 +2,16 @@
   "approved": [],
   "rejected": [
     {
-      "file": "haber-bosch-ammonia-synthesis-1909-1913-nitrogen-food-explosives.json",
+      "file": "baruch-plan-1946-international-control-atomic-energy-veto.json",
       "reasons": [
-        "already published as Dragonfly-dvsb8ZQeXYd0; redundant inbox copy removed"
+        "already published as Dragonfly-ZHxYC55sIFVm; redundant inbox copy removed"
       ]
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 47142,
+  "batch_inbox_bytes": 47518,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
