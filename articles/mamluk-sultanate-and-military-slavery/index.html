@@ -1,1 +1,14 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Removed after review — Dragonfly Journal of History</title></head><body><h1>Removed after review</h1><p>This article was removed from the Dragonfly Journal of History after re-validation under the current quality funnel (TOP 17) on 2026-12-26. Its identifier Dragonfly-mXz76ZrapTds continues to resolve to this notice.</p><p><a href="../../">Dragonfly Journal of History</a></p></body></html>
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Removed after review — Dragonfly Journal of History</title></head><body><h1>Removed after review</h1><p>This article was removed from the Dragonfly Journal of History after re-validation under the current quality funnel (TOP 17) on 2026-12-26. Its identifier Dragonfly-mXz76ZrapTds continues to resolve to this notice.</p><p><a href="../../">Dragonfly Journal of History</a></p><script>/* Dragonfly link fix (Paulo 2026-12-27): so links, interface intacta. */
+(function(){var re=/(https?:\/\/[^\s<>"']+)/g;
+document.querySelectorAll('.refs li').forEach(function(li){if(li.firstChild&&li.firstChild.nodeType===3&&!/^\s/.test(li.firstChild.textContent))li.insertBefore(document.createTextNode(' '),li.firstChild);});
+var w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{acceptNode:function(n){var p=n.parentElement;if(!p||p.closest('a,script,style,code,pre'))return NodeFilter.FILTER_REJECT;return /https?:\/\//.test(n.textContent)?NodeFilter.FILTER_ACCEPT:NodeFilter.FILTER_REJECT;}});
+var nodes=[];while(w.nextNode())nodes.push(w.currentNode);
+nodes.forEach(function(n){var t=n.textContent,f=document.createDocumentFragment(),last=0,m;re.lastIndex=0;
+while((m=re.exec(t))){var url=m[1],trail='';while(url&&/[.,;:!?]$/.test(url)){trail=url.slice(-1)+trail;url=url.slice(0,-1);}
+if(m.index>last)f.appendChild(document.createTextNode(t.slice(last,m.index)));
+var a=document.createElement('a');a.href=url;a.rel='noopener';a.textContent=url;a.style.overflowWrap='anywhere';f.appendChild(a);
+if(trail)f.appendChild(document.createTextNode(trail));last=m.index+m[1].length;}
+if(last<t.length)f.appendChild(document.createTextNode(t.slice(last)));n.parentNode.replaceChild(f,n);});
+document.querySelectorAll('a[href^="http"]').forEach(function(a){a.style.overflowWrap='anywhere';});})();
+</script>
+</body></html>
