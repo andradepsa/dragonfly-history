@@ -1,41 +1,46 @@
 {
-  "approved": [],
+  "approved": [
+    {
+      "slug": "medieval-castles-siege-warfare-fortification-lords",
+      "title": "Medieval Castles and Siege Warfare: Fortification, Lordship and the Cost of Conquest",
+      "discipline": "History",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T11:30:00Z",
+      "published_long": "22 December 2026, 11:30 UTC (GMT)",
+      "abstract": "The objective of this review is to explain how medieval castles and siege warfare joined fortification, lordship and the cost of conquest. The method compares chronicles, building accounts, standing remains and modern studies of sieges, garrisons and military technology. The main result is that castles were residences, administrative centres and symbols as well as fortresses, while sieges tested supply and loyalty more than walls alone. Evidence shows that stone keeps, curtain walls, towers and gatehouses raised the price of attack, and that blockade, mining and artillery answered them. The conclusion is that castle warfare shaped landscapes and lordship because control of fortified places organised territory, justice and revenue. This contribution links military history to social power and the built environment. Attention falls on lords, garrisons, engineers, miners, townspeople and peasants who built, supplied or suffered sieges. The argument also recognises that many castles saw little fighting yet structured everyday authority. Throughout, fortifications are treated as evidence of power, cost and negotiation rather than as romantic ruins.",
+      "keywords": [
+        "medieval castles",
+        "siege warfare",
+        "fortification",
+        "lordship",
+        "military history"
+      ],
+      "code": "Z8f4P0v3dkBL"
+    }
+  ],
   "rejected": [
     {
-      "file": "curriculum-standards-history-wars-debates-identity-inclusion-and-curriculum-choices.json",
+      "file": "gazeta-rio-janeiro-court-press-censorship-1808-1821.json",
       "reasons": [
-        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)",
-        "abstract too similar to published 'bandeirantes-interior-expansion-expeditions-development-dictatorship-and-democratization' (abstract similarity 0.60, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)",
+        "theme already published or too similar to published 'samba-schools-rio-carnival-official-parade-1928-1935' title 'From Deixa Falar to the Official Parade: Samba Schools in Rio de Janeiro, 1928-1935' (title word overlap 40%/24%, must be under 40%; shared words: ['de', 'janeiro', 'official', 'rio']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "theme already published or too similar to published 'portuguese-court-transfer-rio-1808' title '1808: When the Portuguese Court Crossed the Atlantic to Rio' (title word overlap 43%/21%, must be under 40%; shared words: ['1808', 'court', 'rio']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "abstract too similar to published 'austrian-state-treaty-1955-neutrality-occupation-end' (abstract similarity 0.50, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: curriculum-standards-history-wars-debates-identity-inclusion-and-curriculum-choices | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'bandeirantes-interior-expansion-expeditions-development-dictatorship-and-democratization' (abstract similarity 0.60, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "early-modern-cartography-mercator-projections-confession-print-and-political-authority.json",
-      "reasons": [
-        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[4]', '[5]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)",
-        "abstract too similar to published 'napoleonic-code-legal-export-revolution-reform-and-counter-revolution' (abstract similarity 0.60, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: early-modern-cartography-mercator-projections-confession-print-and-political-authority | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[4]', '[5]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'napoleonic-code-legal-export-revolution-reform-and-counter-revolution' (abstract similarity 0.60, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "mongol-yuan-census-taxation-household-registers.json",
-      "reasons": [
-        "already published as Dragonfly-KLuOppeZ6YYf; redundant inbox copy removed"
-      ]
-    },
-    {
-      "file": "viking-age-york-urban-crafts-coinage-settlement.json",
-      "reasons": [
-        "already published as Dragonfly-Zq1UeQyLshjN; redundant inbox copy removed"
-      ]
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: gazeta-rio-janeiro-court-press-censorship-1808-1821 | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)\n2. theme already published or too similar to published 'samba-schools-rio-carnival-official-parade-1928-1935' title 'From Deixa Falar to the Official Parade: Samba Schools in Rio de Janeiro, 1928-1935' (title word overlap 40%/24%, must be under 40%; shared words: ['de', 'janeiro', 'official', 'rio']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n3. theme already published or too similar to published 'portuguese-court-transfer-rio-1808' title '1808: When the Portuguese Court Crossed the Atlantic to Rio' (title word overlap 43%/21%, must be under 40%; shared words: ['1808', 'court', 'rio']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n4. abstract too similar to published 'austrian-state-treaty-1955-neutrality-occupation-end' (abstract similarity 0.50, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 194393,
+  "batch_inbox_bytes": 92409,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-Z8f4P0v3dkBL"
+  ]
 }
