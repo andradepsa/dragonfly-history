@@ -1,43 +1,25 @@
 {
-  "approved": [
-    {
-      "slug": "commercial-whaling-moratorium-1986-international-whaling-commission",
-      "title": "The Commercial Whaling Moratorium of 1986 and the Whaling Commission",
-      "discipline": "History",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T11:41:00Z",
-      "published_long": "22 December 2026, 11:41 UTC (GMT)",
-      "abstract": "The objective of this article is to explain how the commercial whaling moratorium adopted for 1986 by the International Whaling Commission transformed whale conservation, science and ocean governance. The method compares catch statistics, commission debates, campaign media, legal disputes and population science, distinguishing commercial, scientific and aboriginal subsistence whaling under changing norms. The main result is that the moratorium halted most commercial whaling and aided several recoveries, while objections, scientific permits and sovereignty claims kept conflict alive. The conclusion is that the 1986 moratorium shows environmental norms reshaping international law through science, media and ethics, without ending disputes over use, culture and authority. Attention falls on International Whaling Commission delegates, whaling fleet owners and the institutions that claimed authority over commercial whaling moratorium. The argument connects whale stock assessment with conservation against sustainable use, showing how material conditions shaped political choices. Chronology matters because decisions taken around 1960 constrained options available to later generations of reformers. Geography matters equally, since Antarctic whaling grounds and North Atlantic coasts experienced change at different speeds and intensities. This contribution extends historical understanding by joining evidence about commission catch statistics to debates on governance and inequality.",
-      "keywords": [
-        "whaling moratorium",
-        "international whaling commission",
-        "whale conservation",
-        "1986",
-        "ocean governance"
-      ],
-      "code": "Uhu7IKEBpSHi"
-    }
-  ],
+  "approved": [],
   "rejected": [
     {
-      "file": "banff-national-park-canada-1885-railway-tourism-indigenous-exclusion.json",
+      "file": "dasp-administrative-reform-merit-civil-service-brazil-1938-1945.json",
       "reasons": [
-        "theme already published or too similar to published 'yellowstone-national-park-1872-conservation-indigenous-homelands-tourism' title 'Yellowstone National Park in 1872: Conservation, Indigenous Homelands and Federal Tourism' (title word overlap 44%/29%, must be under 40%; shared words: ['indigenous', 'national', 'park', 'tourism']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: banff-national-park-canada-1885-railway-tourism-indigenous-exclusion | discipline: History | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'yellowstone-national-park-1872-conservation-indigenous-homelands-tourism' title 'Yellowstone National Park in 1872: Conservation, Indigenous Homelands and Federal Tourism' (title word overlap 44%/29%, must be under 40%; shared words: ['indigenous', 'national', 'park', 'tourism']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+        "already published as Dragonfly-LEYnIeRLG5Yp; redundant inbox copy removed"
+      ]
+    },
+    {
+      "file": "tribunal-de-contas-uniao-audit-public-accounts-brazil-1893-1946.json",
+      "reasons": [
+        "already published as Dragonfly-BIzcVoiBaLk9; redundant inbox copy removed"
+      ]
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 96856,
+  "batch_inbox_bytes": 101088,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-Uhu7IKEBpSHi"
-  ]
+  "code_check": []
 }
