@@ -1,23 +1,10 @@
 {
   "approved": [],
-  "rejected": [
-    {
-      "file": "dasp-administrative-reform-merit-civil-service-brazil-1938-1945.json",
-      "reasons": [
-        "already published as Dragonfly-LEYnIeRLG5Yp; redundant inbox copy removed"
-      ]
-    },
-    {
-      "file": "tribunal-de-contas-uniao-audit-public-accounts-brazil-1893-1946.json",
-      "reasons": [
-        "already published as Dragonfly-BIzcVoiBaLk9; redundant inbox copy removed"
-      ]
-    }
-  ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 101088,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
