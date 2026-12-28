@@ -1,0 +1,226 @@
+{
+  "abstract": "The objective of this study is to explain why state tontines flourished in France yet repeatedly disappointed in England between 1689 and 1789. A tontine pooled subscribers' capital and paid income to survivors, so each death raised the share of those still living. The method is comparative historical analysis of issue design, pricing, alternatives, and fiscal institutions in the two monarchies. Evidence from economic history shows that French tontines often offered attractive returns, divided nominees into age classes, and raised large sums for war. English issues, by contrast, competed with generous life annuities and increasingly liquid funded debt. Results show that the survivor mechanism was neither inherently fraudulent nor inherently efficient. Its success depended on price, credibility, administration, and the menu of other securities. The conclusion is that tontines reveal public credit as a contest over trust in future payments. Therefore they contribute a precise case of financial innovation whose fate was decided by institutions around the contract, not by novelty alone.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "declarations": {
+    "author_contributions": "The author conceived the study, reviewed the literature, performed the analysis, and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources cited are published works listed in the references. No new dataset was created.",
+    "ethics": "This historical study uses published secondary literature and printed sources only. No human participants, personal data, or restricted archives were involved.",
+    "funding": "No external funding supported this research.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "History",
+  "equations": [
+    "I_t = F / N_t",
+    "E = p \\times I_t",
+    "C = F \\times T"
+  ],
+  "keywords": [
+    "tontines",
+    "public credit",
+    "life annuities",
+    "France",
+    "England",
+    "financial revolution"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-27T02:33:33Z",
+  "references": [
+    {
+      "authors": "Weir, David R.",
+      "database": "cambridge university press",
+      "doi": "10.1017/S0022050700009692",
+      "source": "The Journal of Economic History",
+      "title": "Tontines, Public Finance, and Revolution in France and England, 1688-1789",
+      "url": "https://www.cambridge.org/core/journals/journal-of-economic-history",
+      "year": 1989
+    },
+    {
+      "authors": "Milevsky, Moshe A.",
+      "database": "cambridge university press",
+      "doi": "",
+      "source": "Cambridge University Press",
+      "title": "King William's Tontine: Why the Retirement Annuity of the Future Should Resemble Its Past",
+      "url": "https://www.cambridge.org/core/search?q=King+Williams+Tontine+Milevsky",
+      "year": 2015
+    },
+    {
+      "authors": "Clark, Geoffrey",
+      "database": "manchester university press",
+      "doi": "",
+      "source": "Manchester University Press",
+      "title": "Betting on Lives: The Culture of Life Insurance in England, 1695-1775",
+      "url": "https://manchesteruniversitypress.co.uk/search/?q=Betting+on+Lives+Clark",
+      "year": 1999
+    },
+    {
+      "authors": "Dickson, P. G. M.",
+      "database": "springer",
+      "doi": "",
+      "source": "Macmillan",
+      "title": "The Financial Revolution in England: A Study in the Development of Public Credit, 1688-1756",
+      "url": "https://link.springer.com/search?query=Financial+Revolution+in+England+Dickson",
+      "year": 1967
+    },
+    {
+      "authors": "Brewer, John",
+      "database": "taylor francis",
+      "doi": "",
+      "source": "Routledge",
+      "title": "The Sinews of Power: War, Money and the English State, 1688-1783",
+      "url": "https://www.routledge.com/search?kw=The+Sinews+of+Power+Brewer",
+      "year": 1989
+    },
+    {
+      "authors": "Stasavage, David",
+      "database": "princeton university press",
+      "doi": "",
+      "source": "Princeton University Press",
+      "title": "States of Credit: Size, Power, and the Development of European Polities",
+      "url": "https://press.princeton.edu/search?q=States+of+Credit+Stasavage",
+      "year": 2011
+    },
+    {
+      "authors": "Velde, Francois R. and Weir, David R.",
+      "database": "cambridge university press",
+      "doi": "10.1017/S0022050700011460",
+      "source": "The Journal of Economic History",
+      "title": "The Financial Market and Government Debt Policy in France, 1746-1793",
+      "url": "https://www.cambridge.org/core/journals/journal-of-economic-history",
+      "year": 1992
+    },
+    {
+      "authors": "Levy, Jonathan",
+      "database": "harvard university press",
+      "doi": "",
+      "source": "Harvard University Press",
+      "title": "Freaks of Fortune: The Emerging World of Capitalism and Risk in America",
+      "url": "https://www.hup.harvard.edu/search?q=Freaks+of+Fortune+Levy",
+      "year": 2012
+    },
+    {
+      "authors": "Haueter, Niels Viggo and Jones, Geoffrey (eds.)",
+      "database": "oxford academic",
+      "doi": "",
+      "source": "Oxford University Press",
+      "title": "Managing Risk in Reinsurance: From City Fires to Global Warming",
+      "url": "https://academic.oup.com/search-results?q=Managing+Risk+in+Reinsurance+Haueter+Jones",
+      "year": 2017
+    },
+    {
+      "authors": "Levy, Jonathan",
+      "database": "penguin random house",
+      "doi": "",
+      "source": "Random House",
+      "title": "Ages of American Capitalism: A History of the United States",
+      "url": "https://www.penguinrandomhouse.com/search/Ages+of+American+Capitalism+Levy",
+      "year": 2021
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A tontine turns mortality into a payment rule. Subscribers contribute capital to a common fund. The fund pays a fixed total income to the group. When a nominee dies, that share does not return to the state at once. Instead, survivors divide the same income among fewer people. The last survivors may receive many times their first payment. Lorenzo de Tonti, an Italian banker advising Cardinal Mazarin, proposed such a scheme to the French crown in the 1650s. The Parlement of Paris rejected the plan, partly because its cost was hard to calculate. Yet the idea returned when war finance pressed both France and England. France issued its first national tontine in 1689. England followed in 1693, during war with Louis XIV. The contrast that followed is the problem of this article. Why did a contract associated with gambling on death raise large sums in one monarchy and struggle in the other? David Weir's comparative study remains the essential starting point [1]. Moshe Milevsky's history of King William's tontine adds financial detail and human texture [2].\n\nThe English issue of 1693 sought one million pounds. Subscribers paid one hundred pounds for a share and named a nominee, often a child expected to live long. The fund promised ten per cent for seven years and seven per cent thereafter, divided among survivors. When only seven nominees remained, payments were capped rather than rising without limit. In the event, the scheme raised only about one hundred and eight thousand pounds. Subscribers could convert into a fourteen per cent life annuity, which many found more attractive. The failure is instructive because England was not financially primitive. In 1694 the Bank of England was chartered after offering a large loan to the government. Parliament, taxation, and funded debt were creating a new credit system. The tontine failed inside a rapidly improving market, not outside one. Geoffrey Clark shows how eagerly early modern Britons priced lives and bought annuities [3]. They rejected this contract, not the idea of income for life.\n\nFrance presents the opposite pattern. French tontines were issued repeatedly across the eighteenth century. They divided nominees into age classes, so children did not compete directly with the elderly. Subscribers often bought multiple shares and chose young, healthy nominees. Some issues raised far more than first sought, including the great tontine of 1759 during the Seven Years' War. Weir estimates that France raised roughly nine times as much through tontines as Britain [1]. That success did not mean French public finance was healthier overall. It may mean the crown offered generous terms because other borrowing channels were weaker or more politically constrained. A popular loan can still be an expensive loan. The tontine therefore poses a double question. What made subscribers willing to buy, and what did their willingness cost the state over decades of survivor payments?\n\nThis article argues that design and alternatives explain the divergence better than national character. French issues priced the gamble attractively and sorted nominees by age. English issues were paired with alternatives that exposed their poor value. Institutions mattered because subscribers had to trust payments across wars, ministries, and changes of monarch. Administration mattered because the state needed proof of life and death for thousands of nominees. The contribution is to treat the tontine as a priced contract inside a fiscal system, not as a curiosity. It extends the financial revolution literature by showing why one innovation could thrive under a supposedly backward regime and fail under a supposedly advanced one [4][5]. Novelty alone did not decide the outcome. Price, credibility, and substitutes did.\n\nWar supplied the immediate pressure in both countries. The Nine Years' War forced William III and Louis XIV to find money beyond ordinary revenue. Armies, navies, subsidies, and fortifications consumed cash before taxes could be collected. Borrowing bridged the gap between campaign seasons and fiscal years. Yet lenders had memories. They recalled forced conversions, reduced interest, and payments in depreciated coin. A new contract therefore had to solve a credibility problem as well as a cash problem. The tontine promised a distinctive reward for patience. It asked subscribers to wait while mortality thinned the pool. That waiting suited families planning for children and bankers assembling long-lived nominees. It suited ministers who needed capital now and could defer the heaviest payments. The same feature that made the contract attractive also made its true cost easy to underestimate [1][4].\n\nThe human choice of nominee deserves attention from the start. Parents might name a healthy daughter, expecting female longevity and careful upbringing to improve survival. Investors without suitable children could buy shares on nominees supplied through networks. Bankers in Geneva became skilled at identifying children from families and places associated with long life. Such practices can sound cold, but they reveal how information markets formed around the contract. Baptismal records, family reputation, and local knowledge acquired financial value. A child's body became collateral for a stream of state payments. That transformation is central to the tontine's history. It joined intimate hopes for a child's survival to the fiscal needs of competing monarchies [2][3].\n\nThe dates 1689 and 1789 frame more than a century of experiment. The first date marks France's first national tontine at the start of a long war era. The second marks England's last state tontine on the eve of the French Revolution. Between them, both monarchies fought repeated wars and searched for lenders. They also developed banks, markets, lotteries, annuities, and funded debts. The tontine therefore competed with a growing menu of fiscal instruments. Its history cannot be told as an isolated invention. It rose where the menu was thin or expensive and faded where better dishes appeared. That comparative frame keeps attention on opportunity cost. Every subscriber who bought a tontine share declined another use for the same capital [1][4]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Public credit rests on a promise stretched across time. A ruler receives money now and pledges taxes later. Lenders ask whether the pledge will survive war, succession, inflation, and political temptation. P. G. M. Dickson's classic account of England's financial revolution traces the growth of funded debt, transferable securities, and specialised institutions after 1688 [4]. John Brewer's fiscal-military state explains how taxation and borrowing supported British power [5]. David Stasavage adds that representative institutions and creditor coordination shaped the cost of sovereign borrowing in Europe [6]. These works warn against a simple contrast between absolutist France and constitutional England. Both states taxed, borrowed, defaulted in various ways, and learned by experiment. The tontine sat inside that learning process. It offered lenders a return linked to survival rather than to a fixed maturity date.\n\nLife annuities provide the closest comparison. In a simple life annuity, the state pays income until the nominee dies, then keeps the capital. The buyer accepts mortality risk in exchange for a higher income than a perpetual bond might offer. Clark's Betting on Lives shows a culture fascinated by longevity, chance, and calculation [3]. A tontine modifies the annuity by transferring a dead nominee's income to survivors. That transfer creates a lottery-like tail. Most subscribers die before the pool shrinks dramatically. A few long-lived nominees collect very large payments late in life. The expected value can be fair while the distribution feels like a gamble. Milevsky stresses this mixture of insurance, investment, and longevity lottery [2]. The emotional appeal of outliving the pool should not be dismissed. Neither should it replace arithmetic. Subscribers compared the tontine with annuities and bonds available at the same moment [1].\n\nAge classification was the key design response to adverse selection. If all nominees compete in one pool, subscribers choose the healthiest children they can find. Older nominees have little chance of reaching the lucrative final years. France divided many tontines into classes by age, with separate income for each class. That made the contract more intelligible across generations. It also encouraged families and bankers to search for robust young nominees, including girls from healthy regions. Genevan bankers later became famous for assembling nominee lists for French finance. The practice looks macabre, but it followed the contract's logic. When payment depends on survival, information about health becomes an asset. François Velde and David Weir show how French debt policy and markets adapted to such incentives in the eighteenth century [7]. Design created behaviour, and behaviour then raised administrative and political costs.\n\nTheories of financial innovation often stress novelty, networks, and trust. Jonathan Levy's Freaks of Fortune shows how risk instruments reorganise responsibility and imagination in a society [8]. A tontine did more than raise money. It made subscribers interested in the deaths of strangers within their class. Critics found that interest morally disturbing. Defenders replied that every life annuity gains from early death, only less visibly. The survivor rule made the gain explicit and personal. That visibility may have limited English demand, especially when respectable alternatives existed. In France, generous pricing could overcome moral unease. Haueter and Jones remind historians that risk institutions survive by renegotiating legitimacy after crises [9]. Tontines eventually lost legitimacy in several settings, including American insurance markets a century later. Their eighteenth-century history already contained that tension between clever pooling and public suspicion.\n\nA final theoretical point concerns fiscal illusion. A tontine brings capital immediately, while its heaviest payments may fall decades later. Ministers facing war can therefore borrow against the longevity of children not yet grown. If pricing is too generous, the state buys present cash with an expensive future tail. If pricing is too mean, subscribers refuse and the loan fails publicly. Weir's calculations show French tontines often offered premiums over alternatives, especially for older investors [1]. English tontines were barely fair even for young nominees and poor beside the paired annuity. The same instrument thus expressed opposite fiscal positions. France paid up for funds. England, with improving alternatives, did not need to pay up and often would not. Success in raising money is therefore not proof of efficiency. It may be proof of need.\n\nCredibility theory adds another layer. A state that can commit to payment borrows cheaply; a state that cannot must offer higher returns or special inducements. Stasavage argues that the organisation of creditors and representative bodies shaped commitment in early modern Europe [6]. England after 1688 developed parliamentary taxation and a market for transferable debt. France relied more heavily on venal offices, tax farmers, privileged corporations, and negotiated loans. Those contrasts are real but incomplete. French subscribers still bought tontines in large numbers, which shows that commitment could be purchased issue by issue. English subscribers refused tontines while buying other securities, which shows that commitment alone did not sell a badly priced contract. Credibility set the background price of trust. Contract design decided whether a particular offer cleared the market.\n\nBehavioural considerations also matter, provided they are not used as a lazy explanation. People overweight small chances of a large prize and enjoy stories of last survivors. A tontine offered both a respectable income and a lottery tail. That combination could attract buyers who would reject a plain annuity at the same expected value. Clark's evidence on betting, insurance, and calculation shows a society comfortable mixing prudence with chance [3]. Levy likewise shows risk instruments shaping imagination, not merely allocating money [8]. Yet behavioural appeal cannot explain the Franco-English divergence by itself. English buyers also liked lotteries. French buyers also calculated. The difference lay in how much each state paid for the behavioural premium. France paid generously; England tried to obtain it cheaply and failed.\n\nGender and family strategy form a quieter part of the theory. Nominees were often young girls because female mortality after childhood could be lower and because families sought provision for daughters. A tontine share could function as dowry, maintenance, or old-age security if the nominee lived. That household purpose complicates any portrait of subscribers as mere speculators. It also complicates the moral critique. Parents were not simply betting against strangers; they were trying to secure a child's future in a world without pensions. The state, meanwhile, converted family prudence into war finance. Public credit thus rested partly on private care. When payments later swelled for elderly survivors, they rewarded endurance that families had hoped for decades earlier [2][3].\n\nA related concept is duration. A tontine's payments could last as long as the longest-lived nominee, potentially eighty years or more. That duration exceeded the life of ministers, monarchs, and sometimes regimes. Long duration can be valuable to families seeking provision across generations. It is dangerous for states that cannot forecast mortality, prices, or politics. Modern pension design still struggles with that mismatch. Eighteenth-century governments had fewer tools to hedge it. They could cap final payments, divide age classes, or stop issuing new tontines. They could not easily buy back the tail once sold. Duration therefore turned a wartime loan into an intergenerational obligation. The youngest nominees, chosen for health, embodied a claim on taxpayers not yet born [2][6]."
+    },
+    {
+      "title": "Method",
+      "text": "The method is comparative historical analysis built from published scholarship and issue terms. France and England are compared across five dimensions: price relative to alternatives, age classification, sums sought and raised, administrative burden, and institutional credibility. Weir supplies the core comparative data and return calculations [1]. Milevsky reconstructs the English 1693 scheme and its nominee logic in detail [2]. Clark explains the annuity culture against which subscribers judged offers [3]. Dickson, Brewer, and Stasavage frame public credit, taxation, and creditor politics [4][5][6]. Velde and Weir illuminate French debt markets and policy choices [7]. Levy and Haueter and Jones provide broader accounts of risk, legitimacy, and institutional change [8][9]. Levy's later synthesis of American capitalism is used only to caution against treating financial forms as timeless [10].\n\nThree analytical steps follow. First, the article reconstructs the contract mechanics: contribution, nominee, survivor redistribution, cap, and reversion to the state. Second, it compares each tontine with the alternative security offered beside it. That comparison is crucial because subscribers did not judge in a vacuum. Third, it asks what repeated issuance or abandonment reveals about fiscal capacity. A single failed loan might reflect timing or war news. A pattern across a century reveals structure. France issued tontines from 1689 to the 1760s, with the last great era before the Revolution. England tried in 1693, again in the 1740s and 1750s with poor results, and finally in 1789. The chronology itself is evidence. Institutions learn, and subscribers remember.\n\nLimits are substantial. Surviving nominee lists are incomplete, and ages or health were not recorded to modern standards. Return calculations depend on mortality assumptions that contemporaries did not share. Livres and pounds cannot be compared by a single exchange rate across a century of war and reform. The article therefore emphasises ratios, sequences, and relative pricing rather than spurious exact totals. Where Weir gives estimates, they are treated as estimates. Scenario arithmetic in the results uses round numbers to show survivor mechanics. It does not claim to recover a particular subscriber's return. Moral criticism is treated as historical evidence about legitimacy, not as proof that participants were irrational. People can enjoy a gamble and still compare prices shrewdly.\n\nTerminology also needs precision. Subscriber and nominee were not always the same person. A parent, banker, or investor could buy a share on a child's life. Beneficiary rights could be assigned, divided, or held through intermediaries. Age class meant a subgroup whose income stayed within that cohort. Funded debt means long-term government borrowing backed by assigned taxes, not short-term floating obligations. These distinctions matter because the tontine joined family strategy, banking networks, and state finance in one instrument. A child nominee was both a loved person and a financial asset. That dual status explains much of the fascination and unease surrounding the contract [2][3].\n\nSource criticism shapes the comparison. Weir's article is powerful because it reconstructs returns rather than merely narrating issues [1]. Milevsky adds actuarial reasoning and the afterlife of the idea [2]. Both must work with incomplete mortality knowledge. Contemporaries lacked modern life tables for the relevant populations, and subscribers selected nominees precisely to beat average mortality. Any calculation using general population mortality will therefore misprice a selected pool. The article treats return estimates as comparative guides. They show French generosity and English meanness relative to alternatives. They do not prove that every subscriber earned a particular rate. That restraint is important in financial history, where elegant arithmetic can hide fragile inputs.\n\nA further methodological choice is to follow failure as seriously as success. Failed English issues reveal the menu of substitutes and the limits of state persuasion. Successful French issues reveal fiscal need and distribution networks. Abandonment after 1789 reveals changing legitimacy and the rise of other debt forms. Each outcome is evidence. The comparison also avoids treating France as a single unchanging regime. The monarchy of Louis XIV, the regency, Louis XV, and Louis XVI faced different debts and political constraints. England likewise changed from William III to the consolidated fund era. Periodisation matters because a contract launched in 1693 entered a different market from one proposed in 1759 or 1789. Institutions moved, and the tontine's relative appeal moved with them [4][7].\n\nThe article also distinguishes popularity from welfare. A loan can sell because terms are generous to buyers and costly to taxpayers. It can fail because terms protect taxpayers but attract no buyers. Judging a tontine only by subscription totals would mistake fiscal desperation for success. Judging only by eventual cost would ignore the wartime need that prompted borrowing. The method therefore asks three questions together. Did the issue raise money when needed? What did it cost over its full life? Who received payments and who bore taxes? Those questions prevent a one-sided verdict. France often succeeded on the first question and paid heavily on the second. England failed on the first and developed cheaper channels for the third [1][5]."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The first result is mechanical. Survivor redistribution creates rising income without new state money. Suppose one thousand nominees share ten thousand pounds a year. Each receives ten pounds while all live. When half die, five hundred survivors receive twenty pounds each. When one hundred remain, each receives one hundred pounds. When ten remain, each receives one thousand pounds, unless a cap intervenes. The state pays the same total until the pool ends or the cap binds. That constancy attracted governments because annual cost was predictable. It attracted subscribers because the tail promised a fortune for longevity. Yet expected value depends on survival probabilities. A young nominee has a better chance of reaching the lucrative stage. An old nominee in a mixed pool subsidises the young. Age classes reduced that subsidy by separating cohorts. French design therefore widened the market. English reliance on a single pool in 1693 narrowed it [1][2].\n\nThe second result concerns relative price. In England in 1693, the alternative fourteen per cent life annuity dominated the tontine for many buyers. Why accept uncertain survivor income when the state offered a high fixed income for life? The tontine raised about one tenth of its target, and conversion terms softened the failure. Later English attempts also faced strong substitutes. By the mid-eighteenth century, consolidated annuities and other funded securities offered liquidity and familiarity. A tontine share tied to a nominee's survival was harder to value and transfer. Investors who wanted safety bought consols. Investors who wanted longevity income bought annuities. The tontine fell between stools. Its failure thus signals market development, not financial backwardness. Dickson and Brewer help explain why the English state could borrow through other channels [4][5]. A government with good alternatives need not bribe subscribers with a survivor lottery.\n\nFrance shows the reverse. French tontines often paid more than comparable alternatives, especially for older nominees within their classes. Subscribers responded, sometimes buying several shares per nominee. The 1759 issue raised about forty-seven million livres, exceeding its initial aim. War demand made the crown willing to pay for immediacy. Age classes and banker networks helped distribute the loan beyond a narrow court circle. Yet generosity stored up cost. Long-lived nominees continued to draw rising incomes for decades. The state had sold a claim on future taxes whose final expense depended on mortality. Velde and Weir show French officials learning to manage a complex debt stock under pressure [7]. The tontine was part of that complexity. It solved a wartime cash problem by creating a long administrative tail.\n\nAdministration forms the third result. A perpetual bond needs a register of holders and payment dates. A tontine needs proof that each nominee still lives. Certificates, parish records, notaries, and local officials all became part of public finance. Fraud could take the form of concealing a death to keep collecting. Delay could deprive survivors of increases they were owed. As pools aged, small numbers of very old nominees received conspicuous sums. Newspapers and officials watched the last survivors as curiosities. The English 1693 pool lasted into the late eighteenth century, long after the war that prompted it. Such longevity made the contract a living archive. It also reminded taxpayers that past ministers had pledged future revenue. Stasavage's account of creditor coordination helps explain why credibility required more than a clever formula [6]. Payment machinery had to be trusted every year.\n\nThe fourth result is political. Tontines distributed state payments to a identifiable set of families and investors. In France, that could bind elites and bourgeois subscribers to the monarchy's survival. It could also create resentment when privileged nominees collected large incomes while taxes rose. During the Revolution, assignat inflation and debt restructuring destroyed many expectations. The old tontine world collapsed with the fiscal order that sustained it. In England, failure pushed the state toward securities held more broadly and traded more easily. That path supported a different politics of debt, with Parliament, the Bank, and a market in funds. Neither path was simply virtuous. French success bought time at high cost. English failure accompanied a system that could borrow heavily for war through other means. Brewer's fiscal-military state was powerful because taxation and credit reinforced each other [5].\n\nCounterarguments deserve weight. One says French subscribers were merely gamblers seduced by the survivor tail. Gambling appeal existed, but Weir's return evidence shows many bought a genuinely attractive price [1]. Another says English investors were too rational for tontines. Clark's work refutes that caricature: Britons bought annuities, lotteries, and speculative shares with enthusiasm [3]. They rejected particular terms, not chance itself. A third says absolutism let France force loans. Coercion and privilege mattered in French finance, yet tontine subscription still required willing buyers and banker distribution. A fourth says tontines disappeared because mortality tables improved. Better calculation mattered, but substitutes and legitimacy mattered as much. Once states could sell liquid perpetual debt cheaply, the survivor contract lost its fiscal purpose.\n\nThe later American episode confirms the legitimacy problem in a different setting. In the late nineteenth century, deferred-dividend tontine insurance became a major product in the United States. Policyholders who lapsed or died forfeited value to survivors, enriching insurers and persistent policyholders. Investigations, notably Armstrong in New York in 1906, helped end the practice. That episode is not the subject here, but it shows a recurring pattern. Survivor pooling can mobilise savings powerfully. It also creates opaque forfeitures and suspicion that the house profits from death and lapse. Levy's history of risk captures why such arrangements provoke moral as well as financial debate [8]. The eighteenth-century state tontine was more transparent than its American insurance cousin. Still, both joined longevity, forfeiture, and trust in one contract.\n\nFor modern policy, the lesson is not to revive tontines uncritically. Pooled longevity products can protect retirees against outliving savings at lower cost than guaranteed annuities. Milevsky argues that a modern, fairly priced tontine could resemble its past in useful ways [2]. The historical record adds conditions. Pricing must be transparent, age pooling must be fair, administration must prove survival without humiliation, and substitutes must be compared honestly. Above all, the sponsor must be credible across decades. France and England teach that the contract is only the visible tip of a fiscal system. Beneath it lie taxes, registers, courts, banks, and beliefs about whether promises will be kept [6][9].\n\nDistribution networks explain part of the French scale. Notaries, bankers, tax officials, and provincial elites could place shares among clients who trusted local intermediaries. A subscriber in Lyon or Geneva did not need to judge Parisian finance alone. The intermediary's reputation bridged distance. Genevan bankers in particular combined nominee selection, subscription management, and payment collection. Their expertise lowered transaction costs for both crown and investor. It also concentrated knowledge about longevity in private hands. The state bought distribution and information from networks it did not control. Velde and Weir's account of French debt policy shows a monarchy negotiating with markets rather than simply commanding them [7]. The tontine's success therefore reflects financial intermediation, not only royal authority.\n\nEnglish distribution faced a different ecology. London's market offered Bank stock, East India stock, annuities, lottery tickets, and government securities with growing liquidity. A broker could compare yields quickly. In that environment, an illiquid survivor claim needed a clear premium. The 1693 terms did not supply it beside the fourteen per cent annuity. Later proposals met investors accustomed to transferable funds. Liquidity itself had value because a holder could sell before death, war, or family need. A tontine share could be assigned, but valuation depended on nominee age and pool survival. That complexity narrowed the resale market. Financial innovation thus competed on convenience as well as return. The tontine lost partly because it was hard to price at a glance [1][4].\n\nFiscal accounting reveals another contrast. A perpetual annuity at a known rate lets officials forecast annual charge and plan redemption. A tontine fixes total annual payment but leaves duration uncertain. If nominees die quickly, the state gains. If selected children live into their eighties and nineties, payments continue far beyond ministerial horizons. Selection made the second outcome more likely than naive mortality suggested. Bankers chose robust nominees, and families protected the children on whom income depended. The state thus faced adverse selection built into distribution. French generosity compounded the problem by encouraging multiple shares on the best lives. What looked like successful borrowing in a war year became a pension obligation for a generation. Weir's long view captures that transformation from loan to legacy [1].\n\nThe Revolutionary ending should not be read backward as inevitable failure. French tontines functioned for a century and paid many subscribers. Their destruction came through a general fiscal and monetary revolution, not through the survivor mechanism alone. Assignats, debt liquidation, and the repudiation of old privileges changed every creditor's position. Holders of other royal securities also suffered. To blame the tontine for Revolutionary default would confuse contract risk with regime risk. Conversely, English tontine failure did not prevent later British debt crises or suspensions in other forms. Each system carried vulnerabilities. France concentrated promises in negotiated, privileged, and long-tailed forms. Britain concentrated them in marketable funds whose prices could fall sharply. The comparison is between kinds of fragility, not between fragility and safety [5][6].\n\nMoral language in contemporary criticism also needs interpretation. Critics called tontines unnatural because survivors profited from deaths. That charge had force, yet it applied in muted form to every life annuity and pension pool. The difference was visibility. A tontine named the pool and made each death an increase for identifiable others. Modern pension funds pool longevity without asking members to watch rivals die. Anonymity and professional management soften the moral edge. Eighteenth-century subscribers could know their class, nominee, and rising payment. The contract therefore exposed the arithmetic of mortality to public view. Discomfort with that exposure contributed to later abandonment, especially when alternatives made the exposure unnecessary. Legitimacy is not decoration on finance; it affects demand [8][9].\n\nThese results also revise the idea of a single financial revolution. England's revolution is often told through Parliament, the Bank, and funded debt. France's path is told through absolutism, privilege, and eventual collapse. Tontines complicate both stories. The supposedly advanced market rejected an instrument that the supposedly backward monarchy used extensively. That rejection was itself a sign of development because substitutes were strong. French use was a sign of both ingenuity and constraint because the crown paid for funds it could not raise as cheaply elsewhere. Innovation therefore has no fixed political meaning. Its meaning depends on price, alternatives, and the institutions that must honour it. Levy's later work warns against reading financial forms as stages in a simple progress narrative [10]. The tontine is a clear case for that warning."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this study was to explain why state tontines flourished in France yet disappointed in England between 1689 and 1789. The method compared issue design, pricing, alternatives, administration, and credibility across the two monarchies. Evidence shows that French tontines divided nominees into age classes and often offered attractive returns. They raised large sums for war, including about forty-seven million livres in 1759. English issues competed with generous life annuities and increasingly liquid funded debt. The 1693 scheme raised only about one tenth of its million-pound target. Results therefore reject national character as the main explanation. Survivor pooling succeeded when price compensated for uncertainty and when the state needed funds enough to pay that price. It failed when substitutes offered better value with simpler rights. Administration and legitimacy also mattered, because proof of life, fraud control, and moral unease followed every pool for decades. Tontines therefore reveal public credit as a contest over trust in future payments, waged through contract design. Therefore they contribute a precise case of financial innovation decided by institutions around the contract. A clever mechanism cannot overcome poor pricing or strong alternatives. Conversely, an expensive mechanism can flourish when a government needs cash and subscribers believe they will be paid. The last survivor collecting a swollen income was not merely lucky. That payment recorded a century of taxes, registers, wars, and promises kept or broken.\n\nThe comparison finally speaks to retirement policy without offering a simple blueprint. Modern societies face longevity risk as populations age and guaranteed pensions strain sponsors. Pooling can share that risk more cheaply than individual saving or fully guaranteed annuities. The tontine idea returns in proposals for pooled annuity funds and deferred survivor benefits. History suggests design conditions for any revival. Entry ages must be pooled fairly, fees and forfeitures must be transparent, and payments must not depend on opaque sponsor discretion. Participants need protection against inflation and against the sponsor's failure. They also need a story they can accept about profiting from others' deaths. Eighteenth-century France and England show that pricing and legitimacy decide adoption. A mathematically fair pool can still fail if buyers prefer simpler promises.\n\nThere is also a lesson about state capacity. Raising money is only the first act of public credit. The state must register rights, verify survival, pay on time, and resist temptation to rewrite terms. Those mundane capacities determine whether innovation becomes trust or resentment. France built enough capacity to run tontines for decades, at a price. England built capacity for marketable debt and therefore needed tontines less. Both achievements were real. Neither guaranteed justice in who paid taxes or who received payments. Financial history should keep those questions together. A loan can be successful, expensive, legitimate, and regressive at the same time. The tontine was often all four.\n\nThe last survivors of eighteenth-century pools thus carry more than curiosity value. Their swollen incomes recorded childhood selection, family hope, banker networks, wartime need, and the credibility of crowns. When they died, the contract closed and the capital reverted to the state. What remained was a lesson in institutional design. Survivor pooling works when the price is right, the pool is fair, and the sponsor is trusted. It fails when substitutes are better or when the moral cost becomes visible without compensation. That lesson outlived the monarchies that first sold tontines. It remains the standard by which any modern revival should be judged.\n\nThat standard also clarifies the modern revival debate. A pooled longevity product should not be judged only by lower cost than a guaranteed annuity. It must show who bears investment risk, inflation risk, and the risk of living far beyond expectation. It must explain forfeiture in language a buyer can understand before signing. It must survive the sponsor's commercial or political failure. Historical tontines failed or flourished on exactly those points, even when their arithmetic was sound. Trust is not an extra feature added after design. Trust is the product. France bought trust with generous terms and banker networks. England already had trust in other securities and refused to overpay for a survivor tail. The contrast remains the clearest lesson of the century."
+    }
+  ],
+  "slug": "state-tontines-france-england-survivor-annuities-public-credit-1689-1789",
+  "tables": [
+    {
+      "caption": "Table 1. Contrasting tontine outcomes in France and England. Source: synthesis of Weir 1989 and Milevsky 2015.",
+      "headers": [
+        "Feature",
+        "France",
+        "England",
+        "Implication"
+      ],
+      "rows": [
+        [
+          "First national issue",
+          "1689",
+          "1693",
+          "Similar wartime pressure"
+        ],
+        [
+          "Age classes",
+          "Common",
+          "Absent in 1693",
+          "France widened market"
+        ],
+        [
+          "Relative price",
+          "Often generous",
+          "Poor beside annuity",
+          "Substitutes decided"
+        ],
+        [
+          "Scale",
+          "Repeated large issues",
+          "Small or failed issues",
+          "Need versus alternatives"
+        ],
+        [
+          "Legacy",
+          "Long costly tail",
+          "Funded debt path",
+          "Different credit politics"
+        ]
+      ],
+      "source": "Synthesis of the cited comparative literature."
+    },
+    {
+      "caption": "Table 2. Survivor mechanics in a simple pool. Source: illustrative calculation by the author.",
+      "headers": [
+        "Survivors",
+        "Total income",
+        "Income each",
+        "Reading"
+      ],
+      "rows": [
+        [
+          "1000",
+          "10000",
+          "10",
+          "Initial pool"
+        ],
+        [
+          "500",
+          "10000",
+          "20",
+          "Half have died"
+        ],
+        [
+          "100",
+          "10000",
+          "100",
+          "Tail begins"
+        ],
+        [
+          "10",
+          "10000",
+          "1000",
+          "Cap may bind"
+        ]
+      ],
+      "source": "Illustrative arithmetic, not a historical issue."
+    }
+  ],
+  "title": "Betting on Survivors: State Tontines and Public Credit in France and England, 1689-1789"
+}
