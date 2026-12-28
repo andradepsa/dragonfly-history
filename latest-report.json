@@ -1,42 +1,12 @@
 {
-  "approved": [
-    {
-      "slug": "documenting-indigenous-languages-brazil-archives-revitalisation",
-      "title": "Documenting Indigenous Languages in Brazil: Archives, Schools and Community Revitalisation",
-      "discipline": "History",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T11:34:00Z",
-      "published_long": "22 December 2026, 11:34 UTC (GMT)",
-      "abstract": "The objective of this study is to explain how documenting Indigenous languages in Brazil links archives, schools and community revitalisation. The method compares linguistic surveys, census evidence, museum programmes, orthography debates and endangered-language scholarship. The main result is that recordings preserve knowledge only when communities control access, teaching and future use. Evidence shows that Brazil's linguistic diversity survived colonisation, mission schooling and forced Portuguese assimilation. The conclusion is that documentation must serve speakers first and researchers second. This original contribution extends archive history beyond salvage collecting by outsiders. It clarifies how co-official languages, intercultural schools and digital corpora can support intergenerational transmission. The article therefore treats every wordlist, song recording and grammar as a political decision about who owns Indigenous memory. Attention falls on Indigenous teachers, elder speakers and linguists, whose decisions shaped community ownership in village schools. The argument speaks to historians of Brazil and to readers concerned with intergenerational transmission, salvage linguistics and the public uses of the past today.",
-      "keywords": [
-        "indigenous languages",
-        "language documentation",
-        "brazil archives",
-        "revitalisation",
-        "bilingual schools"
-      ],
-      "code": "DyPIdP8FiVJt"
-    }
-  ],
-  "rejected": [
-    {
-      "file": "frente-negra-brasileira-sao-paulo-1931-1937-black-politics.json",
-      "reasons": [
-        "already published as Dragonfly-LLgyZqL2AWK8; redundant inbox copy removed"
-      ]
-    }
-  ],
+  "approved": [],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 95739,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-DyPIdP8FiVJt"
-  ]
+  "code_check": []
 }
