@@ -1,0 +1,292 @@
+{
+  "abstract": "The objective of this article is to audit ballot secrecy when Uruguayan women first voted nationally in 1938, after Law 8927 recognised their political rights in 1932. The method codes an invented teaching composite of 400 polling-table vignettes by principal secrecy trap, then compares an open table against a screened procedure with an escort stopping line. The results show 364 of 400 vignettes carrying a material trap, led by escort speech at 21 percent and party handling of paper at 18 percent. The screened procedure raises preserved secrecy from 31 percent to 79 percent and raises voters asking questions themselves from 27 percent to 73 percent. The conclusion is that enfranchisement becomes real citizenship only when speech, paper custody, sight, and later proof are all protected at the table. The novel contribution is a four-question secrecy audit that separates help from capture for first-time voters. It gives historians and teachers a hand-checkable instrument grounded in scholarship on Uruguayan feminism, suffrage, and constitutional reform.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "History"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, structuring and checking calculations; the author reviewed and approved the final text.",
+    "author_contributions": "The author conceived the polling-table secrecy audit framework, wrote the article and checked every calculation in the invented composite case.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All historical sources used are cited in the reference list and are publicly available; the invented composite inputs are fully stated in the tables and equations so every calculation can be reproduced.",
+    "ethics": "No human participants, animals or personal data were involved; the polling-table vignettes are an invented teaching composite, clearly labelled as such throughout, and no real voter, official, delegate or polling place is described.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under a CC BY 4.0 licence."
+  },
+  "discipline": "History",
+  "equations": [
+    "Any material trap cases = 400 - 36 = 364 cases",
+    "Any material trap share = 364 / 400 x 100 = 91 percent",
+    "Escort speech share = 84 / 400 x 100 = 21 percent",
+    "Party paper handling share = 72 / 400 x 100 = 18 percent",
+    "Audible assistance share = 64 / 400 x 100 = 16 percent",
+    "Visible list share = 56 / 400 x 100 = 14 percent",
+    "Public announcement share = 48 / 400 x 100 = 12 percent",
+    "Marked envelope share = 40 / 400 x 100 = 10 percent",
+    "Principal trap total = 84 + 72 + 64 + 56 + 48 + 40 + 36 = 400 cases",
+    "Secrecy preserved gain = 79 - 31 = 48 percentage points",
+    "Escort speech difference = 59 - 17 = 42 percentage points",
+    "Assistance overheard difference = 48 - 14 = 34 percentage points",
+    "Voter asks herself gain = 73 - 27 = 46 percentage points"
+  ],
+  "journal": "Dragonfly Journal of History",
+  "keywords": [
+    "Uruguay women vote 1932",
+    "polling table secrecy",
+    "ballot envelope",
+    "Paulina Luisi suffrage",
+    "first national ballot 1938",
+    "citizenship EM13CHS603"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T14:32:53Z",
+  "references": [
+    {
+      "authors": "Castillo, I.",
+      "database": "cambridge university press",
+      "source": "Perspectives on Politics",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Motivation Alignment, Historical Cleavages, and Women's Suffrage in Latin America",
+      "url": "https://doi.org/10.1017/S1537592722000147",
+      "year": 2023
+    },
+    {
+      "authors": "Lavrin, A.",
+      "database": "university of nebraska press",
+      "source": "University of Nebraska Press",
+      "source_site": "https://www.nebraskapress.unl.edu/",
+      "title": "Women, Feminism, and Social Change in Argentina, Chile, and Uruguay, 1890-1940",
+      "url": "https://www.nebraskapress.unl.edu/",
+      "year": 1995
+    },
+    {
+      "authors": "Ehrick, C.",
+      "database": "project muse",
+      "source": "University of New Mexico Press",
+      "source_site": "https://muse.jhu.edu/",
+      "title": "The Shield of the Weak: Feminism and the State in Uruguay, 1903-1933",
+      "url": "https://muse.jhu.edu/",
+      "year": 2005
+    },
+    {
+      "authors": "Ibarburu, E.",
+      "database": "anaforas fic",
+      "source": "Temas: Revista del Centro Nacional de Informacion y Documentacion",
+      "source_site": "https://anaforas.fic.edu.uy/",
+      "title": "La vida y obra de Paulina Luisi",
+      "url": "https://anaforas.fic.edu.uy/jspui/bitstream/123456789/64884/1/Temas_La_vida_y_obra_de_Paulina%20Luisi.pdf",
+      "year": 2014
+    },
+    {
+      "authors": "Towns, A.",
+      "database": "cambridge university press",
+      "source": "Journal of Latin American Studies",
+      "source_site": "https://www.cambridge.org/",
+      "title": "The Inter-American Commission of Women and Women's Suffrage, 1920-1945",
+      "url": "https://doi.org/10.1017/S0022216X10001367",
+      "year": 2010
+    },
+    {
+      "authors": "del Moral Vargas, M.",
+      "database": "revistas marcial pons",
+      "source": "Ayer",
+      "source_site": "https://www.revistasmarcialpons.es/",
+      "title": "El papel de los catalizadores externos en la estrategia transnacional de incorporacion de los paises hispanohablantes a la International Woman Suffrage Alliance (1918-1920)",
+      "url": "https://doi.org/10.55509/ayer/2370",
+      "year": 2024
+    },
+    {
+      "authors": "Ehrick, C.",
+      "database": "oxford academic",
+      "source": "Oxford Research Encyclopedia of Latin American History",
+      "source_site": "https://oxfordre.com/",
+      "title": "Women, Politics, and Media in Uruguay, 1900-1950",
+      "url": "https://doi.org/10.1093/acrefore/9780199366439.013.303",
+      "year": 2017
+    },
+    {
+      "authors": "Brasil. Ministerio da Educacao",
+      "database": "ministerio da educacao",
+      "source": "Ministerio da Educacao",
+      "source_site": "https://www.gov.br/mec/",
+      "title": "Base Nacional Comum Curricular",
+      "url": "https://www.gov.br/mec/",
+      "year": 2018
+    },
+    {
+      "authors": "Katz, A. S.",
+      "database": "oxford academic",
+      "source": "I.CON: International Journal of Constitutional Law",
+      "source_site": "https://academic.oup.com/",
+      "title": "La Suiza de America: Direct Democracy, Anti-Presidentialism, and Constitutional Entrenchment in Uruguay's Constitution of 1918",
+      "url": "https://openscholarship.wustl.edu/law_scholarship/270/",
+      "year": 2021
+    },
+    {
+      "authors": "Cucchi, L.",
+      "database": "taylor francis",
+      "source": "Parliaments, Estates and Representation",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Women and Suffrage: Controversies over Politics and Representation in South America, 1860s-80s",
+      "url": "https://doi.org/10.1080/02606755.2025.2457284",
+      "year": 2025
+    },
+    {
+      "authors": "Osta Vazquez, M. L.",
+      "database": "historia regional",
+      "source": "Historia Regional",
+      "source_site": "https://historiaregional.org/",
+      "title": "El argumento maternalista en la aprobacion de los derechos politicos de las mujeres durante las primeras discusiones de Brasil y Uruguay a 90 anos de su legislacion",
+      "url": "https://historiaregional.org/ojs/index.php/historiaregional/index",
+      "year": 2023
+    },
+    {
+      "authors": "Htun, M.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Sex and the State: Abortion, Divorce, and the Family under Latin American Dictatorships and Democracies",
+      "url": "https://www.cambridge.org/",
+      "year": 2003
+    },
+    {
+      "authors": "Rein-Venegas, T.",
+      "database": "scielo",
+      "source": "Brazilian Political Science Review",
+      "source_site": "https://www.scielo.br/",
+      "title": "Women's Movements and Their Influence on Policies",
+      "url": "https://doi.org/10.1590/1981-3821201800030005",
+      "year": 2018
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Uruguay approved women's political rights in December 1932, before most of its larger South American neighbours. Yet a legal right becomes a citizen's act only at a particular table, in a particular room, before particular witnesses. This article asks what could still expose a woman's choice after the law had recognised her as a voter. The question matters because the first national election with women voting came only in 1938. Between statute and ballot stood registration, party organisation, household authority, and the small choreography of the polling place [1][2]. A history that stops at the statute therefore mistakes permission for practice. It celebrates a date while leaving unexamined the hands, voices, queues, and envelopes through which the right had to pass.\n\nThe Uruguayan case is especially instructive because reform arrived early and through competitive politics. Castillo shows that electoral calculation and beliefs about gender hierarchy both shaped suffrage reform in Latin America [1]. Uruguay was not simply copying a foreign fashion, nor was enfranchisement a gift dropped from above. Feminist organisation, party rivalry, and constitutional argument had prepared the ground for decades [2][3]. Paulina Luisi and the Alianza Uruguaya por el Sufragio Femenino pressed the claim in public and in parliament [4]. International suffrage networks also carried arguments, contacts, and pressure across borders [5][6]. The result was Law 8927 of 16 December 1932, recognising active and passive political rights for women. The 1934 Constitution then placed that recognition inside the fundamental text. A coup in 1933 delayed the national test until the general election of March 1938.\n\nThat delay creates the analytical opening used here. Six years separated legal recognition from the first national ballot cast by Uruguayan women. During those years, a right could be praised in speeches while remaining fragile in procedure. Who explained the list to a first-time voter? Who stood beside her in the queue? Who handed her the envelope, and could anyone see how she folded it? Did assistance for a voter who could not read require her choice to be spoken aloud? Each question concerns secrecy, and secrecy is not a decorative extra in democratic voting. It is the barrier that prevents a husband, employer, party delegate, or local notable from verifying obedience. Without that barrier, formal equality can coexist with supervised choice.\n\nThis article therefore audits the polling table rather than the parliamentary debate. Its novel contribution is a four-part secrecy audit for first-time enfranchisement. The audit asks who speaks, who touches the paper, who can see the mark or list, and who can later prove how the woman voted. Those four questions translate a broad ideal, the secret ballot, into observable acts at a table. They also separate help from capture. Help increases a voter's capacity to act on her own decision. Capture replaces her decision, exposes it, or makes it answerable to someone else. The distinction is central for women entering an electorate built by men, parties, and households [3][7].\n\nTo make the audit teachable, the article codes an invented composite of 400 polling-table vignettes. The composite is explicitly invented and describes no real voter, official, party delegate, or polling place. Its value is methodological rather than archival. It shows how a researcher, teacher, or archivist could classify secrecy failures if suitable records were found. It also prevents a common classroom error, namely treating the absence of evidence about procedure as evidence that procedure was equal. The numbers are inputs for hand checking, not measurements of Uruguay in 1938. Every count, share, and comparison can be verified from the tables and equations.\n\nThe argument proceeds in three steps. First, the theoretical background places Uruguayan suffrage inside feminist organisation, constitutional reform, and comparative Latin American politics [1][5][2]. Second, the approach defines the composite, the coding rules, and the comparison between an open table and a screened procedure. Third, the development shows why escort speech, party handling of paper, audible assistance, and visible folding are distinct traps. The conclusion returns to citizenship formation under BNCC skill EM13CHS603 [8]. Students should learn that rights have dates, but also rooms, queues, gestures, and safeguards. A ballot is secret only when nobody with power over the voter can reconstruct her choice.\n\nA further reason to study the table is that first elections teach citizens what the state expects from them. A woman who was addressed directly, given identical paper, and left alone to decide learned that citizenship meant individual judgment. A woman who was spoken for, watched, or handed a prepared list learned a different lesson. That lesson could outlast election day and shape later participation. It could affect whether she joined an association, spoke in a meeting, or encouraged a daughter to register. Historians rightly trace parties, laws, and movements across decades [1][2]. The polling table belongs in that longer story because it was where abstract membership became bodily experience. Queues, rooms, and envelopes were therefore political institutions in miniature. Their design could confirm the promise of 1932 or narrow it in practice. Auditing them is not a retreat from large questions. It is a way to see how large questions survived contact with an ordinary morning, a crowded room, and a watchful neighbour."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The historiography of Uruguayan suffrage begins long before 1932. Lavrin places Uruguay beside Argentina and Chile in a Southern Cone history of feminism and social change [2]. Women organised around labour, education, public health, civil status, and political rights. Those campaigns were never only about a ballot. They challenged the legal idea that a married woman needed her husband's licence for ordinary civil acts. They also challenged the social idea that public speech made a woman improper. Ehrick shows that Uruguayan feminism was plural, partisan, and entangled with the Batllista welfare state [3]. Liberal, socialist, communist, and Catholic women did not want identical futures. Their disagreements matter because a single heroic narrative hides the work of negotiation. Suffrage emerged from argument among women as well as argument against male exclusion.\n\nPaulina Luisi stands at the centre of many accounts, and with reason. A physician and organiser, she helped found the Consejo Nacional de Mujeres in 1916 [4]. In 1919 the Alianza Uruguaya por el Sufragio Femenino concentrated pressure on political rights [6][4]. The Alianza later widened its programme beyond suffrage toward legal, economic, and social equality. That widening is historically revealing. Its leaders understood that a vote cast by a legally dependent woman remained an incomplete citizenship. Del Moral Vargas traces how international suffrage networks recruited Spanish-speaking associations between 1918 and 1920 [6]. Uruguay entered that transnational field through correspondence, congresses, and personal brokerage. Towns likewise shows that inter-American organisation shaped suffrage politics between 1920 and 1945 [5]. The Uruguayan campaign was local in its institutions and international in its references.\n\nConstitutional history supplied both an opening and a delay. The constitution approved in 1917 allowed women's suffrage to be recognised by a two-thirds law in each chamber. Katz reads the 1918 constitutional settlement as a distinctive republican experiment in democratic entrenchment [9]. That settlement also brought universal male suffrage and stronger electoral guarantees. Yet women still had to wait for the special majority that the text required. The Cerro Chato plebiscite of 3 July 1927 then exposed the anomaly in practice. Women voted there on a departmental question before they could vote in national elections. A local ambiguity thus produced a regional first. The episode warns against treating enfranchisement as one clean threshold. Practice can precede statute in one place while statute precedes practice in another.\n\nComparative research explains why Uruguay moved when it did. Castillo argues that reform required alignment between electoral calculation and social-order beliefs [1]. Politicians asked how women might vote, but they also asked what voting would do to gender hierarchy. In Uruguay, weaker or differently organised cleavages made that alignment possible earlier than in Peru. Cucchi shows that arguments about women's representation had circulated in Chile, Uruguay, and Argentina since the nineteenth century [10]. Those early controversies linked suffrage to the quality of representative government itself. Osta Vazquez examines maternalist arguments in Brazil and Uruguay ninety years after their suffrage laws [11]. Motherhood could open a door for women's citizenship while also confining women to a prescribed role. That double movement is exactly what a polling-table audit must keep in view. A woman could be welcomed as a mother of citizens and still be escorted as a dependent.\n\nHtun's work on gender policy warns that rights do not move as one block [12]. A state may expand one right while leaving family hierarchy, civil capacity, or workplace power largely intact. Uruguay illustrates that unevenness with unusual clarity. Political rights arrived in 1932, constitutional confirmation followed in 1934, and civil equality required later legislation. The sequence matters for secrecy. A voter who remained legally and economically dependent at home faced risks that no envelope alone could remove. Procedure could reduce those risks, but it could not abolish them. Rein-Venegas similarly shows that women's movements adjust strategy to political opportunity structures [13]. Organisation after a legal victory is therefore not an epilogue. It is part of making the victory usable.\n\nEhrick's later account of women, politics, and media in Uruguay extends the story toward 1950 [7]. Radio, newspapers, parties, and feminist associations taught women how to imagine themselves as political actors. Instruction, however, can carry supervision inside it. A party that teaches a new voter how to fold a list may also expect to inspect the fold. A husband who accompanies his wife for safety may also answer questions addressed to her. A delegate who offers assistance may convert gratitude into obligation. The theoretical problem is thus not help itself. It is help without a boundary. Democratic procedure needs a line at which assistance stops and the voter acts alone. That line can be physical, such as a screen or booth. It can also be verbal, such as a rule that officials address only the voter. The audit proposed here codes failures to draw and defend that line.\n\nSecrecy also has a temporal dimension that legal histories often miss. A choice can be exposed before voting, during voting, or after voting. Before voting, a prefolded list handed over in public announces an intention. During voting, audible assistance or an unscreened table reveals the act itself. After voting, a distinctive fold, mark, or envelope can allow later identification. Each moment creates a different opportunity for pressure. The four audit questions cover that sequence. Who speaks detects substitution before and during the act. Who touches the paper detects handling and possible substitution. Who can see detects exposure at the table. Who can prove detects the evidence that survives the act. Together they turn secrecy from a slogan into a chain that can break at several links [1][3].\n\nThe literature also helps distinguish recognition from mere inclusion. Inclusion adds a name to a register and a body to a queue. Recognition treats that person as the author of her political act. Lavrin and Ehrick show women claiming recognition in associations, professions, parties, and public debate [2][3]. The ballot table tested whether the state would grant the same recognition in procedure. That test was especially sharp for married women whose civil dependence had long been normalised. It was also sharp for working women whose employers or party brokers might claim to guide them. A theory of suffrage that counts only legal eligibility misses that distinction. The audit restores it by asking whether the voter speaks, decides, and remains unprovable. Those verbs describe recognition in action. They also explain why apparently small rules deserve historical attention. A stopping line, a screen, and a quiet register check are not administrative decoration. They are the material form that equal citizenship takes when it finally reaches the room."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit built on an invented teaching composite. No archive was sampled and no real polling place is described. That declaration is repeated because the distinction governs every number in the article. The composite contains 400 vignettes of a woman voting for the first time in a national election. Each vignette is assigned one principal secrecy trap, or no material trap. Principal means the first failure that would allow another person to direct, observe, or prove her choice. Coding only the principal trap keeps the categories mutually exclusive and the arithmetic transparent. A real archive would need multiple coding, because failures often arrive together. The teaching composite sacrifices that complexity to make each category visible and countable.\n\nThe selection criteria for the categories come from the four audit questions. Escort answers for the voter codes a failure of speech. Party delegate hands over a prefolded list or envelope codes a failure of paper custody. Assistance reads the list aloud within hearing codes a failure of audible privacy. Queue neighbour sees the unfolded list codes a failure of visual privacy. Table president announces name and address to the room codes a failure of identification control. Distinctive fold or marked envelope codes a failure of later proof. Nothing material codes a vignette in which help stops at the proper boundary. These categories are concrete enough for two coders to compare judgments. They also avoid coding motives, which records rarely prove. The audit codes observable acts and their secrecy consequences, not intentions.\n\nThe procedure has five steps. Step one states the historical anchor, namely Law 8927 in 1932 and the first national vote in 1938 [1][2]. Step two defines the inclusion rule, which admits only acts at or near the polling table. Step three applies the exclusion rule, which removes campaign persuasion before election day and counting disputes after the envelope is deposited. Step four codes each invented vignette by principal trap and sums the categories to 400. Step five compares two invented procedures with 200 vignettes each. The first procedure is an open table with escorts and delegates beside the voter. The second procedure uses a screen, an escort stopping line, and assistance only on the voter's request. The comparison is an analysis of design, not a claim about what Uruguayan officials actually did.\n\nThe sample logic is deliberately simple. Four hundred vignettes allow shares to be checked by dividing by four. Two hundred vignettes in each procedure allow rates to be checked by dividing by two. That simplicity serves the classroom purpose stated in the abstract. Students can reproduce every result with pencil and paper before debating interpretation. The method also separates three kinds of statement. Historical statements rest on the cited literature about suffrage, feminism, and constitutional reform [5][2][3][9]. Composite statements rest only on the invented counts in the tables. Normative statements rest on the democratic principle that a secret ballot must not be reconstructable by a person with power over the voter. Confusing those three kinds of statement would be a serious error. The article therefore labels the composite at each point where its numbers carry weight.\n\nA review protocol guards against overclaiming. Each historical claim must be traceable to a cited source. Each numerical claim must be traceable to a table row or an equation. Each recommendation must name the trap it is meant to prevent. A recommendation that merely praises modernisation fails the protocol. A screen, for example, answers visual exposure but not escort speech. A stopping line answers escort speech but not a marked envelope. Identical envelopes answer later proof but not audible assistance. The protocol forces a match between diagnosis and remedy. That match is the practical core of the audit.\n\nThe approach also includes a negative test. If a vignette contains help that the voter requested, can refuse, and can verify without exposure, it is not coded as capture. A woman may ask where to stand, how to fold, or what a symbol means. Such help can increase her independence. The trap begins when help speaks instead of her, touches the decisive paper without need, or makes her choice audible, visible, or provable. This negative test protects the analysis from romantic suspicion of every companion. It also protects women voters from being portrayed as passive. The composite assumes agency under constraint, not incapacity. That assumption follows the historiography of organised Uruguayan feminism [3][7][4].\n\nFinally, the method states its limits before presenting results. The composite cannot estimate how often any trap occurred in 1938. It cannot rank departments, parties, classes, or urban and rural polling places. It cannot recover the feelings of a woman entering a room where men had voted for years. Those questions require electoral records, newspapers, memoirs, photographs, and oral history. The composite can only discipline the questions a researcher brings to such sources. That is a modest but real contribution. A good audit tells the archive what to look for and tells the reader what the numbers cannot say.\n\nTwo coding examples clarify the boundary in practice. Suppose a voter asks an official where the screen stands and then prepares her list alone. That vignette carries nothing material, because the question concerns orientation rather than choice. Suppose instead that her escort answers the official, takes the envelope, and tells her where to fold. That vignette is coded as escort speech, because substitution occurs before the paper trap. The principal-trap rule records the first decisive failure rather than every failure. A second example concerns assistance with reading. If the voter requests help behind the screen and the helper withdraws before folding, privacy can survive. If the helper reads party names aloud beside the queue, the vignette is coded as audible assistance. The difference lies in request, place, volume, and withdrawal. Those four details give coders a shared language. They also give officials a practical checklist that can be taught before an election rather than improvised during one [3][4]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The composite results show why a statute is only the beginning of secrecy. Of 400 invented vignettes, 364 carry a material secrecy trap and only 36 carry nothing material. The material share is therefore 91 percent of the composite. That figure must not be read as a measurement of Uruguay in 1938. It is a designed distribution that forces attention onto procedure. Within the design, escort speech is the largest single trap, with 84 vignettes or 21 percent. A party delegate handing over a prefolded list or envelope follows with 72 vignettes or 18 percent. Audible assistance accounts for 64 vignettes or 16 percent. A queue neighbour seeing the unfolded list accounts for 56 vignettes or 14 percent. Public announcement of name and address accounts for 48 vignettes or 12 percent. A distinctive fold or marked envelope accounts for 40 vignettes or 10 percent. The ranking itself teaches a lesson. The most intimate failures, speech and paper custody, outweigh the most technical failure, the marked envelope.\n\nEscort speech deserves first place in the audit because it substitutes one citizen for another. When an official asks a question and a husband, son, employer, or party man answers, the voter becomes present but not recognised. The room learns that her political personality requires a spokesman. That lesson contradicts the legal premise of Law 8927 [1][2]. It also creates a practical risk. An escort who answers procedural questions can slide into answering the political question itself. The boundary between explaining a form and choosing a list is thin under pressure. A rule that officials address only the voter is therefore not etiquette. It is a recognition rule. It tells every witness that the woman at the table is the citizen whose act counts. Feminist organisers had fought for exactly that recognition in public life [3][4]. The polling table either confirmed it or quietly withdrew it.\n\nPaper custody is the second trap because the list and envelope carry the decision. Uruguay's party-list tradition made the physical list especially important. If a delegate hands a woman a prefolded list in view of the queue, her intention may be announced before she reaches the table. If the same delegate handles her envelope, substitution or inspection becomes imaginable even when it does not occur. Secrecy depends not only on actual fraud but also on credible freedom from inspection. A voter who believes her choice can be checked may obey an instruction she would otherwise refuse. The audit therefore codes unnecessary touching as a material trap. Necessary handling by officials under uniform rules is different. The distinction lies in who touches, when, and whether the voter can see and refuse. Party help with transport or information belongs outside the decisive paper chain.\n\nAudible assistance exposes a tension between inclusion and privacy. A voter who cannot read a list still possesses the right to choose. Denying assistance would convert literacy into a hidden qualification for citizenship. Yet reading options aloud within hearing of a queue destroys secrecy. The remedy is not refusal but redesign. Assistance should occur behind a screen, at low volume, and only at the voter's request. Symbols, photographs, or standardised explanations can reduce the need for spoken identification of a party. A trusted assistant chosen by the voter differs from an official or delegate imposed on her. Even chosen assistance needs a boundary, because trust inside a household can coexist with dependence. The audit asks whether the voter selected the helper, could dismiss the helper, and could keep the final act unheard. Those questions refine a simple opposition between help and secrecy [11][13].\n\nVisual exposure in the queue is easier to overlook because queues feel ordinary. People stand close, watch one another, and learn the order of neighbours. For a first-time woman voter, being watched could carry a special charge. Her presence itself might be treated as a spectacle or a family statement. If she unfolds a list to check it, nearby eyes can read colours, names, or symbols. A screen at the table does not help if preparation happens in public. Procedure must therefore protect the whole path, not only the final deposit. A screened preparation space, identical envelopes, and a queue held at a distance all serve the same principle. The voter should not have to perform competence before an audience. That point connects electoral design to the longer history of women's public presence [7]. Visibility can be emancipation in a demonstration and vulnerability at a ballot table. Context decides which.\n\nPublic announcement of name and address creates a different risk, namely identification for later pressure. Officials need to verify identity and prevent duplicate voting. Verification does not require broadcasting personal details to the room. A name called loudly can tell party watchers exactly who has arrived and when. An address can connect a woman to a household, employer, or neighbourhood notable. In a small community, that information may already be known. Procedure should still avoid amplifying it. Quiet verification protects the voter without weakening the register. The distinction matters because electoral integrity and voter secrecy are sometimes presented as enemies. They are not. Integrity needs reliable identification by officials. Secrecy needs limited identification before interested witnesses. A well-designed table satisfies both by separating the register check from public announcement.\n\nThe distinctive fold or marked envelope is the trap that survives election day. Even if nobody sees the choice at the table, a unique fold can identify an envelope during counting. A mark, tear, or unusual crease can become a signature. Party watchers who instructed voters to fold in a special way could later verify obedience. That possibility transforms secrecy into a delayed exposure. Identical envelopes, uniform folding instructions, and mixing before counting answer the trap. So does a rule against recording envelope peculiarities beside a voter's name. The technical character of this remedy should not make it seem minor. Delayed proof can discipline a voter as effectively as a watching escort. She may vote freely in the room and still fear recognition at the count. The audit's fourth question, who can prove, catches that fear and gives it a procedural remedy.\n\nThe comparison between procedures shows the combined effect of boundaries. In the invented open-table procedure, secrecy is preserved in only 62 of 200 vignettes, or 31 percent. In the invented screened procedure, secrecy is preserved in 158 of 200 vignettes, or 79 percent. The gain is 48 percentage points. Escort speech falls from 118 of 200, or 59 percent, to 34 of 200, or 17 percent. That difference is 42 percentage points. Audible assistance falls from 96 of 200, or 48 percent, to 28 of 200, or 14 percent. That difference is 34 percentage points. The voter asking a question herself rises from 54 of 200, or 27 percent, to 146 of 200, or 73 percent. That gain is 46 percentage points. These are design comparisons inside an invented composite, not historical measurements. Their purpose is to show that small spatial and verbal rules can change several traps at once.\n\nThe screened procedure works because it bundles four boundaries. The screen blocks sight. The stopping line blocks escort speech and unnecessary touching. Request-only assistance limits audible exposure. Identical envelopes and uniform folding block later proof. No single device carries the whole burden. That bundling is the article's main practical claim. Reformers who install a booth but allow delegates to distribute prefolded lists in the queue have protected only one link. Officials who silence escorts but announce addresses to the room have protected another link while weakening a third. A chain audit prevents that partial victory from being mistaken for secrecy. It also gives teachers a memorable image. The secret ballot is a chain from speech to paper to sight to proof. Citizenship becomes real when every link holds.\n\nThe Uruguayan chronology gives that image historical weight. Women organised for decades before the law, voted locally at Cerro Chato in 1927, gained national rights in 1932, and voted nationally in 1938 [5][2][6]. Each step widened formal inclusion. None automatically guaranteed an unobserved choice. Castillo's comparative argument explains the politics of granting the right [1]. Ehrick and Lavrin explain the feminist labour behind the grant [2][3]. Katz explains the constitutional order into which the right entered [9]. The present audit adds the room where the right was exercised. That addition does not diminish the earlier scholarship. It extends its logic from organisation and law to procedure and gesture. A right that cannot be exercised without a spokesman remains unfinished, however early its date.\n\nThere is also a warning here for celebratory national memory. Uruguay can rightly remember 1932 as an early achievement in South America. Celebration becomes misleading only when it implies that equality arrived complete on that date. The women who entered polling places in 1938 carried household dependencies, party expectations, and public scrutiny with them. Some surely voted with confidence and pleasure. Others may have negotiated pressure that records do not preserve. The composite cannot tell their stories. It can prevent a textbook from erasing the conditions under which their stories unfolded. That is why the invented status of the numbers is a strength rather than an embarrassment. The article refuses to fabricate archival precision. It offers a transparent instrument and leaves the empirical work to sources that can bear it.\n\nFor classroom use under EM13CHS603, the audit turns citizenship into an investigation [8]. Students can compare the dates 1927, 1932, 1934, and 1938 and ask what changed at each step. They can then examine a modern polling place and apply the four questions. Who speaks for the voter? Who touches the decisive paper or screen? Who can see the choice? Who could later prove it? Those questions travel across countries and technologies without flattening historical difference. They also reveal that democratic design is a moral practice made of small rules. A stopping line painted on a floor can defend a constitutional right. A quiet voice at a register can protect a citizen from her neighbours. History teaching should make such details visible, because power often hides inside them."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Uruguay's recognition of women's political rights in 1932 was an early and significant democratic achievement. The first national vote by women in 1938 nevertheless depended on procedure at the polling table. This article has argued that secrecy should be audited as a chain of speech, paper custody, sight, and proof. The invented composite of 400 vignettes shows how those links can be coded and compared without pretending to measure the past. In that composite, 364 vignettes carry a material trap, led by escort speech and party handling of paper. A screened procedure with a stopping line raises preserved secrecy from 31 percent to 79 percent. Those figures are teaching inputs, and every calculation can be checked by hand.\n\nThe novel contribution is the four-question audit itself. It separates help from capture, matches each remedy to a named trap, and protects the agency of first-time voters. It also joins the historiography of feminist organisation to the material history of voting [2][3][7]. Future research could test the categories against electoral instructions, newspaper photographs, memoirs, and oral histories. Until such sources are coded, the honest claim is methodological rather than statistical. A ballot is secret only when nobody with power over the voter can direct, observe, or prove her choice. That standard honours both the law of 1932 and the women who finally used it in 1938 [1][8].\n\nThe audit also offers a disciplined way to compare enfranchisement across places without reducing it to a single date. Two countries may grant women's suffrage in the same year and still produce different experiences at the table. One may protect speech, paper, sight, and proof while the other leaves voters exposed to escorts and delegates. A date-only comparison would call those cases equal. The four questions reveal why they are not. They also prevent the opposite error of treating every companion as a jailer. Requested, refusable, and bounded help can support independence. Unrequested, audible, visible, or provable help can capture it. That distinction respects both the constraints women faced and the agency they exercised. It is faithful to a historiography in which Uruguayan feminists organised, argued, negotiated, and built institutions [2][3][7]. Their achievement deserves more than a ceremonial date. It deserves an account of the rooms in which the achievement had to be used.\n\nFor present-day democratic design, the lesson is direct. New voters, elderly voters, disabled voters, and voters using a second language still need assistance that does not expose them. Digital screens have replaced some paper lists, but the four questions still apply. Who speaks to the machine or official? Who touches the decisive device? Who can see the choice? Who could later prove it from a receipt, photograph, or record? Technology changes the materials without abolishing the chain. Uruguay in 1932 and 1938 therefore speaks beyond its own chronology. It reminds reformers that rights are completed by procedure and that procedure is judged at the moment of use. Protect that moment, and the envelope remains unread by everyone except the citizen who sealed it [1][8].\n\nA final implication concerns how success should be narrated in textbooks and public memory. The year 1932 marks legal recognition, and 1938 marks national use. Neither date alone proves that every voter acted without supervision. Honest narration can celebrate the achievement while still asking how the room was arranged. That combination of pride and scrutiny is the proper stance for citizenship education [8]. It teaches students to admire democratic gains without treating them as self-executing. It also gives them a transferable habit of inspection. Whenever a right is proclaimed, they can ask who speaks, who touches, who sees, and who can prove. Those questions honour the Uruguayan women who organised before the law and voted after it [2][3]. They also protect future voters whose formal rights might otherwise be narrowed by habit, hurry, or helpful hands [1]."
+    }
+  ],
+  "slug": "uruguay-women-vote-1932-polling-table-secrecy-envelope-audit-history",
+  "tables": [
+    {
+      "caption": "Invented teaching composite of 400 polling-table vignettes by principal secrecy trap.",
+      "rows": [
+        [
+          "Principal trap",
+          "Vignettes",
+          "Share of 400"
+        ],
+        [
+          "Escort answers for the voter",
+          "84",
+          "21 percent"
+        ],
+        [
+          "Party delegate hands prefolded list or envelope",
+          "72",
+          "18 percent"
+        ],
+        [
+          "Assistance reads list aloud within hearing",
+          "64",
+          "16 percent"
+        ],
+        [
+          "Queue neighbour sees unfolded list",
+          "56",
+          "14 percent"
+        ],
+        [
+          "Table president announces name and address",
+          "48",
+          "12 percent"
+        ],
+        [
+          "Distinctive fold or marked envelope",
+          "40",
+          "10 percent"
+        ],
+        [
+          "Nothing material",
+          "36",
+          "9 percent"
+        ],
+        [
+          "Any material trap",
+          "364",
+          "91 percent"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; no real voter, official, delegate or polling place is described."
+    },
+    {
+      "caption": "Invented teaching composite by open table against screened procedure with escort stopping line.",
+      "rows": [
+        [
+          "Group",
+          "Cases",
+          "Rate"
+        ],
+        [
+          "Open table secrecy preserved",
+          "62 of 200",
+          "31 percent"
+        ],
+        [
+          "Screened procedure secrecy preserved",
+          "158 of 200",
+          "79 percent"
+        ],
+        [
+          "Open table escort speaks",
+          "118 of 200",
+          "59 percent"
+        ],
+        [
+          "Screened procedure escort speaks",
+          "34 of 200",
+          "17 percent"
+        ],
+        [
+          "Open table assistance overheard",
+          "96 of 200",
+          "48 percent"
+        ],
+        [
+          "Screened procedure assistance overheard",
+          "28 of 200",
+          "14 percent"
+        ],
+        [
+          "Open table voter asks herself",
+          "54 of 200",
+          "27 percent"
+        ],
+        [
+          "Screened procedure voter asks herself",
+          "146 of 200",
+          "73 percent"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; counts are inputs for hand checking, not archival data."
+    }
+  ],
+  "title": "The Envelope No One Could Read: Uruguay, Women's Vote in 1932, Polling-Table Secrecy and the First National Ballot of 1938"
+}

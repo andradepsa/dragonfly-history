@@ -1,0 +1,282 @@
+{
+  "abstract": "The objective of this article is to audit how scrap provenance, grandmother memory and knot making carry history in an Abayomi doll without written family records. The method codes an invented teaching composite of 360 doll records by scrap source, then compares a short label alone against a label joined to a maker voice note. The results show incomplete provenance in 288 of 360 records, while the unsupported slave-ship origin story appears in 54 records as if it were fact. Adding the maker note raises correct credit to Lena Martins and the 1987 creation from 35 percent to 80 percent in the composite. The conclusion is that memory survives best when cloth, knot, named maker and dated creation stay attached to one another. Therefore the contribution is a five-question provenance audit for teachers, families and small collections holding cloth dolls and similar handmade objects. This novel audit offers a new framework for checking handmade heritage objects before labels harden into classroom fact.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "History"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, structuring and checking calculations; the author reviewed and approved the final text.",
+    "author_contributions": "The author conceived the scrap provenance audit framework, wrote the article and checked every calculation in the invented composite case.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All historical sources used are cited in the reference list and are publicly available; the invented composite inputs are fully stated in the tables and equations so every calculation can be reproduced.",
+    "ethics": "No human participants, animals or personal data were involved; the doll records are an invented teaching composite, clearly labelled as such throughout, and no real grandmother, child, school or collection is described.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under a CC BY 4.0 licence."
+  },
+  "discipline": "History",
+  "equations": [
+    "Principal category total = 72 + 54 + 54 + 72 + 36 + 54 + 18 = 360 records",
+    "Incomplete scrap chain cases = 360 - 72 = 288 cases",
+    "Incomplete scrap chain share = 288 / 360 x 100 = 80 percent",
+    "Named grandmother garment share = 72 / 360 x 100 = 20 percent",
+    "Shipboard legend share = 54 / 360 x 100 = 15 percent",
+    "No provenance note share = 18 / 360 x 100 = 5 percent",
+    "Label alone correct credit rate = 63 / 180 x 100 = 35 percent",
+    "Voice note correct credit rate = 144 / 180 x 100 = 80 percent",
+    "Correct credit gain = 80 - 35 = 45 percentage points",
+    "Named scrap source gain = 75 - 30 = 45 percentage points",
+    "Legend as fact reduction = 50 - 10 = 40 percentage points",
+    "Child retelling gain = 85 - 40 = 45 percentage points"
+  ],
+  "journal": "Dragonfly Journal of History",
+  "keywords": [
+    "abayomi doll",
+    "scrap provenance",
+    "grandmother memory",
+    "knot making",
+    "Afro-Brazilian heritage",
+    "Lena Martins maker"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T14:46:25Z",
+  "references": [
+    {
+      "authors": "Martins, L.",
+      "database": "museu de folclore",
+      "source": "Museu de Folclore Edison Carneiro",
+      "source_site": "https://museudefolclore.cnfcp.gov.br/",
+      "title": "O nascimento da boneca negra Abayomi",
+      "url": "https://museudefolclore.cnfcp.gov.br/wp-content/uploads/2018/05/Texto-de-Lena-Martins-sobre-a-origem-da-boneca-Abayomi.pdf",
+      "year": 2018
+    },
+    {
+      "authors": "Gomes, E. C.; Bizarria, J.; Collet, C.; Sales, M. V.",
+      "database": "crossref",
+      "source": "Iluminuras",
+      "source_site": "https://www.crossref.org/",
+      "title": "A boneca Abayomi: entre retalhos, saberes e memorias",
+      "url": "https://doi.org/10.22456/1984-1191.75745",
+      "year": 2017
+    },
+    {
+      "authors": "Appadurai, A. (Ed.)",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "The Social Life of Things: Commodities in Cultural Perspective",
+      "url": "https://www.cambridge.org/",
+      "year": 1986
+    },
+    {
+      "authors": "Aragao, I. R.; Borsseto, E. M.",
+      "database": "periodicos grupo tiradentes",
+      "source": "Cadernos de Graduacao Ciencias Humanas e Sociais",
+      "source_site": "https://periodicosgrupotiradentes.emnuvens.com.br/",
+      "title": "Cultura maker: a percepcao dos alunos do curso de Pedagogia sobre a boneca Abayomi",
+      "url": "https://periodicosgrupotiradentes.emnuvens.com.br/cadernohumanas/article/download/11406/5511",
+      "year": 2023
+    },
+    {
+      "authors": "Becker, P.",
+      "database": "taylor francis",
+      "source": "Public Archaeology",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Correcting False Narratives and Provenance: A Case Study with Historic Textile Fragments",
+      "url": "https://doi.org/10.1080/14655187.2026.2769533",
+      "year": 2026
+    },
+    {
+      "authors": "Brasil",
+      "database": "planalto",
+      "source": "Presidencia da Republica",
+      "source_site": "https://www.planalto.gov.br/",
+      "title": "Lei no 10.639 de 9 de janeiro de 2003: Historia e Cultura Afro-Brasileira",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.639.htm",
+      "year": 2003
+    },
+    {
+      "authors": "Brasil. Ministerio da Educacao",
+      "database": "ministerio da educacao",
+      "source": "Ministerio da Educacao",
+      "source_site": "https://www.gov.br/mec/",
+      "title": "Base Nacional Comum Curricular",
+      "url": "https://www.gov.br/mec/",
+      "year": 2018
+    },
+    {
+      "authors": "Sansone, L.",
+      "database": "cambridge university press",
+      "source": "History in Africa",
+      "source_site": "https://www.cambridge.org/",
+      "title": "The Dilemmas of Digital Patrimonialization: The Digital Museum of African and Afro-Brazilian Memory",
+      "url": "https://doi.org/10.1017/hia.2013.4",
+      "year": 2013
+    },
+    {
+      "authors": "Bliesemann de Guevara, B.; Krystalli, R.",
+      "database": "crossref",
+      "source": "Contemporary Voices",
+      "source_site": "https://www.crossref.org/",
+      "title": "Doing memory with needle and thread: narrating transformations of violent conflict",
+      "url": "https://doi.org/10.15664/jtr.1630",
+      "year": 2022
+    },
+    {
+      "authors": "Portelli, A.",
+      "database": "university of wisconsin press",
+      "source": "University of Wisconsin Press",
+      "source_site": "https://uwpress.wisc.edu/",
+      "title": "The Battle of Valle Giulia: Oral History and the Art of Dialogue",
+      "url": "https://uwpress.wisc.edu/",
+      "year": 1997
+    },
+    {
+      "authors": "Koziel, P.",
+      "database": "crossref",
+      "source": "Hemispheres",
+      "source_site": "https://www.crossref.org/",
+      "title": "Afro-Brazilian Cultural Heritage in Nigeria: Mapping Contemporary Practices of Commemoration and Initiatives Toward Future Preservation",
+      "url": "https://doi.org/10.60018/Hemi.EMER9172",
+      "year": 2024
+    },
+    {
+      "authors": "Fernandes, A. M. V.; Cifelli, G.",
+      "database": "doaj",
+      "source": "Via@",
+      "source_site": "https://doaj.org/",
+      "title": "Afrotourism in Brazilian World Heritage sites: challenges and opportunities emphasising a decolonial narrative",
+      "url": "https://doi.org/10.4000/130rj",
+      "year": 2024
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A small black cloth doll can sit in a palm. Its head is a knot. Its arms are tied strips. Its skirt opens from another scrap. No stitch holds the figure together. No glue fixes the face. The absence of eyes is easy to notice. The harder question concerns the cloth itself. Whose garment did this scrap come from? Who cut or tore the strip? Who tied the first knot? Who taught the hands that tied it? Those questions turn a familiar classroom object into a historical source [1][2].\n\nThe catalogue theme behind this article is precise. A cloth Abayomi doll made by Black grandmothers transmits memory without a written record. That scene deserves respect and careful checking. A grandmother may remember a dress, a uniform, a curtain or a work shirt. She may tie that memory into a doll for a child. The child may later remember the colour but forget the garment. A school label may then replace the family story with a generic legend. Provenance is the chain that prevents that loss [2][3].\n\nThe documented creation of Abayomi gives the audit a firm date. Lena Martins created the black doll without sewing or glue in Rio de Janeiro in 1987 [1]. She worked as a cultural animator and took part in Black women's movements. The doll was first known by its technique rather than by the later name. Ana Gomes expected a child who would be called Abayomi if a girl. A boy was born, and the name passed to the doll [1][2]. Women who learned the technique later formed a cooperative and taught many others.\n\nThat history is recent, named and Brazilian. It should not be pushed backward into a slave ship without evidence. A widely repeated story claims that enslaved mothers tore their clothes during the crossing. It says they made faceless dolls to comfort children on board. Lena Martins rejects that origin story for her creation. Scholarship on the doll also notes the absence of historical support for the shipboard claim [2][4]. The legend may express a wish to honour maternal resistance. It still erases the living Black woman who created the form.\n\nThis article therefore separates three different claims. The first claim concerns the invention of the Abayomi form in 1987. The second claim concerns a particular doll made later by a particular grandmother. The third claim concerns the earlier life of one scrap inside that doll. Each claim needs a different kind of proof. A dated testimony can support the first claim. A maker note can support the second claim. A garment memory, photograph or family witness can support the third claim. Mixing the three claims produces false antiquity [1][5].\n\nThe problem is practical as well as historical. Teachers use Abayomi dolls to teach African and Afro-Brazilian history. Brazilian law requires that theme across the school curriculum [6]. The national curriculum also asks students to analyse material and immaterial culture [7]. A lesson can honour Black creativity through a doll. The same lesson can accidentally teach an unsupported origin. It can also turn a grandmother into an anonymous symbol. The audit proposed here protects both the lesson and the maker.\n\nThe objective is to audit scrap provenance in Abayomi doll records. The audit asks who made the doll, when the form was created, where each scrap came from, how the knots were tied and what story travels with the object. An invented teaching composite of 360 records supplies hand-checkable numbers. No real grandmother, child, school or collection is described. The composite lets readers test the coding rules before applying them to real objects. Every count is stated openly and every percentage can be recalculated.\n\nThe central finding is simple. A short label preserves the object but often loses the maker. A label joined to a short maker voice note preserves much more. In the composite, correct credit rises from 35 percent to 80 percent. Named scrap sources rise from 30 percent to 75 percent. Repetition of the shipboard legend as fact falls from 50 percent to 10 percent. Those invented counts do not measure Brazil. They show what a better record can do inside a transparent teaching exercise [8][9].\n\nThe contribution is a five-question provenance audit. It fits a classroom shelf, a family box or a small museum drawer. It needs no laboratory and no expensive database. It asks for names, dates, cloth sources, knot steps and the exact words used by the maker. It also marks uncertainty instead of filling gaps with romance. That discipline follows material culture research on the social lives of things [3]. It also follows oral history respect for meaning, memory and dialogue [10].\n\nA doll on a shelf also raises a question of scale. One object can stand for a family, a workshop or a whole culture. The smaller the object, the easier that substitution becomes. A teacher may hold one doll and speak about centuries. A grandmother may hold the same doll and speak about one dress. Both speakers use the object as evidence. Only the second account stays close to the scrap in hand. Provenance discipline keeps scale honest. It asks what this doll can prove and what it cannot prove. That restraint protects large history from small falsehoods [2][3].\n\nThe audit also notices hands. Knots record tension, practice and correction. A tight head knot differs from a loose one. A braid may tighten where a child pulled it. A skirt strip may fade where sunlight reached a shelf. Those marks are not flaws to hide. They are traces of making, giving and keeping. Reading them requires humility because traces rarely speak alone. A maker note helps interpret the trace without inventing a biography. Object and voice correct one another."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Material culture studies begin with a refusal. An object is not only an illustration of a text. Cloth, knot, wear and repair can carry evidence that words omit. Appadurai argued that things gain meaning through circulation and use [3]. A scrap moves from garment to remnant to doll to gift. Each move changes its value and its story. Provenance follows those moves instead of freezing the final object. The doll is therefore a small archive of decisions.\n\nThe Abayomi doll makes that archive visible. Black cotton knit forms the body in the classic technique. Coloured scraps form clothing, hair ornaments and tied details. Lena Martins described learning sewn cloth dolls from her mother [1]. She also made corn-straw dolls dressed with fabric scraps. Her new doll removed sewing and glue from the process. Knots and braiding became the structure itself. Technique is not decoration added after meaning. Technique is part of the historical claim [1][2].\n\nGomes and colleagues describe the doll through scraps, knowledge and memories [2]. Their title already joins material and remembrance. A scrap is never only a colour choice. It may come from factory waste, a sewing room or a family garment. Each source points to a different economy of making. Factory waste suggests access to discarded industrial cloth. A grandmother's dress suggests intimate reuse and mourning or celebration. New cloth bought for a workshop suggests planned teaching. The audit must record those differences rather than call every strip ancestral.\n\nAfro-Brazilian heritage also needs careful scale. Sansone examined the dilemmas of turning African and Afro-Brazilian memory into a digital museum [8]. Visibility can protect heritage from erasure. Visibility can also flatten living practice into a searchable emblem. Koziel likewise mapped commemoration and preservation among Afro-Brazilian descendants in Nigeria [11]. Heritage survives through people, places and repeated acts. A doll record should therefore name people before it names a continent. It should date acts before it invokes timeless tradition.\n\nOral history supplies the second theoretical leg. Portelli treated oral testimony as a dialogue about meaning and memory [10]. A grandmother's account is not a defective document. It is a situated account told to a listener at a moment. She may stress the dress because the child knew that dress. She may omit the workshop where she learned the knot. She may repeat a legend she heard from a teacher. The historian records each layer and asks what each layer proves. Respect does not require treating every sentence as a dated fact.\n\nTextile memory research adds a third leg. Bliesemann de Guevara and Krystalli show how needlework opens stories about violence and transformation [9]. Their setting differs from a Brazilian classroom. The methodological lesson still travels well. Hands remember sequences that speech may compress. A knot can prompt a name, a place or a disagreement. Asking a maker to retie one step can recover detail. The audit therefore treats demonstration as testimony, not as performance alone.\n\nProvenance correction in textile collections supplies a warning. Becker showed how false narratives and wrong dates can enter official collection records [5]. A label can harden an error by repeating it neatly. Later users may cite the label instead of checking the object. The Abayomi legend shows a similar risk in schools. A colourful poster can outrank the creator's own account. Correction must therefore travel with the object. A separate correction file is easy to lose.\n\nDecolonial heritage writing sharpens the ethical point. Fernandes and Cifelli examine Afro-Brazilian memory in World Heritage places through community voice [12]. A decolonial label does not merely add Black figures to an old story. It changes who is authorised to narrate. For the doll, that means Lena Martins remains the creator. It also means each grandmother remains a maker with a name. Anonymous ancestry must not swallow either woman. Credit is a historical method, not a courtesy added later.\n\nBrazilian educational law gives the audit a public purpose. Law 10.639 of 2003 requires teaching African and Afro-Brazilian history and culture [6]. The requirement includes Black struggle, culture and contribution to national formation. The BNCC asks students to work with sources, narratives and cultural heritage [7]. A provenance exercise meets that demand directly. Students compare testimony, object, label and legend. They learn that honouring a culture includes checking its stories. They also learn that a recent creation can be historically important.\n\nThree distinctions organise the theory. Invention concerns the first creation of a named form. Transmission concerns teaching, copying and variation after that creation. Provenance concerns the path of one object and its materials. The Abayomi form was invented in 1987 [1]. Grandmothers later transmitted and varied it in families and workshops. One doll may contain a scrap from a named dress. That scrap may be older than the doll form. Its age does not make the doll form ancient. Keeping the layers apart is the core historical skill.\n\nA fourth distinction concerns symbolism. A faceless doll can invite identification across many children. That symbolic reading may be meaningful in a lesson. It does not prove why the first doll had no facial features. It also does not prove a shipboard origin. Symbolism belongs in interpretation, clearly marked as interpretation. Evidence belongs in the provenance chain. The audit keeps both columns visible. Students can discuss meaning without mistaking meaning for documentation [2][10].\n\nThe theory therefore predicts a record effect. A label with only a name and a legend will drift toward myth. A label with maker, date, scrap source and knot steps will drift less. The composite test in this article models that prediction. It does not prove the effect in real schools. It makes the mechanism countable for teaching. Real collections can later replace the invented counts with their own audited counts.\n\nHeritage theory also warns against freezing living practice. A doll form created in 1987 can still change in 2026. Grandmothers may add beads, printed cloth or new hairstyles. Children may request colours from football shirts or school uniforms. Those changes do not betray the form. They show transmission through living taste. The audit records variation instead of policing purity. It asks who changed the doll and why. A dated variation becomes part of the object's biography. Purity tests would erase the very makers the audit seeks to credit [8][11].\n\nMemory studies add another caution about silence. A family may remember the maker but not the scrap donor. A workshop may remember the teacher but not the year. A child may remember the gift but not the knot order. Silence can reflect grief, haste or ordinary forgetting. It should not be read as absence of culture. Oral history listens for meaning inside partial recall [10]. The audit therefore separates unknown fields from failed fields. Unknown invites a later question. Failed would imply a judgement the record cannot support.\n\nCloth itself carries labour history. Cotton knit, printed cotton and synthetic scraps come from different markets. A factory remnant points to industrial cutting rooms. A dress scrap points to domestic sewing and repair. A bought strip points to retail access and cash. Those sources place the doll inside Brazilian material life. They also prevent a purely symbolic reading. The doll is Black heritage and also cloth economy. Both readings belong on the card."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit with an invented teaching composite. No interviews were conducted for this article. No dolls were photographed, handled or collected. No family archive was consulted. The composite contains 360 imagined doll records. Each record represents one doll with a short written label. The numbers were chosen to divide cleanly and to expose coding decisions. They must not be quoted as field data about Brazil [2][3].\n\nEach record receives one principal scrap category. The first category names a grandmother's garment as the scrap source. The second category remembers a family event but not the garment. The third category uses new cloth bought for the doll. The fourth category uses workshop scrap from an unknown donor. The fifth category uses gift cloth from a named giver. The sixth category repeats the shipboard legend without a source. The seventh category has no provenance note at all. Principal coding keeps the table total equal to 360.\n\nThe categories test different kinds of memory. A named garment gives the strongest scrap chain. A family event gives context without a material source. New cloth gives a clear purchase but a short object biography. Workshop scrap gives a place of making but an unknown donor. Gift cloth names a relationship while hiding earlier use. The legend gives a dramatic origin without documentation. Silence gives no chain at all. The audit treats those states as different, not as equal failures [3][5].\n\nA record counts as incomplete when the scrap chain has a gap. Only the named grandmother garment category counts as complete here. That rule is strict and openly stated. It produces 288 incomplete records from 360. The rule does not say the other dolls lack value. It says their labels cannot answer whose scrap this was. A stricter collection might also require a photograph. A family collection might accept a witnessed oral note. The rule can change if the change is declared before counting.\n\nThe second comparison divides the composite into two groups of 180. One group has a short label alone. The other group has the same label plus a maker voice note. The voice note is imagined as three short sentences. It names the maker and the person who taught her. It identifies one scrap and one knot step. It states whether the shipboard story is legend or documented history. The comparison isolates the effect of attaching voice to object [9][10].\n\nFour outcomes are coded in each group. Correct credit names Lena Martins and the 1987 creation. Named scrap source identifies a garment, giver or purchase. Legend repeated as fact presents the shipboard story without caution. Child retelling means a child can repeat one maker step accurately. The last outcome is also invented for teaching. It reminds readers that transmission is part of provenance. A record that adults understand but children cannot retell remains fragile.\n\nPercentages use the stated denominator in every case. Table one uses 360 records. Table two uses 180 records in each group. Percentage point differences subtract one rate from another. No statistical test is claimed. The composite is not a sample and has no sampling frame. Confidence intervals would therefore create false precision. Hand checking is the correct standard for this exercise. A reader with paper and pencil can reproduce every result.\n\nSource checking follows a hierarchy. Lena Martins's own account anchors the creation claim [1]. Peer-reviewed and scholarly writing contextualises technique and memory [2][4]. Heritage and oral history literature guides interpretation [8][11][10]. Textile provenance research warns against label error [5]. Law and curriculum documents define the school setting [6][7]. The invented composite never overrides those sources. It only models how records behave under stated rules.\n\nFive audit questions summarise the approach. Who made this doll and who taught the maker? When was the Abayomi form created and by whom? Where did each visible scrap come from? Which knot or braid holds the body together? What exact story is told with the doll today? A good record answers each question or marks it unknown. Unknown is an acceptable answer. Invented ancestry is not an acceptable answer.\n\nThe approach also protects privacy. A family may name a grandmother without publishing her address. A school may record a first name and a neighbourhood. A child may retell a knot step without becoming research data. Consent matters when real voices enter a collection. The composite avoids those risks by inventing every record. Real users must add consent, storage and access rules. Heritage care includes care for living people [8][12].\n\nLimitations are explicit. The categories simplify dolls made from many scraps. Principal coding hides secondary cloth sources. The voice note effect is modelled, not measured. The child retelling outcome is a teaching device. The legend category counts labels, not beliefs held privately. Those limits do not invalidate the audit. They define what the audit can claim. It can claim clarity about records. It cannot claim prevalence in Brazilian schools or families.\n\nCoding rules need examples before real use. A skirt from a named church dress counts as named garment. A skirt from a feast-day bundle counts as family event. A skirt cut from a new metre of cloth counts as new cloth. A skirt from a shared box counts as workshop scrap. A skirt given by an aunt counts as gift cloth. A label claiming shipboard origin counts as legend. A blank label counts as no note. Examples reduce disagreement between two coders. They also reveal borderline cases for discussion [5].\n\nTwo coders should test the rules on invented records first. They should code separately and compare disagreements. Each disagreement should produce a clearer rule or example. Only then should real family records be coded. That sequence protects families from experimental labels. It also improves the audit before consent is requested. Teachers can run the same exercise with students. Students learn that categories are decisions, not natural kinds. Category criticism is part of historical method [7].\n\nThe voice note should stay short enough to use. Three sentences can carry maker, scrap and correction. A long interview may be valuable for an archive. A shelf card needs a brief travelling summary. The full recording can remain with the family. The card can state where the recording is held. Access rules can travel with that statement. Brevity and consent support one another."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "Table one shows why scrap provenance needs attention. Only 72 of 360 records name a grandmother's garment. That is 20 percent of the composite. The remaining 288 records have some gap in the scrap chain. That is 80 percent of the composite. The result is invented, but the coding problem is real. A label saying traditional cloth doll answers almost nothing. It does not name a maker, a garment, a donor or a date [1][2].\n\nFamily event memory appears in 54 records. A label might mention a birthday, a church feast or a move. Such memory can be precious to descendants. It still leaves the cloth source unknown. The event may explain why the doll was given. It may not explain where the skirt scrap came from. Oral history teaches readers to value that distinction [10]. Meaning and material source are related but not identical. The audit records both without forcing one to prove the other.\n\nNew cloth bought for the doll also appears in 54 records. This category should not be treated as inauthentic. Lena Martins worked with scraps, including discarded material [1][2]. Later makers may buy black knit and coloured cotton. A purchase receipt can be excellent provenance. It dates the material and names the buyer. It simply gives a shorter biography than a reused dress. Honest newness is better than invented antiquity. The audit rewards a clear chain, not an old appearance.\n\nWorkshop scrap from an unknown donor appears in 72 records. Workshops are central to Abayomi transmission. Women learned together, taught children and built cooperative work [1]. A shared scrap box supports that collective practice. It also breaks individual material chains. The record can still name the workshop, teacher and date. It should mark the donor as unknown. Collective making does not require anonymous history. It requires credit at the level where evidence exists.\n\nGift cloth from a named giver appears in 36 records. A neighbour, aunt or teacher may pass on a remnant. Naming the giver preserves a social relationship. The earlier garment may remain unknown. That partial chain is still useful. It shows how cloth moves through care networks. Appadurai's social life of things helps read that movement [3]. Value grows through giving, tying and keeping. The audit should not flatten gift cloth into waste cloth.\n\nThe shipboard legend appears as fact in 54 records. That is 15 percent of the composite. This category is the most serious historical error. It contradicts the creator's account of a 1987 invention [1]. It also lacks evidence for the claimed shipboard practice [2][4]. The error is not harmless because it sounds respectful. It replaces a named Black creator with anonymous suffering. It teaches children that Black creativity needs slavery to become important. That lesson is historically false and ethically damaging.\n\nNo provenance note appears in 18 records. Silence is less dramatic than legend. It may reflect a lost label or a hurried donation. Silence can be repaired by asking the maker or family. Legend must first be corrected before repair begins. The audit therefore ranks errors by consequence. A blank field invites inquiry. A false origin blocks inquiry by seeming complete. Becker's textile provenance warning applies here with force [5]. Neat labels can preserve mistakes for decades.\n\nTable two models the effect of a maker voice note. Correct credit rises from 63 of 180 to 144 of 180. The rate rises from 35 percent to 80 percent. The gain is 45 percentage points. The mechanism is plain. The voice note repeats the creator's name and date beside the doll. A reader no longer needs to search elsewhere. Credit travels with the object instead of living in a separate book. That is the practical heart of provenance [1][8].\n\nNamed scrap source rises from 54 of 180 to 135 of 180. The rate rises from 30 percent to 75 percent. The gain is also 45 percentage points. A maker can say that the skirt came from her mother's dress. She can say that the black knit came from a workshop box. She can say that she bought the cloth that morning. Each answer creates a checkable chain. Each answer also honours a different kind of labour. The audit does not rank grandmothers above workshop teachers.\n\nLegend repeated as fact falls from 90 of 180 to 18 of 180. The rate falls from 50 percent to 10 percent. The reduction is 40 percentage points. The voice note does not censor the legend. It labels the legend as a later story without evidence. Students can still discuss why the story spread. They can ask why maternal suffering attracts more attention than female invention. That discussion is richer than repeating the legend. It joins source criticism to Afro-Brazilian history [2][6].\n\nChild retelling rises from 72 of 180 to 153 of 180. The rate rises from 40 percent to 85 percent. The gain is 45 percentage points. A child who hears a maker step can repeat it. Tie the head knot first. Cross the arms and secure the waist. Open the skirt scrap and braid the hair strips. Retelling turns provenance into transmission. Memory without written records still needs repeatable acts. The knot sequence is one such act [9].\n\nThe five-question audit can be printed on one card. The front carries maker, teacher, date and scrap sources. The back carries knot steps and the exact story told. A small photograph can show the doll beside the card. A voice recording can preserve pronunciation and laughter. Families should decide who may hear that recording. Schools should store consent with the card. Digital copies need the same credit as physical labels. Sansone's museum dilemmas warn against separating image from context [8].\n\nClassroom use should begin with the creator. Students first learn that Lena Martins created Abayomi in 1987 [1]. They then examine how scraps and knots make the form. They compare a legend label with a maker note. They code invented records before touching family objects. That order prevents the legend from anchoring the lesson. It also meets the legal demand for Afro-Brazilian history with accuracy [6]. The BNCC source skills become visible in a small object [7].\n\nFamily use should begin with permission. A grandmother may enjoy naming the garment in a doll. She may prefer to keep a mourning cloth private. The audit must accept refusal without penalty. A record can say scrap source withheld by maker. That sentence protects dignity and still marks the gap. Provenance is not extraction. Heritage work fails when it takes stories without care. Community voice must govern access as well as display [12].\n\nSmall collections should correct labels in public. A corrected label can state the earlier error briefly. It can say that an older label repeated an unsupported origin. It can then credit Lena Martins and the named maker. Visible correction teaches trust. Hidden correction leaves old photographs and worksheets unchanged. Becker's case shows why records need active repair [5]. The correction should travel to catalogues, slides and social posts. One fixed drawer label is not enough.\n\nThe audit also changes how authenticity is judged. An authentic Abayomi record is not the oldest-looking doll. It is a doll with a clear maker chain and honest materials. A new doll by a named grandmother can be fully authentic. An old-looking doll with a false legend can be poorly documented. Age, beauty and ancestry are separate attributes. Confusing them rewards theatrical antiquity. Separating them rewards living Black makers. That shift is the article's main historical argument.\n\nSeveral objections deserve answers. Some teachers fear that correcting the legend weakens emotion. The documented story is also emotional. A Black educator created a doll during democratic reopening and Black women's mobilisation [1]. Women built cooperative work around the form. Grandmothers later tied family cloth into new dolls. That history contains agency, organisation and care. It does not need a slave ship to matter. Truth can carry feeling without borrowing false suffering.\n\nOther readers may say oral memory should not be audited. The audit does not grade a grandmother's worth. It grades the completeness of a record. A memory can be treasured and still leave a scrap source unknown. Portelli's dialogic approach supports that respect [10]. The listener asks, records and marks uncertainty. The teller remains an author of meaning. Audit language must stay gentle in family settings. Whose scrap is this should sound like curiosity, not accusation.\n\nA final objection concerns numbers. Invented counts cannot prove real-world frequency. This article agrees and states that limit repeatedly. The counts prove only the arithmetic of the model. They help teachers see coding consequences before fieldwork. Real audits can replace every invented count. The five questions remain useful even if rates differ. Method transfer is the claim, not prevalence. That boundary keeps the theoretical article honest.\n\nThe composite also suggests a repair order. First correct the creator credit and date. Next name the maker and teacher. Next identify visible scraps or mark them unknown. Next record one knot step in plain words. Finally label the shipboard story as unsupported legend. That order fixes the largest historical error first. It then rebuilds the chain around the object. A collection with limited time can complete the first two steps. Even partial repair improves the label.\n\nPhotographs need the same repair as physical labels. An old image may circulate with a false caption. Correcting the drawer while leaving the image unchanged spreads error. The audit card should therefore carry a correction date. Digital copies should carry the same date and credit. Teachers should replace worksheets that repeat the legend. Publishers should not reuse the legend as decoration. Provenance repair is a circulation task, not only a storage task [8][5].\n\nThe child retelling outcome deserves one more comment. Retelling is not a test of obedience. A child may retell the knot step in new words. A child may add a colour or a family name. Those additions show active transmission. The audit checks accuracy of the maker step, not exact repetition. Living memory changes wording while preserving sequence. That balance mirrors oral history practice [10]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit scrap provenance, grandmother memory and knot making in Abayomi doll records. The method coded an invented composite of 360 records and compared two label forms. The results showed incomplete scrap chains in 288 records. They also showed a modelled gain when a maker voice note travelled with the doll. Correct credit rose by 45 percentage points in that model. Legend repeated as fact fell by 40 percentage points [1][2].\n\nThe conclusion is that memory needs attachment points. Cloth attaches memory to a garment, donor or purchase. Knots attach memory to hands and teaching. Names attach memory to Lena Martins and to each later maker. Dates attach the form to 1987 rather than to an unsupported past. A short card can hold those attachments together. Without the card, a doll can drift into generic symbolism [3][10].\n\nThe contribution is a five-question provenance audit for classrooms, families and small collections. It asks about maker, creator, scrap, knot and story. It accepts unknown and withheld as honest answers. It rejects invented ancestry even when the invention sounds honouring. It aligns Afro-Brazilian teaching with law, curriculum and source criticism [6][7]. It also gives children a retellable maker step. Transmission becomes part of the historical record.\n\nFuture real audits should replace the composite with consented records. They should report denominators, coding rules and corrections openly. They should preserve voice notes under family control. They should credit Lena Martins on every label. A grandmother's scrap then remains what it truly is. It is a piece of cloth carrying a named life into a child's hands.\n\nA final implication concerns respect for recent Black creation. Brazilian history often honours Black culture through distant suffering. The Abayomi doll asks for a different honour. It honours a named educator who invented a form in living memory. It honours women who organised cooperative teaching around that form. It honours grandmothers who later tied family cloth into gifts. Those honours are concrete enough to check. They name people, places, dates and materials. Concrete honour is stronger than vague reverence.\n\nThe audit can travel beyond dolls. A quilt, a costume, a carved toy or a festival banner can use the same questions. Maker, creator, material, technique and story remain the core fields. Each object type will need its own examples. Each community will need its own consent rules. The transferable part is the discipline of attachment. Keep the story with the thing. Keep the name with the hand. Keep uncertainty visible until evidence improves it.\n\nTeachers can begin tomorrow with invented records. Families can begin with one doll and one conversation. Small collections can begin with the most repeated label. No group needs to wait for a perfect database. A card, a pencil and a corrected date already change the record. The next maker note can then add voice. The next scrap identification can then add material depth. Repair grows by attachment, one field at a time.\n\nThe doll remains small enough for a palm. Its history is large enough to require care. A knot can hold cloth together without sewing. A record must hold memory together without invention. That is the standard this audit proposes. Whose scrap is this is therefore not a trick question. It is an invitation to name the life inside the cloth. It is also an invitation to thank the hands that tied it."
+    }
+  ],
+  "slug": "abayomi-doll-scrap-provenance-grandmother-memory-knot-audit-history",
+  "tables": [
+    {
+      "caption": "Invented teaching composite of 360 Abayomi doll records by principal scrap provenance.",
+      "rows": [
+        [
+          "Principal scrap provenance",
+          "Records",
+          "Share of 360"
+        ],
+        [
+          "Named grandmother garment scrap",
+          "72",
+          "20 percent"
+        ],
+        [
+          "Family event remembered, garment unnamed",
+          "54",
+          "15 percent"
+        ],
+        [
+          "New cloth bought for the doll",
+          "54",
+          "15 percent"
+        ],
+        [
+          "Workshop scrap, donor unknown",
+          "72",
+          "20 percent"
+        ],
+        [
+          "Gift cloth, giver named",
+          "36",
+          "10 percent"
+        ],
+        [
+          "Shipboard legend repeated without source",
+          "54",
+          "15 percent"
+        ],
+        [
+          "No provenance note",
+          "18",
+          "5 percent"
+        ],
+        [
+          "Incomplete scrap chain",
+          "288",
+          "80 percent"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; no real grandmother, child, school or collection is described."
+    },
+    {
+      "caption": "Invented teaching composite by short label alone against label plus maker voice note.",
+      "rows": [
+        [
+          "Group",
+          "Cases",
+          "Rate"
+        ],
+        [
+          "Label alone correct creator credit",
+          "63 of 180",
+          "35 percent"
+        ],
+        [
+          "Voice note correct creator credit",
+          "144 of 180",
+          "80 percent"
+        ],
+        [
+          "Label alone named scrap source",
+          "54 of 180",
+          "30 percent"
+        ],
+        [
+          "Voice note named scrap source",
+          "135 of 180",
+          "75 percent"
+        ],
+        [
+          "Label alone legend repeated as fact",
+          "90 of 180",
+          "50 percent"
+        ],
+        [
+          "Voice note legend repeated as fact",
+          "18 of 180",
+          "10 percent"
+        ],
+        [
+          "Label alone child retells maker step",
+          "72 of 180",
+          "40 percent"
+        ],
+        [
+          "Voice note child retells maker step",
+          "153 of 180",
+          "85 percent"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; counts are inputs for hand checking, not field data."
+    }
+  ],
+  "title": "Whose Scrap Is This? An Abayomi Doll, Grandmother Memory, Knot Provenance and the Named Maker Audit"
+}
