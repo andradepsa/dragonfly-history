@@ -1,25 +1,108 @@
 {
-  "approved": [],
+  "approved": [
+    {
+      "slug": "abayomi-doll-scrap-provenance-grandmother-memory-knot-audit-history",
+      "title": "Whose Scrap Is This? An Abayomi Doll, Grandmother Memory, Knot Provenance and the Named Maker Audit",
+      "discipline": "History",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-29T14:46:25Z",
+      "published_long": "29 December 2026, 14:46 UTC (GMT)",
+      "abstract": "The objective of this article is to audit how scrap provenance, grandmother memory and knot making carry history in an Abayomi doll without written family records. The method codes an invented teaching composite of 360 doll records by scrap source, then compares a short label alone against a label joined to a maker voice note. The results show incomplete provenance in 288 of 360 records, while the unsupported slave-ship origin story appears in 54 records as if it were fact. Adding the maker note raises correct credit to Lena Martins and the 1987 creation from 35 percent to 80 percent in the composite. The conclusion is that memory survives best when cloth, knot, named maker and dated creation stay attached to one another. Therefore the contribution is a five-question provenance audit for teachers, families and small collections holding cloth dolls and similar handmade objects. This novel audit offers a new framework for checking handmade heritage objects before labels harden into classroom fact.",
+      "keywords": [
+        "abayomi doll",
+        "scrap provenance",
+        "grandmother memory",
+        "knot making",
+        "Afro-Brazilian heritage",
+        "Lena Martins maker"
+      ],
+      "code": "MBiD9xswHjLZ"
+    },
+    {
+      "slug": "edo-rice-warehouse-receipts-and-domain-tax-sales-at-osaka",
+      "title": "Edo rice warehouse receipts and domain tax sales at Osaka",
+      "discipline": "History",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-24T02:30:00Z",
+      "published_long": "24 December 2026, 02:30 UTC (GMT)",
+      "abstract": "The objective is to explain how warehouse keepers issuing receipts against domain rice pursue domain rice converted to cash without receipt fraud at the rice warehouses and broker streets of Edo period Osaka. The method compares maps of warehouse seal stamp with photographs of storage fee account and tests rice warehouse receipt versus like for like comparisons of warehouse seal stamp across 86 day noted records. The main result is that warehouse key custody stays stable through ordinary variation, then moves abruptly appears where receipt transfer endorsement and warehouse key custody are scan in concert rather than by itself. The conclusion is that domain rice converted to cash without receipt fraud rests on tracking domain debt note ahead of season, ahead of observers of boat shipment manifest wrote for patrons with interests at stake hardens into loss. Historians and geographers alike can reuse the selection criteria set out in the Approach section. The closing section returns to domain rice converted to cash without receipt fraud and identifies the next, where boat shipment manifest matters, observation that would alteration the verdict. This review asks why broker sale contract signifies so much at the rice warehouses and broker streets of Edo period Osaka when domain finance against rice price swings and broker credit sharpens.",
+      "keywords": [
+        "rice warehouse receipt",
+        "domain tax rice",
+        "broker sale contract",
+        "warehouse seal stamp",
+        "rice quality grade"
+      ],
+      "code": "ttDvDC8k3Xvl",
+      "republished": true
+    }
+  ],
   "rejected": [
     {
-      "file": "ipcc-assessment-climate-science-policy-interface-1988-2007.json",
+      "file": "chola-bronze-casting-workshops-sources-chronology-and-material-evidence.json",
       "reasons": [
-        "already published as Dragonfly-veXeqbSkWy97; redundant inbox copy removed"
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text; broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)",
+        "abstract too similar to published 'somali-piracy-maritime-security-history-kingdoms-trade-and-material-culture' (abstract similarity 0.66, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: chola-bronze-casting-workshops-sources-chronology-and-material-evidence | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text; broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)\n2. abstract too similar to published 'somali-piracy-maritime-security-history-kingdoms-trade-and-material-culture' (abstract similarity 0.66, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "croatian-military-frontier-grenzer-welfare-integration-and-contested-memory.json",
+      "reasons": [
+        "theme already published or too similar to published 'french-fifth-republic-de-gaulle-constitution-welfare-integration-and-contested-memory' title 'French Fifth Republic de Gaulle constitution: welfare integration and contested memory' (title word overlap 50%/29%, must be under 40%; shared words: ['contested', 'integration', 'memory', 'welfare']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "abstract too similar to published 'french-fifth-republic-de-gaulle-constitution-welfare-integration-and-contested-memory' (abstract similarity 0.66, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: croatian-military-frontier-grenzer-welfare-integration-and-contested-memory | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'french-fifth-republic-de-gaulle-constitution-welfare-integration-and-contested-memory' title 'French Fifth Republic de Gaulle constitution: welfare integration and contested memory' (title word overlap 50%/29%, must be under 40%; shared words: ['contested', 'integration', 'memory', 'welfare']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n2. abstract too similar to published 'french-fifth-republic-de-gaulle-constitution-welfare-integration-and-contested-memory' (abstract similarity 0.66, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "dewey-decimal-classification-library-order-1876-1931.json",
+      "reasons": [
+        "already published as Dragonfly-ywg9lVrjgeZx; redundant inbox copy removed"
       ]
     },
     {
-      "file": "jet-engine-whittle-von-ohain-turbojet-1937-1952.json",
+      "file": "singapore-1965-separation-three-date-timeline-un-admission-audit-history.json",
       "reasons": [
-        "already published as Dragonfly-8idSRyh101a5; redundant inbox copy removed"
+        "theme already published or too similar to published 'singapore-separation-malaysia-1965-port-education-history-review' title 'Singapore Separation from Malaysia in 1965: Port, Education and the City State Wager' (title word overlap 78%/58%, must be under 40%; shared words: ['1965', 'city', 'education', 'malaysia', 'port', 'separation', 'singapore']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: singapore-1965-separation-three-date-timeline-un-admission-audit-history | discipline: History | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'singapore-separation-malaysia-1965-port-education-history-review' title 'Singapore Separation from Malaysia in 1965: Port, Education and the City State Wager' (title word overlap 78%/58%, must be under 40%; shared words: ['1965', 'city', 'education', 'malaysia', 'port', 'separation', 'singapore']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "tenant-farming-contracts-somerset-1580-1780.json",
+      "reasons": [
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: tenant-farming-contracts-somerset-1580-1780 | discipline: History | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "tiwanaku-raised-fields-lake-titicaca-frost.json",
+      "reasons": [
+        "already published as Dragonfly-du6jfgKzxS0X; redundant inbox copy removed"
       ]
+    },
+    {
+      "file": "uruguay-women-vote-1932-polling-table-secrecy-envelope-audit-history.json",
+      "reasons": [
+        "PDF missing title: expected text \"The Envelope No One Could Read: Uruguay, Women's Vote in 1932, Polling-Table Sec\" not found in extracted PDF text"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: uruguay-women-vote-1932-polling-table-secrecy-envelope-audit-history | discipline: History | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF missing title: expected text \"The Envelope No One Could Read: Uruguay, Women's Vote in 1932, Polling-Table Sec\" not found in extracted PDF text\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 97982,
+  "batch_inbox_bytes": 432644,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-MBiD9xswHjLZ",
+    "Dragonfly-ttDvDC8k3Xvl"
+  ]
 }
