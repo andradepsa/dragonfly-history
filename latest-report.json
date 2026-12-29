@@ -1,63 +1,78 @@
 {
   "approved": [
     {
-      "slug": "amnesty-law-1979-exiles-return-impunity-brazil",
-      "title": "The 1979 Amnesty Law in Brazil: Returning Exiles, Political Opening and Impunity",
+      "slug": "indigenous-bilingual-primer-glossary-example-sentence-context-audit-history",
+      "title": "The Example Sentence That Left the River: Glossary Context in an Indigenous Bilingual Primer",
       "discipline": "History",
       "bncc": "",
-      "article_type": "research",
+      "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T15:10:53Z",
-      "published_long": "23 December 2026, 15:10 UTC (GMT)",
-      "abstract": "The objective of this article is to examine the 1979 amnesty law in brazil in Brazil during 1979-1985, focusing on broad general unrestricted amnesty, political opening and impunity. It asks how amnesty committees, women relatives of prisoners and Joao Figueiredo negotiated reciprocal pardon, transitional justice and memory politics across airport arrivals halls and Congress chambers. The method is a structured review and comparative analysis of scholarship and cited sources, coded for actors, institutions, coercion, brokerage, memory and outcome. Selection criteria favoured verifiable peer-reviewed research and primary traces directly tied to the military government and the National Congress. Results show that liberation of prisoners was exchanged for military impunity, while evidence also reveals families demanded truth while regime demanded forgetting. Findings indicate that paperwork, ritual, rumour, violence and negotiation repeatedly separated formal rights from lived belonging. Historical context explains why thousands of exiles returned to Brazil emerged through accumulation rather than a single decree, battle or election. The conclusion is that party reform and human rights must be studied together to understand citizenship, authority and exclusion. This contribution offers a novel framework linking negotiated transition, state violence, memory and mediation for research and teaching on Brazil.",
+      "published_at": "2026-12-29T14:00:05Z",
+      "published_long": "29 December 2026, 14:00 UTC (GMT)",
+      "abstract": "The objective of this article is to audit glossary context in an Indigenous bilingual primer. It asks whether the example sentence keeps place, time and relation anchors. The method codes an invented teaching composite of 400 glossary entries. Each entry is classified by its principal context trap. A second comparison contrasts teacher-only checking with elder review. Results show context loss in 368 of 400 entries. Only 32 entries, or 8 percent, kept full context. Anchorless example sentences formed the largest trap at 22 percent. Narrowing Portuguese glosses reached 18 percent of entries. Imported school scenes reached 16 percent of entries. Elder review raised context presence from 31 to 79 percent. Child retelling rose from 37 to 73 percent in the composite. Teacher correction notes fell from 66 to 27 percent. The conclusion is that the smallest page deserves counting. Place, time and relation anchors make language hierarchy visible. Elder review restores the river, the season and the grandmother. A bilingual primer then teaches reading inside a known world.",
       "keywords": [
-        "Amnesty Law 1979",
-        "exiles return",
-        "political opening",
-        "impunity",
-        "transitional justice"
+        "indigenous bilingual primer",
+        "glossary example sentence",
+        "mother tongue literacy",
+        "intercultural education Brazil",
+        "elder review",
+        "context audit"
       ],
-      "code": "0cE9RwLLwzDn",
-      "republished": true
+      "code": "57bh9Ydj8yCG"
+    },
+    {
+      "slug": "marajoara-clay-pot-rim-soot-repair-hole-museum-label-audit-history",
+      "title": "Soot Under the Rim: A Marajoara Clay Pot, Its Repair Holes and the Museum Label That Calls It Ceremonial",
+      "discipline": "History",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-29T13:54:08Z",
+      "published_long": "29 December 2026, 13:54 UTC (GMT)",
+      "abstract": "The objective of this article is to audit a Marajoara clay pot whose museum label calls it ceremonial while soot under the rim and repair holes across a crack tell a longer use-life. The method codes an invented teaching composite of 400 label records by principal material trap, then compares label alone against label plus object record in groups of 200. The result shows 360 of 400 records carrying a material trap, led by soot ignored, repair holes called decoration and rim wear omitted. Adding the object record raises credited use-life from 27 percent to 74 percent and credited repair from 19 percent to 71 percent. The conclusion is that heat, handling, mending, provenance and certainty must precede any ceremonial or cosmological adjective. Therefore the novel contribution is a five-part rim-and-repair audit for Marajoara clay pot labels, joining geometric pattern, museum provenance and material trace without turning soot into proven cooking or pattern into unsupported cosmology.",
+      "keywords": [
+        "Marajoara clay pot",
+        "rim soot repair holes",
+        "museum label provenance",
+        "geometric pattern cosmology",
+        "ceramic use alteration",
+        "Amazon mound ceramics"
+      ],
+      "code": "KbdwHoOVWCvU"
     }
   ],
   "rejected": [
     {
-      "file": "ancient-egyptian-quarry-expeditions-and-ration-accounts-in-the-eastern-desert.json",
+      "file": "boxer-protocol-1901-eight-nation-alliance-beijing-indemnity.json",
       "reasons": [
-        "page/JSON missing reference [1]: expected \"Adams, C. (2002). Rome's diverse Egyptian deserts - \\n            Valerie Maxfiel\""
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: ancient-egyptian-quarry-expeditions-and-ration-accounts-in-the-eastern-desert | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. page/JSON missing reference [1]: expected \"Adams, C. (2002). Rome's diverse Egyptian deserts - \\n            Valerie Maxfiel\"\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "andorra-co-principality-and-smuggling-economy.json",
-      "reasons": [
-        "generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with pdflatex:\nLaTeX Warning: Citation `ref10' on page 7 undefined on input line 156.\n\n\nLaTeX Warning: Citation `ref1' on page 7 undefined on input line 158.\n\n\nLaTeX Warning: Citation `ref2' on page 7 undefined on input line 158.\n\n[7]\n\nLaTeX Warning: Citation `ref3' on page 8 undefined on input line 160.\n\n\nLaTeX Warning: Citation `ref4' on page 8 undefined on input line 160.\n\n\nLaTeX Warning: Citation `ref5' on page 8 undefined on input line 162.\n\n\nLaTeX Warning: Citation; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: andorra-co-principality-and-smuggling-economy | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with pdflatex:\nLaTeX Warning: Citation `ref10' on page 7 undefined on input line 156.\n\n\nLaTeX Warning: Citation `ref1' on page 7 undefined on input line 158.\n\n\nLaTeX Warning: Citation `ref2' on page 7 undefined on input line 158.\n\n[7]\n\nLaTeX Warning: Citation `ref3' on page 8 undefined on input line 160.\n\n\nLaTeX Warning: Citation `ref4' on page 8 undefined on input line 160.\n\n\nLaTeX Warning: Citation `ref5' on page 8 undefined on input line 162.\n\n\nLaTeX Warning: Citation; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "boer-war-1899-1902-vereeniging-concentration-camps-empire.json",
-      "reasons": [
-        "already published as Dragonfly-S1WCoFRfAHui; redundant inbox copy removed"
+        "already published as Dragonfly-EYY5f1YDvfQu; redundant inbox copy removed"
       ]
     },
     {
-      "file": "degola-credential-verification-congress-elections-brazil-1894-1930.json",
+      "file": "sahara-pastoralist-observation-window-nights-mobile-settled-label-audit-history.json",
       "reasons": [
-        "already published as Dragonfly-DmGgeV7pBoWe; redundant inbox copy removed"
+        "theme already published or too similar to published 'sahara-pastoralists-gps-mobile-banking-nomad-history-review' title 'Pastoralists with GPS and Mobile Banking: Nomadic Life in the Sahara and Sahel Beyond the Primitive Label' (title word overlap 45%/25%, must be under 40%; shared words: ['banking', 'gps', 'mobile', 'pastoralists', 'sahara']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: sahara-pastoralist-observation-window-nights-mobile-settled-label-audit-history | discipline: History | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'sahara-pastoralists-gps-mobile-banking-nomad-history-review' title 'Pastoralists with GPS and Mobile Banking: Nomadic Life in the Sahara and Sahel Beyond the Primitive Label' (title word overlap 45%/25%, must be under 40%; shared words: ['banking', 'gps', 'mobile', 'pastoralists', 'sahara']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "spanish-civil-war-nonintervention-committee-1936-1939-diplomacy.json",
+      "reasons": [
+        "already published as Dragonfly-0yn29AXKkvV1; redundant inbox copy removed"
       ]
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 258317,
+  "batch_inbox_bytes": 242940,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-0cE9RwLLwzDn"
+    "Dragonfly-57bh9Ydj8yCG",
+    "Dragonfly-KbdwHoOVWCvU"
   ]
 }
