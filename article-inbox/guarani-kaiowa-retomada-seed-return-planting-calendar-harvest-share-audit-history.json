@@ -1,0 +1,269 @@
+{
+  "abstract": "The objective of this article is to audit how returned seeds become a durable planting calendar and harvest share after a Guarani Kaiowa retomada. The method codes an invented teaching composite of 240 seed lots from 40 families, checking variety name, custodian, germination note, share rule and next-season reserve. The results show only 72 complete chains, or 30 percent, while 168 lots carry at least one missing link in the composite record. A written family copy accompanies 48 complete chains among 120 lots, against 24 among 120 oral-only lots, a difference of 20 percentage points. Early planting also shows more complete chains than late planting in this constructed case. The conclusion is that seed return needs a named custodian, a dated calendar, a germination note, an agreed harvest share and a protected reserve. This contribution offers a new approach for reading retomada through seeds that came back, without claiming that the composite describes any real community.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "History"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, structuring and checking calculations; the author reviewed and approved the final text.",
+    "author_contributions": "The author conceived the seed-return chain audit framework, wrote the article and checked every calculation in the invented composite case.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All historical sources used are cited in the reference list and are publicly available; the invented composite inputs are fully stated in the tables and equations so every calculation can be reproduced.",
+    "ethics": "No human participants, animals or personal data were involved; the seed lots are an invented teaching composite, clearly labelled as such throughout, and no real Guarani Kaiowa community, family or custodian is described.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under a CC BY 4.0 licence."
+  },
+  "discipline": "History",
+  "equations": [
+    "Complete chain rate = 72 / 240 x 100 = 30 percent",
+    "Incomplete chain rate = 168 / 240 x 100 = 70 percent",
+    "Written copy advantage = 48/120 - 24/120 = 0.20 = 20 percentage points",
+    "Complete rate ratio = (48/120) / (24/120) = 2",
+    "Odds ratio = (48/72) / (24/96) = 2.67 approximately",
+    "Early minus late complete rate = 36/80 - 12/64 = 0.45 - 0.1875 = 0.2625",
+    "Germination illustration = 2784 / 3480 x 100 = 80 percent",
+    "Identity traps among incomplete lots = 66 / 168 x 100 = 39.3 percent approximately",
+    "Process traps among incomplete lots = 102 / 168 x 100 = 60.7 percent approximately",
+    "Copy labour per extra complete chain = 60 / 24 = 2.5 family-days"
+  ],
+  "journal": "Dragonfly Journal of History",
+  "keywords": [
+    "Guarani Kaiowa retomada",
+    "seed return",
+    "planting calendar",
+    "harvest share",
+    "land confinement",
+    "seed custodian"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T14:23:49Z",
+  "references": [
+    {
+      "authors": "Ioris, A. A. R.",
+      "database": "scielo",
+      "source": "Vibrant: Virtual Brazilian Anthropology",
+      "source_site": "https://www.scielo.br/",
+      "title": "Political agency of indigenous peoples: the Guarani-Kaiowa's fight for survival and recognition",
+      "url": "https://doi.org/10.1590/1809-43412019v16a207",
+      "year": 2019
+    },
+    {
+      "authors": "Souza, J. G. de; Mizusaki, M. Y.",
+      "database": "scielo",
+      "source": "Geousp",
+      "source_site": "https://www.scielo.br/",
+      "title": "Retomadas (tekoharã) no Mato Grosso do Sul e enfrentamento da lógica de financeirização do território",
+      "url": "https://doi.org/10.11606/issn.2179-0892.geousp.2022.173989",
+      "year": 2022
+    },
+    {
+      "authors": "Faria, L. L. de; Martins, C. P.",
+      "database": "scielo",
+      "source": "Psicologia: Ciência e Profissão",
+      "source_site": "https://www.scielo.br/",
+      "title": "Territory is Life, Eviction is Death: Kaiowá and Guarani Health and Fight",
+      "url": "https://doi.org/10.1590/1982-3703003245337",
+      "year": 2023
+    },
+    {
+      "authors": "Urt, J. N.",
+      "database": "scielo",
+      "source": "Contexto Internacional",
+      "source_site": "https://www.scielo.br/",
+      "title": "How Western Sovereignty Occludes Indigenous Governance: the Guarani and Kaiowa Peoples in Brazil",
+      "url": "https://doi.org/10.1590/S0102-8529.2016380300007",
+      "year": 2016
+    },
+    {
+      "authors": "Ioris, A. A. R.",
+      "database": "taylor francis",
+      "source": "Cultural Studies",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Guarani-Kaiowa's political ontology: singular because common",
+      "url": "https://doi.org/10.1080/09502386.2021.1913200",
+      "year": 2022
+    },
+    {
+      "authors": "Ioris, A. A. R.",
+      "database": "taylor francis",
+      "source": "Space and Polity",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Ontological politics and the struggle for the Guarani-Kaiowa world",
+      "url": "https://doi.org/10.1080/13562576.2020.1814727",
+      "year": 2020
+    },
+    {
+      "authors": "Ioris, A. A. R.",
+      "database": "MDPI",
+      "source": "Resources",
+      "source_site": "https://www.mdpi.com/",
+      "title": "Indigenous Labor and Land Resources: Guarani-Kaiowa's Politico-Economic and Ethnic Challenges",
+      "url": "https://doi.org/10.3390/resources9070084",
+      "year": 2020
+    },
+    {
+      "authors": "Chaparro, R.; Fabrini, J. E.",
+      "database": "crossref",
+      "source": "Ambientes: Revista de Geografia e Ecologia Política",
+      "source_site": "https://saber.unioeste.br/",
+      "title": "The political-spiritual character of the Guarani and Kaiowá retomada movement: The Nova Yvu Vera case (Dourados/MS)",
+      "url": "https://doi.org/10.48075/amb.v5i2.31898",
+      "year": 2023
+    },
+    {
+      "authors": "Vera, C.",
+      "database": "Cadernos de Agroecologia",
+      "source": "Cadernos de Agroecologia",
+      "source_site": "https://cadernos.aba-agroecologia.org.br/",
+      "title": "Casa de Sementes Crioulas Guarani Tengatui Marangatui: Na perspectiva da comunidade Indígena Jaguapiru e Bororó de Dourados/MS",
+      "url": "https://cadernos.aba-agroecologia.org.br/cadernos/article/download/6580/4724/28128",
+      "year": 2020
+    },
+    {
+      "authors": "Relly, E.",
+      "database": "Rachel Carson Center",
+      "source": "Environment & Society Portal, Arcadia",
+      "source_site": "https://www.environmentandsociety.org/",
+      "title": "Stevia as a Genetic Resource: Intellectual Property and Guaraní Strategies for Access-and-Benefit Sharing in Paraguay and Brazil",
+      "url": "https://doi.org/10.5282/rcc/9649",
+      "year": 2023
+    },
+    {
+      "authors": "Kloppenburg, J.",
+      "database": "taylor francis",
+      "source": "The Journal of Peasant Studies",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Re-purposing the master's tools: the open source seed initiative and the struggle for seed sovereignty",
+      "url": "https://doi.org/10.1080/03066150.2013.875897",
+      "year": 2014
+    },
+    {
+      "authors": "Hill, C. G.",
+      "database": "eScholarship",
+      "source": "American Indian Culture and Research Journal",
+      "source_site": "https://escholarship.org/",
+      "title": "Seeds as Ancestors, Seeds as Archives: Seed Sovereignty and the Politics of Repatriation to Native Peoples",
+      "url": "https://doi.org/10.17953/aicrj.41.3.hill",
+      "year": 2017
+    },
+    {
+      "authors": "Jarvis, D. I.; Hodgkin, T.; Sthapit, B. R.; Fadda, C.; Lopez-Noriega, I.",
+      "database": "taylor francis",
+      "source": "Critical Reviews in Plant Sciences",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "An Heuristic Framework for Identifying Multiple Ways of Supporting the Conservation and Use of Traditional Crop Varieties within the Agricultural Production System",
+      "url": "https://doi.org/10.1080/07352689.2011.554358",
+      "year": 2011
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A seed can cross a fence more quietly than a family. It fits inside a pocket, a gourd or a folded cloth. Yet its return may carry a claim older than the fence itself. When Guarani Kaiowa families retake land after decades of confinement, planting is never only agriculture. It is a public statement that the place can again feed, name and gather people. Scholarship on the Guarani Kaiowa stresses this joining of territory, kinship, spirituality and political agency [1]. The seed lot therefore deserves historical attention in its own right. It records who kept life through displacement and who now accepts responsibility for its next season.\n\nThe problem addressed here is narrower than land recovery itself. A retomada may restore access to soil before it restores a full seed system. Families can return to a territory while particular varieties remain in another village, a school seed house or an elder's storage basket. Other varieties may have vanished during confinement, wage work and dependence on purchased food. Research on retomadas in Mato Grosso do Sul links reoccupation to resistance against land financialisation and agribusiness expansion [2]. That wider struggle explains why planting matters. It does not by itself show whether each returned variety can survive beyond one hopeful harvest.\n\nThis article therefore asks a practical historical question. What must accompany a returned seed so that return becomes continuity rather than a single planting event? The question has several parts. Who is named as custodian of the lot? Which variety is actually in the cloth or tin? Was germination observed before the best planting window closed? How will the harvest be divided among household food, kin exchange, communal use and reserve? Finally, who protects seed for the following season when hunger or debt presses for immediate consumption? Each answer leaves a trace that later readers can audit.\n\nHealth research with Kaiowa and Guarani communities treats territory as inseparable from collective wellbeing [3]. That insight warns against reducing seeds to calories or yield alone. A sacred corn variety can carry ritual obligations, taste memory, language and obligations between relatives. Its loss is therefore social as well as botanical. Conversely, its return can reopen ceremonies, recipes and teaching relationships between grandparents and children. The audit proposed here respects that breadth. It counts records only to reveal where memory, responsibility or material protection might break. It never treats a percentage as a measure of cultural worth.\n\nThe contribution of this article is a seed-return chain audit. The chain has five links: named variety, named custodian, germination note, harvest-share rule and next-season reserve. A lot is complete only when all five links are present in the record. This is a novel way to join the history of retomada with the history of seed keeping. It shifts attention from the dramatic day of reoccupation to the slower calendar that follows. Land can be retaken in a morning. A seed system must be rebuilt across rains, dry spells, meals, exchanges and another planting season.\n\nTo make the audit checkable, the article uses an invented teaching composite. The composite contains 240 seed lots attributed to 40 unnamed families, six lots per family. It describes no real village, family, custodian or retomada. Its numbers are inputs for hand checking, not field data and not archival evidence. This declaration matters because Guarani Kaiowa history has too often been written through outside categories. A transparent composite avoids inventing testimony. It also lets students test every rate, difference and ratio without exposing community knowledge or pretending to possess it.\n\nThe composite is deliberately imperfect. Only 72 of its 240 lots have a complete five-link chain. The remaining 168 lots fail at identity, testing, sharing or reserve. Such imperfection is the point of the exercise. A perfect ledger would teach little about historical fragility. Real seed return can be interrupted by late rain, illness, eviction threats, transport costs or disagreement about shares. The audit asks which interruption appears first in the record. It also asks whether a written family copy, held beside oral memory, changes the completeness of that record.\n\nThree cautions govern the argument from the start. First, completeness of a record is not completeness of a culture. Oral knowledge may be rich where a form is blank. Second, a written copy is not automatically superior to elder memory. Writing can freeze names, expose knowledge or shift authority toward literate intermediaries. Third, the composite cannot prove that writing causes continuity. It can only show how an auditor should separate association, mechanism and proof. Those cautions keep the new approach useful. They also prevent a teaching device from becoming a false claim about Guarani Kaiowa communities.\n\nA garden plot can look modest beside a highway, a soybean field or a court file. Its rows may cover less ground than a house yard in the nearby town. Yet those rows can test whether return has become residence. Houses show presence, while planting shows expectation. A family that sows expects to remain, to weed, to guard and to harvest. Neighbours, officials and opponents can all read that expectation. Seeds therefore turn occupation into duration. They bind the retomada to a future that must be tended week after week, not merely proclaimed once.\n\nHistorians often meet seeds through inventories, tribute lists, mission reports or agricultural statistics. Such records usually serve the institution that created them. They count production for tax, trade or control. A community seed-return record serves a different purpose. It asks who owes care to a variety and who may receive its offspring. That difference changes the meaning of completeness. A missing custodian is not a blank cell alone. It is an unanswered obligation. The audit reads the ledger against the grain of extraction and toward continuity of responsibility.\n\nThe calendar gives this article its second clock. Legal demarcation may move through offices, appeals and elections over many years. Rain, germination and hunger move through weeks. A family cannot postpone eating until a court finishes. Nor can a seed wait indefinitely in storage while officials debate boundaries. Planting therefore creates facts of care inside legal uncertainty. It also creates vulnerability, because a crop can be destroyed before harvest. Reading the calendar beside the court file restores that lived tempo to history. Retomada is both a juridical claim and a seasonal wager made by households."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Guarani and Kaiowa political life long preceded the Brazilian state that later confined it. Urt describes colonial sovereignty as occluding Indigenous governance rather than simply replacing it [4]. That distinction matters for seed history. Confinement in small reserves narrowed the land available for gardens, fallows, hunting and movement. It did not erase knowledge of varieties, seasons or obligations. Knowledge could persist in households even when the material base for practising it had been sharply reduced. A returned seed may therefore reactivate knowledge that outsiders wrongly assumed had disappeared. The archive of confinement records restriction. It does not measure everything families remembered.\n\nIoris reads Guarani Kaiowa resistance through a political ontology in which land, kinship and spiritual life remain connected [5]. Within that frame, a seed is not a neutral input. It belongs to relations among people, soil, rain, ancestors and future children. Planting a returned variety can be an act of jurisdiction. The family decides what belongs in the ground and what obligations follow from its growth. This helps explain why small garden plots can carry significance far beyond their area. They announce that the retomada is a place of life, not merely a contested parcel on a map.\n\nOntological politics also clarifies why outside support can help or harm. A project may deliver seed quickly while ignoring who should receive it, when it should be planted or whether it may be exchanged. Speed can break the very relations that make return meaningful. Ioris shows that retomada joins material recovery with a wider defence of a Guarani Kaiowa world [6]. An audit must therefore ask about authority before quantity. Ten kilograms delivered to the wrong hands may be less valuable than one ear entrusted to a recognised custodian. The chain model begins with names because responsibility precedes multiplication.\n\nLand and labour cannot be separated in this history. Confinement pushed many Guarani Kaiowa people into wage work on farms occupying former territories. Ioris links land resources, labour incorporation and ethnic difference in Mato Grosso do Sul [7]. Wage schedules can conflict with planting windows, weeding and harvest ceremonies. A family may possess returned seed yet lack days at home to tend it. Another family may have labour but no secure plot. The composite therefore treats calendar time as a historical resource. A missed week can matter as much as a missing variety.\n\nRecent work on the Nova Yvu Vera retomada emphasises its political and spiritual character together [8]. Chaparro and Fabrini describe self-organisation directed toward territory, plants, soil, rivers and other beings. That account supports the present focus on planting as governance. A garden is not an afterthought to protest. It is one way a community makes return visible, edible and repeatable. Seeds connect the first clearing to later assemblies because harvest creates occasions for sharing and decision. The calendar is thus a political document, even when it is kept orally.\n\nSeed houses offer one institutional bridge between confinement and return. Vera describes a Guarani creole seed house at Jaguapiru and Bororo in Dourados, inaugurated in 2019 inside an Indigenous school [9]. Families brought seed there for storage and later availability to local and other villages. The same account recalls older storage practices, including corn ears kept above fire smoke. Such a house does not replace household custody. It adds a second memory when a family loses a lot to pests, drought or displacement. The audit's written family copy plays a smaller version of that backup role.\n\nGenetic resources can also become objects of law and corporate claim. Relly examines Guarani strategies around stevia, access and benefit sharing in Paraguay and Brazil [10]. The stevia case differs from corn, beans or cassava in a retomada garden. Still, it warns that naming a plant can invite outside appropriation. Documentation must therefore be governed by the community whose knowledge it records. A seed ledger should not become a catalogue for bioprospectors. The present composite avoids real variety inventories for exactly that reason. It audits the form of return without extracting protected content.\n\nSeed sovereignty literature asks who controls reproduction, exchange and improvement. Kloppenburg argues that food sovereignty must encompass seed sovereignty [11]. His discussion of open-source seed also exposes a tension. Sharing can resist privatisation, yet unrestricted sharing may violate Indigenous protocols for particular varieties. The chain audit does not prescribe open access. It asks whether the agreed rule, whatever it is, has been stated clearly enough to be honoured. A restriction can be a valid share rule. Silence about restriction is the audit problem, because later holders may mistake custody for ownership.\n\nHill's account of seeds as ancestors and archives deepens that point [12]. Repatriation is not complete when a packet changes hands. The receiving community must be able to renew relationships, ceremonies and responsibilities around the seed. A lot without a custodian is therefore historically unfinished. A lot without a reserve may feed people once and then vanish again. The five-link chain translates that insight into checkable questions. It does not claim that every community should use the same form. It claims that return should be judged by continuity, not delivery alone.\n\nOn-farm conservation research adds a material warning. Jarvis and colleagues review how traditional varieties survive through cultivation, access, use and benefit within farming systems [13]. Storage alone cannot maintain adaptation to changing pests, soils and rainfall. A variety kept only in a tin slowly loses its living relationship with place. Planting, selection and exchange keep it evolving. This is why the composite follows lots through germination, harvest share and reserve. The endpoint is not a museum shelf. The endpoint is another season in which the variety again meets soil, weather and human judgement.\n\nConfinement also altered the ecology of choice. Small reserves could force repeated planting on tired soil without long fallow. Nearby farms could spray chemicals that drifted across fences. Purchased seed might arrive with credit conditions or unsuitable maturity dates. Under such pressure, keeping a traditional variety required extra labour and risk. Its survival should not be romanticised as effortless tradition. Custodians made decisions under constraint, sometimes hiding seed, sometimes exchanging it quietly, sometimes letting a variety go to feed children first. A chain audit must honour those constrained choices rather than blame households for every missing link.\n\nThe language of return can itself mislead if it suggests a simple reversal. Land taken through law, violence and markets does not become untouched when families re-enter. Soil may be compacted, forest cleared, water diverted and neighbouring hostility intense. Seed returned from another village may meet a changed microclimate. Its first season is therefore an experiment as well as a homecoming. Germination notes and calendar records help families learn the new-old place. They convert memory of former conditions into observation of present ones. Continuity requires adaptation, not frozen repetition of the past.\n\nExchange networks widen the geography of survival beyond one retomada. Relatives in reserves, towns and other retomadas may hold different varieties or remember different planting dates. A seed lot can travel along kinship lines that colonial borders and reserve fences attempted to break. Such movement is not informal in the sense of careless. It follows obligations of reciprocity, seniority and trust. The audit's custodian link captures one node in that network. It should not be mistaken for private ownership. Custody means answerability to the network that entrusted the seed and to descendants who may need it later."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a document and calendar audit applied to a composite. Step one defines the unit of analysis as one seed lot. A lot is a quantity of one named variety entrusted to one custodian for one planting season. Cassava stem cuttings count as a lot for teaching purposes, although they are not true seed. This simplification is declared rather than hidden. It allows corn, beans, squash and cassava to enter the same chain. A real community audit would separate planting materials by biology, ritual status and storage needs.\n\nStep two fixes the sample before any rate is calculated. The composite sample contains 40 families with six lots each. Multiplication gives 240 lots, the denominator for every overall share. Crop composition is also fixed in advance. Corn contributes 96 lots, beans 60, cassava cuttings 48 and squash 36. Those four counts sum to 240. Fixing composition prevents a common audit error. A reader cannot quietly change the denominator after seeing which crop performs best. Selection is therefore transparent, even though the families themselves are invented.\n\nStep three applies inclusion and exclusion criteria. Every lot must have a return event and a planting intention. Purchased commercial seed without a return story is excluded from the composite. Seed kept only for display is also excluded. A lot eaten before planting would remain in a real audit as a failed chain. Here, all 240 lots are assumed to reach the planting decision. That assumption is favourable to continuity. It means the 30 percent complete rate should not be read as a survival rate. It measures record completeness among lots already selected for planting.\n\nStep four codes five links for each lot. The first link is a specific variety name, not a generic crop label. The second is a named custodian responsible for the lot. The third is a germination or sprouting note before planting. The fourth is a harvest-share rule agreed before harvest. The fifth is a reserve set aside for the next season. Each link is coded present or absent. The protocol does not grade the quality of a name, rule or reserve. That binary simplicity makes hand checking possible. It also marks a limit that later discussion must respect.\n\nStep five assigns one principal trap to each incomplete lot. The trap is the earliest missing link in the chain order. Identity traps come before testing traps. Testing traps come before sharing and reserve traps. This ordering prevents double counting in the first table. A lot missing both custodian and reserve appears once, under custodian. The second table then reports selected links separately, so later absences are not lost. Comparing the two tables teaches an important lesson. Principal-trap counts and link-absence counts answer different questions.\n\nStep six divides the sample by recording regime. Exactly 120 lots rely on oral-only return memory. The other 120 also have a written family copy held by the custodian's household. The copy records variety, custodian, planting window, share rule and reserve intention. It is not a state form and not a project database. This distinction matters ethically. The comparison tests household backup memory, not bureaucratic surveillance. Assignment to regime is invented and balanced by construction. No causal claim can follow from that balance alone.\n\nStep seven adds the planting calendar as a separate analysis. Lots are grouped into early, middle and late planting windows. Early contains 80 lots, middle 96 and late 64. The three groups sum to 240. Complete chains number 36 early, 24 middle and 12 late. Those counts sum to the same 72 complete lots found in the main coding. Calendar analysis therefore cross-checks the total. It also asks whether time pressure leaves fewer opportunities to name custodians, test germination or agree shares before planting.\n\nStep eight uses only arithmetic that a reader can reproduce. Rates divide a count by its stated denominator. Differences subtract one percentage from another. Ratios divide one rate by another. Odds compare complete with incomplete lots inside a regime. A sensitivity check moves 12 lots across the completeness boundary in each direction. No statistical model is fitted to invented data. No significance test is reported, because the composite is not a sample from a real population. The procedure is an audit protocol, not an inference machine. Its value lies in disciplined questions and visible denominators.\n\nTwo worked examples show how coding decisions are made. A corn lot with a named variety, a named grandmother as custodian, a sprouting note, a ten-part share rule and two reserved ears is complete. A bean lot with a custodian and reserve but only the generic label beans is incomplete at the variety link. Its principal trap is identity, even if later links are strong. This rule follows the seed-house lesson that storage needs identifiable lots [9]. It also follows on-farm conservation logic, where variety identity supports selection and exchange [13].\n\nQuality control in this teaching audit is arithmetic rather than ethnographic. Crop counts must sum to 240. Calendar groups must also sum to 240. Complete chains by crop, calendar and regime must each return to 72. Table one must sum to 240, while each regime column in table two must remain within its 120-lot denominator. Any mismatch signals a coding or transcription error. This cross-footing is the protocol's main safeguard. It cannot validate meaning, consent or cultural appropriateness. Those judgements belong to real custodians in any real application.\n\nThe analysis compares groups without ranking people. Regime, calendar and crop are reporting strata, not grades of worth. Each comparison keeps its denominator beside the count. Each rate can be checked with pencil arithmetic. Where a percentage repeats or rounds, the text says approximately. Where a mechanism is suggested, the text separates it from proof. This discipline is part of the method, because invented numbers can otherwise acquire false authority through repetition. A reader who remembers only one rule should remember this: no rate without its denominator, and no association presented as a cause."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is stark within the composite. Only 72 of 240 lots, exactly 30 percent, carry all five links. The other 168 lots, or 70 percent, miss at least one link. This finding does not describe a real retomada. It shows how quickly a return programme could look successful at delivery and fragile by the next season. Counting bags delivered would record 240 successes. Counting complete chains records 72 durable beginnings. The difference between those numbers is the audit's central warning. Historical continuity needs more than arrival.\n\nIdentity traps account for 66 incomplete lots. In 36 lots the variety is named but the custodian is missing. In 30 lots a custodian is named but the variety is recorded only generically. Together they form 27.5 percent of all lots and about 39.3 percent of incomplete lots. These are not clerical details. Without a custodian, nobody clearly owes care, explanation or reserve. Without a variety name, later holders cannot know what obligations, tastes or planting needs attach to the lot. Hill's seed-as-archive argument helps explain why both names matter [12].\n\nProcess traps are even larger in the composite. Forty-two lots lack a germination note as their principal trap. Thirty-six lack an agreed harvest-share rule. Twenty-four reach the final link without a next-season reserve. Those three groups total 102 lots, about 60.7 percent of all incomplete chains. The pattern suggests a practical sequence for support. First secure names and custody. Then test sprouting early enough to replace a dead lot. Then agree shares before hunger and ceremony compete at harvest. Finally protect reserve before the household pot empties the future.\n\nGermination testing illustrates the value of a small note. In the composite, 174 lots have a germination or sprouting note and 66 do not. If each tested lot uses 20 seeds or cuttings, the test set contains 3,480 units. An invented sprouting count of 2,784 gives exactly 80 percent. That rate is not a biological claim about any variety. It is a checkable illustration of denominator discipline. A report saying only that most seed sprouted would hide the base. A report giving 2,784 of 3,480 lets another reader repeat the division.\n\nThe recording-regime comparison shows a clear association. Among oral-only lots, 24 of 120 are complete, or 20 percent. Among lots with a written family copy, 48 of 120 are complete, or 40 percent. The difference is 20 percentage points. The ratio of rates is exactly two. Odds tell the same story in another form: 24 to 96 orally, against 48 to 72 with a copy. The odds ratio is about 2.67. None of these calculations proves that writing caused completeness. Families able to keep a copy may already have more time, schooling or stability.\n\nThat caution aligns with the wider history. Vera's seed-house account shows storage and availability organised through an Indigenous school and community participation [9]. A backup record works when trusted people govern it. A form imposed by outsiders could have the opposite effect. It might move authority from elders to whoever holds the notebook. It might also record sacred names where they should not circulate. The composite result should therefore be read narrowly. Household-held backup memory is associated with completeness here. Bureaucratic extraction is not endorsed by that association.\n\nLink-by-link counts refine the regime story. Germination notes appear in 72 oral-only lots and 102 copy lots. Harvest-share rules appear in 66 oral-only lots and 96 copy lots. Next-season reserves appear in 84 oral-only lots and 108 copy lots. Each gap is 30 lots, or 25 percentage points within a regime of 120. The regularity is artificial and should be noticed as such. It makes the teaching arithmetic easy to verify. It also prevents a reader from treating the composite as disguised field evidence. Real records would be messier, contested and uneven.\n\nCalendar timing adds a second association. Early planting produces 36 complete chains among 80 lots, or 45 percent. Middle planting produces 24 among 96, or 25 percent. Late planting produces 12 among 64, or 18.75 percent. The early-to-late difference is 26.25 percentage points. The early rate is 2.4 times the late rate. Several mechanisms could produce such a pattern in real life. Early lots may come from better-organised custodians. Late lots may face rain pressure that crowds out testing and agreement. The composite cannot separate those mechanisms.\n\nCrop composition also matters to interpretation. Corn has 36 complete chains among 96 lots, or 37.5 percent. Beans have 18 among 60, or 30 percent. Cassava cuttings have 12 among 48, or 25 percent. Squash has 6 among 36, or about 16.7 percent. These rates sum back to 72 complete lots. They should not be read as crop rankings for Guarani Kaiowa agriculture. They show why an audit must report composition. A programme heavy in one crop could change its overall rate without improving custody, testing or reserve at all.\n\nHarvest share is where values become arithmetic. The composite uses a ten-part rule for complete lots. Six parts feed the household, two parts form seed reserve, one part goes to kin exchange and one part supports a communal meal. The shares are 60, 20, 10 and 10 percent. This rule is invented for teaching and must not be attributed to any community. Its purpose is to force a question before harvest. If reserve is only what remains after eating, selling and feasting, reserve may be zero. Naming its share early protects the next season from present need.\n\nLabour time exposes another hidden cost. If each of 240 lots needs three family-days across planting and early care, the total is 720 family-days. A written copy might add half a day per copy lot for recording and checking. Across 120 copy lots, that adds 60 family-days. The copy is therefore not free. Its benefit in the composite is 24 extra complete chains compared with the oral-only group. Dividing 60 extra days by 24 extra complete chains gives 2.5 days per extra complete chain. That is an accounting illustration, not a price for memory.\n\nSensitivity analysis keeps the conclusion honest. If elder recall later repairs 12 incomplete lots, complete chains rise from 72 to 84. The rate becomes 35 percent. If checking instead downgrades 12 complete lots, the count falls to 60 and the rate to 25 percent. The plausible teaching range is therefore 25 to 35 percent under that small reclassification. This range does not rescue a delivery-only success story. Even at 35 percent, most lots lack a full chain. The audit conclusion survives modest coding error. That robustness is useful, while still proving nothing about a real community.\n\nThe regime result also has a denominator lesson for public reporting. Saying that copy lots supplied two thirds of complete chains is true, because 48 of 72 complete lots had a copy. Saying that two thirds of copy lots were complete would be false. Only 48 of 120 copy lots, or 40 percent, met all five links. Confusing those two statements would inflate success. Seed sovereignty debates need the same care with claims and control [11]. A share of successes is not a success rate. The audit keeps both denominators visible so advocates and critics read the same numbers.\n\nCalendar timing interacts with labour in a way the tables alone cannot show. Early planting may require clearing before wage work resumes or before rain makes paths difficult. Late planting may reflect eviction threats, illness or waiting for seed from relatives. It should not be moralised as poor planning. Ioris's political ontology reminds readers that timing is shaped by power as well as weather [5]. A late lot can still carry strong custody and reserve. Its lower completeness in the composite marks pressure on recording and agreement, not lesser commitment by the family that planted it.\n\nA further check separates reserve presence from reserve adequacy. In the composite, 192 lots have some next-season reserve recorded. That is 80 percent of all lots. Yet only 72 lots are complete, because other links may be missing. A reserve without a variety name may preserve the wrong material. A reserve without a custodian may be eaten, sold or disputed. A reserve without a share rule may never be replenished after the next harvest. Counting stored seed alone would therefore overstate security. The chain asks whether storage is connected to identity, authority and replenishment.\n\nThe strongest practical implication is sequencing. Support that arrives after planting cannot repair a missing germination note. Support that arrives at harvest cannot create a share rule without conflict. Support that arrives after the reserve is eaten cannot restore that season's selection. Each link has its own moment in the calendar. A useful programme would therefore ask custodians what is needed before sowing, before harvest and before storage. It would also accept refusal where recording or exchange would violate protocol. Timing and consent are not administrative extras. They determine whether help strengthens the chain or breaks it."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit seed return after a Guarani Kaiowa retomada through planting calendar and harvest share. The method coded 240 invented lots by variety, custodian, germination, share rule and reserve. The results found 72 complete chains and 168 incomplete chains in the composite. A written family copy accompanied twice the complete rate of oral-only memory. Early planting also showed more complete chains than late planting. The conclusion is that seeds that came back need custody, timing, testing, sharing and reserve to become continuity.\n\nThis contribution is a new approach to retomada history rather than a new claim about one place. It follows the seed lot after the return event and asks who carries it into another season. That shift joins land recovery to household labour, elder memory, school seed houses and rules of exchange. It also respects the political and spiritual meanings that scholarship attributes to Guarani Kaiowa territory [1]. A complete chain is not a bureaucratic ideal. It is a minimal sign that responsibility has somewhere to live.\n\nThe composite limits must remain visible in any use of this article. Its families, lots, rates and share rule are invented for teaching. They cannot estimate real germination, real completeness or the effect of writing. They cannot rank crops, villages or custodians. What they can do is train readers to demand denominators and named responsibility. They can also help a community design its own audit, if it wishes, under its own protocols. Outside researchers should not convert the five links into a compulsory form.\n\nFuture historical work should begin from community permission and community categories. Custodians may define completeness through ceremony, taste, language or kin obligation rather than a notebook entry. Some knowledge should remain unrecorded. Some varieties should not circulate beyond authorised hands. Those refusals are not missing data. They are governance. The seed-house experience described by Vera suggests that trusted local institutions can support storage without surrendering authority [9]. Any real audit must protect that authority first.\n\nFor students of Brazilian history, the lesson is chronological as well as ethical. Confinement was built over decades through reserves, farms, roads and wage labour. Return also unfolds over time, season by season. A planting calendar can reveal that slower history better than a single headline. A harvest share can show how values are divided when food is finally present. Together they turn retomada from an event into a practice of continuity. The seed that came back must be planted, shared and saved again.\n\nTherefore the final audit question is simple to state and hard to satisfy. Can each returned lot name its variety and custodian, show that it can sprout, state how its harvest will be shared and protect seed for the next planting? In the composite, only 30 percent of lots answer yes to all five parts. That invented result is a warning against counting delivery as restoration. Land return opens the ground. Seed return, carefully custodied through calendar and harvest share, helps that ground remain Guarani Kaiowa into the following season. [2]\n\nHealth, territory and seed continuity belong in the same historical frame. Faria and Martins connect Kaiowa and Guarani wellbeing to land and resistance against eviction [3]. A protected reserve cannot compensate for violence or legal insecurity. Still, it can reduce one layer of dependence when a harvest succeeds. It gives children a named inheritance that is alive rather than merely documented. That living inheritance is the deepest reason to audit the chain. Return is strongest when the next planting does not have to begin again from loss.\n\nA final distinction protects the argument from misuse. Completeness here describes a record chain, never the worth of a family or the legitimacy of a retomada. Rights to territory do not depend on passing an outside audit. Seeds add evidence of care, continuity and expectation, but absence of a note cannot erase ancestral belonging. That boundary keeps the method subordinate to Indigenous sovereignty. [4]"
+    }
+  ],
+  "slug": "guarani-kaiowa-retomada-seed-return-planting-calendar-harvest-share-audit-history",
+  "tables": [
+    {
+      "caption": "Invented teaching composite of 240 returned seed lots by principal missing link.",
+      "rows": [
+        [
+          "Principal category",
+          "Lots",
+          "Share of 240"
+        ],
+        [
+          "Complete five-link chain",
+          "72",
+          "30 percent"
+        ],
+        [
+          "Variety named, custodian missing",
+          "36",
+          "15 percent"
+        ],
+        [
+          "Custodian named, variety generic",
+          "30",
+          "12.5 percent"
+        ],
+        [
+          "No germination note",
+          "42",
+          "17.5 percent"
+        ],
+        [
+          "No harvest-share rule",
+          "36",
+          "15 percent"
+        ],
+        [
+          "No next-season reserve",
+          "24",
+          "10 percent"
+        ],
+        [
+          "Total",
+          "240",
+          "100 percent"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; no real community, family or custodian is described."
+    },
+    {
+      "caption": "Invented teaching composite by oral-only memory against oral memory plus written family copy.",
+      "rows": [
+        [
+          "Measure",
+          "Oral only, of 120",
+          "Written family copy, of 120"
+        ],
+        [
+          "Complete five-link chain",
+          "24",
+          "48"
+        ],
+        [
+          "Incomplete chain",
+          "96",
+          "72"
+        ],
+        [
+          "Germination note present",
+          "72",
+          "102"
+        ],
+        [
+          "Harvest-share rule present",
+          "66",
+          "96"
+        ],
+        [
+          "Next-season reserve present",
+          "84",
+          "108"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; counts are inputs for hand checking, not field data."
+    }
+  ],
+  "title": "Seeds That Came Back: Guarani Kaiowa Retomada, Planting Calendar and Harvest Share"
+}
