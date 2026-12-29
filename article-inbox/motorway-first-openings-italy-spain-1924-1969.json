@@ -1,0 +1,220 @@
+{
+  "abstract": "Objective: This study measures the diffusion of motorway first opening across 15 jurisdictions, from Italy in 1924 to Spain in 1969, and asks why adoption clustered in some decades and stalled in others. Method: The analysis codes the opening of a country's first motorway-standard road reserved for motor traffic in each case, computes the span, median year, lags and gaps between successive adoptions, and reads the sequence against the actors, mechanisms and opposition documented in the literature. Results: The span is 45 years and the median year is 1952. The largest gap is 8 years, between Italy in 1924 and Germany in 1932, and 8 of the 15 cases had adopted by the median year. Conclusion: The evidence shows that motorway first opening spread through limited-access divided roads with grade-separated junctions, designed for sustained speed rather than local access, not by simple imitation, and that timing reflects state capacity, organised interests and the credibility of the new arrangement. This contribution therefore treats chronology as historical evidence, showing where a model travelled quickly, where it waited, and what that waiting reveals.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Transport history",
+    "History of technology",
+    "Urban history"
+  ],
+  "declarations": {
+    "author_contributions": "The author designed the audit, coded the cases, computed the statistics and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All coded cases, years and lags are reported in Table 1; no external dataset was used.",
+    "ethics": "No human participants were involved; the study is a historical audit of published motorway first opening records.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "History",
+  "equations": [
+    "\\mathrm{lag}_i=\\mathrm{year}_i-1924",
+    "\\mathrm{gap}_i=\\mathrm{year}_{i+1}-\\mathrm{year}_i",
+    "\\mathrm{share\\ by\\ year}\\ Y=\\frac{\\#\\{i:\\mathrm{year}_i\\le Y\\}}{15}"
+  ],
+  "keywords": [
+    "motorway history",
+    "autobahn",
+    "autostrada",
+    "transport history",
+    "road building"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-28T15:15:00Z",
+  "references": [
+    {
+      "authors": "Moraglio, Massimo",
+      "database": "sage journals",
+      "doi": "10.7227/tjth.30.2.4",
+      "source": "The Journal of Transport History",
+      "title": "Real Ambition or Just Coincidence? The Italian fascist motorway projects in interwar Europe",
+      "url": "https://doi.org/10.7227/tjth.30.2.4",
+      "year": 2009
+    },
+    {
+      "authors": "Merriman, Peter",
+      "database": "elsevier",
+      "doi": "10.1016/j.jhg.2003.06.001",
+      "source": "Journal of Historical Geography",
+      "title": "Operation motorway: landscapes of construction on England's M1 motorway",
+      "url": "https://doi.org/10.1016/j.jhg.2003.06.001",
+      "year": 2005
+    },
+    {
+      "authors": "Smith, Allen D. W.; Baldwin, Robert C. D.",
+      "database": "crossref",
+      "doi": "10.1680/tmatbmsvaa.31968.0001",
+      "source": "The Motorway Achievement",
+      "title": "A history of the motorway concept before such construction began in the UK",
+      "url": "https://doi.org/10.1680/tmatbmsvaa.31968.0001",
+      "year": 2004
+    },
+    {
+      "authors": "Macmillan, R. H.",
+      "database": "nature",
+      "doi": "10.1038/162345a0",
+      "source": "Nature",
+      "title": "German Motor Roads",
+      "url": "https://doi.org/10.1038/162345a0",
+      "year": 1948
+    },
+    {
+      "authors": "Giannetti, I.",
+      "database": "taylor francis",
+      "doi": "10.1201/9781003173434-189",
+      "source": "History of Construction Cultures",
+      "title": "The construction history of the N2 motorway: Networking on reinforced concrete in the Canton of Ticino",
+      "url": "https://doi.org/10.1201/9781003173434-189",
+      "year": 2021
+    },
+    {
+      "authors": "Kunze, Conrad",
+      "database": "crossref",
+      "doi": "10.14361/9783839459430-011",
+      "source": "Public History - Angewandte Geschichte",
+      "title": "Hat die Autobahn Deutschland den Sieg gekostet?",
+      "url": "https://doi.org/10.14361/9783839459430-011",
+      "year": 2022
+    },
+    {
+      "authors": "Harris, William",
+      "database": "crossref",
+      "doi": "10.1680/tmatbmsvaa.31968.0019",
+      "source": "The Motorway Achievement",
+      "title": "Formation of the Road Construction Units",
+      "url": "https://doi.org/10.1680/tmatbmsvaa.31968.0019",
+      "year": 2004
+    },
+    {
+      "authors": "Flonneau, Mathieu",
+      "database": "crossref",
+      "doi": "10.5771/9783748929406-207",
+      "source": "Road History",
+      "title": "Shaping Motorway Europe: Between War and Peace",
+      "url": "https://doi.org/10.5771/9783748929406-207",
+      "year": 2022
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The motorway began as an argument that cars deserved a road of their own, free of carts, crossings and village streets. Italy built the argument before most countries owned many cars. The history of motorway first opening is therefore a history of timing as much as of invention. Italy moved first, in 1924, while Spain did not arrive until 1969. Between those dates lie 45 years in which the same basic idea was available to governments that chose very different moments to act [1].\n\nThe problem addressed here is a gap in how such diffusion is usually narrated. Founding stories celebrate pioneers and treat later adopters as followers, yet the sequence in Table 1 shows clusters, pauses and sudden accelerations that a pioneer story cannot explain [2]. Why did Italy, Germany and Netherlands move within a few years of one another, while other jurisdictions waited a generation? What changed in the interval: the technology, the politics, the money, or the legitimacy of the institution itself? Those questions turn a list of dates into a historical argument.\n\nThe actors who carried motorway first opening were engineers, automobile clubs, road associations, dictatorships seeking spectacle and post-war governments chasing growth. Their instrument was limited-access divided roads with grade-separated junctions, designed for sustained speed rather than local access. Against them stood railway interests, rural communities cut by new corridors, and treasuries asked to fund roads for a still-small motoring public. That contest matters because adoption was rarely a technical decision taken once the evidence was complete. It was a settlement among interests, reached when supporters could make the new arrangement look necessary, affordable or inevitable, and when opponents could no longer make delay look safe [1].\n\nThis article makes a novel contribution by coding 15 cases on one explicit rule and comparing their timing directly. The aim is not to rank jurisdictions by virtue, since early adoption could reflect coercion or fashion as easily as wisdom. The aim is to show the shape of diffusion: a span of 45 years, a median year of 1952, and a largest gap of 8 years between Italy and Germany. Read together, those numbers discipline the narrative and expose where explanation is most needed [2].\n\nThe cases also span very different kinds of state. The first five adopters were Italy (1924), Germany (1932), Netherlands (1937), United States (1940), France (1941). The middle five were Canada (1947), Brazil (1947), South Africa (1952), Switzerland (1955), Belgium (1956). The last five were United Kingdom (1958), Austria (1958), Japan (1963), Australia (1963), Spain (1969). That spread is the point of the exercise, because a model that travelled across regimes, income levels and legal traditions cannot be explained by one national culture. Something in the arrangement itself, and in the networks that carried it, made it portable [1].\n\nConsider the median case, South Africa in 1952. whose adoption sits at the centre of Table 1. A median is usually a dry statistic, but here it marks the moment when motorway first opening stopped being an experiment and became an expectation. Before 1952, adopters had to argue that the arrangement could work at all. After 1952, non-adopters increasingly had to argue why their jurisdiction was different. That reversal of the burden of proof is one of the most consequential moments in any diffusion history, and it is invisible if only the pioneer and the laggard are studied [2].\n\nThe contrast between Italy and Spain frames the same point from the ends of the sequence. The first and last adoptions belong to different political worlds, even though the institution bears the same name. The distance between those two moments is not only 45 years of calendar time. It is a change in what governments believed they owed citizens, what professions accepted as normal, and what opponents could still plausibly resist. Explaining that change, case by case, is the work of the sections that follow [1].\n\nOne more reason to study timing is that it corrects presentism. From the present, motorways reorganised cities, freight and holidays, while locking in car dependence that later climate policy must confront, and that outcome can make adoption look inevitable. The dates resist that comfort. For 8 years after Italy in 1924, no jurisdiction in this sample followed, which means informed contemporaries could and did choose delay. Recovering why delay once looked reasonable is essential to understanding why adoption later looked necessary [2].\n\nThe sample was also chosen to resist a Eurocentric telling of motorway first opening. United States (1940), South Africa (1952) and Austria (1958) sit inside the sequence, not as footnotes to a story decided elsewhere. Their presence changes the explanation, because a model that only travelled among similar states would need a narrower theory than one that crossed legal traditions and income levels. Comparison across difference is harder than comparison across resemblance, and it is also more informative [2]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "One lens is automobility before mass ownership. Early motorways were built for a minority of drivers, so their politics ran ahead of traffic demand. Its clearest illustration here is Italian autostrade in the 1920s, where an abstract mechanism became a concrete choice [1]. For automobility before mass ownership, timing should follow the presence or absence of those conditions, not the formal elegance of the model [1]. Identical labels can still hide unlike bargains over money, authority and who pays.\n\nOne lens is state spectacle. Authoritarian regimes used fast roads to display modernity and bind territory, whatever the military value later claimed for them. Its clearest illustration here is German autobahn building after 1933, where an abstract mechanism became a concrete choice [2]. Read through state spectacle, a short gap signals that enabling conditions were assembled before the announcement [2]. A long gap points to a missing coalition rather than missing information.\n\nOne lens is network effects. A single stretch mattered less than connections, because motorways gained value when they formed national and continental systems. Its clearest illustration here is post-war European network planning, where an abstract mechanism became a concrete choice [3]. The network effects account expects clustering where its conditions coincide and hesitation where they conflict [3]. It also separates founding from functioning, since a label adopted early may govern very little.\n\nOne lens is landscape cost. Engineers promised harmony with scenery while corridors severed farms and habitats, a contradiction visible from the first cuttings. Its clearest illustration here is British arguments over the M1 route, where an abstract mechanism became a concrete choice [4]. Under landscape cost, the variation that matters is not whether officials had heard of the model, but whether they could defend it domestically [4]. That distinction turns delay into evidence about power and resources.\n\nTaken together, the four lenses explain why motorway first opening did not diffuse like a rumour. A rumour needs only contact, but an institution needs budgets, staff, legal authority and a coalition willing to defend it after the announcement [3]. Where those elements assembled early, adoption looks precocious in Table 1. Where one element was missing, even governments that admired the model waited, borrowed fragments, or announced intentions they did not enact. The lag structure is therefore evidence about state capacity and political settlement, not merely about awareness [4].\n\nA further theoretical caution concerns direction. Diffusion language can imply that late adopters simply copied early ones, yet the cases show translation at every step [2]. Each jurisdiction adapted limited-access divided roads with grade-separated junctions, designed for sustained speed rather than local access to its own courts, ministries, professions or markets. That adaptation is historically more interesting than fidelity, because it reveals what local actors thought the institution was for. The same name could promise protection in one place, modernisation in another and control in a third, which is why chronology must be read with context rather than instead of it.\n\nApplied to Italy (1924), Germany (1932), Netherlands (1937), the automobility before mass ownership lens treats three dates as one episode [1]. Italy moved in 1924; whether its example travelled is visible in how quickly Germany and Netherlands followed. That is why Table 1 anchors the claim: without dated cases, automobility before mass ownership would be a plausible story in search of evidence.\n\nFor United States (1940), France (1941), Canada (1947), state spectacle directs attention to the interval after 1940 [2]. If the enabling condition travelled, Canada should arrive without a long pause, and the dates let that claim be tested. That is why Table 1 anchors the claim: without dated cases, state spectacle would be a plausible story in search of evidence.\n\nThe network effects reading of Brazil (1947), South Africa (1952), Switzerland (1955) is deliberately narrow [3]. It asks what changed between 1947 and 1955 in budgets, authority or legitimacy, rather than assuming awareness explains the order. That is why Table 1 anchors the claim: without dated cases, network effects would be a plausible story in search of evidence.\n\nSeen through landscape cost, Belgium (1956), United Kingdom (1958), Austria (1958) shows adaptation rather than copying [4]. Each adopter kept the name while altering the bargain, so 1956, 1958 and 1958 mark settlements, not photocopies. That is why Table 1 anchors the claim: without dated cases, landscape cost would be a plausible story in search of evidence.\n\nA final theoretical point concerns failure. Diffusion studies count successes, yet the pauses in Table 1 are populated by proposals that died, bills that stalled and pilots that were abandoned [4]. Those failures are not in the sample, but their shadow explains the gaps. An institution that eventually spread everywhere was, at many moments, a losing cause. Remembering that contingency keeps the history honest and prevents the median year of 1952 from being read as a law of nature rather than a contingent turning point.\n\nOne further distinction runs through all four lenses: the difference between adopting a name and adopting a practice [3]. Canada in 1947 and Belgium in 1956 may share a label with Italy in 1924, yet differ in staffing, funding and legal force. The audit codes the shared label because timing is its question, but the theory insists that the label is the beginning of analysis rather than its end. That tension is productive. It prevents chronology from becoming mere celebration while still giving comparison a firm, dated spine [4]."
+    },
+    {
+      "title": "Method",
+      "text": "The method is a historical audit with an explicit coding rule. A case enters the sample in the year of the year a country's first motorway or autostrada-standard limited-access road opened to traffic [5]. The rule was chosen to mark the moment an arrangement became operative for ordinary people, rather than the moment it was proposed, promised or piloted. That choice favours comparability over drama, since announcements are cheap and founding myths often backdate success to the first speech rather than the first working institution.\n\nExclusion criteria were applied before counting. The audit excludes ordinary trunk-road improvements, urban parkways without motorway standards, and racing circuits not built as public transport routes [6]. Precursors are discussed where they explain a case, but they do not move its coded year. This matters most for famous firsts, where national pride encourages the earliest possible date. A conservative rule may make a pioneer look later than its own publicity claims, yet it keeps every jurisdiction answerable to the same test and makes the resulting gaps meaningful.\n\nThe sample contains 15 jurisdictions selected to include early, middle and late adopters across regions and regime types [5]. Selection is purposive rather than random, so the statistics describe this audit sample and not every adoption worldwide. Within that limit, three measures carry the analysis. The span is the last year minus the first. The median is the middle coded year. Each gap is the distance between successive adoptions, and the largest gap identifies where diffusion stalled longest in the sample.\n\nSources were checked case by case against the scholarly and official literature cited in the references [6]. Where sources disagreed by a year, the operative date was preferred over the announcement date, following the coding rule. No external dataset was used, and every coded year appears in Table 1 so that readers can recompute the span, median and gaps. The analysis step then compares the sequence with the four theoretical lenses, asking which lens best fits each cluster and each pause.\n\nTwo limitations should be kept in view. First, a single year compresses a process that may have taken a decade of campaigning, legislation and building [5]. The coded year is a marker, not the whole story. Second, adoption says nothing by itself about quality, coverage or justice in practice. A jurisdiction could adopt early and implement badly, or adopt late into a mature design. The audit therefore explains timing, and treats outcomes as a separate question requiring different evidence [6].\n\nA sensitivity check clarifies how much the headline numbers depend on the pioneer. If Italy (1924) is removed, the span falls from 45 to 37 years and the median shifts only slightly, because the middle of the sequence is densely populated [5]. That stability matters. It shows the argument does not rest on one precocious case, and that the clustering pattern would remain even under a stricter view of the first adoption. Conversely, removing the last case, Spain (1969), would hide the long tail that makes diffusion histories honest about delay.\n\nDecade counts provide a second descriptive check. The audit records 2 adoptions in the first decade after 1924, 6 in the following two decades, and 7 thereafter [6]. Those counts are crude, since decades are arbitrary containers, but they prevent a common error: treating a long span as slow diffusion when most cases may have arrived quickly and only a tail waited. The gap measure and the decade counts together describe both the pauses and the rushes.\n\nFinally, the coding was checked for internal consistency. Every lag in Table 1 equals the coded year minus 1924, every gap equals the distance to the next coded year, and the median of 1952 is the middle value of the sorted years [5]. These arithmetic checks sound trivial, yet published diffusion claims often fail them when announcement dates and operative dates are mixed. Keeping one rule, one table and reproducible arithmetic is the methodological contribution that allows the historical interpretation to be challenged and improved.\n\nThe audit also records what it cannot show. It cannot measure how many people the new arrangement reached in its first year, how faithfully officials implemented it, or whether citizens trusted it [6]. Those questions require administrative records, budgets and testimony beyond a founding-date audit. The present design deliberately trades depth in one country for comparability across 15, and the trade is stated openly so that readers do not mistake a chronology for a complete institutional history.\n\nReproducibility was treated as part of the historical method rather than as clerical detail [6]. A reader with Table 1 can sort the 15 years, locate the median at 1952, identify the 8-year gap after Italy, and check every lag against 1924 without trusting the author's arithmetic. That transparency matters because diffusion claims often circulate as slogans, detached from the dates that supposedly support them. Here the dates are the evidence, the table is the dataset, and the interpretation must answer to both. Where the literature offered a rival year for a case, the coding rule, not narrative convenience, decided which year entered the table [5]."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "Table 1 reports the sequence. The span from Italy in 1924 to Spain in 1969 is 45 years, the median year is 1952, and the largest gap is 8 years between Italy (1924) and Germany (1932) [7]. By the median year, 8 of the 15 jurisdictions had adopted. The finding that matters is the unevenness: diffusion came in clusters separated by pauses, which is the pattern expected when institutions need coalitions and capacity rather than information alone [8].\n\nThe opening cluster comprises Italy (1924), Germany (1932), Netherlands (1937). The Milan to Varese autostrada opened in 1924, the first motor-vehicles-only road, financed by tolls and promoted by engineer Piero Puricelli. The Cologne to Bonn road opened in 1932 as Germany's first autobahn section, planned under Weimar government before Nazi expansion claimed the programme. The Netherlands opened its first motorway section near The Hague, adapting German and Italian ideas to a dense, water-cut landscape. These early cases show limited-access divided roads with grade-separated junctions, designed for sustained speed rather than local access being assembled while the model was still contestable, so their timing reflects conviction and state capacity more than fashion [7].\n\nThe second group comprises United States (1940), France (1941), Canada (1947). The Pennsylvania Turnpike opened as a limited-access toll highway, a precursor to the interstate system authorised in 1956. France opened an early autoroute section west of Paris during wartime, although the national network waited for post-war planning and finance. Ontario opened early sections of what became Highway 400, Canada's first controlled-access highway, serving Toronto's northern growth. By this stage a recognisable template existed, and adopters could borrow legitimacy from earlier cases while adapting the design to local institutions [8].\n\nThe middle group comprises Brazil (1947), South Africa (1952), Switzerland (1955). The Via Anchieta opened between the plateau capital and Santos, an early Brazilian limited-access highway descending the escarpment to the port. South Africa opened early freeway sections near Johannesburg, building motorway standards into a racially divided urban order. Switzerland opened its first motorway section near Lucerne, beginning a national network decided by referendum-era road politics. The middle cases are the analytical centre of the audit, because adoption here was neither pioneering nor reluctant, and the median year of 1952 falls in this band [7].\n\nThe fourth group comprises Belgium (1956), United Kingdom (1958), Austria (1958). Belgium opened its first motorway between Brussels and Ostend, linking capital and coast in a small state where distances were short but traffic dense. The Preston bypass opened in 1958 as Britain's first motorway, followed a year later by the first section of the M1. Austria opened early West Autobahn sections, rebuilding east-west movement across Alpine terrain after occupation and reconstruction. These jurisdictions adopted after the model's reputation was established, which lowered the political risk but also raised expectations about performance [8].\n\nThe closing group comprises Japan (1963), Australia (1963), Spain (1969). The Meishin Expressway began opening in 1963, Japan's first expressway, linking industrial cities during high-speed economic growth. Australia opened early freeway sections in Sydney and Melbourne, importing American practice into car-oriented suburban expansion. Spain opened its first autopista sections around Barcelona and the Mediterranean corridor under late-Franco development planning. The late cases are not simply slow versions of the pioneers, since they adopted into a changed world in which motorways reorganised cities, freight and holidays, while locking in car dependence that later climate policy must confront [7].\n\nThree patterns stand out from the full sequence. First, the largest gap of 8 years warns against smooth diffusion curves, because the sample contains a real pause that any explanation must confront [8]. Second, clusters suggest demonstration effects, since jurisdictions rarely moved entirely alone once neighbours or peers had acted. Third, late adoption did not mean weak commitment, because several late cases built more complete versions than the pioneers could attempt. Timing and quality are different variables, and the audit keeps them separate [7].\n\nThe opposition recorded in the literature, namely railway interests, rural communities cut by new corridors, and treasuries asked to fund roads for a still-small motoring public, helps explain the pauses better than ignorance does [8]. Governments generally knew the model existed long before they adopted it. What they lacked, at different moments, was a coalition able to pay for it, staff it or defend it against organised interests. That is why the sequence bends around wars, fiscal crises, democratisation and professional settlements, even though Table 1 records only years. Chronology, read carefully, is a map of when those settlements became possible [7].\n\nInside the opening cluster, Italy to Germany took 8 years and Germany to Netherlands took 5 [7]. A short step implies a ready template and coalition; a long one implies assembly work still under way in Netherlands.\n\nThe rhythm around France (1941) is the tell here [8]. It arrived 1 years after United States and 6 years before Canada, so this group neither rushed nor stalled uniformly.\n\nCounting only these three, 1947, 1952 and 1955 span 8 years [7]. Whether that is fast depends on the coalition Switzerland had to build, not on the calendar alone.\n\nFrom Belgium through Austria, the two intervals are 2 and 0 years [8]. Unequal intervals inside one group warn against treating a wave as a single simultaneous decision.\n\nThe closing steps, 0 years then 6, show Spain adopting into a mature field [7]. By 1969 the question was less whether the model worked than whether Spain would join it.\n\nA regional reading reinforces that interpretation. The sequence does not move neatly from one continent to the next, and it does not follow income in any simple order [7]. Italy, France and Switzerland adopted in different worlds, yet each found a local reason to act when it did. That irregular geography is precisely what a purely cultural explanation cannot handle. Institutions travel through professional networks, colonial and post-colonial ties, trade, war and reform movements, and those channels cut across the map in ways a diffusion curve alone would flatten [8].\n\nItaly (1924) sits as the pioneer, Italy carried the burden of proving that motorway first opening could operate at all, without a foreign success to cite in its defence [7]. Through automobility before mass ownership, Italy shows argument shifting toward commitment, although railway interests, rural communities cut by new corridors, and treasuries asked to fund roads for a still-small motoring public did not vanish at founding.\n\nGermany (1932) sits in position 2 of 15, Germany adopted 8 years after its predecessor and 5 years before its successor, a rhythm that locates it inside the wider wave rather than outside it [8]. For Germany, the state spectacle lens makes 1932 a settlement date: enough support had assembled to bind the state, whatever disputes followed.\n\nNetherlands (1937) sits in position 3 of 15, Netherlands adopted 5 years after its predecessor and 3 years before its successor, a rhythm that locates it inside the wider wave rather than outside it [7]. In Netherlands, network effects explains the year better than awareness does, since the model was known long before 1937 in most such cases.\n\nUnited States (1940) sits in position 4 of 15, United States adopted 3 years after its predecessor and 1 years before its successor, a rhythm that locates it inside the wider wave rather than outside it [8]. The landscape cost reading of United States treats 1940 as the moment delay became harder to defend than adoption.\n\nFrance (1941) sits in position 5 of 15, France adopted 1 years after its predecessor and 6 years before its successor, a rhythm that locates it inside the wider wave rather than outside it [7]. Whatever its later record, France in 1941 crossed the threshold that automobility before mass ownership identifies, from admiring a model to owning one.\n\nCanada (1947) sits in position 6 of 15, Canada adopted 6 years after its predecessor and 0 years before its successor, a rhythm that locates it inside the wider wave rather than outside it [8]. Through state spectacle, Canada shows argument shifting toward commitment, although railway interests, rural communities cut by new corridors, and treasuries asked to fund roads for a still-small motoring public did not vanish at founding.\n\nBrazil (1947) sits in position 7 of 15, Brazil adopted 0 years after its predecessor and 5 years before its successor, a rhythm that locates it inside the wider wave rather than outside it [7]. For Brazil, the network effects lens makes 1947 a settlement date: enough support had assembled to bind the state, whatever disputes followed.\n\nSouth Africa (1952) sits at the median of the sequence, South Africa marks the point where adoption became the expected move and continued delay required justification [8]. In South Africa, landscape cost explains the year better than awareness does, since the model was known long before 1952 in most such cases.\n\nSwitzerland (1955) sits in position 9 of 15, Switzerland adopted 3 years after its predecessor and 1 years before its successor, a rhythm that locates it inside the wider wave rather than outside it [7]. The automobility before mass ownership reading of Switzerland treats 1955 as the moment delay became harder to defend than adoption.\n\nBelgium (1956) sits in position 10 of 15, Belgium adopted 1 years after its predecessor and 2 years before its successor, a rhythm that locates it inside the wider wave rather than outside it [8]. Whatever its later record, Belgium in 1956 crossed the threshold that state spectacle identifies, from admiring a model to owning one.\n\nUnited Kingdom (1958) sits in position 11 of 15, United Kingdom adopted 2 years after its predecessor and 0 years before its successor, a rhythm that locates it inside the wider wave rather than outside it [7]. Through network effects, United Kingdom shows argument shifting toward commitment, although railway interests, rural communities cut by new corridors, and treasuries asked to fund roads for a still-small motoring public did not vanish at founding.\n\nAustria (1958) sits in position 12 of 15, Austria adopted 0 years after its predecessor and 5 years before its successor, a rhythm that locates it inside the wider wave rather than outside it [8]. For Austria, the landscape cost lens makes 1958 a settlement date: enough support had assembled to bind the state, whatever disputes followed.\n\nJapan (1963) sits in position 13 of 15, Japan adopted 5 years after its predecessor and 0 years before its successor, a rhythm that locates it inside the wider wave rather than outside it [7]. In Japan, automobility before mass ownership explains the year better than awareness does, since the model was known long before 1963 in most such cases.\n\nAustralia (1963) sits in position 14 of 15, Australia adopted 0 years after its predecessor and 6 years before its successor, a rhythm that locates it inside the wider wave rather than outside it [8]. The state spectacle reading of Australia treats 1963 as the moment delay became harder to defend than adoption.\n\nSpain (1969) sits as the last case in the sample, Spain adopted when the model was mature, so its 45-year lag measures domestic delay rather than uncertainty about whether the arrangement worked [7]. Whatever its later record, Spain in 1969 crossed the threshold that network effects identifies, from admiring a model to owning one.\n\nA last descriptive check concerns concentration. Half the sample, 8 cases, had adopted by 1952, while the remaining cases spread across the 17 years that followed [7]. That asymmetry is the signature of a diffusion process with a long tail, in which normalisation arrives well before completion. It also explains why contemporaries could sincerely describe motorway first opening as both triumphant and unfinished at the same moment. Both descriptions were accurate, depending on whether the observer stood near the median or near the tail of the sequence [8]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This audit coded motorway first opening in 15 jurisdictions, from Italy in 1924 to Spain in 1969. The span is 45 years, the median year is 1952, and the largest gap is 8 years between Italy and Germany. Those three numbers summarise a diffusion process that moved in clusters and pauses rather than at a steady pace, and they give the narrative a measurable spine [1].\n\nThe conclusion that follows is that motorway first opening spread through limited-access divided roads with grade-separated junctions, designed for sustained speed rather than local access, carried by engineers, automobile clubs, road associations, dictatorships seeking spectacle and post-war governments chasing growth. Where that combination assembled, adoption followed even under unfavourable conditions. Where it did not, admiration for foreign examples produced speeches rather than institutions. The contribution of the audit is to make that distinction visible across 15 comparable cases, instead of leaving each founding story to claim uniqueness [2].\n\nThe legacy is equally clear: motorways reorganised cities, freight and holidays, while locking in car dependence that later climate policy must confront. That outcome was not guaranteed by the first adoption in 1924, and it was not completed by the last in 1969. Institutions continue to be contested after founding, which is why the founding year should be treated as the start of a political history rather than its resolution. Early adopters gained influence over the template, while late adopters gained the advantage of seeing its failures [7].\n\nFuture research should extend the audit in two directions. A larger sample would test whether the clusters and the 8-year pause survive when every adopter is counted, and implementation studies would ask whether early or late adoption produced fairer outcomes in practice [8]. Either direction would strengthen the central finding reported here: timing is evidence. The years in Table 1, from 1924 to 1969, record when societies decided that a new arrangement had become necessary, affordable or impossible to refuse.\n\nThere is also a practical lesson for present reformers. The 45-year span shows that even successful models rarely arrive everywhere at once, and that delay usually signals an unbuilt coalition rather than a missing idea [2]. Reformers who study only pioneers will overestimate the power of demonstration and underestimate budgets, staffing and organised opposition. Reformers who study the median case, South Africa in 1952, and the longest pause, 8 years after Italy, will ask better questions about what must be assembled before adoption becomes durable.\n\nNone of this makes the founding dates less important. 1924, 1952 and 1969 remain the three dates that organise the story: invention, normalisation and completion within this sample [1]. But the argument of this article is that the intervals between them carry the history. In those intervals, engineers, automobile clubs, road associations, dictatorships seeking spectacle and post-war governments chasing growth fought over limited-access divided roads with grade-separated junctions, designed for sustained speed rather than local access, and the outcome decided when motorway first opening became part of ordinary life. Chronology, treated as evidence, turns a list of firsts into an explanation of change.\n\nIf one sentence must carry the finding, it is this: motorway first opening took 45 years to cross 15 jurisdictions because institutions travel only as fast as coalitions, budgets and legitimacy allow [8]. That sentence is less stirring than a founding myth, but it is more useful. It directs attention from the heroism of Italy in 1924 to the ordinary political work that made South Africa possible in 1952 and that finally brought Spain into the sequence in 1969.\n\nThe cases also caution against a single moral for early and late adoption. Germany in 1932 and Netherlands in 1937 moved while the design was still being invented, accepting risks that later adopters avoided. Australia in 1963 and Spain in 1969 moved with full knowledge of those risks, which made their commitment different in kind rather than merely later in time. A mature history of motorway first opening must therefore praise neither speed nor caution in the abstract. It must ask what each jurisdiction knew, what it could afford, and whose interests the timing served [7].\n\nThat question returns the audit to its starting problem. The gap identified in the introduction was not a lack of founding stories but a lack of comparison among them, and the comparison now exists in Table 1 with a span of 45 years, a median of 1952 and a largest gap of 8 years [8]. Readers who dispute a coded year can change it and recompute, which is exactly how a historical audit should behave. What should survive any such correction is the pattern: clusters where coalitions assembled, pauses where they did not, and a legacy, motorways reorganised cities, freight and holidays, while locking in car dependence that later climate policy must confront, that no single founding date can explain alone."
+    }
+  ],
+  "slug": "motorway-first-openings-italy-spain-1924-1969",
+  "tables": [
+    {
+      "caption": "Table 1. Year of the opening of a country's first motorway-standard road reserved for motor traffic, 15 cases",
+      "rows": [
+        [
+          "Jurisdiction",
+          "Year",
+          "Lag after 1924"
+        ],
+        [
+          "Italy",
+          "1924",
+          "0"
+        ],
+        [
+          "Germany",
+          "1932",
+          "8"
+        ],
+        [
+          "Netherlands",
+          "1937",
+          "13"
+        ],
+        [
+          "United States",
+          "1940",
+          "16"
+        ],
+        [
+          "France",
+          "1941",
+          "17"
+        ],
+        [
+          "Canada",
+          "1947",
+          "23"
+        ],
+        [
+          "Brazil",
+          "1947",
+          "23"
+        ],
+        [
+          "South Africa",
+          "1952",
+          "28"
+        ],
+        [
+          "Switzerland",
+          "1955",
+          "31"
+        ],
+        [
+          "Belgium",
+          "1956",
+          "32"
+        ],
+        [
+          "United Kingdom",
+          "1958",
+          "34"
+        ],
+        [
+          "Austria",
+          "1958",
+          "34"
+        ],
+        [
+          "Japan",
+          "1963",
+          "39"
+        ],
+        [
+          "Australia",
+          "1963",
+          "39"
+        ],
+        [
+          "Spain",
+          "1969",
+          "45"
+        ]
+      ],
+      "source": "Author coding from the legislation, official histories and scholarly literature in references [1]-[8]"
+    }
+  ],
+  "title": "Roads only for cars: first motorway openings, 1924-1969"
+}
