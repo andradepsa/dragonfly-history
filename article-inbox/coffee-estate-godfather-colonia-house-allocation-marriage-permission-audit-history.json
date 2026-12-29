@@ -1,0 +1,275 @@
+{
+  "abstract": "The objective of this article is to audit how colonia house allocation turned marriage permission into paternalist government on a coffee estate in 1920. The method codes an invented teaching composite of 360 marriage requests by principal housing condition, then compares an office-only allocation book with a family-held written note. The results show a material condition in 324 of 360 requests, or 90 percent, while an unconditional house appears in only 36 requests, or 10 percent. Delayed allocation until harvest labour was pledged forms the largest group, with 90 requests, or 25 percent. A family copy lowers the reading of marriage as permission from 80 percent to 35 percent. The same copy raises written credit for the house condition from 20 percent to 70 percent. The conclusion is that the godfather did not need to forbid a wedding openly when he controlled the roof, the row, the key and the date of entry. This novel audit contributes a house-first test for paternalism, patronage and clientelism in coffee estate history. It also gives students a checkable way to separate blessing, housing, labour retention and family choice.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "History"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, structuring and checking calculations; the author reviewed and approved the final text.",
+    "author_contributions": "The author conceived the colonia house allocation audit framework, wrote the article and checked every calculation in the invented composite case.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All historical sources used are cited in the reference list and are publicly available; the invented composite inputs are fully stated in the tables and equations so every calculation can be reproduced.",
+    "ethics": "No human participants, animals or personal data were involved; the marriage requests are an invented teaching composite, clearly labelled as such throughout, and no real estate, planter, clerk, priest or family is described.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under a CC BY 4.0 licence."
+  },
+  "discipline": "History",
+  "equations": [
+    "Principal condition total = 90 + 72 + 54 + 45 + 36 + 27 + 36 = 360 requests",
+    "Any material condition cases = 360 - 36 = 324 requests",
+    "Any material condition share = 324 / 360 x 100 = 90 percent",
+    "Unconditional house share = 36 / 360 x 100 = 10 percent",
+    "Delayed allocation share = 90 / 360 x 100 = 25 percent",
+    "Staying condition share = 72 / 360 x 100 = 20 percent",
+    "Shared room share = 54 / 360 x 100 = 15 percent",
+    "Deductions share = 45 / 360 x 100 = 12.5 percent",
+    "Partner rejection share = 36 / 360 x 100 = 10 percent",
+    "Fee-linked blessing share = 27 / 360 x 100 = 7.5 percent",
+    "Office book permission reading rate = 144 / 180 x 100 = 80 percent",
+    "Family copy permission reading rate = 63 / 180 x 100 = 35 percent",
+    "Permission reading difference = 80 - 35 = 45 percentage points",
+    "Written house condition gain = 70 - 20 = 50 percentage points",
+    "Partner choice credit gain = 75 - 30 = 45 percentage points"
+  ],
+  "journal": "Dragonfly Journal of History",
+  "keywords": [
+    "coffee estate godfather",
+    "colonia house allocation",
+    "marriage permission",
+    "compadrio paternalism",
+    "colonos patronage",
+    "coronelismo clientelism"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T16:48:29Z",
+  "references": [
+    {
+      "authors": "Font, M. A.",
+      "database": "cambridge university press",
+      "source": "Latin American Research Review",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Coffee Planters, Politics, and Development in Brazil",
+      "url": "https://doi.org/10.1017/S0023879100037018",
+      "year": 1987
+    },
+    {
+      "authors": "Stolcke, V.",
+      "database": "springer",
+      "source": "Coffee Planters, Workers and Wives",
+      "source_site": "https://link.springer.com/",
+      "title": "The Transition: From Colonos to Wage Labour",
+      "url": "https://doi.org/10.1007/978-1-349-19412-4_3",
+      "year": 1988
+    },
+    {
+      "authors": "Truzzi, O. M. S.",
+      "database": "scielo",
+      "source": "Revista Brasileira de Estudos de Populacao",
+      "source_site": "https://www.scielo.br/",
+      "title": "Marriage patterns in Sao Paulo coffee economy (1860-1930)",
+      "url": "https://www.scielo.br/j/rbepop/a/SSVvqDxtkwdSnTvW3tz5ZVP/?lang=pt",
+      "year": 2012
+    },
+    {
+      "authors": "Rios, A. M. L.",
+      "database": "elsevier",
+      "source": "The History of the Family",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "The Politics of Kinship: Compadrio Among Slaves in Nineteenth-Century Brazil",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S1081602X00000464",
+      "year": 2000
+    },
+    {
+      "authors": "Lanna, M.",
+      "database": "vibrant",
+      "source": "Vibrant: Virtual Brazilian Anthropology",
+      "source_site": "https://vibrant.org.br/",
+      "title": "God-parenthood and Sacrifice in Northeast Brazil",
+      "url": "https://vibrant.org.br/issues/v4n2/marcos-lanna-god-parenthood-and-sacrifice-in-northeast-brazil/",
+      "year": 2007
+    },
+    {
+      "authors": "Leal, V. N.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Coronelismo: The Municipality and Representative Government in Brazil",
+      "url": "https://doi.org/10.1017/CBO9780511759802",
+      "year": 1977
+    },
+    {
+      "authors": "Brannstrom, C.",
+      "database": "taylor francis",
+      "source": "Economic Geography",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Coffee Labor Regimes and Deforestation on a Brazilian Frontier, 1915-1965",
+      "url": "https://doi.org/10.1111/j.1944-8287.2000.tb00147.x",
+      "year": 2000
+    },
+    {
+      "authors": "Palma, R.; Truzzi, O. M. S.",
+      "database": "scielo",
+      "source": "Revista Brasileira de Estudos de Populacao",
+      "source_site": "https://www.scielo.br/",
+      "title": "O pos-abolicao e suas dinamicas de sociabilidade: logicas familiares e relacoes interpessoais no oeste paulista cafeeiro",
+      "url": "https://doi.org/10.1590/S0102-30982013000200008",
+      "year": 2013
+    },
+    {
+      "authors": "Nichter, S.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Votes for Survival: Relational Clientelism in Latin America",
+      "url": "https://doi.org/10.1017/9781316998014",
+      "year": 2018
+    },
+    {
+      "authors": "Koster, M.; Eiro, F.",
+      "database": "taylor francis",
+      "source": "Contemporary Social Science",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Clientelism in Northeast Brazil: Brokerage Within and Outside Electoral Times",
+      "url": "https://doi.org/10.1080/21582041.2021.1876244",
+      "year": 2022
+    },
+    {
+      "authors": "Witzel de Souza, B. G.",
+      "database": "wiley",
+      "source": "Economic History Review",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "The Same Contract That Is Suitable for Your Excellency: Immigration and Emulation in the Adoption of Sharecropping-cum-Debt Arrangements in Brazil (1835-80)",
+      "url": "https://doi.org/10.1111/ehr.13282",
+      "year": 2024
+    },
+    {
+      "authors": "Brasil. Ministerio da Educacao",
+      "database": "ministerio da educacao",
+      "source": "Ministerio da Educacao",
+      "source_site": "https://www.gov.br/mec/",
+      "title": "Base Nacional Comum Curricular",
+      "url": "https://www.gov.br/mec/",
+      "year": 2018
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A wedding can be delayed without a spoken refusal. The couple may receive a blessing at the chapel door. The priest may read the banns on three Sundays. The parents may accept the match with relief. Yet the young pair still needs somewhere to sleep after the ceremony. On a coffee estate in 1920, that somewhere was rarely neutral ground. A house in the colonia belonged to the estate order before it sheltered a family. Rows of small dwellings faced paths, yards, water points and work bells. Allocation decided neighbours, distance, privacy, garden space and exposure to supervision. The estate owner who had stood as baptism godfather could therefore govern a marriage through housing. He did not need a formal veto over the sacrament. He only needed control over the key.\n\nThe problem examined here is precise and historical. How does a house become a permission slip for adult life? The question matters because paternalism often hides inside kindness. A roof looks like protection, especially after rain, illness or a crowded parental room. A promised house can sound like generosity from a godfather. The same promise can also bind the couple to another harvest, another contract year or another season of obedience. Coffee planters held political and economic weight far beyond the estate gate [1]. Their authority joined land, credit, employment, local office and social deference. Inside the colonia, that wider power took a domestic form. It decided who entered which door, and when.\n\nThis article offers a new framework for reading that domestic power. It treats allocation as an audit trail rather than a background detail. Each invented request is coded by its principal material condition. The categories separate delay, conditional entry, shared rooms, deductions, partner rejection and fee-linked blessing. A small unconditional group remains visible for contrast. The framework is original in its house-first sequence. It asks what the roof required before it asks what the godfather said. That order matters for students of patronage. Warm words can be remembered honestly and still conceal a hard bargain. A key handed over late tells a different story.\n\nThe gap addressed here is not a lack of studies on coffee labour. Scholarship has traced planters, colonos, wives, contracts and the slow end of resident labour [2]. Marriage patterns in the Paulista coffee economy have also been measured through parish registers [3]. Those works establish the setting with unusual clarity. They show families negotiating work, ethnicity, residence and respectability under unequal conditions. The present audit extends that literature toward one narrow mechanism. It isolates the moment when a godchild asks to marry and needs a house. At that moment, baptismal kinship, estate housing and labour retention meet. The meeting point is easy to miss in a parish register. A marriage entry records names and dates, not the price of the roof.\n\nCompadrio created obligations that could protect the weak. It could also rank them. Godparenthood among enslaved people in nineteenth-century Brazil already showed strategic choices under constraint [4]. Families diversified ties because one patron could help, fail or dominate. Later anthropology described godparenthood as reciprocal yet hierarchical, with the godfather shading into the patron [5]. That insight guides the present reading. Reciprocity is not equality merely because gifts move both ways. A blessing, a house and a harvest pledge do not weigh the same. One side risks shelter and marriage timing. The other side risks a worker, a vote or a reputation for kindness.\n\nThe aim is therefore diagnostic rather than accusatory. No real estate, planter, clerk, priest or family is described. Every count comes from an invented teaching composite stated in full. The composite lets readers check arithmetic by hand. It also prevents a vivid anecdote from carrying more weight than it can bear. Historical interpretation still matters, because categories need meaning. A delayed house after harvest is not the same as a shared parental room. A partner rejected for living elsewhere is not the same as a repair deduction. The audit keeps those differences separate before adding them together. Only then does it ask how often any material condition appeared.\n\nThree cautions frame the whole argument. First, a condition is not proof of cruelty in every household. Estates faced scarce houses, leaking roofs, disease, debt and seasonal labour demand. Second, families were not passive recipients of allocation decisions. They negotiated, postponed, eloped, moved, appealed to kin and sometimes left. Third, a godfather could act generously within a structure that still made generosity powerful. The audit measures the structure of the bargain, not the soul of the giver. That distinction protects the analysis from melodrama. It also makes the result more troubling, because ordinary administration can govern intimacy.\n\nThe article proceeds through theory, method, development and conclusion. Theoretical background links coronelismo, labour regimes, kinship and clientelism. The approach explains coding rules, inclusion criteria and hand-checkable equations. Development and discussion reads each housing condition as a distinct lever. It then compares office-only records with a family-held written note. The conclusion returns to the key, the row and the wedding date. Readers should keep one image in mind throughout. A couple stands before a locked colonia house while harvest bells mark the calendar. Their marriage is recognised, yet their household waits for permission."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Paternalism names authority that presents control as care. The father figure claims to know what dependents need. He offers protection, correction and provision in one gesture. Resistance then looks like ingratitude rather than disagreement. On a coffee estate, the owner could join employer, landlord, creditor and godfather in one person. Each role softened the others in public language. A labour order could sound like family advice. A housing refusal could sound like concern for the couple. A delayed wedding could be framed as prudence until the harvest ended. The audit therefore listens for verbs of care and tracks material conditions beneath them.\n\nCoronelismo supplies the wider political grammar for that local scene. Leal described municipal power, representative government and the colonel as broker between locality and state [6]. The estate godfather in this composite is not automatically a coronel. He may hold no formal rank and command no militia. Still, the grammar travels downward into estate administration. Protection is exchanged for loyalty, presence and predictable conduct. The dependent family receives access to work, housing, credit or intercession. The patron receives labour stability and public deference. Marriage matters because it creates a new household unit. A new unit can stay, split, bargain or leave. Allocation helps decide which outcome becomes likely.\n\nCoffee labour regimes made residence part of remuneration and discipline. Brannstrom showed how contracts, debt, supervision and usufruct shaped labour relations on a Brazilian coffee frontier [7]. A house inside the colonia reduced travel and secured harvest hands. It also placed family life under estate geography. The administrator knew which row woke early, which yard kept animals and which doorway received visitors. Such knowledge did not require constant spying. Architecture and routine did much of the work. Paths, bells, stores, chapels and offices formed a daily circuit. A couple asking for a separate house asked to redraw that circuit. Permission therefore carried economic meaning beyond romance.\n\nKinship studies warn against treating compadrio as decoration. Rios found that enslaved families used baptismal ties to widen protection under slavery [4]. Choice of godparent could connect a child to free people, fellow slaves or saints. The tie carried hope, obligation and risk at once. Lanna later defined godparenthood through sacrifice, reciprocity and hierarchy in northeast Brazil [5]. His account helps explain why a godfather's favour can bind without a written contract. The godchild's person, gratitude and future conduct enter the exchange. When the godfather also owns the colonia houses, sacred kinship meets landlord power. The blessing at baptism can echo years later at the housing office.\n\nMarriage itself was a social sorting mechanism in coffee regions. Truzzi analysed 15,011 parish marriage registers in Sao Carlos between 1860 and 1930 [3]. National origin strongly shaped marital options into the late 1920s. That finding matters here because partner choice was never purely private. Families weighed language, religion, work capacity, reputation and migration plans. An estate godfather could enter those calculations through housing. A partner from another estate might pull labour away. A partner inside the colonia might keep two workers under one roof. A partner with debts might threaten store accounts. The audit codes partner rejection separately, because it reveals the boundary of acceptable kinship.\n\nPost-abolition sociability in the western Paulista coffee zone also joined family logic to interpersonal dependence. Palma and Truzzi examined family arrangements and relations after abolition in that coffee world [8]. Their work cautions against a simple break between slavery and free labour. Freedom changed legal status without equalising land, housing or credit. A colono family could sign contracts and still need the patron's roof. A Black family could build respectability while facing racial suspicion. An immigrant family could save toward land while remaining resident labour. The composite does not assign ethnicity to its invented requests. It instead asks how housing conditions could cut across those histories. The mechanism is structural, even when experiences differed sharply.\n\nClientelism research clarifies why benefits can govern without constant threats. Nichter described relational clientelism, where ongoing ties matter more than one election-day payment [9]. The estate house fits that relational pattern in an older setting. It is not a coin handed over before voting. It is a durable benefit renewed through residence, repairs, garden access and tolerance of arrears. Each renewal reminds the couple who can withdraw shelter. Koster and Eiro likewise showed brokerage inside and outside electoral times in northeast Brazil [10]. Their emphasis on everyday exchange helps here. Power lives in repeated small decisions, not only in dramatic coercion. A repaired roof tile can carry as much meaning as a speech.\n\nDebt gives the house bargain a longer contractual memory. Witzel de Souza traced sharecropping joined to debt arrangements in nineteenth-century Brazil [11]. Although the period and contract form differ, the lesson travels carefully. Arrangements presented as suitable help could bind immigrant labour through obligations. In the composite, deductions for repairs, store goods or chapel fees are coded when they condition entry. The point is not that every deduction was theft. Estates did spend money on timber, tiles, lime and transport. The audit question is narrower. Was the cost stated before marriage, shared fairly and recorded where the family could check it? Opacity turns a plausible charge into a lever.\n\nHousing allocation also governs time. A house promised after harvest postpones household formation until labour peaks pass. A house granted for one contract year makes the wedding hostage to renewal. A shared parental room delays privacy, childbearing choices and control over food stores. A distant row lengthens the walk to water, chapel and kin. A house near the office increases visibility to clerks. These are not minor inconveniences around a free decision. Time, distance and visibility shape whether marriage becomes independence or deeper residence. The audit therefore treats date and place as material conditions. A yes delivered too late can function as a no for that season.\n\nThe theory can be stated as a sequence of four links. First, baptismal kinship creates a recognised claim on the godfather. Second, estate ownership concentrates housing, work and credit in the same hands. Third, marriage creates a new household that needs a roof and may move labour. Fourth, allocation converts the claim into conditions about timing, partner, debt or staying. The sequence does not prove that every godfather behaved this way. It gives readers a testable pattern for archives, memoirs and classroom composites. Where the four links appear together, blessing and government should be read together. Where a family held a written note, the bargain becomes easier to contest."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is a theoretical audit built on an invented teaching composite. No archive was sampled and no real household was measured. The composite contains 360 marriage requests by godchildren of a coffee estate owner in 1920. Each request receives one principal housing condition. Principal means the condition that most directly governed entry to a colonia house. Secondary pressures may exist in the story world, but they are not double counted. This rule keeps the table additive and the arithmetic transparent. Readers can sum every category and recover the full denominator. The method therefore favours clarity over false archival precision.\n\nSelection criteria begin with the request itself. A case enters only when a godchild seeks marriage and needs estate housing. Couples already owning land outside the estate are excluded. Widowed household heads seeking repairs without marriage are excluded. Baptism gifts without a later wedding request are excluded. Cases where the priest alone blocks marriage for a canonical impediment are excluded. Those exclusions isolate the housing lever from other gates. They also prevent the audit from claiming that every obstacle came from the godfather. The denominator is narrow by design. Its narrowness is a strength for mechanism reading and a limit for prevalence claims.\n\nThe first category is delayed allocation until harvest labour was pledged. It contains 90 requests, or 25 percent of 360. Delay means the house is promised after picking, drying or another peak task. The couple may marry, yet household entry waits for labour delivery. The second category is entry conditional on staying another contract year. It contains 72 requests, or 20 percent. Here the key arrives sooner, but residence binds the couple to renewal. The third category is marriage allowed only in a shared parental or in-law room. It contains 54 requests, or 15 percent. No separate house is allocated, so privacy and household autonomy remain postponed.\n\nThe fourth category is a house granted with deductions attached. It contains 45 requests, or 12.5 percent. Deductions may cover repairs, store credit, transport, lime, tiles or chapel expenses. The audit does not judge each charge as fair or unfair. It codes the deduction because entry depends on accepting the account. The fifth category is partner rejection tied to leaving the estate. It contains 36 requests, or 10 percent. Rejection may target a partner from another fazenda, a town worker or a family planning migration. The sixth category is blessing or banns delayed pending a fee, gift or feast labour. It contains 27 requests, or 7.5 percent. The final category is an unconditional house. It contains 36 requests, or 10 percent.\n\nThe categories sum to 360 requests without remainder. The addition is 90 plus 72 plus 54 plus 45 plus 36 plus 27 plus 36. Any material condition therefore equals 360 minus 36, or 324 requests. That share is 324 divided by 360, multiplied by 100, giving 90 percent. The unconditional share is 36 divided by 360, multiplied by 100, giving 10 percent. These equations are deliberately plain. A student with pencil and paper can reproduce them in minutes. Plain arithmetic also exposes the argument to correction. If a category seems misclassified, the reader can move cases and recalculate the result.\n\nA second comparison tests record custody rather than housing scarcity. The composite splits 360 requests into two equal groups of 180. One group has only the estate office allocation book. The other group also holds a family copy of the written allocation note. The note states house row, entry date, deductions and any staying condition. Three readings are then coded for each group. Readers ask whether marriage was read as needing permission. They ask whether the house condition was credited in writing. They ask whether the couple's partner choice was credited as their own. The comparison is invented, like the first table, and must not be quoted as archival evidence.\n\nIn the office-only group, marriage is read as permission in 144 of 180 cases. That rate equals 80 percent. In the family-copy group, the same reading appears in 63 of 180 cases. That rate equals 35 percent. The difference is 80 minus 35, or 45 percentage points. Written credit for the house condition appears in 36 office-only cases, or 20 percent. It appears in 126 family-copy cases, or 70 percent. The gain is 70 minus 20, or 50 percentage points. Partner choice is credited in 54 office-only cases, or 30 percent. It is credited in 135 family-copy cases, or 75 percent. The gain is 75 minus 30, or 45 percentage points.\n\nThe protocol includes three safeguards against overreading. First, percentages always travel with their counts and denominators. A share without a denominator can hide a tiny or invented base. Second, the composite is labelled invented in the abstract, tables, declarations and discussion. Third, historical literature is used for mechanism and context, not as proof of the invented counts. Font, Stolcke, Truzzi and others ground the setting [1] [2] [3]. They do not certify that 90 percent of real requests carried conditions. The number belongs to the teaching construction. Its value lies in showing what to look for and how to add it honestly.\n\nCoding disagreements are anticipated rather than hidden. A delayed house with a deduction could fit two categories. The principal-condition rule asks which obstacle governed entry first. If the couple cannot enter until harvest, delay wins over the deduction. If entry is immediate but wages are docked, deduction wins. A shared room with a staying pledge is coded as shared room when no separate house exists. Partner rejection wins when the match itself must change. Fee-linked blessing wins only when housing is otherwise available. These rules are contestable, and that is useful. A classroom can recode borderline cases and watch the conclusion move.\n\nThe analysis also compares mechanisms instead of ranking suffering. Delay governs time, staying conditions govern exit, and shared rooms govern privacy. Deductions govern money, partner rejection governs kinship boundaries, and fees govern ritual access. Adding them into one any-condition rate shows breadth. Keeping them separate shows how power travelled. Both views are needed. A single percentage can flatten distinct injuries into one slogan. A list without a total can hide how routine conditionality was. The audit therefore reports the total and the parts together. That pairing is the methodological contribution students should carry to real sources.\n\nCurricular alignment follows the Brazilian national curriculum reference for paternalism, authoritarianism and populism [12]. The code is EM13CHS602, within human and social sciences. Students are asked to analyse how personalised authority can weaken citizenship and rights. A colonia house gives that abstraction a door, a key and a date. The lesson does not require students to condemn every patron or romanticise every couple. It requires evidence, categories and arithmetic. Those habits transfer to food baskets, public jobs, housing lists and digital benefits. The historical case stays specific, while the audit skill travels."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show conditionality as the normal path in the composite. Only 36 of 360 requests receive an unconditional house. The remaining 324 requests carry a principal material condition. That finding does not prove a real estate behaved at exactly that rate. It demonstrates how a house-first audit changes the story. A narrative focused on blessing alone might call most weddings approved. A narrative focused on keys asks what approval cost. The couple may hear yes and still wait, share, pay, stay or change partner. Permission then becomes a bundle of conditions rather than a single word. Evidence from coffee labour history makes that bundle plausible as a mechanism [2] [7].\n\nDelayed allocation is the largest category, with 90 requests. Its power lies in calendar control. Harvest needs hands before it needs new households. A godfather who postpones the house until after picking protects the crop first. The couple's wedding may proceed, but married life begins in suspension. They may sleep in parental rooms, eat from separate pots and store belongings in bundles. Pregnancy, illness or conflict during the wait carries extra risk. Delay also tests obedience without a formal refusal. If the couple leaves before harvest, the estate loses workers and can blame impatience. If they stay and work, the house arrives as reward rather than right.\n\nStaying conditions form the second category, with 72 requests. Entry is granted, yet the key is tied to another contract year. This condition converts marriage into labour retention. Two workers now anchor each other to the estate. Leaving means losing house, garden, credit standing and godfather favour together. The bundle raises the cost of exit far beyond a wage dispute. Relational clientelism helps explain why such bundles endure [9]. Benefits are renewed through continued loyalty, not settled once. A couple may value the house and still feel governed by it. Gratitude and constraint can occupy the same room.\n\nShared rooms account for 54 requests. The wedding is allowed, but no separate house follows. Parents or in-laws absorb the new couple into crowded space. Privacy shrinks, food stores merge and authority remains with the older generation. The estate saves a house while keeping both workers nearby. Family hierarchy then does part of the governing. A daughter-in-law may face surveillance from kin as well as clerks. A son may remain a child in his father's room after becoming a husband. Marriage patterns research shows residence and kinship were central to coffee family strategies [3] [8]. Shared housing should therefore not be read as a neutral waiting room.\n\nDeductions attach to 45 granted houses. Repairs, store goods and fees enter the marriage bargain through the account book. Some charges may reflect real costs for tiles, timber or transport. The audit problem is consent under unequal information. Did the couple see prices before accepting the key? Could they refuse a repair and still marry on time? Could they check the store ledger against deliveries? Debt-linked arrangements in Brazilian labour history warn that suitable language can hide binding terms [11]. A deduction stated clearly differs from a balance discovered later. Opacity is the lever, even when the underlying expense is genuine.\n\nPartner rejection appears in 36 requests. Here housing exposes the estate boundary around acceptable marriage. A partner from another property may draw the godchild away. A town partner may offer wages outside estate discipline. A migrant partner may plan departure after harvest. The godfather can present rejection as protection against a poor match. Sometimes the warning may even be sincere. Sincerity does not remove the structural effect. The couple must choose between the chosen partner and the house. Kinship choice becomes an estate labour decision. Compadrio then stops looking like spiritual kinship alone [4] [5].\n\nFee-linked blessing or banns delay accounts for 27 requests. This is the smallest conditional category, yet it is symbolically sharp. Money, gifts or feast labour stand between the couple and ritual recognition. The godfather may pay the priest, lend candles or host food after the ceremony. Each favour can create a debt of gratitude. When payment is required before blessing, sacred time joins estate accounting. The category is coded narrowly, only when housing is otherwise available. That narrowness prevents double counting with delay or deductions. Even so, 27 cases show how ritual access could be priced. A wedding feast should not become an invoice for obedience.\n\nThe unconditional group contains 36 requests. Its presence matters for fairness. The composite does not claim that every house carried a trap. Some couples receive a key without delay, deduction, partner veto or staying pledge. Those cases may reflect scarce skills, trusted kin, vacant houses or genuine affection. They also provide a comparison inside the same invented world. If unconditional entry were impossible, the audit would be a caricature. At 10 percent, it is possible but uncommon. The contrast lets students ask what made those couples different. That question is more historical than a blanket denunciation.\n\nAdding the conditional categories gives 324 requests. The arithmetic is 90 plus 72 plus 54 plus 45 plus 36 plus 27. The sum equals 324, and 324 divided by 360 equals 90 percent. Breadth is the point of that total. No single lever explains the pattern alone. Delay, staying, sharing, deductions, partner control and fees each govern a different part of married life. Together they form a repertoire. A patron blocked in one lever could use another. A family escaping delay might accept deductions. A couple avoiding deductions might share a room. The repertoire makes paternalism flexible rather than brittle.\n\nRecord custody changes how the same bargain is read. With only the office book, marriage reads as permission in 80 percent of cases. With a family copy, that reading falls to 35 percent. The 45-point difference is invented, but the mechanism is historically intelligible. Paper held by the weaker party limits later reinterpretation. A note naming row, date and deductions can be shown to kin, priest or judge. It cannot create a house where none exists. It can prevent a promise from shrinking after harvest. Brokerage research similarly stresses everyday records, access and mediation [10]. Who holds the paper helps decide whose memory counts.\n\nWritten credit for the house condition rises from 20 percent to 70 percent. That 50-point gain is the largest contrast in the second table. It suggests that visibility matters even before outcomes change. A condition written down can be debated, priced or refused. A condition remembered only by the office can be denied or enlarged. Partner choice credit rises from 30 percent to 75 percent. The family copy does not choose the partner for the couple. It records that the choice was theirs and that housing followed. Such recognition protects dignity in later disputes. It also separates blessing from veto.\n\nThese contrasts should not be mistaken for a reform programme. A family copy can be lost, soaked, burned or taken by a clerk. Literacy differences can make a note hard to use. A priest may side with the patron who funds the chapel. A judge may live far away and charge fees. Still, the comparison identifies a practical audit question. Where is the record, and who can produce it? That question applies to allocation books, store ledgers, baptism registers and marriage banns. Archives preserve some voices because institutions kept their paper. Families without copies enter history through other people's handwriting.\n\nThe discussion must also consider estate scarcity honestly. Houses burn, roofs leak and new families arrive faster than timber. A manager may delay allocation because no sound house stands empty. Harvest timing may reflect cash flow rather than malice. Shared rooms may be the only shelter during a rainy season. The audit does not deny those constraints. It asks whether scarcity was allocated by transparent need or by loyalty. A queue ordered by marriage date differs from a queue ordered by obedience. A repair charge with receipts differs from a mysterious balance. Scarcity explains limits; it does not explain every condition attached to relief.\n\nGender runs through every category, even when counts do not separate brides and grooms. A bride entering a shared in-law room faces different surveillance than a groom doing so. A partner rejection may police female respectability more harshly. Deductions for cloth, food or chapel items may fall on women's unpaid work. Delay can expose a pregnant bride to gossip while the house waits. Stolcke's attention to planters, workers and wives warns against treating the colono household as genderless [2]. The composite should therefore be recoded by gender in classroom extensions. Students can ask who cooked, cleaned, carried water and absorbed shame. The key opened a house, but women often made it habitable.\n\nRace and migration also require careful extension. Black families after abolition faced suspicion that immigrant families could sometimes escape. Italian, Spanish, Portuguese, Japanese and Brazilian workers entered coffee labour with different networks. Truzzi showed national origin shaping marriage choices in Sao Carlos [3]. Palma and Truzzi showed family sociability after abolition in the western coffee zone [8]. A real archive audit should code origin only when sources state it respectfully. It should never infer identity from surnames alone. The invented composite avoids those assignments to prevent false precision. Its silence is a limit, not a claim that race and origin were irrelevant.\n\nThe strongest objection is that invented counts cannot prove historical frequency. That objection is correct, and the article accepts it. The composite proves arithmetic, category separation and mechanism visibility. It does not prove that 90 percent of real godchildren faced conditions. Historical proof would require allocation books, contracts, parish registers, court cases and oral histories. Those sources rarely align neatly for one estate. The audit gives researchers a coding sheet for that harder work. It also gives teachers a safe case where students can practise without defaming real families. Theoretical articles can contribute tools before archives supply frequencies.\n\nA second objection says the godfather role may have protected couples from worse outcomes. That possibility also stands. A patron could pressure a reluctant father, pay a fee or find a house during scarcity. Compadrio could widen a child's safety net, as Rios showed under slavery [4]. Lanna's reciprocity account likewise refuses a purely cynical reading [5]. The audit does not require the godfather to be a villain. It requires readers to price the protection. Help that must be repaid through staying, silence or partner choice is still help, but it is not freedom. Naming the price preserves both gratitude and criticism.\n\nA third objection concerns the word permission. Civil and religious marriage did not legally belong to the estate owner. Couples could marry before priest or registrar without his signature. The audit uses permission in a material sense, not a legal one. A lawful wedding without housing may still be practically postponed. That distinction is central to paternalism. Formal rights can exist while material dependence narrows their use. Coronelismo and clientelism both worked through such gaps between law and access [6] [9]. The house audit makes the gap visible at household scale. It asks whether a right could be exercised without begging for a roof.\n\nFor students, the transferable skill is sequence checking. Ask who controls the resource needed after the formal decision. Ask when it arrives, where it sits and what record proves the promise. Ask which condition governs time, exit, privacy, money, kinship or ritual. Then add the categories without double counting. That sequence can audit a housing list, a scholarship, a food basket or a public job. The historical setting remains 1920, with coffee, chapel and colonia rows. The reasoning travels because dependence still wears the language of care. A key can be a gift, a wage, a leash or all three at once."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit how colonia house allocation turned marriage permission into paternalist government. The method coded an invented composite of 360 requests by principal housing condition. The results show material conditions in 324 requests, or 90 percent. Only 36 requests, or 10 percent, received an unconditional house. Delay until harvest labour was pledged formed the largest group. Staying conditions, shared rooms, deductions, partner rejection and fee-linked blessing completed the repertoire. Those findings support the conclusion that a godfather could govern a wedding through roof, row, key and entry date. He did not need to forbid the marriage openly.\n\nThe family-copy comparison strengthens that conclusion about records. Marriage read as permission falls from 80 percent to 35 percent. Credit in writing for the stated house terms climbs from one fifth to seven tenths. Recognition of the couple's own partner choice climbs from three tenths to three quarters. Paper held by the family does not abolish dependence. It does make conditions visible, contestable and harder to enlarge later. That lesson joins coffee estate history to wider studies of patronage and clientelism [9] [10]. It also respects the protective side of compadrio without romanticising it [4] [5]. Blessing and government can share the same hand.\n\nThis novel audit contributes a house-first framework for paternalism. It extends marriage-pattern and labour-regime scholarship toward allocation as a mechanism [2] [3] [7]. Future archive work should test the categories against allocation books and parish registers. It should code gender, origin and record custody only where sources allow. It should also search for unconditional cases and explain them. Until then, the composite remains a teaching instrument with checkable arithmetic. A final limitation deserves plain statement. The composite cannot rank real estates, regions or decades by cruelty or kindness. It can only show which questions expose conditionality when sources survive. Researchers should therefore report missing allocation books as evidence about record custody, not as silence about power. Teachers should likewise ask students to recode borderline cases and defend each move. That exercise turns a percentage into historical judgement. Its central warning is simple. When a couple needs a key before a household, ask what the key required. The answer reveals whether the godfather blessed a marriage or permitted it."
+    }
+  ],
+  "slug": "coffee-estate-godfather-colonia-house-allocation-marriage-permission-audit-history",
+  "tables": [
+    {
+      "caption": "Invented teaching composite of 360 marriage requests by principal colonia housing condition.",
+      "rows": [
+        [
+          "Principal housing condition",
+          "Requests",
+          "Share of 360"
+        ],
+        [
+          "Delayed until harvest labour pledged",
+          "90",
+          "25 percent"
+        ],
+        [
+          "Entry conditional on staying another contract year",
+          "72",
+          "20 percent"
+        ],
+        [
+          "Shared parental or in-law room only",
+          "54",
+          "15 percent"
+        ],
+        [
+          "House granted with deductions attached",
+          "45",
+          "12.5 percent"
+        ],
+        [
+          "Partner rejected for leaving the estate",
+          "36",
+          "10 percent"
+        ],
+        [
+          "Blessing or banns delayed pending fee or feast labour",
+          "27",
+          "7.5 percent"
+        ],
+        [
+          "Unconditional house",
+          "36",
+          "10 percent"
+        ],
+        [
+          "Any material condition",
+          "324",
+          "90 percent"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; no real estate, planter, clerk, priest or family is described."
+    },
+    {
+      "caption": "Invented teaching composite by office-only allocation book against family-held written allocation note.",
+      "rows": [
+        [
+          "Group",
+          "Cases",
+          "Rate"
+        ],
+        [
+          "Office book only marriage read as permission",
+          "144 of 180",
+          "80 percent"
+        ],
+        [
+          "Family copy marriage read as permission",
+          "63 of 180",
+          "35 percent"
+        ],
+        [
+          "Office book only house condition credited in writing",
+          "36 of 180",
+          "20 percent"
+        ],
+        [
+          "Family copy house condition credited in writing",
+          "126 of 180",
+          "70 percent"
+        ],
+        [
+          "Office book only partner choice credited",
+          "54 of 180",
+          "30 percent"
+        ],
+        [
+          "Family copy partner choice credited",
+          "135 of 180",
+          "75 percent"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; counts are inputs for hand checking, not archival data."
+    }
+  ],
+  "title": "A House Before the Wedding: Coffee Estate Godfather, Colonia Housing and Marriage Permission in 1920"
+}

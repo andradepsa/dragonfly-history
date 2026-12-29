@@ -1,0 +1,286 @@
+{
+  "abstract": "The objective of this article is to audit the cross beside a name in a coffee estate baptism register, where a godfather, a baptism witness and a signature or mark can be confused with one another. The method codes an invented teaching composite of 400 register entries by principal reading trap, then compares a register alone with a register plus context sheet in two groups of 200 entries. The results show that 360 of 400 entries, or 90 percent, carry a material trap, led by reading a cross mark as complete proof of illiteracy. A context sheet raises correct witness identification from 37 to 84 percent and restrains overreading of the cross from 29 to 81 percent. The conclusion is that the cross is evidence about a signing act inside a patronage relation, not a verdict on a whole person. Therefore a careful audit separates godparenthood, witnessing, handwriting, presence and later marriage consent before judging dependence on the estate owner.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "History"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, structuring and checking calculations; the author reviewed and approved the final text.",
+    "author_contributions": "The author conceived the register audit framework, wrote the article and checked every calculation in the invented composite case.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All historical sources used are cited in the reference list and are publicly available; the invented composite inputs are fully stated in the tables and equations so every calculation can be reproduced.",
+    "ethics": "No human participants or personal data were involved; the baptism entries are an invented teaching composite, clearly labelled as such throughout, and no real estate, priest, family or witness is described.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under a CC BY 4.0 licence."
+  },
+  "discipline": "History",
+  "equations": [
+    "Any material trap cases = 400 - 40 = 360 cases",
+    "Any material trap share = 360 / 400 x 100 = 90 percent",
+    "Cross overreading share = 72 / 400 x 100 = 18 percent",
+    "Witness confusion share = 64 / 400 x 100 = 16 percent",
+    "Handwriting attribution share = 56 / 400 x 100 = 14 percent",
+    "Principal trap total = 72 + 64 + 56 + 48 + 44 + 40 + 36 + 40 = 400 cases",
+    "Context sheet witness rate = 168 / 200 x 100 = 84 percent",
+    "Witness identification gain = 84 - 37 = 47 percentage points",
+    "Cross restraint gain = 81 - 29 = 52 percentage points",
+    "Mother naming gain = 85 - 43 = 42 percentage points",
+    "Consent restraint gain = 88 - 46 = 42 percentage points"
+  ],
+  "journal": "Dragonfly Journal of History",
+  "keywords": [
+    "coffee estate",
+    "godparenthood",
+    "baptism witness",
+    "cross mark signature",
+    "compadrio",
+    "colonos"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T16:41:20Z",
+  "references": [
+    {
+      "authors": "Font, M. A.",
+      "database": "cambridge university press",
+      "source": "Latin American Research Review",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Coffee Planters, Politics, and Development in Brazil",
+      "url": "https://doi.org/10.1017/S0023879100037018",
+      "year": 1987
+    },
+    {
+      "authors": "Stolcke, V.",
+      "database": "springer",
+      "source": "Coffee Planters, Workers and Wives",
+      "source_site": "https://link.springer.com/",
+      "title": "The Transition: From Colonos to Wage Labour",
+      "url": "https://doi.org/10.1007/978-1-349-19412-4_3",
+      "year": 1988
+    },
+    {
+      "authors": "Stolcke, V.",
+      "database": "springer",
+      "source": "Coffee Planters, Workers and Wives",
+      "source_site": "https://link.springer.com/",
+      "title": "The Exploitation of Family Morality",
+      "url": "https://doi.org/10.1007/978-1-349-19412-4_6",
+      "year": 1988
+    },
+    {
+      "authors": "Alfani, G.; Gourdon, V.; Vitali, A.",
+      "database": "wiley",
+      "source": "Journal for the Scientific Study of Religion",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "Social Customs and Demographic Change: The Case of Godparenthood in Catholic Europe",
+      "url": "https://doi.org/10.1111/j.1468-5906.2012.01659.x",
+      "year": 2012
+    },
+    {
+      "authors": "Andrade, M. R.",
+      "database": "scielo",
+      "source": "Estudos Historicos",
+      "source_site": "https://www.scielo.br/",
+      "title": "Compadrio, mobilidade social e redes sociais: a trajetoria de uma familia entre a escravidao e a liberdade (Minas Gerais, 1797-1828)",
+      "url": "https://doi.org/10.1590/S2178-14942019000100003",
+      "year": 2019
+    },
+    {
+      "authors": "Matheus, M. S.",
+      "database": "scielo",
+      "source": "Tempo",
+      "source_site": "https://www.scielo.br/",
+      "title": "Cativeiro e compadrio em um porto atlantico (Rio Grande, 1780-1850)",
+      "url": "https://doi.org/10.1590/TEM-1980-542X2021v270209",
+      "year": 2021
+    },
+    {
+      "authors": "Sena, D. M.",
+      "database": "scielo",
+      "source": "Topoi",
+      "source_site": "https://www.scielo.br/",
+      "title": "Batismo e compadrio escravo no Sul de Mato Grosso (1836-1862)",
+      "url": "https://doi.org/10.1590/2237-101X02104307",
+      "year": 2020
+    },
+    {
+      "authors": "Silva, G. C. M.",
+      "database": "scielo",
+      "source": "Historia (Sao Paulo)",
+      "source_site": "https://www.scielo.br/",
+      "title": "Os filhos da escravidao e o primeiro sacramento: batismo, compadrio e sociedade escravista na freguesia de Santo Antonio do Recife",
+      "url": "https://doi.org/10.1590/1980-4369e2018024",
+      "year": 2018
+    },
+    {
+      "authors": "Damasceno, K. T.",
+      "database": "scielo",
+      "source": "Revista Brasileira de Historia",
+      "source_site": "https://www.scielo.br/",
+      "title": "Luiza e suas criancas ingenuas: duelo judicial e relacoes de compadrio em Feira de Santana, Bahia, 1871-1888",
+      "url": "https://doi.org/10.1590/1806-93472023v43n92-10",
+      "year": 2023
+    },
+    {
+      "authors": "Skorepova, M.",
+      "database": "cairn",
+      "source": "Annales de demographie historique",
+      "source_site": "https://www.cairn.info/",
+      "title": "Godparenthood in the Context of Family Relations in the 19th Century Bohemian Rural Space",
+      "url": "https://doi.org/10.3917/adh.144.0219",
+      "year": 2022
+    },
+    {
+      "authors": "Mitch, D.",
+      "database": "eric",
+      "source": "Interchange",
+      "source_site": "https://eric.ed.gov/",
+      "title": "How Did Illiterates Fare as Literacy Became Almost Universal? Evidence from Nineteenth and Early Twentieth Century Liverpool",
+      "url": "https://eric.ed.gov/?id=EJ758416",
+      "year": 2003
+    },
+    {
+      "authors": "Valenca, M. M.",
+      "database": "sage journals",
+      "source": "Environment and Urbanization",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Poor politics, poor housing: Policy under the Collor government in Brazil (1990-92)",
+      "url": "https://doi.org/10.1177/0956247807082820",
+      "year": 2007
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A small cross sits beside a name in the parish book. The ink is darker than the line above it. A priest wrote the sentence that frames the baptism. A coffee estate owner stood as godfather to a worker child. Another man witnessed the act and could not, or did not, sign in letters. A century later, a reader meets only the page. That reader may turn the cross into a biography. The problem begins at exactly that point [1].\n\nBy 1920 that coffee state held a coffee economy of world scale. Planters shaped politics, credit, transport and local office. Their estates also organised housing, food plots, debt and family labour. A baptism inside that world was never only a private rite. It placed a child inside spiritual kinship. It also placed parents before a powerful neighbour, employer and creditor [1].\n\nThe catalogue scene behind this article is precise. A coffee farm owner in 1920 is godfather to the children of resident workers. He also decides, or tries to decide, their marriages. The question is how such power should be read from a register. Does a cross beside a witness name prove ignorance? Does the godfather name prove affection, obedience or fear? Does a later marriage prove consent was freely given [2]?\n\nResident worker families lived under the colonato arrangement. Payment mixed money, piece rates, housing and access to food land. The family, not only the male worker, supplied labour across the coffee year. Wives and children picked, dried, sorted and carried. That structure made the household visible to the estate office. It also made favour and punishment reach the whole household at once [2].\n\nFamily morality could itself become an instrument of labour control. Respectability, marriage timing and child conduct were watched by managers. A patron who entered baptismal kinship gained a moral language. He could advise, warn, forgive debt or threaten dismissal as a compadre. The same tie could protect a family during illness or a bad harvest. Protection and domination were not separate boxes [3].\n\nThis article therefore asks a narrower question. What may a historian claim from the cross, the witness line and the godfather name? The gap is methodological rather than merely factual. Studies of godparenthood show rich social strategy around baptism. Studies of signature marks warn against simple literacy verdicts. The two warnings rarely meet on one coffee estate page [4].\n\nThe novel contribution here is a new framework, an audit protocol for that page. It separates five things that readers often merge. First comes the ritual role named in the entry. Second comes physical presence at the font. Third comes the hand that wrote each word. Fourth comes the signing act, lettered or crossed. Fifth comes later conduct, such as marriage, debt payment or flight [4].\n\nAn invented teaching composite carries the numerical argument. It contains 400 baptism entries, built for checking rather than discovery. No real estate, priest, parent, child or witness is described. The counts are inputs stated openly in tables and equations. Their purpose is to expose reading traps with arithmetic anyone can repeat. They must never be quoted as field evidence from an archive [5].\n\nThat honesty about invention matters for classroom use. Students can test each percentage with a pencil. They can dispute the coding rule without disputing a hidden dataset. They can also see why a neat percentage can still mislead. A composite teaches caution only when its artificial status stays visible. Every table in this article therefore repeats that status in its caption [5].\n\nThe argument proceeds in four moves. The theoretical background joins coffee power, spiritual kinship and signature evidence. The approach defines coding steps, inclusion rules and a context sheet. The development section reports trap counts and worked register readings. The conclusion returns to consent, dependence and the limits of a cross [6].\n\nA register page also has a material life. Damp spots eat the margin where a witness name should sit. A later binder trims a page and cuts a surname in half. Pencil numbers from an archivist sit beside priest ink. A photographed copy flattens pressure, colour and hesitation in the stroke. Each material feature can change what a reader thinks happened [7].\n\nImagine the ceremony before imagining the archive. Bells call families from estate rows and nearby smallholdings. Mothers carry infants wrapped against dust and morning cold. Godparents bring candles, coins, cloth or promises of help. The priest asks questions in a formula older than the republic. Answers come through parents and sponsors, not from the child [4].\n\nThe owner presence rearranges that scene without a speech. Workers lower voices when the big house family enters. A manager notes who arrived late and who wore clean shoes. A mother may feel pride that the patron accepted her child. She may also fear the obligation created by his acceptance. Pride and fear can occupy the same minute [3].\n\nMarriage later tests that obligation in public. A young couple needs housing, work and permission to form a household. Parents, priest and patron each claim a voice in the decision. The couple may want each other, or may be pushed together. A register of baptism cannot settle that later negotiation. It can only show an earlier tie that actors might invoke [2].\n\nHence the audit begins with humility about a single page. It asks what the page proves, what it suggests and what it hides. Those three columns should never be merged in notes. A suggestion can guide archive work without becoming a finding. A hidden mother can prompt a search without inventing her words. Discipline protects both evidence and imagination [5]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Godparenthood created spiritual kinship with recognised duties. Godparents promised guidance in faith and conduct. Parents gained compadres who could be called upon later. In Catholic Europe the institution changed across centuries and regions. Its social meaning depended on who was chosen and who was avoided. A powerful godfather could signal alliance, clientage, gratitude or insurance [4].\n\nBrazilian research shows enslaved and freed families using baptism strategically. Choice of godparents could widen protection beyond an owner household. It could also confirm ties inside a captive community. Network reconstruction reveals mobility that a single entry hides. One baptism is a point, while repeated choices draw a map. The map still needs dates, status labels and family links [5].\n\nIn an Atlantic port, godparenthood helped enslaved people build association under constraint. The tie could soften captivity without ending its violence. It could connect African-born and Brazilian-born people across households. Such findings block any simple reading of a sponsor name. A sponsor from a big house may dominate, protect, or do both. Motive cannot be read from status alone [6].\n\nParish books in frontier Mato Grosso show similar care. Baptism formalised relations that families could later invoke. Godparents carried obligations toward the child and the parents. Enslaved parents exercised some choice within narrow limits. That choice matters when judging agency under domination. Agency and freedom, however, are not synonyms in a slave society [7].\n\nIn late eighteenth-century Recife, baptism joined children of slavery to a wider social logic. Sponsors formed a new kinship around the font. The register recorded status, parentage and sponsorship in unequal detail. Some people appear with surnames, trades and honorifics. Others appear through an owner or a mother alone. Silence in a line is itself produced by the recording system [8].\n\nFeira de Santana offers a later judicial and baptismal trail. A freedwoman fought for herself and her legally free children. Thousands of baptism entries reveal sponsor patterns by parish and status. Godmothers and godfathers were overwhelmingly free in that sample. Yet freedom of sponsor did not guarantee safety for the child. Legal struggle continued outside the church door [9].\n\nEuropean rural evidence adds a comparative caution. In nineteenth-century Bohemia, godparent choice reflected family relations and local standing. Registers allow large-scale study of a tie otherwise hard to see. Names chosen at baptism also shifted over time. The register is generous with names and stingy with motives. Comparison helps frame questions, not import answers [10].\n\nSignature evidence requires the same restraint. In Liverpool marriage registers, grooms signing with a mark declined over decades. Illiterate grooms were not confined to unskilled work. Some married literate brides, and occupational patterns changed slowly. A mark therefore measured a signing performance in a formal setting. It did not measure intelligence, memory, speech or practical knowledge [11].\n\nClientelism research supplies the political frame. Patronage exchanges benefits for loyalty under unequal power. The exchange can be personal, repeated and morally charged. In Brazil, local bosses mediated access to office, works and protection. A baptismal tie could thicken that mediation inside an estate. It could also create obligations the patron preferred to forget [12].\n\nCoffee planters were powerful but not a single undivided bloc. Faction, immigration, urban growth and new production forms strained their hegemony. By the 1920s the old republic order faced mounting pressure. That context matters for a 1920 baptism entry. The godfather may look absolute on the page. Outside the page, his authority had rivals, debts and limits [1].\n\nThe colonato helps explain why marriage interested an owner. A stable worker family supplied labour across seasons. Children grew into pickers, carriers and sorters. Marriage could anchor a young couple to estate housing. It could also create a new household demanding land and wages. Approval, delay and prohibition were labour decisions dressed as moral counsel [2].\n\nGender sits at the centre of that counsel. Mothers organised food, care, picking teams and church obligations. Yet registers often foreground fathers, godfathers and male witnesses. A mother may appear only as wife of a named man. Her cross, or absence, can vanish beside male signatures. An audit that ignores that erasure repeats the register hierarchy [3].\n\nThree rival readings follow from this background. A devotional reading stresses faith, kinship and mutual duty. A domination reading stresses patronage, surveillance and coerced consent. A strategic reading stresses parents using a powerful sponsor as shield. Each reading can fit one entry. Only sequence, repetition and outside records can separate them [5].\n\nThe audit therefore treats every mark as a claim with a scope. A cross supports a claim about signing on that day. A godfather name supports a claim about ritual sponsorship. A witness line supports a claim about attestation, if presence is stated. None alone supports a claim about love, literacy in full, or free marriage. Scope discipline is the theoretical core of this article [11].\n\nSpiritual kinship also created marriage impediments in church law. Godparents and godchildren stood inside a prohibited relation. That rule shows how seriously the tie was formalised. It also means sponsor choice had consequences beyond goodwill. Families choosing sponsors were drawing a kinship map with legal edges. A patron inside that map gained recognised standing [4].\n\nStatus labels in baptism books require similar care. Free, freed and enslaved categories changed across a lifetime. A mother recorded under one status might later win freedom. Her child sponsor network could help or hinder that struggle. Reading one label as permanent identity freezes a moving life. Sequence across records restores motion and uncertainty [9].\n\nNetwork language can mislead when used too confidently. A line between two names looks equal on a diagram. In life, one end may control wages, housing and credit. The other end may control local knowledge, labour and reputation. Both ends have resources, but risks are not symmetrical. A good diagram should mark direction, repetition and dependence [5].\n\nLiteracy itself was layered in rural households. One person read letters aloud while others memorised contents. A worker might recognise numbers on a wage ticket but not write prose. A mother might sign a school list yet avoid a priest book. Signature, reading, numeracy and bureaucratic confidence are distinct skills. The cross touches only one corner of that bundle [11].\n\nPatronage also worked through small, deniable favours. Medicine, a mule for a funeral, or credit at the estate store. Each favour created gratitude that could be recalled at election or harvest. Refusal could be remembered just as clearly. Baptismal sponsorship formalised a channel for such requests. It gave the weaker party words to use when asking [12]."
+    },
+    {
+      "title": "Approach",
+      "text": "The method begins by freezing the object of study. Each composite entry contains a child, parents, godparents, witnesses and a priest. Some entries state presence, while others name an absent sponsor. Some carry lettered signatures, crosses, or a priest note. The coding sheet records each feature before any interpretation. Interpretation enters only after description is complete [4].\n\nStep one transcribes names exactly as written in the composite. Variant spellings stay separate until identity is proven. Titles such as captain, doctor or estate owner stay attached to names. A shared first name never merges two men automatically. That rule prevents a common witness from swallowing several neighbours. It also protects mothers hidden under a husband name [8].\n\nStep two assigns ritual roles from explicit words only. Godfather, godmother, witness, parent and priest are distinct codes. A man may hold two roles in one ceremony. The sheet then records both roles without collapsing them. A witness who later becomes godfather gains a second dated tie. Sequence prevents backdating later intimacy into the first entry [10].\n\nStep three records the signing act in narrow terms. Codes distinguish lettered signature, cross, other mark and no sign. A priest note saying unable to sign receives its own code. A shaky signature is not recoded as a cross. A fluent signature is not treated as proof of schooling. The act, the note and the inference remain separate fields [11].\n\nStep four identifies the hand behind each part of the entry. The priest usually wrote the formula and the names. A signature may differ in ink, slope and letter formation. A cross may be guided, copied or made by another hand. Where hand attribution is uncertain, the code says uncertain. Certainty is never manufactured to complete a table [7].\n\nStep five adds a context sheet for half the composite. Context includes residence, occupation, debt note, kin link and later marriage. It also includes repeated sponsorship across siblings. The other half receives the register entry alone. Both groups contain 200 entries with comparable trap mixtures. Comparison then measures what context changes in reading quality [6].\n\nInclusion criteria are deliberately plain. An entry enters the composite if a baptism, a sponsor and a signing field exist. Entries lacking a witness line remain included and coded as missing. Missing evidence is a result, not a reason for silent removal. Exclusion applies only to duplicate copies of the same entry. Duplicates are counted once and flagged in the sheet [9].\n\nSeven principal traps structure the first table. They cover cross overreading, witness confusion and handwriting attribution. They also cover absent sponsor, erased mother and inferred marriage consent. Same-name merger completes the list, beside a nothing-material category. Each entry receives one principal trap for arithmetic clarity. Secondary traps are noted in words but excluded from the main sum [12].\n\nThat single principal code is a teaching simplification. Real entries can carry three traps at once. A mother may be erased while a witness is misread. Forcing one code understates total difficulty. It does, however, make the denominator auditable by hand. The article declares the simplification wherever totals appear [5].\n\nFour outcome rates structure the second table. They measure witness role, cross restraint, mother naming and consent restraint. Each rate uses 200 as its denominator. Gains are reported in percentage points, not percent change. That choice avoids inflating a move from a low base. Every equation shows numerator, denominator and result [11].\n\nSelection of references followed a diversity rule. Brazilian baptism studies sit beside coffee labour and clientelism work. European godparenthood and signature research supply method warnings. No reference is asked to prove the invented counts. References ground concepts, while tables carry only composite arithmetic. That division keeps evidence and illustration from impersonating each other [4].\n\nLimits are stated before results are discussed. The composite cannot estimate how common any trap was in 1920. It cannot recover a real mother voice or a real patron motive. It can show which reading errors a protocol prevents. It can also train students to ask for the next record. A protocol that knows its limits is stronger than a vivid guess [1].\n\nCoding was checked in two passes for this teaching exercise. The first pass marked roles, marks and missing fields. The second pass searched for merged names and erased mothers. Disagreements between passes were resolved by narrowing the claim. Where evidence stayed ambiguous, the code remained uncertain. Uncertainty was preserved rather than averaged away [8].\n\nA claim ladder governs the final wording of each reading. Level one states what the entry literally records. Level two states what linked context supports. Level three states a hypothesis needing another source. Publication should keep those levels visibly apart. A hypothesis may be valuable, but it must wear its label. Readers deserve to know which rung they stand on [10].\n\nNames were treated as evidence, not decoration. Surnames, nicknames, honorifics and occupational tags were all retained. A woman recorded by a nickname may match a baptism mother elsewhere. A man called captain may hold no military rank at all. Honorifics signal local standing and should be coded as such. Dropping them flattens the hierarchy the audit seeks [6].\n\nDates received the same protection as names. Baptism date, birth date and recording date can differ. A sponsor absent on the day may sign a later note. A marriage years later cannot explain a baptism choice backwards. Chronology blocks many seductive causal stories. The sheet therefore sorts every linked event by date [7].\n\nFinally, the protocol records who benefits from each interpretation. Calling a witness illiterate may flatter a modern reader. Calling a patron benevolent may flatter estate memory. Calling parents purely resistant may flatter present politics. Naming the beneficiary exposes a temptation before it hardens. That reflexive step belongs inside method, not after it [3]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The composite contains 400 entries, and 360 carry a material trap. Only 40 entries, or 10 percent, show nothing material under the coding rules. The headline figure is therefore 90 percent with at least one principal trap. That number describes the invented teaching set, not an archive. Its value lies in forcing a slower first reading [5].\n\nCross overreading is the largest trap, with 72 entries or 18 percent. In these cases a reader treats the mark as complete proof of illiteracy. The register supports a narrower claim about signing that day. Illness, haste, injury, custom or priest instruction could shape the act. None of those possibilities turns the cross into schooling evidence. The audit replaces a verdict with a dated performance [11].\n\nWitness and godparent confusion follows, with 64 entries or 16 percent. A witness attests the act, while a godparent accepts spiritual duty. Merging them invents a patronage tie that may not exist. It can also erase a neighbour who repeatedly witnessed worker baptisms. That neighbour may reveal a horizontal network among families. Horizontal ties matter beside vertical dependence on the owner [10].\n\nHandwriting attribution accounts for 56 entries, or 14 percent. The priest hand wrote most names in the formula. A reader may credit the witness with elegant letters he never formed. Another reader may blame him for a misspelled surname. Both errors move agency from scribe to signer without proof. Ink and letter comparison must precede any such claim [7].\n\nAbsent godfather misreading appears in 48 entries, or 12 percent. Absence may mean travel, illness, proxy sponsorship or late recording. It does not by itself prove refusal or broken promise. A powerful sponsor could be absent yet still pay fees. A present sponsor could smile at the font and refuse help later. Presence and protection are different variables [6].\n\nMother erasure accounts for 44 entries, or 11 percent. The mother appears as wife, widow or daughter of a named man. Her own cross may be omitted while male marks are described. That pattern reflects recording hierarchy, not maternal absence. She likely carried the child, arranged clothing and chose sponsors. The audit restores her name wherever context permits [3].\n\nMarriage consent inference appears in 40 entries, or 10 percent. A baptismal tie is treated as proof that later marriage was approved freely. That leap crosses years, households and legal regimes. The owner may have approved, delayed, forbidden or ignored the union. The couple may have resisted, negotiated or left the estate. Later records must carry that later claim [2].\n\nSame-name merger accounts for 36 entries, or 9 percent. Two men sharing a common name become one tireless witness. The merged figure then looks like a broker for the whole estate. Splitting by residence, age, spouse and signature dissolves the illusion. Identity resolution is slow, unglamorous and indispensable. Without it, network maps manufacture centrality from spelling [9].\n\nThe second table compares reading conditions rather than people. With the register alone, witness role is correct in 74 of 200 entries. That rate is 37 percent. With a context sheet, correctness rises to 168 of 200, or 84 percent. The gain is 47 percentage points. Context mainly separates attestation from sponsorship [4].\n\nCross restraint improves even more sharply in the composite. Register-alone reading avoids overclaiming in 58 of 200 entries, or 29 percent. Context raises restraint to 162 of 200, or 81 percent. The gain is 52 percentage points. A note on occupation, injury or prior signature changes the claim. The cross remains, but its meaning narrows honestly [11].\n\nMother naming rises from 86 to 170 of 200 entries. The rates move from 43 percent to 85 percent, a gain of 42 points. Context supplies maiden names, sibling entries and household lists. That recovery changes the social picture of the baptism. Sponsorship may have been negotiated by women across kitchens and chapels. The register alone had hidden that negotiation [8].\n\nConsent restraint rises from 92 to 176 of 200 entries. The rates move from 46 percent to 88 percent, again 42 points. Context adds marriage banns, age, residence and departure notes. Some unions show owner approval, while others show flight or delay. The protocol refuses to let baptism decide marriage in advance. Each life event keeps its own evidence [12].\n\nA worked reading shows the protocol in motion. The entry names the owner as godfather and a worker as witness. The witness line ends with a cross in darker ink. A hasty reading calls the witness illiterate and the parents dependent. The audit first asks who wrote the name beside the cross. It then asks whether the witness signed elsewhere [7].\n\nContext adds that the same witness signed a debt receipt two years later. His letters are slow, uneven and unmistakably his own. The cross may reflect a hand injury during harvest. It may also reflect priest routine on a crowded Sunday. Either way, total illiteracy is no longer a safe claim. The narrower claim survives, and the biography reopens [11].\n\nAnother composite entry names the owner godfather but marks him absent. A manager stands proxy at the font with a candle. Parents later seek the owner during a fever and receive medicine. A domination-only reading misses the medicine. A gratitude-only reading misses the debt deducted at harvest. The audit records both acts without forcing one motive [12].\n\nA third entry hides the mother under her husband name. Sibling baptisms reveal her surname and her own godmother network. She chose a sister as godmother for two daughters. The owner sponsored only the first son. That pattern suggests negotiation, not total capture by patronage. Gendered strategy becomes visible once entries are linked [3].\n\nThese examples also show why repetition matters. One sponsorship by an owner may be ceremony or courtesy. Sponsorship across many worker children builds a clientele. Refusal to sponsor some families draws a boundary of favour. The pattern across a book outweighs any single warm scene. Historians should count repetitions before quoting atmosphere [1].\n\nResults therefore support a disciplined middle position. Patronage was real, unequal and often coercive. Parents still manoeuvred within it for protection and kinship. A cross was meaningful, but only within narrow scope. The register is neither transparent window nor useless fiction. It is a produced record whose production must be audited [5].\n\nClassroom use follows naturally from that position. Students first read an entry alone and write three claims. They then receive context and strike claims that collapse. The exercise rewards revision rather than first impression. It also teaches that striking a claim is progress. A shorter, truer sentence beats a dramatic false one [6].\n\nArchival use would demand harder work than this composite. Real books need sampling rules, damage notes and transcription checks. Names require linkage across baptism, marriage, burial and census records. Debt books and wage lists would test patronage claims. Oral memory could challenge the priest version of events. None of that labour is replaced by invented counts [9].\n\nAge patterns add another caution inside the composite. Young witnesses sign in letters more often than older witnesses. That gradient could reflect schooling, eyesight, work injury or custom. It should not be turned into a story of generational enlightenment alone. Older workers carried memory that younger signers lacked. The audit records age band beside signing act whenever context allows [11].\n\nOccupation also complicates the mark. A blacksmith with burned fingers may cross while a clerk signs fluently. A carter may sign a delivery note yet cross a church book. Setting shapes performance through audience, haste and expectation. The priest may offer the cross before a worker can attempt letters. Institutional routine can produce the evidence later read as inability [7].\n\nRepeated sponsorship reveals boundaries of favour. In the composite, the owner sponsors children from loyal households more often. Families in debt disputes appear with neighbour sponsors instead. That pattern is invented, but the reading rule is real. Absence from patron sponsorship can be as informative as presence. Historians should map the unsponsored as carefully as the sponsored [1].\n\nGodmothers deserve a separate count in any real archive. Estate women, teachers, midwives and aunts may anchor female networks. Their presence can signal care work that male patronage claims later. A godmother who raised a child during illness leaves few signatures. Her labour may appear only in burial or census linkage. Counting only godfathers repeats the big house viewpoint [3].\n\nThe composite also warns against percentage theatre. Ninety percent sounds like a discovery until invention is remembered. Percentages organise a teaching set; they do not summon an archive. A smaller real sample, honestly described, outweighs a large invented one. That hierarchy should be stated in every classroom handout. Otherwise method training becomes statistical decoration [5].\n\nFailure modes remain even with a context sheet. Context can be wrong, copied from a biased estate list. A debt note may punish a family while pretending neutrality. Oral memory may protect a patron or settle an old score. More sources do not guarantee truth by accumulation. They allow contradiction to surface, which is the real gain [12].\n\nPlace names in entries can anchor that linkage work. Estate rows, chapel names and nearby streams distinguish same-name families. A witness from another valley should not merge with a resident worker. Geography is therefore part of identity resolution, not background colour. A map of residences can dissolve a false broker in minutes. It can also reveal marriage markets across estate boundaries [2].\n\nFees and gifts leave another faint trail. Candle money, cloth, food for guests and payment to the priest. A patron who paid fees may expect deference in return. Parents who paid themselves may assert independence quietly. The register rarely states who paid, so claims must stay narrow. Account books, where they survive, can test that silence [6]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit the cross beside a name in a coffee estate baptism register. That objective required separating godfather, baptism witness, signature and mark. The method coded an invented teaching composite of 400 register entries. It then compared a register alone with a register plus context sheet. Each group contained 200 entries for hand-checkable comparison [4].\n\nThe results show 360 of 400 entries carrying a material trap. That share equals 90 percent of the composite. Cross overreading led the traps, followed by witness confusion. Handwriting attribution, absent sponsors and erased mothers followed. Marriage consent inference and same-name merger completed the list. No trap should be mistaken for an archival frequency [11].\n\nContext changed reading quality across every outcome. Witness identification rose from 37 to 84 percent. Cross restraint rose from 29 to 81 percent. Mother naming rose from 43 to 85 percent. Consent restraint rose from 46 to 88 percent. Those gains measure protocol discipline inside an invented set [10].\n\nThe conclusion is that a cross is evidence about a signing act. It sits inside a patronage relation, but it is not a whole biography. A godfather name proves sponsorship, not affection or obedience. A witness line proves attestation only when presence is supported. Later marriage requires later evidence about consent and constraint [12].\n\nTherefore the audit separates godparenthood, witnessing, handwriting and presence. It also separates those fields from later marriage consent. That separation protects worker parents from two opposite errors. One error romanticises the patron as a caring father. The other erases parental strategy under real domination. Both errors flatten people who negotiated unequal power [3].\n\nFor teaching, the composite offers a repeatable exercise in revision. Students can check every percentage and challenge every coding rule. They learn that context is not decoration around a source. Context decides which claims a source can carry. A register alone invites overreading, especially around marks and mothers. A context sheet turns drama into accountable history [6].\n\nFor research, the next step is archival rather than numerical. Real parish books should be linked to marriage and household records. Estate debt, wage and residence lists should test patronage patterns. Repeated sponsorship should be counted across siblings and neighbours. Only then can dependence, protection and resistance be weighed. The invented composite must retire once real evidence enters [9].\n\nA small cross can still speak after this discipline. It speaks about a hand, a priest, a crowded font and a signing rule. It may hint at schooling denied by an unequal rural order. It cannot alone condemn a witness to ignorance. Keeping that boundary is the contribution of this audit. The name beside the cross deserves no less care [11].\n\nThe cross therefore deserves neither worship nor dismissal. It is a trace of a person before a book, a priest and a patron. Reading it well means slowing down at the exact point of temptation. That slowdown is historical method in miniature. It honours the witness by refusing to know more than the evidence allows [7].\n\nA baptism register can still illuminate power in 1920 Brazil. It shows who was named, who was hidden and who stood near the font. Linked carefully, it reveals patronage, kinship and negotiation. Read carelessly, it manufactures illiteracy, consent and benevolence. The audit protocol keeps the first path open and blocks the second [1].\n\nStudents who practise this audit gain a transferable habit. They learn to separate role, act, hand, presence and later conduct. That habit serves census lists, court files, school rolls and wage books. Every produced record rewards the same patient separation. The coffee estate baptism page is one demanding teacher among many [8]."
+    }
+  ],
+  "slug": "coffee-estate-godfather-baptism-witness-cross-mark-signature-audit-history",
+  "tables": [
+    {
+      "caption": "Invented teaching composite of 400 coffee estate baptism entries by principal reading trap.",
+      "rows": [
+        [
+          "Principal trap",
+          "Records",
+          "Share of 400"
+        ],
+        [
+          "Cross mark read as complete illiteracy proof",
+          "72",
+          "18 percent"
+        ],
+        [
+          "Witness confused with godparent",
+          "64",
+          "16 percent"
+        ],
+        [
+          "Priest handwriting attributed to witness",
+          "56",
+          "14 percent"
+        ],
+        [
+          "Absent godfather read as refusal",
+          "48",
+          "12 percent"
+        ],
+        [
+          "Mother erased beside father name",
+          "44",
+          "11 percent"
+        ],
+        [
+          "Marriage consent inferred from baptism tie",
+          "40",
+          "10 percent"
+        ],
+        [
+          "Same name merged into one man",
+          "36",
+          "9 percent"
+        ],
+        [
+          "Nothing material",
+          "40",
+          "10 percent"
+        ],
+        [
+          "Any material trap",
+          "360",
+          "90 percent"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; no real estate, priest, family or witness is described."
+    },
+    {
+      "caption": "Invented teaching composite by register alone against register plus context sheet.",
+      "rows": [
+        [
+          "Group",
+          "Cases",
+          "Rate"
+        ],
+        [
+          "Register alone witness role correct",
+          "74 of 200",
+          "37 percent"
+        ],
+        [
+          "Context sheet witness role correct",
+          "168 of 200",
+          "84 percent"
+        ],
+        [
+          "Register alone cross not overread",
+          "58 of 200",
+          "29 percent"
+        ],
+        [
+          "Context sheet cross not overread",
+          "162 of 200",
+          "81 percent"
+        ],
+        [
+          "Register alone mother named",
+          "86 of 200",
+          "43 percent"
+        ],
+        [
+          "Context sheet mother named",
+          "170 of 200",
+          "85 percent"
+        ],
+        [
+          "Register alone consent not inferred",
+          "92 of 200",
+          "46 percent"
+        ],
+        [
+          "Context sheet consent not inferred",
+          "176 of 200",
+          "88 percent"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; counts are inputs for hand checking, not archive data."
+    }
+  ],
+  "title": "The Cross Beside the Name: Coffee Estate Godfather, Baptism Witness and Signature in Brazil, 1920"
+}
