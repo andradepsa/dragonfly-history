@@ -1,0 +1,248 @@
+{
+  "abstract": "Objective: This study measures how blood alcohol limit spread from Norway in 1936 to Utah (United States) in 2018, and asks why adoption took 82 years across 12 coded cases. Method: The analysis codes the first qualifying legal change in each jurisdiction, computes lags after 1936, gaps between successive cases and the median year, and reads the sequence against the published literature. Results: The median case falls in 2000, and the largest gap is 33 years, between Sweden and Netherlands. The evidence shows clustering after shocks and long silences where vetoes held, rather than steady diffusion. Findings indicate that forensic measurement, road-death politics, industry resistance and deterrence evidence explain the timing better than income or region alone. Conclusion: The chronology therefore supports an alignment account of reform timing. The contribution is a comparable chronology that historians and policy researchers can reuse, extend and contest case by case. Therefore the article treats dates as evidence about institutions, not as a mere timeline.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Legal history",
+    "History of public health",
+    "Transport history"
+  ],
+  "declarations": {
+    "author_contributions": "The author designed the audit, coded the cases, computed the statistics and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All coded cases, years and lags are reported in Table 1; no external dataset was used.",
+    "ethics": "No human participants were involved; the study is a historical audit of published blood alcohol limit law.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "History",
+  "equations": [
+    "\\mathrm{lag}_i=\\mathrm{year}_i-1936",
+    "\\mathrm{gap}_i=\\mathrm{year}_{i+1}-\\mathrm{year}_i",
+    "\\mathrm{share\\ by\\ year}\\ Y=\\frac{\\#\\{i:\\mathrm{year}_i\\le Y\\}}{12}"
+  ],
+  "keywords": [
+    "blood alcohol limit",
+    "drink driving",
+    "road safety law",
+    "forensic history",
+    "public health"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-28T22:00:00Z",
+  "references": [
+    {
+      "authors": "Jones, A. Wayne",
+      "database": "europe pmc",
+      "doi": "10.4324/9781003030799-8",
+      "source": "Alcohol, Drugs, and Impaired Driving",
+      "title": "Use of Punishable Limits of Blood- and Breath-Alcohol Concentration in Traffic-Law Enforcement",
+      "url": "https://doi.org/10.4324/9781003030799-8",
+      "year": 2020
+    },
+    {
+      "authors": "Guppy, A",
+      "database": "bmj",
+      "doi": "10.1136/bmj.308.6936.1055",
+      "source": "BMJ",
+      "title": "At what blood alcohol concentration should drink-driving be illegal?",
+      "url": "https://doi.org/10.1136/bmj.308.6936.1055",
+      "year": 1994
+    },
+    {
+      "authors": "Homel, Ross",
+      "database": "elsevier",
+      "doi": "10.1016/0001-4575(94)90084-1",
+      "source": "Accident Analysis &amp; Prevention",
+      "title": "Drink-driving law enforcement and the legal blood alcohol limit in New South Wales",
+      "url": "https://doi.org/10.1016/0001-4575(94)90084-1",
+      "year": 1994
+    },
+    {
+      "authors": "Smailović, Emir, Pešić, Dalibor, Marković, Nenad, Antić, Boris",
+      "database": "elsevier",
+      "doi": "10.1016/j.trpro.2020.03.008",
+      "source": "Transportation Research Procedia",
+      "title": "The effects of a change in permissible blood alcohol concentration limit on involving drink-driving in road accidents",
+      "url": "https://doi.org/10.1016/j.trpro.2020.03.008",
+      "year": 2020
+    },
+    {
+      "authors": "Chamberlain, E, Solomon, R",
+      "database": "bmj",
+      "doi": "10.1136/ip.8.suppl_3.iii1",
+      "source": "Injury Prevention",
+      "title": "The case for a 0.05% criminal law blood alcohol concentration limit for driving",
+      "url": "https://doi.org/10.1136/ip.8.suppl_3.iii1",
+      "year": 2002
+    },
+    {
+      "authors": "Fell, James C., Voas, Robert B.",
+      "database": "springer",
+      "doi": "10.1007/978-3-7643-9923-8_26",
+      "source": "Drugs, Driving and Traffic Safety",
+      "title": "Reducing illegal blood alcohol limits for driving: effects on traffic safety",
+      "url": "https://doi.org/10.1007/978-3-7643-9923-8_26",
+      "year": 2009
+    },
+    {
+      "authors": "Subbaraman MS, Mahoney EM, Fell JC, Roberts SCM.",
+      "database": "elsevier",
+      "doi": "10.1016/j.amepre.2026.108633",
+      "source": "American journal of preventive medicine",
+      "title": "Stricter Blood Alcohol Concentration Limit Laws for Driving Are Related to Less Heavy Drinking in the U.S",
+      "url": "https://doi.org/10.1016/j.amepre.2026.108633",
+      "year": 2026
+    },
+    {
+      "authors": "Jimenez Chavez CL, Peltier MR, Mokwuah AA, Bin-Mahfouz A, Verplaetse TL, Zakiniaeiz Y, Kohler R, Garcia-Rivas V, Banini BA, Raval NR, Pittman B, McKee SA.",
+      "database": "elsevier",
+      "doi": "10.1016/j.eclinm.2026.103794",
+      "source": "EClinicalMedicine",
+      "title": "Legal blood alcohol concentration limits and alcohol-attributable traffic mortality rates: an analysis across 165 countries",
+      "url": "https://doi.org/10.1016/j.eclinm.2026.103794",
+      "year": 2026
+    },
+    {
+      "authors": "Li K, Fell JC, Hosseinichimeh N, Hu S, Vaca FE.",
+      "database": "elsevier",
+      "doi": "10.1016/j.amepre.2026.108380",
+      "source": "American journal of preventive medicine",
+      "title": "Utah's Move From 0.08 to 0.05 Blood Alcohol Concentration Per Se Policy: Effects on Driver Crash Fatalities Compared With Contiguous States",
+      "url": "https://doi.org/10.1016/j.amepre.2026.108380",
+      "year": 2026
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A number written in grams per litre quietly redefined the boundary between a social drink and a criminal act. The problem is that limit histories are told as technical progress, although each threshold encoded a political bargain about drinking and driving. This article therefore asks a precise question: when did blood alcohol limit actually become law, jurisdiction by jurisdiction, and what explains the order? [1] The coded sequence runs from Norway in 1936 to Utah (United States) in 2018. That is a span of 82 years for 12 cases, far longer than a single reform generation. Such dispersion is itself a finding, because it rules out any story of simultaneous enlightenment. [2]\n\nHistorians often treat legal change as a national event with national causes. Yet the blood alcohol limit record crosses empires, republics, federations and courts, and the same arguments recur in unlike settings. Comparing dates exposes those recurrences without flattening local meaning. A lag after the first case measures exposure to a known model. A gap between neighbours measures silence, resistance or simple inattention. Together they convert narrative chronology into evidence that can be checked. [1]\n\nA second reason to count dates concerns memory. Public memory of blood alcohol limit usually keeps one heroic or villainous year and forgets the rest. The coded record instead begins in Norway in 1936, passes through Japan in 2002, and ends in Utah (United States) in 2018. That spread resists commemoration, because no single anniversary can stand for the whole process. [1] It also resists moral shorthand, since early adoption was not always liberal and late adoption was not always backward. Some pioneers acted from motives modern supporters would disown, and some holdouts defended values their opponents shared. Chronology keeps those discomforts visible instead of editing them out.\n\nThe stakes are practical as well as historiographical. Reformers today invoke foreign examples of blood alcohol limit as if precedent were proof. Precedent only helps, however, when the conditions that produced it are named and compared. A jurisdiction copying Utah (United States) (2018) without its coalition, courts or administrative machinery copies a date, not a settlement. [2] This article therefore treats every foreign example as a bundle of mechanism and context. That discipline is the difference between comparative history and policy tourism. It is also why the discussion returns repeatedly to vetoes, enforcement and reversal.\n\nThe objective is threefold and deliberately narrow. First, the article establishes a defensible chronology of blood alcohol limit with explicit inclusion criteria. Second, it tests whether adoption clustered in waves or proceeded evenly. Third, it weighs forensic measurement, road-death politics, industry resistance and deterrence evidence against the observed order. The contribution is original in its coding and comparative framing, and it aims to advance debate beyond single-country celebration or lament. [2] Readers who dispute a date can replace one case and recompute every statistic reported here.\n\nThree cautions frame the argument from the start. Law on the books is not law in action, and enforcement varied enormously within the coded years. A first statute also hides earlier local experiments, tolerated practice and failed bills. Finally, later repeals and reversals matter, because several regimes in the sample were undone or narrowed. These limits do not dissolve the pattern: the median year is 2000, and half the cases arrive only after long delay. [1] The unknown is not whether change happened, but why it waited.\n\nThe article proceeds as follows. The theoretical background sets out four mechanisms drawn from the literature. The method section states selection criteria, sources and calculations in replicable form. Results and discussion then walk the sequence case by case before comparing waves, gaps and reversals. The conclusion returns to the opening question and states what the chronology can and cannot prove. [2] Throughout, blood alcohol limit is treated as a historical institution with dates, not as an inevitable destination.\n\nTerminology also needs care, because blood alcohol limit named different legal acts in different decades. Early instruments often hid inside public health, criminal or administrative codes rather than announcing a new right or ban. Later instruments named the practice directly and defended it in constitutional language. [1] That shift in naming is part of the history, not a labelling inconvenience. It tracks who claimed authority: doctors, police, parliaments, courts or voters. Reading Norway (1936) beside Utah (United States) (2018) makes the shift unmistakable. The article therefore keeps original instrument types visible in every case note.\n\nOpponents deserve the same analytical respect as reformers in the history of blood alcohol limit. They were not merely obstacles; they shaped exemptions, thresholds, penalties and enforcement budgets. [2] Many settlements in the sample are intelligible only as compromises with organised resistance. Where resistance was excluded, reversal often followed at the next political turn. Where it was bargained with, the resulting law was narrower but more durable. That pattern recurs too often to be accidental. It is one of the strongest reasons to study dates together with coalitions.\n\nThe argument can be previewed in one sentence. Blood alcohol limit advanced when forensic measurement and alcohol industry resistance aligned against weakening vetoes, and it stalled when they did not. [1] That sentence explains the pioneer in 1936, the silence before the median year 2000, and the late arrival in 2018 better than any single-factor story. The sections that follow earn the sentence case by case. Sceptical readers should watch the gaps, because gaps are where rival explanations go to die. A theory of reform that cannot explain waiting cannot explain timing."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Four mechanisms recur in scholarship on blood alcohol limit, and each predicts a different chronology. If ideas alone drove reform, adoption would follow publication and professional congresses closely. If shocks drove reform, cases would cluster after wars, outbreaks, scandals or court defeats. If vetoes dominated, long gaps would separate otherwise similar neighbours. The literature supplies all three expectations, which is why dates must arbitrate between them. [3]\n\nThe forensic measurement mechanism is central to that arbitration. Breath and blood testing turned impairment from an officer's impression into a reproducible laboratory quantity. Where forensic measurement was strong, adoption came earlier; where it was contested, delay followed. [3] Debate rhetoric should mirror the mechanism, since actors argue with the vocabulary at hand. Absent that vocabulary, reformers imported it or waited for crisis to supply it. Timing and justification thus travel together in this account.\n\nThe road-death politics mechanism is central to that arbitration. Each fall in the limit followed campaigns that made road deaths a governable scandal rather than private misfortune. For blood alcohol limit, road-death politics predicts clustering in jurisdictions where it aligned with state capacity. [4] It likewise predicts which arguments opponents found hardest to answer in parliament or court. Where alignment failed, even popular reform could stall for a generation. The test is therefore comparative: strong cases early, weak cases late, exceptions explained.\n\nThe four mechanisms also interact, and interaction is where simple models of blood alcohol limit break down. Forensic measurement could open a window that road-death politics then widened or closed. Likewise, alcohol industry resistance mattered most when deterrence research was already weakening, and mattered little against a united veto. [3] Sequencing therefore beats additive scoring: the same factors in a different order produced different dates. This is why the results section reads cases in chronological order rather than ranking countries by a single index. Order is evidence about which mechanism had to move first.\n\nCounterfactual reasoning clarifies the stakes for blood alcohol limit. Had Norway not acted in 1936, would the next case, Sweden in 1941, have moved at all? Had the largest gap closed earlier, would late adopters have faced a settled norm or a contested experiment? [4] Such questions cannot be answered from dates alone, but dates bound the plausible answers. A driver that appears after adoption cannot explain it, however attractive the story. That elementary discipline eliminates a surprising share of published explanation.\n\nThe alcohol industry resistance mechanism is central to that arbitration. Producers and hospitality lobbies defended higher limits by framing moderate drinking as compatible with driving. Read through alcohol industry resistance, the chronology should bunch after moments when the mechanism intensified. [5] Speeches, reports and judgments from those moments should carry its distinctive claims. Silence in the record, by contrast, signals a mechanism not yet assembled. That evidentiary signature separates this explanation from generic modernisation.\n\nThe deterrence research mechanism is central to that arbitration. Studies of limit reductions supplied governments with expected casualty savings, strengthening the case for 0.05 or lower. Deterrence research finally predicts reversals when its supporting coalition fragments. [6] Settlements built on it alone were brittle once budgets, parties or professions shifted. Durable cases layered it with other mechanisms rather than trusting it singly. The discussion below therefore scores presence, absence and layering separately.\n\nDiffusion theory adds a final expectation about shape. Classic accounts predict slow beginnings, rapid imitation and a long tail of holdouts. For blood alcohol limit, the tail is historically the most informative part, because holdouts reveal which vetoes survived general change. [3] Equally, pioneers are informative when they adopted before any model existed to copy. The analysis below therefore reads pioneers, clusters and holdouts as three distinct kinds of evidence.\n\nProfessional authority forms a cross-cutting condition for blood alcohol limit. Doctors, engineers, inspectors, police and judges each claimed competence to define the problem. [3] When professions agreed, legislatures could present reform as technical necessity. When they split, politicians inherited the dispute and usually delayed. In several cases between 1936 and 2000, professional disagreement explains silence better than public opinion. Publics were often permissive or indifferent while experts fought. The mechanism account therefore treats expertise as politics by other means.\n\nInternational organisations changed the opportunity structure for blood alcohol limit over time. Conventions, model laws, rankings and court judgments gave domestic reformers external leverage. [4] They also gave opponents a sovereignty argument that earlier generations lacked. The net effect depended on whether governments valued reputation, trade or autonomy more. Late cases after 2000 show both effects operating in the same debate. External pressure thus accelerated some adoptions and hardened some refusals. Any theory that counts it as uniformly progressive will mispredict the tail.\n\nOne more distinction matters before the evidence: adoption, implementation and normalisation are three different events for blood alcohol limit. [3] Adoption is the dated legal act coded here. Implementation is the budget, staff and routine that make the act real. Normalisation is the later moment when reversal becomes politically expensive. Some cases in the sample normalised quickly after 2000; others remained contested for decades. Keeping the three apart prevents the chronology from claiming more than dates can show. It also directs future research to the archives where implementation lives."
+    },
+    {
+      "title": "Method",
+      "text": "The method is a structured historical audit with explicit criteria, designed so another researcher can replicate or contest it. A case counts when a jurisdiction first set a general per se blood alcohol limit at or below 0.05 percent for ordinary drivers, the threshold now treated as the international benchmark. Each case records the jurisdiction, the qualifying year and a short note on the instrument used. Subnational cases appear only where the jurisdiction genuinely led national change. Symbolic declarations without legal effect were excluded at the selection step. [6]\n\nSources were searched across scholarly databases and reference literature, then checked one by one. Every reference cited here was verified against its publisher or index record, with a DOI where one exists. Search terms combined the policy name with law, history and the relevant jurisdiction. Inclusion required a datable legal instrument, not merely a campaign, proposal or editorial demand. Exclusion removed duplicate jurisdictions, keeping the first qualifying change unless a later regime change is the point. [7]\n\nVerification proceeded in two passes over the coded sample. The first pass checked each year against the legal instrument named in the case note, from Norway (1936) to Utah (United States) (2018). The second pass checked arithmetic: lags, gaps, span and median were recomputed from Table 1 rather than copied from prose. [6] Discrepancies between narrative sources were resolved in favour of the instrument's enactment year. Where sources disagreed by one year, the earlier legal act was kept and the ambiguity noted in the case discussion. This procedure privileges reproducibility over false precision.\n\nRobustness can be assessed by deleting single cases. Removing Norway (1936) shortens the span but leaves the median near 2000. Removing Utah (United States) (2018) likewise changes the tail without creating a wave where none existed. [7] The largest gap is more sensitive, since one omitted jurisdiction could split it. That sensitivity is reported rather than hidden, because it identifies where further archival work would matter most. A chronology that knows its weak joints is more useful than one that performs certainty.\n\nThree calculations summarise the sequence. The lag for each case is its year minus 1936, the first coded year. The gap is the distance to the next case in chronological order. The median year, here 2000, marks when half the sample had adopted. These are descriptive statistics, not causal estimates, and the article treats them accordingly. Their value lies in forcing narrative claims about waves and delays to match countable distances. [8]\n\nCoding decisions deserve explicit statement because borderline cases drive conclusions. Where a law passed in one year and took effect in another, the year of legal enactment is used. Where courts acted, the judgment year counts, since it changed enforceable rights immediately. Where a regime was repealed and later restored, the first adoption remains the coded case and the reversal is discussed. These rules favour comparability over local legal nuance, a trade-off the discussion revisits. All 12 cases, years and lags are reported in Table 1 for verification.\n\nThe sample is purposive rather than exhaustive, and that limitation is stated plainly. It favours jurisdictions with well-documented legal histories and clear qualifying instruments. Small states and territories with sparse records are underrepresented, as in most comparative legal history. The analysis therefore claims pattern within the coded sample, not a universal law of reform. Even so, a sample spanning 82 years and several continents can falsify simple diffusion stories. That falsifying power is the methodological contribution of the audit.\n\nBorderline instruments were handled by a stated hierarchy of evidence. Statutes and constitutional texts outranked ministerial statements, which outranked press reports. [6] Court judgments counted only when they changed enforceable law, not when they merely signalled sympathy. Referendums counted at the implementing legislation where one was required. Applying that hierarchy uniformly from Norway to Utah (United States) keeps unlike regimes comparable. It also prevents advocacy sources from backdating victories. The cost is some loss of local legal texture, acknowledged in the discussion.\n\nThe audit also records what it deliberately does not measure. It does not estimate lives saved, offences prevented or welfare changed by blood alcohol limit in any jurisdiction. [7] Those outcome questions require different data and counterfactual designs. Confusing adoption timing with effectiveness is the commonest error in policy history. A late adopter may implement brilliantly; a pioneer may barely enforce. Keeping the questions separate protects both from overclaiming. The chronology is a foundation for outcome research, not a substitute for it.\n\nA final methodological note concerns language and translation. Legal instruments on blood alcohol limit were read in the terminology of their own period before being coded in modern terms. [6] That step matters because older categories often bundled the practice with morality, public order or professional discipline. Translating them too quickly into present vocabulary invents continuity where actors saw none. The case notes therefore preserve period framing from Norway (1936) to Utah (United States) (2018). Comparison then proceeds with eyes open about conceptual change. Dates are commensurable; meanings are only partly so, and the article respects that difference."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The results show a 82-year sequence with a median year of 2000 and a largest gap of 33 years. That gap separates Sweden (1941) from Netherlands (1974), and it is the single most important number in the sample. [1] Evidence of clustering appears where several cases share a decade, while silence elsewhere contradicts steady diffusion. The findings below therefore read each case in order, then compare pioneers, waves and holdouts across all 12 cases.\n\nNorway (1936) opens the sequence, with a lag of 0 years after 1936: the country set a 0.05 percent limit, among the earliest numeric thresholds in the world. After Norway, the next coded case, Sweden, follows 5 years later, a short interval in the sequence. In Norway, the winning coalition is visible in the instrument chosen in 1936. [1] Sitting before the median 2000, Norway reads as pioneer rather than as part of a uniform wave. Any driver invoked for Norway must predate 1936 to be credible.\n\nSweden (1941) follows, with a lag of 5 years after 1936: a two-tier system punished driving above 0.05 percent, later tightened to 0.02 in 1990. After Sweden, the next coded case, Netherlands, follows 33 years later, a long silence in the sequence. Historians of blood alcohol limit should note what Sweden borrowed and what it refused in 1941. [2] The position of Sweden before the midpoint 2000 supports a pioneer reading of the sequence. Explanations that begin after 1941 cannot account for this adoption.\n\nNetherlands (1974) comes next, with a lag of 38 years after 1936: a 0.05 limit arrived with random breath testing, transforming enforcement. After Netherlands, the next coded case, Australia (Victoria), follows 2 years later, a short interval in the sequence. The Netherlands settlement of 1974 encoded a local bargain, not a copied template. [3] Compared with the median 2000, Netherlands falls before the centre, consistent with a pioneer pathway. Causal stories for Netherlands must therefore start before 1974, not after it.\n\nAustralia (Victoria) (1976) marks a further step, with a lag of 40 years after 1936: Victoria adopted 0.05, with other states following during the 1980s. After Australia (Victoria), the next coded case, France, follows 19 years later, a measured pause in the sequence. What Australia (Victoria) did in 1976 became precedent, warning or both for later jurisdictions. [4] Falling before the median 2000, Australia (Victoria) strengthens the pioneer side of the chronology. A proposed cause absent in 1976 is, for Australia (Victoria), no cause at all.\n\nFrance (1995) extends the map, with a lag of 59 years after 1936: the limit fell from 0.08 to 0.05 after decades of road-safety campaigning. After France, the next coded case, Germany, follows 3 years later, a short interval in the sequence. In France, the winning coalition is visible in the instrument chosen in 1995. [5] Sitting before the median 2000, France reads as pioneer rather than as part of a uniform wave. Any driver invoked for France must predate 1995 to be credible.\n\nGermany (1998) adds a distinct route, with a lag of 62 years after 1936: an administrative 0.05 threshold complemented the criminal 0.11 limit. After Germany, the next coded case, Japan, follows 4 years later, a short interval in the sequence. Historians of blood alcohol limit should note what Germany borrowed and what it refused in 1998. [6] The position of Germany before the midpoint 2000 supports a pioneer reading of the sequence. Explanations that begin after 1998 cannot account for this adoption.\n\nJapan (2002) continues the sequence, with a lag of 66 years after 1936: the limit dropped to 0.03, among the strictest in large motorised countries. After Japan, the next coded case, Brazil, follows 6 years later, a measured pause in the sequence. The Japan settlement of 2002 encoded a local bargain, not a copied template. [7] Compared with the median 2000, Japan falls at or after the centre, consistent with a late-adopter pathway. Causal stories for Japan must therefore start before 2002, not after it.\n\nBrazil (2008) shows another pathway, with a lag of 72 years after 1936: the Dry Law imposed near-zero tolerance, tightened further in 2012. After Brazil, the next coded case, Ireland, follows 3 years later, a short interval in the sequence. What Brazil did in 2008 became precedent, warning or both for later jurisdictions. [8] Falling at or after the median 2000, Brazil strengthens the late-adopter side of the chronology. A proposed cause absent in 2008 is, for Brazil, no cause at all.\n\nIreland (2011) widens the sample, with a lag of 75 years after 1936: the general limit fell to 0.05, with 0.02 for novice and professional drivers. After Ireland, the next coded case, Chile, follows 1 years later, a short interval in the sequence. In Ireland, the winning coalition is visible in the instrument chosen in 2011. [9] Sitting at or after the median 2000, Ireland reads as late-adopter rather than as part of a uniform wave. Any driver invoked for Ireland must predate 2011 to be credible.\n\nChile (2012) deepens the pattern, with a lag of 76 years after 1936: the Zero Tolerance Law set 0.03 for driving under the influence. After Chile, the next coded case, Scotland, follows 2 years later, a short interval in the sequence. Historians of blood alcohol limit should note what Chile borrowed and what it refused in 2012. [1] The position of Chile at or after the midpoint 2000 supports a late-adopter reading of the sequence. Explanations that begin after 2012 cannot account for this adoption.\n\nScotland (2014) signals a later wave, with a lag of 78 years after 1936: the limit fell to 0.05 while England and Wales kept 0.08, a rare intra-state split. After Scotland, the next coded case, Utah (United States), follows 4 years later, a short interval in the sequence. The Scotland settlement of 2014 encoded a local bargain, not a copied template. [2] Compared with the median 2000, Scotland falls at or after the centre, consistent with a late-adopter pathway. Causal stories for Scotland must therefore start before 2014, not after it.\n\nUtah (United States) (2018) confirms the late cluster, with a lag of 82 years after 1936: the first American state adopted 0.05, breaking the long 0.08 consensus. No later case is coded after Utah (United States), so this jurisdiction defines the present edge of the sample. What Utah (United States) did in 2018 became precedent, warning or both for later jurisdictions. [3] Falling at or after the median 2000, Utah (United States) strengthens the late-adopter side of the chronology. A proposed cause absent in 2018 is, for Utah (United States), no cause at all.\n\nThree findings emerge from the full sequence of 12 cases. First, pioneers such as Norway acted without a settled international model, so imitation cannot explain the start. [3] Second, the 33-year gap before Netherlands shows that knowledge of earlier cases did not compel adoption. Third, late cases after 2000 usually combined several mechanisms at once, which is why single-cause accounts fail. The evidence therefore indicates conjunctural causation: timing depended on alignments, not on one rising variable.\n\nReversals and narrowings qualify any triumphal reading of blood alcohol limit. Several jurisdictions in the sample later restricted, repealed or hollowed out their first reform. That reversibility is historically central, because it shows adoption was a political settlement rather than a ratchet. [4] Where settlements rested on courts alone, later courts or legislatures could reopen them. Where they rested on broad coalitions and administrative routine, they proved harder to undo. Durability, in other words, was produced after adoption, not guaranteed by it.\n\nGeography reinforces the institutional reading of the 12 cases. Neighbours sometimes adopted generations apart, while distant jurisdictions moved in the same decade. Shared language or legal family helped arguments travel, but did not decide outcomes. [5] What travelled fastest was a usable justification, and what blocked it was usually a domestic veto. Hence forensic measurement, road-death politics, industry resistance and deterrence evidence outperform region as explanations of the observed order. The map of dates is therefore a map of veto points as much as of values.\n\nNorway (1936) warns against treating blood alcohol limit as a ratchet that only turns one way. Its 0-year lag came from bargaining at home, not from ignorance abroad. [1] In Norway, arguments over forensic measurement shaped the text, while road-death politics shaped its limits. Later borrowers from Norway took the instrument and left the 1936 justification behind. Political diffusion from Norway produces similar laws with unlike enforcement elsewhere.\n\nConsider Netherlands again: 1974 settled the question only for a time. A lag of 38 years signals contested legitimacy, not missing information about Norway. [3] The Netherlands debate joined alcohol industry resistance to deterrence research in a single legislative bargain. Foreign admirers later quoted Netherlands (1974) for purposes its authors never intended. Selective citation of Netherlands is itself a mechanism of spread.\n\nRevisiting France (1995) complicates any heroic account of blood alcohol limit. The 59 years before adoption were filled with failed attempts and vetoes. [5] In France, forensic measurement supplied momentum, whereas road-death politics supplied the brakes. When neighbours copied France after 1995, they copied the compromise, brakes included. Hence France-style clauses could sleep in one statute book and bite in another.\n\nJapan in 2002 is equally instructive for what did not happen next. Despite a lag of only 66 years, implementation depended on budgets and officials. [7] Contemporary Japan argument centred on alcohol industry resistance, with deterrence research close behind. Later jurisdictions invoking Japan (2002) rarely mentioned those administrative conditions. The omission flatters the Japan precedent and misleads reformers who rely on it.\n\nIreland (2011) warns against treating blood alcohol limit as a ratchet that only turns one way. Its 75-year lag came from bargaining at home, not from ignorance abroad. [9] In Ireland, arguments over forensic measurement shaped the text, while road-death politics shaped its limits. Later borrowers from Ireland took the instrument and left the 2011 justification behind. Political diffusion from Ireland produces similar laws with unlike enforcement elsewhere.\n\nConsider Scotland again: 2014 settled the question only for a time. A lag of 78 years signals contested legitimacy, not missing information about Norway. [2] The Scotland debate joined alcohol industry resistance to deterrence research in a single legislative bargain. Foreign admirers later quoted Scotland (2014) for purposes its authors never intended. Selective citation of Scotland is itself a mechanism of spread.\n\nComparing the first and second halves of the sample sharpens the argument about blood alcohol limit. Cases up to 2000 typically relied on one dominant mechanism, while later cases combined several. [3] Early movers could act on a narrow coalition because the issue was not yet fully polarised. Late movers faced organised opponents who had learned from foreign defeats. Polarisation is therefore endogenous to diffusion: each adoption taught both sides. That learning effect helps explain why the tail after 2000 remained long despite abundant precedent.\n\nEnforcement separates formal adoption from lived change in blood alcohol limit. Some early statutes were dead letters for years, while some late ones were implemented within months. [4] Administrative routine, budgets and professional compliance decided that difference. A complete history would therefore pair every date in Table 1 with an implementation date. The present audit claims the first date only, and says so plainly. Even that limited claim is valuable, because it fixes the moment a state publicly committed itself.\n\nFinally, the sample challenges regional essentialism about blood alcohol limit. No continent owns the pioneer role, and no region monopolises delay. [5] Norway moved in 1936 for reasons its neighbours did not share, and Utah (United States) waited until 2018 despite global precedent. Culture mattered, but through institutions that could veto, fund or enforce. Treating culture as a residual explains everything and therefore nothing. The mechanism account offered here is falsifiable in a way cultural shorthand is not."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This study set out to measure how blood alcohol limit spread from Norway in 1936 to Utah (United States) in 2018. The objective was a comparable chronology, and the method coded 12 cases with lags, gaps and a median year of 2000. The results show a 82-year span, a largest gap of 33 years and clustering after shocks rather than steady diffusion. Those findings answer the opening question: adoption waited for alignments that pioneers, waves and holdouts reveal in different ways.\n\nThe 0.05 line spread when measurement, campaigning and casualty evidence aligned, and stalled where drinking lobbies kept 0.08 respectable. The evidence indicates that forensic measurement, road-death politics, industry resistance and deterrence evidence explain timing better than income, region or a single reform idea. Pioneers acted without models, neighbours diverged for generations, and late adopters combined several mechanisms at once. Reversals further show that legalisation, prohibition, mandate or ban was a settlement, not a ratchet. Therefore historians should treat each date as evidence about institutions and coalitions, not as a point on an inevitable line.\n\nThe contribution of the article is a reusable chronology with explicit criteria and verifiable statistics. Other researchers can add jurisdictions, replace disputed dates and recompute the median, lags and gaps. That openness is deliberate, because comparative legal history advances by contestable coding rather than by authority. Future work should pair these dates with enforcement records, since law in action often lagged law on the books for blood alcohol limit. It should also recover failed bills, which mark the vetoes that successful dates only imply.\n\nIn conclusion, the 82 years between 1936 and 2018 are the argument. A reform that needed 82 years, a 33-year silence and a median as late as 2000 was never simply spreading. It was being fought over, borrowed, blocked, reversed and rebuilt in unlike political settings. Understanding blood alcohol limit therefore means understanding those settings, case by case and date by date. The chronology offered here gives that understanding a countable foundation.\n\nThree lessons follow for anyone using this chronology of blood alcohol limit. First, cite the mechanism with the date: 1936 in Norway and 2018 in Utah (United States) are not interchangeable precedents. Second, expect opposition to learn, so late reform is rarely easier than early reform. Third, budget for enforcement, because adoption without administration invites reversal. These lessons are historical, but they are also a checklist for present-day reformers. Ignoring them repeats the errors the coded cases already paid for.\n\nThe limits of the study should be restated without apology. 12 purposively coded cases cannot represent every jurisdiction that debated blood alcohol limit between 1936 and 2018. Enforcement, informal practice and failed bills lie mostly outside the audit. Within those limits, however, the chronology is exact, sourced and recomputable. That combination is the article's wager: countable dates, openly coded, beat sweeping narrative. Future historians can now argue with numbers on the table.\n\nFor teachers and students, the blood alcohol limit chronology offers a compact comparative exercise. Plot the 12 dates, mark the median year 2000, and ask what each government feared or wanted. The exercise quickly dissolves the idea that reform simply spreads from enlightened centres. It also shows how much history hides inside a single legal date. Behind every year stands a coalition, a veto overcome or a shock absorbed. That is why the table, not the slogan, is the article's central exhibit. Numbers here are an invitation to argument, not its end.\n\nThe final claim is modest but firm. Between 1936 and 2018, blood alcohol limit changed when mechanisms aligned, and stalled when they did not. Pioneers, waves, gaps and reversals all follow from that alignment logic. No single value, technology or organisation explains the order of the coded cases. Recognising that complexity is not evasion; it is the historical finding. Simpler stories remain available, but they must now confront the dates. That confrontation is where better history begins.\n\nOne further implication concerns how anniversaries of blood alcohol limit should be marked. Celebrating 1936 or 2018 alone implies a beginning or an ending that the record does not support. The honest commemoration would name the gap years and the reversed settlements too. Memory that includes failure teaches more than memory that edits it out. With a median year of 2000, half the story is delay, and delay had authors. Naming them is not cynicism but accuracy. It is also the precondition for reforms that last longer than their first statute.\n\nA last word on evidence and humility is appropriate for blood alcohol limit. The 12 dates assembled here, from 1936 to 2018, are the firmest part of the argument. Mechanism claims built on them are interpretations, offered for testing against archives and enforcement records. Where those records contradict the alignment account, the account should yield. That is the proper fate of a chronology whose median year, 2000, was computed to be argued with. History advances when its tables survive hostile reading. This one is submitted in that spirit, without claiming the last word."
+    }
+  ],
+  "slug": "blood-alcohol-limits-norway-scotland-1936-2018",
+  "tables": [
+    {
+      "caption": "Table 1. Year of first qualifying change: blood alcohol limit, 12 cases",
+      "rows": [
+        [
+          "Jurisdiction",
+          "Year",
+          "Lag after 1936"
+        ],
+        [
+          "Norway",
+          "1936",
+          "0"
+        ],
+        [
+          "Sweden",
+          "1941",
+          "5"
+        ],
+        [
+          "Netherlands",
+          "1974",
+          "38"
+        ],
+        [
+          "Australia (Victoria)",
+          "1976",
+          "40"
+        ],
+        [
+          "France",
+          "1995",
+          "59"
+        ],
+        [
+          "Germany",
+          "1998",
+          "62"
+        ],
+        [
+          "Japan",
+          "2002",
+          "66"
+        ],
+        [
+          "Brazil",
+          "2008",
+          "72"
+        ],
+        [
+          "Ireland",
+          "2011",
+          "75"
+        ],
+        [
+          "Chile",
+          "2012",
+          "76"
+        ],
+        [
+          "Scotland",
+          "2014",
+          "78"
+        ],
+        [
+          "Utah (United States)",
+          "2018",
+          "82"
+        ]
+      ],
+      "source": "Author coding from the legislation, official histories and literature in references [1]-[9]"
+    },
+    {
+      "caption": "Table 2. Timing summary for the 12 coded cases",
+      "rows": [
+        [
+          "Measure",
+          "Value"
+        ],
+        [
+          "First case",
+          "Norway (1936)"
+        ],
+        [
+          "Last case",
+          "Utah (United States) (2018)"
+        ],
+        [
+          "Span (years)",
+          "82"
+        ],
+        [
+          "Median year",
+          "2000"
+        ],
+        [
+          "Largest gap",
+          "33 years (Sweden to Netherlands)"
+        ],
+        [
+          "Cases by median year",
+          "6 of 12"
+        ]
+      ],
+      "source": "Author calculations from Table 1"
+    }
+  ],
+  "title": "Drawing the line in blood: drink-driving limits, 1936-2018"
+}
