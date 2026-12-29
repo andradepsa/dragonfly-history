@@ -1,0 +1,279 @@
+{
+  "abstract": "Objective: This study measures how long full national women's suffrage took to spread after New Zealand enfranchised women in 1893, and asks whether the sequence was a smooth diffusion or a set of separated waves. Method: The analysis codes the first year of full national voting rights for women in 20 states, from New Zealand in 1893 to Portugal in 1976, computes lags, gaps, the median and cumulative shares, and reads those numbers against the routes by which suffrage arrived. Results: The span is 83 years and the median year is 1931.5. Eight states, 40 percent of the sample, had acted by 1920, yet France waited until 1944 and Switzerland until 1971. The largest single gap, 18 years between Mexico in 1953 and Switzerland in 1971, separates a dense mid-century cluster from two late European cases. Conclusion: The timing evidence shows waves, not a steady march. War, regime change and transnational activism opened some doors quickly, while direct democracy, confessional politics and authoritarian rule kept others shut for generations. This original timing audit contributes a compact, replicable chronology that makes those contrasts visible in one table.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Gender history",
+    "Political history",
+    "Comparative politics"
+  ],
+  "declarations": {
+    "author_contributions": "The author designed the audit, coded the cases, computed the statistics and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All coded states, years and lags are reported in Table 1; no external dataset was used.",
+    "ethics": "No human participants or animals were involved; the study is a historical audit of published dates and laws.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "History",
+  "equations": [
+    "\\mathrm{lag}_i=\\mathrm{suffrage\\ year}_i-1893",
+    "\\mathrm{gap}_i=\\mathrm{year}_{i+1}-\\mathrm{year}_i",
+    "\\mathrm{share\\ by\\ year}\\ Y=\\frac{\\#\\{i:\\mathrm{year}_i\\le Y\\}}{20}"
+  ],
+  "keywords": [
+    "women's suffrage",
+    "enfranchisement timing",
+    "diffusion waves",
+    "voting rights",
+    "comparative history"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T00:05:00Z",
+  "references": [
+    {
+      "authors": "Towns, Ann E.",
+      "database": "springer",
+      "doi": "10.1057/978-1-137-59074-9_1",
+      "source": "The Palgrave Handbook of Women's Political Rights",
+      "title": "Global Patterns and Debates in the Granting of Women's Suffrage",
+      "url": "https://doi.org/10.1057/978-1-137-59074-9_1",
+      "year": 2019
+    },
+    {
+      "authors": "Teele, Dawn Langan",
+      "database": "annual reviews",
+      "doi": "10.1146/annurev-polisci-033123-125642",
+      "source": "Annual Review of Political Science",
+      "title": "Women's Suffrage: Causes and Consequences",
+      "url": "https://doi.org/10.1146/annurev-polisci-033123-125642",
+      "year": 2025
+    },
+    {
+      "authors": "Blom, Ida",
+      "database": "taylor francis",
+      "doi": "10.1080/03468755.2012.729023",
+      "source": "Scandinavian Journal of History",
+      "title": "Structures and Agency: A Transnational Comparison of the Struggle for Women's Suffrage in the Nordic Countries during the Long 19th Century",
+      "url": "https://doi.org/10.1080/03468755.2012.729023",
+      "year": 2012
+    },
+    {
+      "authors": "Braun, Sebastian; Kvasnicka, Michael",
+      "database": "elsevier",
+      "doi": "10.1016/j.eeh.2013.04.001",
+      "source": "Explorations in Economic History",
+      "title": "Men, Women, and the Ballot: Gender Imbalances and Suffrage Extensions in the United States",
+      "url": "https://doi.org/10.1016/j.eeh.2013.04.001",
+      "year": 2013
+    },
+    {
+      "authors": "Moehling, Carolyn M.; Thomasson, Melissa A.",
+      "database": "american economic association",
+      "doi": "10.1257/jep.34.2.3",
+      "source": "Journal of Economic Perspectives",
+      "title": "Votes for Women: An Economic Perspective on Women's Enfranchisement",
+      "url": "https://doi.org/10.1257/jep.34.2.3",
+      "year": 2020
+    },
+    {
+      "authors": "Newman, Louise M.",
+      "database": "cambridge university press",
+      "doi": "10.1017/S1537781415000055",
+      "source": "Journal of the Gilded Age and Progressive Era",
+      "title": "Reflections on Aileen Kraditor's Legacy: Fifty Years of Woman Suffrage Historiography, 1965-2014",
+      "url": "https://doi.org/10.1017/S1537781415000055",
+      "year": 2015
+    },
+    {
+      "authors": "Neuman, Johanna",
+      "database": "cambridge university press",
+      "doi": "10.1017/S1537781417000081",
+      "source": "Journal of the Gilded Age and Progressive Era",
+      "title": "Who Won Women's Suffrage? A Case for 'Mere Men'",
+      "url": "https://doi.org/10.1017/S1537781417000081",
+      "year": 2017
+    },
+    {
+      "authors": "Unger, Nancy C.",
+      "database": "taylor francis",
+      "doi": "10.1080/08821127.2019.1572412",
+      "source": "American Journalism",
+      "title": "Legacies of Belle La Follette's Big Tent Campaigns for Women's Suffrage",
+      "url": "https://doi.org/10.1080/08821127.2019.1572412",
+      "year": 2019
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "On 19 September 1893 the governor of New Zealand signed the Electoral Act that made its women the first in the world to vote in national elections. Eighty-three years later, women in Portugal voted in the first free parliamentary elections after dictatorship, with suffrage finally placed on an equal footing in 1976. The problem addressed here is the distance between those two dates. If women's suffrage was, as later generations often assume, an idea whose time had simply come, why did the time come in 1893 in Wellington, in 1919 in Berlin and Amsterdam, in 1944 in Paris, and only in 1971 in Bern? The question is not rhetorical. It is the central unknown in any comparative history of the vote [1].\n\nThe sequence is usually told country by country. Kate Sheppard's petitions fill one chapter, the Pankhursts another, Alice Paul and Carrie Chapman Catt a third. Each national story is true, and each is incomplete, because the dates only acquire their full meaning side by side. Towns shows that suffrage spread through transnational waves of activism whose arguments changed as they travelled, from claims about civilisation to claims about democratic legitimacy [1]. Teele's recent review likewise stresses that the causes and the consequences of enfranchisement varied sharply by setting, so a single global clock cannot explain the pattern [2]. A timing audit is a modest tool, but it forces those variations into one frame where they can be compared.\n\nConsider three neighbours. Finland enfranchised women in 1906, the first European country to do so and the first in the world to let women stand for parliament on equal terms. Norway followed in 1913 and Denmark in 1915. Sweden, sharing language families, Lutheran churches and a suffrage movement with its neighbours, waited until 1919 for the decision and 1921 for the first election. Even inside the early Nordic cluster, then, the lag was fifteen years. Blom's transnational comparison of the Nordic struggles shows how similar movements met different constitutional structures, and how agency and structure interacted rather than one simply defeating the other [3].\n\nConsider next the states that considered themselves democracies while excluding half their citizens. France, which had proclaimed the rights of man in 1789, granted women the vote only in 1944, by ordinance of a provisional government in Algiers and Paris, after the Senate of the Third Republic had blocked bill after bill. Switzerland, proud of direct democracy, required a referendum of men to enfranchise women federally, and male voters refused in 1959 before accepting in 1971. The United Kingdom gave women over thirty the vote in 1918 and equal suffrage only in 1928, which is why this study codes 1928 rather than the more famous earlier date. Coding choices of that kind are not pedantry. They decide whether a country looks early or late by a decade.\n\nThe aim of this article is therefore precise. It codes one event, full national suffrage for women, in twenty states chosen to span regions, religions, regime types and colonial histories. It then measures the lag of each state behind New Zealand, the gaps between successive adoptions, and the cumulative share of the sample enfranchised by selected years. Those simple statistics are read against what historians know about routes: settler-colonial legislatures, revolutionary assemblies, wartime bargains, post-authoritarian constitutions and, in the Swiss case, a referendum that turned the excluded group's fate over to the included group.\n\nThe contribution is original in a limited but useful sense. It does not claim a new cause of suffrage. It advances a replicable chronology in which every date, lag and gap can be checked from Table 1, and it uses that chronology to test two familiar stories. The first story says suffrage spread like a contagion, each adoption making the next more likely in a smooth curve. The second says it arrived in waves opened by war and regime collapse. The evidence below supports the second story, with qualifications. Eight of twenty states acted by 1920, then the pace slackened, then a second cluster formed after 1944, and then two holdouts remained for another generation. A novel reading of familiar dates can still change what the dates mean.\n\nThe New Zealand beginning deserves a closer look, because it was not a gift from enlightened rulers. The Women's Christian Temperance Union under Kate Sheppard organised petitions that gathered nearly thirty-two thousand signatures in a colony of about six hundred thousand people. Parliament passed the bill, the upper house nearly killed it, and the governor signed it in September 1893, weeks before the election. Women then voted in large numbers and, to the surprise of opponents who predicted disorder, the sky did not fall. That demonstration effect travelled. Australian suffragists cited New Zealand constantly, and British campaigners used the colonial example to shame Westminster. The first date in Table 1 is therefore also a piece of evidence in every later debate [1].\n\nAustralia shows how quickly the example could move and how unevenly it landed. South Australia enfranchised women in 1894, Western Australia in 1899, and the new federal parliament extended the vote to most women in 1902, making Australia the second national case in the sample. Yet the same federal law excluded many Aboriginal and Torres Strait Islander women, and the first woman elected to the federal parliament, Edith Cowan in Western Australia in 1921, entered a legislature that still represented a racially restricted citizenry. The lag of nine years behind New Zealand thus measures a real advance and a real exclusion at once. Timing audits that ignore such qualifications turn a legal milestone into a myth of completion [2].\n\nAt the other end of the table, Portugal and Switzerland waited for opposite reasons, and the contrast is instructive. Portugal under Salazar allowed a narrow female franchise for women with secondary education or independent income, a privilege designed to look modern while changing nothing. Only the revolution of April 1974 and the constituent process that followed made suffrage equal, with women voting in the 1975 constituent election and the 1976 parliamentary election coded here. Switzerland had no dictator. It had a referendum system in which men voted in 1959 against federal women's suffrage by roughly two to one, and only reversed themselves in 1971. One tail case was locked by authoritarianism, the other by a democratic procedure that gave the included a veto over the excluded. Any theory of timing must explain both locks, not only the keys."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Three families of explanation dominate the literature, and the timing data speak to each of them. The first is diffusion. Suffragists read each other's newspapers, attended congresses in Washington, Berlin, Amsterdam and London, and carried arguments home in their luggage. Towns argues that transnational suffragism developed in at least four overlapping waves, each with its own membership and its own claims about which women deserved the vote and why [1]. Diffusion predicts clustering in time and space: neighbours adopt near together, and the curve steepens as examples multiply. The Nordic sequence and the 1919 pair of Germany and the Netherlands fit that prediction well.\n\nThe second family is domestic political economy. Who gains when women vote? Parties calculated, employers calculated, and male voters calculated. Braun and Kvasnicka show that in the American states a scarcity of women promoted early suffrage, because the electoral cost to men was small and the hope of attracting female settlers was real [4]. Moehling and Thomasson, reviewing the United States as a whole, find no single theory sufficient: the movement's pressure, party competition, prohibition politics and the economics of women's work all mattered, and formal enfranchisement in 1920 still left Black women facing state barriers until 1965 [5]. Political economy predicts uneven timing inside federations and resistance where the expected partisan effect frightened incumbents.\n\nThe third family is regime and war. Suffrage often arrived when constitutions were being written anyway: Finland under Russian rule in 1906, Germany in the revolution of 1918-19, Spain in the Second Republic in 1931, Turkey under the Kemalist republic in 1934, France and Italy and Japan after the Second World War, India at independence in 1950. Teele's synthesis gives war and democratisation a central place while warning that the same shock could also produce backlash [2]. This family predicts jumps at moments of state refounding, and long plateaus where stable regimes saw no reason to reopen the question of who counts as a citizen.\n\nHistoriography itself is part of the theory, because the dates we inherit were selected by earlier storytellers. Newman traces how fifty years of American suffrage historiography moved between justice and expediency as master explanations, and how each generation found the suffragists it needed [6]. Neuman adds a neglected actor, the male suffragist, whose leagues made the cause respectable to other men in New York and elsewhere [7]. Unger's study of Belle La Follette shows a big-tent rhetoric that joined municipal housekeeping to democratic principle, a reminder that arguments were tailored to audiences rather than deduced from one principle [8]. A timing audit must therefore be humble: the year in a table is the end of a long argument, not the argument itself.\n\nTwo concepts organise the analysis that follows. The first is the lag, defined as a state's suffrage year minus 1893. Lag turns an absolute date into a measure of waiting, and waiting is what excluded women experienced. The second is the gap, the difference between successive adoption years in the sorted sample. Gaps reveal waves. A run of small gaps means many states moved together; a large gap means the process stalled even though examples existed. If diffusion alone governed events, gaps should shrink steadily as the number of examples grows. If regime openings governed events, gaps should bunch around wars and foundings and stretch across stable decades.\n\nA final theoretical caution concerns the word full. Australia enfranchised most women in 1902 while excluding many Aboriginal women, who waited until 1962 for the federal vote in practice. The United States amended its constitution in 1920 while southern states disenfranchised Black women by poll taxes and tests. South Africa, not in this sample, gave white women the vote in 1930 and all women only in 1994. Full therefore means, in this study, that sex as such ceased to be a formal bar to the national vote for the majority population. That is a legal milestone, not a claim that every woman could vote freely. The distinction matters for interpretation, and it is stated here so that no reader mistakes a coding rule for a celebration.\n\nA fourth explanation, often folded into the others, is the organisation of the movement itself. Where suffragists built durable national federations, raised money, trained speakers and survived defeats without splitting beyond repair, they were ready when a constitutional moment arrived. Where movements were divided by class, religion or tactics, openings could pass unused. The British split between constitutional suffragists and militant suffragettes is famous, but similar tensions ran through France, where republican feminists feared that demanding the vote would strengthen clerical parties, and through Brazil, where Bertha Lutz built a federation that lobbied the provisional government after 1930 with disciplined, legalistic pressure. Organisation does not appear in Table 1, yet it explains why some states converted a crisis into enfranchisement within months while others debated for decades [6][7].\n\nReligion cuts both ways in the literature, and the table shows why simple claims fail. Finland, Norway and Denmark were Lutheran and early. The Netherlands, divided between Protestants and Catholics in pillarised politics, acted in 1919 when a constitutional revision traded women's suffrage against other reforms. France and Italy were Catholic and late, in 1944 and 1946, yet Brazil, also Catholic-majority, acted in 1932 and Spain in 1931, while Mexico waited until 1953. The variable is not doctrine in the abstract. It is whether church-linked parties expected women voters to help or hurt them, and whether secular parties feared the same. Where both sides feared the female voter, delay was bipartisan. Where one side hoped to gain, suffrage acquired a parliamentary sponsor with votes to count."
+    },
+    {
+      "title": "Method",
+      "text": "The method is a historical timing audit with explicit inclusion criteria, a stated coding rule and simple descriptive statistics that any reader can recompute from Table 1. The sample contains twenty states. Selection sought variation rather than completeness: early settler democracies (New Zealand, Australia), Nordic states (Finland, Norway, Denmark), large western democracies (Germany, the Netherlands, the United States, the United Kingdom, France), Mediterranean and Latin American cases (Spain, Brazil, Italy, Greece, Mexico, Portugal), and states where suffrage accompanied modernising or post-colonial foundings (Turkey, Japan, India, Switzerland as the direct-democracy outlier). Twenty cases are enough to show waves and gaps without pretending to be a world census.\n\nThe coding rule is the first year in which women could vote in national elections on formally equal terms with men as to sex. Where a partial grant preceded equality, the equal year is coded: the United Kingdom is 1928, not 1918; Greece is 1952, when the 1949 and 1952 laws together secured the parliamentary vote, rather than the municipal experiments of the 1930s. Where a law was passed in one year and first used in the next, the law year is coded, as with Japan in 1945. Brazil is coded 1932, the Electoral Code that granted the vote, although it was written into the constitution of 1934. Portugal is coded 1976, the first equal parliamentary election after the 1974 revolution, because the restricted female franchise under the Estado Novo, tied to education and marital status, was not full suffrage in the sense used here.\n\nSources were triangulated. The comparative frame follows Towns and Teele [1][2]. American dates and their limits follow Moehling and Thomasson and Braun and Kvasnicka [5][4]. Nordic dates follow Blom [3]. Campaign histories in Neuman, Unger and Newman were used to check that a coded year corresponds to a real political change and not merely to a symbolic statute [7][8][6]. Where sources disagreed by a year, the rule above decided the case, and the disagreement is noted in the text rather than hidden. No external dataset was used; Table 1 is the dataset.\n\nThree statistics are computed. The lag of each state is its year minus 1893. The gap sequence is formed by sorting the twenty years and subtracting each year from the next. The cumulative share by a given year is the number of states coded at or before that year divided by twenty. The median and mean of the twenty years summarise the centre. These are descriptive tools. With twenty cases selected for variation, significance tests would manufacture precision the design cannot support, so none are reported. The analysis instead compares the observed gap pattern with the predictions set out in the theoretical background.\n\nTwo robustness checks were applied. First, recoding the United Kingdom to 1918 and Brazil to 1934 moves the median by less than a year and does not change the wave pattern, because both states remain inside their clusters. Second, removing the two latest cases, Switzerland and Portugal, shortens the span from 83 to 60 years but leaves the central finding intact: a dense adoption period between 1893 and 1953 followed by a long tail. The tail is not an artefact of two odd cases; it is the phenomenon to be explained, since both states were European, literate and prosperous while they waited.\n\nLimitations are plain. The sample omits most of Africa and Asia, where suffrage often arrived with independence in the 1950s and 1960s and would thicken the mid-century cluster. It omits states that enfranchised women and then restricted democracy itself, so the audit measures a legal event, not democratic quality. It treats each state as one observation although populations differ enormously; a population-weighted median would be dominated by India and the United States. Finally, a year is a coarse unit. New Zealand women voted within months of the 1893 act, while Swiss women waited through cantonal battles after 1971, with Appenzell Innerrhoden resisting until a federal court ruling in 1990. The audit accepts that coarseness in exchange for comparability, and flags it wherever it could mislead.\n\nCase selection also followed a negative principle: states were not chosen because their dates were convenient. France and Switzerland were included precisely because they embarrass modernisation theory. Portugal was included because a restricted franchise under dictatorship tests the coding rule. Greece was included because its path, municipal voting in the 1930s, a law in 1949, parliamentary voting in 1952, resists a single clean year and therefore tests transparency. A sample built only from famous early cases would produce a comforting curve and explain nothing. The twenty states here were chosen so that the wave pattern, if found, would have survived the inclusion of hard cases rather than being manufactured by excluding them.\n\nEach coded year was also checked for the difference between promulgation and use. Japan's 1945 revision of the election law was followed by women voting in April 1946, when thirty-nine women entered the Diet. Italy's 1945 decree led to women voting in the 1946 referendum on the monarchy and the constituent election. France's 1944 ordinance led to women voting in municipal elections in 1945 and national elections thereafter. In each case the law year and the first use fall within a year, so the choice does not move a state between waves. Switzerland is the exception that proves the value of the check: federal suffrage in 1971 still left cantonal resistance, and the last canton, Appenzell Innerrhoden, was compelled by the federal supreme court only in 1990. The table codes the federal milestone and the text records the residue."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The results show three waves and a tail. The first wave runs from New Zealand in 1893 through the United States in 1920. Eight states, 40 percent of the sample, enfranchised women in those 27 years: New Zealand, Australia, Finland, Norway, Denmark, the Netherlands, Germany and the United States. The gaps inside this wave are 9, 4, 7, 2, 4, 0 and 1 years. After the initial nine-year wait for a second adopter, no gap exceeds seven years. That pattern is consistent with diffusion among connected democracies and with the shock of the First World War, which put Germany and the Netherlands into the same year, 1919, and carried the American amendment to ratification in 1920 [1][5].\n\nThe second wave is smaller and more political. The United Kingdom completed equal suffrage in 1928, Spain acted in 1931, Brazil in 1932 and Turkey in 1934. Four states in seven years, each after a regime change or a modernising project: a reforming parliament in London, a republic in Madrid, a revolutionary government in Rio de Janeiro, a secularising republic in Ankara. Then comes a ten-year gap, the second largest in the sample, across the later 1930s and the war years. No sampled state enfranchised women between Turkey in 1934 and France in 1944. Diffusion did not stop because examples vanished. It stopped because democracies were collapsing, and the question of the vote was subordinated to survival.\n\nThe third wave follows the Second World War. France in 1944, Japan in 1945, Italy in 1946, India in 1950, Greece in 1952 and Mexico in 1953 add six states in ten years, bringing the cumulative share to 18 of 20, or 90 percent. The gaps are 1, 1, 4, 2 and 1 years, the tightest run in the table. Each case sits inside a refounding: liberation constitutions in France and Italy, occupation-era reform in Japan, independence in India, post-civil-war reconstruction in Greece, and a long campaign finally conceded in Mexico. Teele's emphasis on war and democratisation fits this cluster closely [2]. So does Towns's account of arguments shifting toward democratic legitimacy after 1945, when excluding women became harder to reconcile with the language of the new international order [1].\n\nThen the tail. Eighteen years pass between Mexico in 1953 and Switzerland in 1971, the largest gap in the sample, and five more years pass before Portugal in 1976. These were not poor or isolated states. Switzerland was rich, stable and democratic for men; its barrier was institutional, a male referendum electorate that could veto its own dilution, and it did so in 1959. Portugal's barrier was authoritarian; the Estado Novo granted a restricted female vote to educated women while denying equal citizenship, and only revolution in 1974 opened the way. The tail therefore refutes any simple modernisation story in which wealth and literacy automatically deliver the vote. Institutions and regimes decided who waited.\n\nThe median year, 1931.5, and the mean, 1932.5, sit between the second and third waves, in a decade when few adoptions occurred. That is a useful warning against reading averages as typical experience. No sampled woman was enfranchised in 1932 except in Brazil, yet the median falls there because the distribution is bimodal, clustered before 1935 and after 1944. Historians who say that women got the vote in the early twentieth century are describing the first cluster. Those who emphasise the post-war settlement describe the second. The table shows both, and shows the empty years between them that national narratives tend to skip.\n\nRegional readings sharpen the point. The Nordic states in the sample finished by 1915, a lag of at most 22 years, reflecting early organisation and, as Blom shows, constitutional openings that movements were ready to use [3]. The large western democracies split: Germany and the Netherlands in 1919, the United States in 1920, Britain equal in 1928, France not until 1944. France is the great counterexample to the idea that republican principle hastens inclusion; its Senate treated women's suffrage as a threat to the secular republic because women were assumed to vote as priests advised. Latin America also split, Brazil in 1932 against Mexico in 1953, a 21-year difference between two large Catholic-majority republics, which warns against explaining timing by religion alone.\n\nWhat, then, explains the waves? The evidence supports a combined account. Diffusion supplied arguments, organisations and the embarrassment of being left behind; Towns's waves of activism are visible in the clustering [1]. Political economy supplied calculations about partisan advantage, visible in the American state pattern and in party resistance elsewhere [5][4]. Regime openings supplied the moments when constitutions could be rewritten and old vetoes swept aside, visible in 1919, 1931-34 and 1944-53. Where no opening came and a veto point survived, as in the Swiss referendum or the Portuguese dictatorship, even a century of examples did not suffice. Suffrage spread, in short, when movements were ready and doors were forced or opened; it stalled when doors were locked from inside.\n\nA last result concerns memory. The famous dates, 1893, 1918, 1920, are real but unrepresentative. Half the sampled states enfranchised women after 1931, and the last two after 1970. For a French woman born in 1900, the vote arrived at age forty-four; for a Swiss woman born the same year, at seventy-one, if she lived. The lag column in Table 1 is therefore not an abstraction. It is a measure of lifetimes spent as political minors in states that called themselves modern. Any history that ends the story in 1920 mistakes the experience of a minority of women for the experience of all.\n\nTwo pairwise comparisons make the wave argument concrete. Germany and France shared a border, a suffrage literature and, after 1918, republican constitutions, yet German women voted in 1919 and French women in 1944, a gap of twenty-five years. The difference was not the strength of feminist argument, which was formidable in Paris. It was the veto structure: a French Senate elected indirectly by local notables repeatedly buried bills passed by the Chamber of Deputies, while the German revolution swept away the old upper house and wrote equal suffrage into a new constitution at once. Institutions, in this pair, explain what culture cannot. The same logic separates Brazil in 1932, where a provisional government could decree an electoral code, from Mexico in 1953, where a dominant party calculated for two decades that women voters might strengthen the Catholic opposition.\n\nThe cumulative shares tell a complementary story about expectations. By 1920, after twenty-seven years, 40 percent of the sample had acted, and a suffragist could reasonably believe the rest would follow within a decade. By 1934 the share was 60 percent. Then sixteen years produced only the post-war cluster, and by 1953 the share reached 90 percent, after which the process appeared finished to most observers. The remaining 10 percent took another twenty-three years. Diffusion curves in textbooks usually flatten at the top because the last adopters are few. Here the flattening lasted a generation and involved wealthy European states, which is why the tail deserves as much explanation as the takeoff. Late adoption was not a residual category. It was a political achievement of those who preferred exclusion and had the institutions to sustain it.\n\nThere is also a lesson about the direction of influence. Early adopters were often small or peripheral states, New Zealand, Finland, Norway, Denmark, whose example carried moral weight but little power. Large states adopted when domestic politics allowed, and their adoption then mattered more to neighbours than the original example had. The United States in 1920 did not enfranchise French women, but it removed the argument that a great republic could not risk the experiment. India in 1950, enfranchising women at independence without a prior partial stage, reversed the colonial sequence entirely and showed that a new state could begin where old states had taken generations to arrive. Influence ran from periphery to centre and from new states to old, not only down a hierarchy of prestige.\n\nThe Spanish and Turkish cases of the second wave deserve separate notice because both joined suffrage to a project of national transformation, and both later saw democracy itself interrupted. Spain's Second Republic enfranchised women in 1931 after a parliamentary debate in which Clara Campoamor defended the vote against colleagues who feared, precisely, that women would vote conservatively. Women voted in 1933, and the republic fell in civil war three years later, followed by four decades in which neither women nor men chose their government freely. Turkey enfranchised women for municipal elections in 1930 and for the national assembly in 1934, earlier than most of Europe, as part of a secularising republican programme directed from above. In one case suffrage came through democratic argument and died with democracy. In the other it came as a state gift within a one-party regime. The identical coding of both as early adopters is correct as chronology and incomplete as political history, which is why the route column of interpretation must accompany the year column of measurement.\n\nBrazil offers a third route inside the same wave. The 1932 Electoral Code, issued by the provisional government of Getúlio Vargas, granted women the vote and created electoral justice, partly to break the power of regional oligarchies that had controlled the old republic. Bertha Lutz and the Brazilian Federation for Women's Progress had lobbied for a decade, so the decree answered organised pressure while also serving the new regime's interest in a wider, centrally registered electorate. Suffrage and authoritarian modernisation then grew together through the Estado Novo after 1937, when elections themselves were suspended. The Brazilian lag of thirty-nine years therefore records a genuine feminist victory whose democratic content was postponed. Timing alone cannot distinguish emancipation from incorporation, and the audit does not pretend otherwise. It supplies the dates on which such distinctions can be built, case by case, with the route kept visible."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this study was to measure the spread of full national women's suffrage as a timed sequence rather than as a set of separate national celebrations. The method coded twenty states from New Zealand in 1893 to Portugal in 1976 and computed lags, gaps and cumulative shares. The results show an 83-year span, a median year of 1931.5, three waves of adoption and an eighteen-year gap before the final tail. The conclusion follows directly: diffusion mattered, but it operated through regime openings and against institutional vetoes, so the curve rose in steps rather than smoothly.\n\nThat conclusion contributes a discipline to familiar claims. It is true that suffragists learned from each other across borders [1], true that parties calculated advantage [5][4], and true that wars and foundings created chances [2]. The timing audit shows when each force was decisive. Examples accumulated steadily after 1893, yet adoptions bunched in 1913-20, 1928-34 and 1944-53 and vanished in between. A theory that cannot explain the empty years, 1935 to 1943 and 1954 to 1970 in this sample, cannot explain the full years either.\n\nThe original contribution is the replicable table itself. Every lag can be recomputed, every coding choice is stated, and the robustness checks show which findings survive alternative dates. Future work could extend the sample to the independence suffrages of Africa and Asia, weight states by population, or code the separate milestones of standing for election and holding office, which often lagged behind voting. Each extension would test the wave pattern rather than merely illustrate it.\n\nWomen's suffrage was won, in the end, almost everywhere, and that universality can make the waiting invisible. The chronology restores it. Between the first signature in Wellington and the last equal election in Lisbon lie 83 years in which women organised, argued, were refused and organised again. Measuring those years state by state is a small act of historical justice, and a reminder that rights proclaimed as universal have usually arrived on a schedule set by power.\n\nThe chronology also corrects a habit of anniversary history. Centenaries celebrate 1893, 1918 and 1920, and they should, because those victories were hard. But a history organised only around anniversaries samples the winners' years and forgets the waiting years, which were the majority of the story for most women in the sample. The median state acted in the early 1930s, the last in the 1970s, and the gaps between waves were filled with petitions refused, bills buried and referendums lost. Remembering the schedule whole is the first step toward explaining it, and explanation is what turns celebration into understanding.\n\nA final word concerns the women inside the waiting years, who are easily lost between a median and a gap. A girl born in Paris in 1893, the year New Zealand acted, could not vote in a French national election until she was fifty-one. A girl born in Bern the same year waited until she was seventy-eight, and then only at federal level. A girl born in Lisbon waited until she was eighty-three, the full span of this study, assuming she survived to see it. These are not rhetorical figures. They are the lag column translated into a life. Comparative history earns its keep when its tables can be read that way, as measures of time taken from real people by arrangements that later generations find indefensible. The waves, gaps and medians reported here are instruments for that reading, and the original chronology they summarise is offered so that other historians can extend, correct and argue with it on equal terms."
+    }
+  ],
+  "slug": "womens-suffrage-full-national-timing-waves-1893-1976",
+  "tables": [
+    {
+      "caption": "Table 1. Year of full national women's suffrage and lag after New Zealand for 20 states",
+      "rows": [
+        [
+          "State",
+          "Full national suffrage",
+          "Lag after 1893"
+        ],
+        [
+          "New Zealand",
+          "1893",
+          "0"
+        ],
+        [
+          "Australia",
+          "1902",
+          "9"
+        ],
+        [
+          "Finland",
+          "1906",
+          "13"
+        ],
+        [
+          "Norway",
+          "1913",
+          "20"
+        ],
+        [
+          "Denmark",
+          "1915",
+          "22"
+        ],
+        [
+          "Netherlands",
+          "1919",
+          "26"
+        ],
+        [
+          "Germany",
+          "1919",
+          "26"
+        ],
+        [
+          "United States",
+          "1920",
+          "27"
+        ],
+        [
+          "United Kingdom",
+          "1928",
+          "35"
+        ],
+        [
+          "Spain",
+          "1931",
+          "38"
+        ],
+        [
+          "Brazil",
+          "1932",
+          "39"
+        ],
+        [
+          "Turkey",
+          "1934",
+          "41"
+        ],
+        [
+          "France",
+          "1944",
+          "51"
+        ],
+        [
+          "Japan",
+          "1945",
+          "52"
+        ],
+        [
+          "Italy",
+          "1946",
+          "53"
+        ],
+        [
+          "India",
+          "1950",
+          "57"
+        ],
+        [
+          "Greece",
+          "1952",
+          "59"
+        ],
+        [
+          "Mexico",
+          "1953",
+          "60"
+        ],
+        [
+          "Switzerland",
+          "1971",
+          "78"
+        ],
+        [
+          "Portugal",
+          "1976",
+          "83"
+        ]
+      ],
+      "source": "Author coding from comparative suffrage scholarship in references [1]-[2], checked against [3]-[8]"
+    },
+    {
+      "caption": "Table 2. Timing summary for the 20 coded states",
+      "rows": [
+        [
+          "Measure",
+          "Value"
+        ],
+        [
+          "Span, 1893-1976",
+          "83 years"
+        ],
+        [
+          "Median year",
+          "1931.5"
+        ],
+        [
+          "Mean year",
+          "1932.5"
+        ],
+        [
+          "States by 1920",
+          "8 of 20 (40 percent)"
+        ],
+        [
+          "States by 1953",
+          "18 of 20 (90 percent)"
+        ],
+        [
+          "Largest gap",
+          "18 years, Mexico 1953 to Switzerland 1971"
+        ]
+      ],
+      "source": "Author calculations from Table 1"
+    }
+  ],
+  "title": "Eighty-three years to the ballot: waves and waiting in full national women's suffrage, 1893-1976"
+}
