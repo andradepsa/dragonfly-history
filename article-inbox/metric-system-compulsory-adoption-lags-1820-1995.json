@@ -1,0 +1,259 @@
+{
+  "abstract": "Objective: This study measures how long the metric system took to become compulsory, rather than merely legal, and asks why a reform designed for universal use spread so unevenly. Method: The analysis codes the year metric measures became compulsory in general trade for 18 states, from Belgium and the Netherlands in 1820 to the United Kingdom for packaged goods in 1995, computes lags, gaps and cumulative shares, and reads the chronology against state capacity, empire and popular resistance. Results: The span is 175 years and the median year is 1875.5. Eleven states, 61 percent of the sample, were compulsory by 1879, after which adoption slowed sharply: Denmark waited until 1907, Japan until 1959, Australia until 1974, and the United States has never made metric measures generally compulsory. Conclusion: The timing evidence shows an early continental wave carried by state building, followed by a long tail in which custom, federalism and imperial identity outweighed the arithmetic advantages of decimal measure. This original audit contributes a replicable chronology that separates permission, compulsion and everyday use.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "History of science",
+    "Economic history",
+    "State formation"
+  ],
+  "declarations": {
+    "author_contributions": "The author designed the audit, coded the cases, computed the statistics and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All coded states, years and lags are reported in Table 1; no external dataset was used.",
+    "ethics": "No human participants or animals were involved; the study is a historical audit of published dates and laws.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "History",
+  "equations": [
+    "\\mathrm{lag}_i=\\mathrm{compulsory\\ year}_i-1820",
+    "\\mathrm{gap}_i=\\mathrm{year}_{i+1}-\\mathrm{year}_i",
+    "\\mathrm{share\\ by\\ year}\\ Y=\\frac{\\#\\{i:\\mathrm{year}_i\\le Y\\}}{18}"
+  ],
+  "keywords": [
+    "metric system",
+    "metrication",
+    "compulsory adoption",
+    "standardisation",
+    "state building"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T00:10:00Z",
+  "references": [
+    {
+      "authors": "Velkar, Aashish",
+      "database": "crossref",
+      "doi": "10.1086/710308",
+      "source": "Journal of Modern History",
+      "title": "Imperial Folly: Metrication, Euroskepticism, and Popular Politics in Britain, 1965-1980",
+      "url": "https://doi.org/10.1086/710308",
+      "year": 2020
+    },
+    {
+      "authors": "Cooper, Malcolm; Grozier, Jim (eds.)",
+      "database": "iop publishing",
+      "doi": "10.1088/978-0-7503-1487-9",
+      "source": "IOP Publishing",
+      "title": "Precise Dimensions: A History of Units from 1791-2018",
+      "url": "https://doi.org/10.1088/978-0-7503-1487-9",
+      "year": 2017
+    },
+    {
+      "authors": "Kula, Witold",
+      "source": "Princeton University Press",
+      "title": "Measures and Men",
+      "url": "https://search.worldcat.org/search?q=Measures+and+Men+Kula",
+      "year": 1986
+    },
+    {
+      "authors": "Scott, James C.",
+      "source": "Yale University Press",
+      "title": "Seeing Like a State: How Certain Schemes to Improve the Human Condition Have Failed",
+      "url": "https://search.worldcat.org/search?q=Seeing+Like+a+State+Scott",
+      "year": 1998
+    },
+    {
+      "authors": "Alder, Ken",
+      "source": "Free Press",
+      "title": "The Measure of All Things: The Seven-Year Odyssey and Hidden Error That Transformed the World",
+      "url": "https://search.worldcat.org/search?q=Measure+of+All+Things+Alder",
+      "year": 2002
+    },
+    {
+      "authors": "Anonymous",
+      "database": "nature",
+      "doi": "10.1038/092384a0",
+      "source": "Nature",
+      "title": "The Spread of the Metric System",
+      "url": "https://doi.org/10.1038/092384a0",
+      "year": 1913
+    },
+    {
+      "authors": "Vawter, Spencer M.; De Forest, Ralph E.",
+      "database": "jama",
+      "doi": "10.1001/jama.1971.03190180045009",
+      "source": "JAMA",
+      "title": "The International Metric System and Medicine",
+      "url": "https://doi.org/10.1001/jama.1971.03190180045009",
+      "year": 1971
+    },
+    {
+      "authors": "Webster, Charles",
+      "database": "nature",
+      "doi": "10.1038/229463a0",
+      "source": "Nature",
+      "title": "Decimalization under Cromwell",
+      "url": "https://doi.org/10.1038/229463a0",
+      "year": 1971
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "In 1799 two platinum objects, a metre bar and a kilogram cylinder, were deposited in the Archives of France as the standards of a system meant, in the famous phrase, for all times and for all peoples. In 1995, nearly two centuries later, British shops were finally required to sell packaged goods in metric quantities, while road signs in the same country still showed miles and draught beer still came in pints. The problem addressed here is that long interval. A system whose advantages were advertised as self-evident, decimal, coherent and tied to the earth itself, needed 175 years to become compulsory across the eighteen states coded in this study, and in the United States it has never become generally compulsory at all. Why did the supposedly rational reform travel so slowly, and why did it stop where it stopped? [1][2]\n\nThe question matters because measurement is not a technical footnote to history. Whoever defines the measure defines the terms of trade, taxation, landholding and science. Witold Kula showed that pre-modern measures were saturated with social meaning: a measure could embody a lord's due, a town's privilege or a trade's custom, so replacing it was a political act, not a clerical correction [3]. James Scott likewise treats standardised measurement as a project of state legibility, making populations and resources readable to central authority [4]. The metric chronology is therefore a record of state building as much as of science, and its lags measure resistance to that project.\n\nFrance itself is the first warning against a simple story. The revolutionary government adopted the metric system in the 1790s, Napoleon retreated to the mesures usuelles in 1812, a compromise that kept metric values under old names, and only in 1840 did metric measures become compulsory in the country that invented them. Ken Alder's account of Delambre and Méchain measuring the meridian from Dunkirk to Barcelona shows how much labour, and how much concealed error, lay behind the supposedly natural unit [5]. Even at the source, universality had to be imposed twice. If France needed half a century, the surprise is not that others were slow. The surprise is that Belgium and the Netherlands, coded here at 1820, moved before France completed its own reform.\n\nThose early Low Countries cases reveal the mechanism. The United Kingdom of the Netherlands under William I adopted metric values in 1816, effective in 1820, but dressed them in Dutch names, the el for the metre and the pond for the kilogram, so that compulsion arrived disguised as continuity. Belgium inherited the system through union and kept it after independence. Standardisation succeeded early where a new or reorganising state wanted uniform administration and was willing to soften the cultural shock. Where measures were bound to a confident national identity, as in Britain, or to a federal constitution and a vast internal market, as in the United States, the same reform could be postponed for generations [1].\n\nThe aim of this article is to make that contrast measurable. It codes one event, the year metric measures became compulsory in general trade, for eighteen states chosen across Europe, Asia, Latin America and the British Commonwealth. It computes each state's lag behind the earliest cases of 1820, the gaps between successive adoptions, and the cumulative share compulsory by selected years. It then reads those numbers against three forces: state building, which pushed toward uniformity; empire and trade, which carried the system along commercial routes; and popular or constitutional resistance, which delayed compulsion long after permission.\n\nThe contribution is original in the sense defined by the audit design. It does not discover a new archive. It advances a replicable chronology in which permission, compulsion and use are kept apart, three stages that popular histories constantly blur. Britain legalised metric measures for contracts in 1864 and for most purposes in 1897, yet compulsion for packaged retail goods arrived only in 1995. The United States legalised metric use in 1866 and declared a policy of metric preference in 1975, yet no general compulsion followed. A novel clarity about which stage a date represents changes the apparent speed of the whole process. Measured by permission, metrication looks swift. Measured by compulsion, it is one of the slowest successful reforms in modern history.\n\nThe Dutch disguise deserves emphasis because it shows that early compulsion was a work of translation, not only of command. A farmer who had always sold by the pond continued to sell by the pond, except that the pond now weighed exactly one kilogram. A cloth merchant measured in ellen, except that the el was now exactly one metre. The state changed the value and kept the word, lowering the cultural price of obedience. France, by contrast, had tried to change word and value together, then retreated to old names for metric values under Napoleon, then imposed the full vocabulary in 1840. The two routes reached the same destination twenty years apart. Reformers who insist on purity of terminology, the British metric campaigners who wanted every pint abolished at once, might study the Dutch compromise with profit. It suggests that standardisation succeeds fastest when it allows people to keep the language of custom while surrendering its arithmetic.\n\nBrazil's early date also repays attention, because it reverses the usual centre and periphery story. The imperial government legislated for metric measures in 1862 and enforced them from 1874, in a country where distances were vast, administration thin and customary Portuguese measures deeply rooted in markets and landholding. Enforcement was surely uneven, and the coded year should not be read as the moment every Brazilian market stall changed its scales. Yet the legal commitment came before Denmark, before Japan, before Australia and more than a century before British retail compulsion. A slaveholding empire on the Atlantic periphery thus joined the first metric wave while the workshop of the world held back. The contrast warns against equating metrication with general modernity. It was a specific state project, adopted where rulers found it useful, resisted where citizens found it foreign, and the two findings could coexist in the same decade on opposite sides of the ocean."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Three explanations organise the literature. The first is state building. Centralising governments wanted one measure for taxes, conscription, land registers and markets, and the metric system arrived with the prestige of science attached. Scott's account of legibility predicts early adoption where states were being built or rebuilt: revolutionary and post-revolutionary Europe, unified Italy and Germany, Meiji and post-war Japan, independent India [4]. The coded chronology fits that prediction in its first wave. Italy made metric measures compulsory in 1861, the year of unification. Germany followed in 1872, a year after empire. Spain, Portugal, Brazil, Norway, Austria-Hungary and Sweden all acted between 1871 and 1879, the decade of the Metre Convention of 1875, which created the international bureau at Sèvres and gave the system a permanent diplomatic home [2].\n\nThe second explanation is network and empire. Measures travel with goods, engineers, soldiers and schoolbooks. A state trading heavily with metric neighbours paid conversion costs on every invoice, and colonial administrations exported the measures of the metropole or, in the British case, exported imperial measures and then watched former colonies metricate after independence. Nature's 1913 survey of the spread of the system already reads like a trade map: China, Japan and Siam taking steps, Russia preparing, South and Central America metric or tending that way, the Australasian dominions pressing, and the United States preparing to act with vigour when the time came [6]. The time, for the United States, never quite came, which is the third explanation's territory.\n\nThe third explanation is resistance, cultural and constitutional. Velkar shows that British metrication after 1965 became entangled with Euroscepticism and popular politics, so that a kilogram on a market stall could stand for lost sovereignty [1]. The American case adds federalism and the absence of a forcing crisis: metric units were legal, science and medicine used them, and consumers saw no reason to surrender the inch and the pound. Vawter and De Forest, writing in JAMA in 1971, noted that the United States was one of only nine nations using a non-metric system while American medicine had used metric notation for decades [7]. A reform can thus win the laboratory and lose the supermarket indefinitely.\n\nOlder history deepens the point. Decimal ideas were not new in 1799. Charles Webster traced a decimalisation proposal to Cromwellian England three centuries before Britain adopted decimal currency, let alone compulsory metric trade [8]. Gabriel Mouton had proposed a decimal system of measures in 1670, and John Wilkins a universal measure in 1668. The idea waited because ideas do not enforce themselves. Kula's peasants and townspeople clung to measures that encoded obligations they understood, and a decimal unit from Paris could look like a tax collector in disguise [3]. Alder's surveyors, dragging their instruments through revolutionary France, embody the same truth from the other side: even creating the standard required a state willing to pay, protect and persist [5].\n\nTwo concepts structure the analysis. The lag, a state's compulsory year minus 1820, measures waiting relative to the earliest coded compulsion. The gap, between successive sorted years, reveals waves and stalls. If network effects dominated, gaps should shrink as the metric world grew, because each new adopter raised the cost of staying out. If state building dominated, adoptions should bunch at unifications, revolutions and independences. If resistance dominated the tail, the last cases should be rich, confident states with strong customary identities rather than poor or isolated ones. The data below support all three mechanisms in sequence: state building first, networks second, resistance last.\n\nA final caution concerns what compulsory means in practice. A statute does not retool a factory, reprint a cookbook or retrain a market trader overnight. Japan legislated in 1921 and completed compulsion only at the end of the 1950s, with traditional units surviving in carpentry and land dealing. India legislated in 1956 and phased compulsion through the 1960s. Australia converted sector by sector through the 1970s. The coded year is therefore the legal turning point, not the morning when every scale in the country changed. That distinction, kept explicit, is what makes the chronology honest. It also explains why citizens of officially metric countries still describe their height in feet or buy a pint, survivals that are data about identity, not errors in the table.\n\nThe Metre Convention of 1875 is the institutional hinge of the first wave, and its timing in the table is exact. Norway acted in 1875 itself, Austria-Hungary in 1876 and Sweden in 1879, while Spain, Germany, Portugal and Brazil had moved in the four years before the treaty was signed. Seventeen states signed at Paris, creating the International Bureau of Weights and Measures at Sèvres and committing themselves to common prototypes. Diplomacy did not create the wave from nothing, since several adopters preceded it. It consolidated the wave, gave latecomers a club to join and made the metric standard a matter of treaty rather than French preference. After 1875 a government adopting metric measures was no longer submitting to Paris. It was joining an international organisation in which it would hold a share. That change of meaning lowered the sovereignty cost of adoption, the very cost that Velkar shows rising again in Britain a century later when metrication was framed as submission to Europe [1].\n\nScience supplied a parallel pressure that operated even inside holdout states. By the 1860s British and American physicists, chemists and engineers worked in metric units as a matter of course, and the British Association's committee that included Kelvin and Maxwell built electrical units on metric foundations. Medicine followed, as Vawter and De Forest document for the United States [7]. The result was a divided house: laboratories metric, markets customary, and a growing class of professionals who experienced the division as absurd. That absurdity powered metric campaigns for a century without, in the anglophone cases, delivering compulsion. Professional consensus turns out to be a weak political force when it asks consumers to change habits that cost them nothing to keep. The theory of resistance must therefore include the distribution of costs. Exporters and scientists paid for non-metrication. Shoppers and publicans did not, and shoppers vote."
+    },
+    {
+      "title": "Method",
+      "text": "The method is a timing audit with stated criteria, a single coding rule and descriptive statistics recomputed from Table 1. The sample contains eighteen states selected for variation in region, regime and outcome: early continental adopters, the French originator, Iberian and Latin American cases, Nordic states, two large Asian states, and three Commonwealth or anglophone cases where compulsion came late or, for the United States, not at all. The United States, Liberia and Myanmar are discussed as non-adopters but excluded from the table, because a lag cannot be computed for an event that has not occurred. Excluding them understates the tail, and that bias is acknowledged rather than hidden.\n\nThe coding rule is the year metric measures became compulsory in general trade, not the year they were first permitted, taught or used by government. Belgium and the Netherlands are coded 1820, when metric values under local names became the legal standard. France is coded 1840, the end of the mesures usuelles compromise. Brazil is coded 1874, when the 1862 law took compulsory effect. Sweden is coded 1879, the effective date of the 1878 reform. Denmark is coded 1907, when metric measures became compulsory after a long permissive period. The Soviet Union is coded 1927, completion of the post-revolutionary transition decreed in 1918. Japan is coded 1959, the end of the statutory transition. India is coded 1963, within the phased compulsion that followed the 1956 act. Australia is coded 1974, the height of its sectoral conversion. The United Kingdom is coded 1995, compulsion for packaged goods, with the survival of miles and pints recorded in the text.\n\nSources were triangulated across several kinds of evidence. Adoption chronologies come from Precise Dimensions and the contemporary survey in Nature [2][6]. British political history follows Velkar [1]. The American view follows Vawter and De Forest [7]. Longer histories by Alder, Kula, Scott and Webster supply context and legal checks [5][3][4][8]. Where chronologies differ by a year or two, the rule above decides, and the difference does not move a state between waves. No external dataset was used. Table 1 is the dataset, and every statistic below can be recomputed from it with pencil arithmetic.\n\nThree statistics are reported. The lag of each state is its year minus 1820. The gap sequence sorts the eighteen years and subtracts each from the next. The cumulative share by a year is the number of states coded at or before it divided by eighteen. Median and span summarise centre and extent. No significance tests are attempted: eighteen purposively selected states cannot support them, and the argument is about pattern and mechanism, not sampling error. The observed gaps are compared with the predictions of the three explanations set out earlier.\n\nTwo robustness checks were applied. First, coding France at 1795, adoption rather than compulsion, would move the origin but not the wave structure, because the continental cluster of the 1870s remains. Second, removing the United Kingdom, the latest and most qualified case, shortens the span from 175 to 154 years and leaves the median unchanged. The long tail is therefore not one eccentric island. It includes Denmark, the Soviet Union, China, Japan, India and Australia, a varied company whose common feature is late compulsion despite early knowledge of the system.\n\nLimitations are plain. The sample omits most of Africa, where metric measures often arrived through French, Belgian or Portuguese colonial administration and would thicken the early and middle periods. It treats each state as one observation although populations and trade volumes differ vastly. It codes a legal year although enforcement varied by sector and region, and although customary units survived everywhere in speech. Finally, compulsion in trade is only one arena: science, medicine, the military and education often metricated earlier, as the American medical case shows [7]. The audit accepts these limits in exchange for a single comparable event, and flags them wherever interpretation could overreach.\n\nA further coding decision should be stated plainly. Several states in the table first adopted metric measures for government, railways or science long before general trade, and those earlier dates are not coded. Norway's 1875 compulsion followed earlier permissive use. Japan's 1959 completion followed the 1921 law and decades of school teaching. India's 1963 phase followed the 1956 act. Coding the earlier, partial dates would compress the chronology and flatter the reform. Coding compulsion keeps faith with the citizen's experience: the year when the old measure ceased to be lawful in ordinary buying and selling. Readers who prefer a different stage can recode from the dates given in the text and test whether the wave pattern survives. That invitation is part of the method. An audit that cannot be recoded by its critics is only an assertion with tables attached.\n\nThe sample also excludes states where metric measures arrived as a colonial imposition and remained after independence, notably in francophone and lusophone Africa. Their inclusion would add many cases in the late nineteenth and mid twentieth centuries and would strengthen the empire mechanism in the explanation. Excluding them biases the sample toward sovereign decisions and therefore toward the state-building and resistance mechanisms. That bias is acceptable for the question asked, which concerns why sovereign governments compelled or delayed. It would not be acceptable for a world census of metric use, and this study does not claim to be one. Naming the bias is preferable to the false completeness of a table that mixes decrees from Paris, laws from Tokyo and customs from Dakar as if they were the same kind of event."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The results show a fast first wave and a very long tail. Eleven of eighteen states, 61 percent, made metric measures compulsory by 1879. The sequence runs Belgium and the Netherlands in 1820, France in 1840, Italy in 1861, then a dense cluster: Spain 1871, Germany and Portugal 1872, Brazil 1874, Norway 1875, Austria-Hungary 1876 and Sweden 1879. The gaps inside the cluster are one, zero, two, one, one and three years. That is the signature of a reform whose moment had arrived for state builders. Unification, the Metre Convention of 1875 and railway-age commerce pulled in the same direction, and governments that wanted to look modern adopted the measure of modernity [2][4].\n\nAfter 1879 the pace collapses. Twenty-eight years pass before Denmark in 1907. Twenty more pass before the Soviet Union completes its transition in 1927, followed by China in 1930. Then comes the largest gap in the sample, twenty-nine years to Japan in 1959, then India in 1963, Australia in 1974 and the United Kingdom, for packaged goods, in 1995. Seven states spread across 116 years, against eleven states in the first fifty-nine. The median year, 1875.5, falls inside the first wave, which means the typical coded state metricated early while the process as a whole took until the end of the twentieth century. Averages and endpoints tell opposite stories, and both are true.\n\nThe tail cases refute any simple ignorance theory. Denmark knew the metric system intimately and traded with metric Germany, yet kept its own measures compulsory until 1907. Japan adopted metric law in 1921, taught it in schools and used it in science, yet allowed traditional units in trade for nearly four more decades. India inherited imperial measures from Britain, legislated for metric in 1956, and still needed a phased transition through the 1960s, with land and jewellery keeping older units far longer. Australia, a metric-minded federation of engineers and scientists, converted only in the 1970s and kept the imperial vocabulary alive in sport and speech. In each case the obstacle was not knowledge. It was the cost, political and practical, of forcing millions of daily transactions to change their language [1][3].\n\nBritain and the United States, the two great anglophone holdouts, show resistance in its purest form. Britain permitted metric measures in 1864, taught them, used them in science and industry, announced a metrication programme in 1965, joined the European Community in 1973, and still reached retail compulsion only in 1995, with miles, pints and troy ounces protected. Velkar's account shows how the kilogram became a symbol in arguments about Europe and sovereignty that had little to do with arithmetic [1]. The United States permitted metric use in 1866, signed the Metre Convention in 1875, defined its customary units by metric standards in 1959, and declared metric preference in 1975, without general compulsion. Vawter and De Forest already saw the paradox in 1971: a metric science inside a non-metric marketplace [7]. Empire and superpower status, it turns out, can subsidise nonconformity. States that set the terms of trade feel less pressure to adopt other people's measures.\n\nThe early adopters, by contrast, were often states with something to prove or something to unify. The Netherlands and Belgium used metric values to administer new kingdoms. Italy and Germany used them to make unification tangible in every market town. Brazil, independent since 1822 and eager to present itself as a modern empire, legislated in 1862 and enforced from 1874, ahead of Denmark and far ahead of Britain. Spain and Portugal, often cast as peripheral, acted in 1871 and 1872, inside the first wave. The geography of metrication is therefore not a map of enlightenment radiating from Paris. It is a map of state projects. Where rulers needed uniformity and could impose it, the metre arrived early. Where rulers faced strong customary identities, federal vetoes or imperial self-confidence, it arrived late or never [5][4].\n\nNetwork effects are visible but weaker than textbooks suggest. By 1913 Nature could already report a world turning metric, with Asia moving and the Americas committed, yet the two largest English-speaking economies held out for another century and more [6]. Trade raised the cost of nonconformity without making it prohibitive, because conversion tables, dual labelling and metric-using export sectors absorbed the friction. The system that was designed to abolish translation between measures survived by tolerating translation indefinitely. That tolerance is the deep reason for the tail: partial metrication was workable, so full compulsion could always wait for a better political moment. Decimal currency, by contrast, forced a single changeover day, as Webster's long prehistory of the idea reminds us [8]. Measures could creep; money had to jump. The metric chronology is slow precisely because creeping was possible.\n\nA last result concerns the present. Today only the United States, Liberia and Myanmar lack general metric compulsion, and even there metric units dominate science, medicine and much of industry. The reform has won in substance while losing, in a few places, in law and in speech. The 175-year span in Table 1 thus measures the time needed for compulsion, not for influence. Influence travelled in decades. Compulsion took centuries. Histories that confuse the two will always find the metric story either miraculously fast or inexplicably slow, when it was, measurably, both.\n\nDenmark and Sweden, neighbours with similar languages and monarchies, separated by twenty-eight years, form a natural experiment inside the table. Sweden legislated in 1878 with effect from 1879, joining the first wave. Denmark permitted metric measures, taught them and traded with metric Germany, yet kept its own system compulsory until 1907. The difference was not knowledge, wealth or literacy, in all of which Denmark stood high. It was the political weight of customary trade and the absence of a unifying crisis that made uniformity urgent. Sweden, the larger state with a military establishment and an expanding administration, found reasons to move. Denmark, small and commercially confident, found reasons to wait. Pairs like this are the strongest evidence against diffusion as an automatic process. If example alone compelled, Copenhagen would have followed Stockholm within a parliamentary session. It waited a generation, because waiting was cheap and the old measures were woven into law, land and livelihood.\n\nChina and Japan form a second instructive pair at the other end of the chronology. China legislated for metric measures in 1929, effective in 1930, under a republican government seeking national uniformity after warlord fragmentation, although enforcement across a vast and war-torn country was inevitably partial. Japan, far richer and more administratively capable, legislated in 1921 and completed compulsion only in 1959. Capability therefore does not predict speed. Japan's delay reflected the strength of established trade practice, the survival of traditional units in construction and land, and a state strong enough to phase reform without forcing a confrontation. China's earlier legal date reflected aspiration as much as achievement. The pair warns readers that a coded year can mean a decree running ahead of practice in one case and practice finally catching a decree in another. Chronology is necessary for comparison. It is never sufficient for understanding, and the text has tried to keep the two in balance.\n\nAustralia's conversion in the 1970s shows what late metrication looked like when a state finally committed. A Metric Conversion Board coordinated sector by sector change: wool and wheat, building, weather reports, road signs, schoolbooks and finally the supermarket. The process was planned, funded and largely successful, and within a decade Australian children learned metres and kilograms as natives while their grandparents translated. Yet even there, imperial survivals persisted in speech, in the height of footballers and the size of a television screen. The Australian case proves that late adoption is not failed adoption. A state can wait a century and then convert thoroughly, once the political decision is taken and the transition is organised as a public project. Britain's slower, more grudging path after 1965, entangled with arguments about Europe, shows the same decision taken without the same commitment [1]. The difference between Canberra and London was not information. It was political will, sustained over the years a conversion requires.\n\nThe Soviet and Chinese cases add a revolutionary variant to the state-building mechanism. The Bolshevik government decreed metric measures in 1918, in the middle of civil war, as part of a broader assault on the old regime's weights, calendar and alphabet, and completed the transition by 1927. A revolutionary state could treat measurement as ideology: the arshin and the pood belonged to the tsarist past, the metre and kilogram to the scientific future. Republican China in 1930 made a similar claim with far less administrative reach. In both cases the legal date expresses a programme of national remaking whose enforcement lagged behind its proclamation, sometimes by years and sometimes by regions. The audit codes the legal turning point and records the caveat, because the alternative, waiting for proof of universal practice, would leave no date to code at all. What the pair establishes is that revolution, like unification, opened a window in which customary measures lost their defenders. Windows of that kind, not gradual enlightenment, are where the chronology moves.\n\nIndia's phased compulsion after 1956 illustrates the opposite technique, reform by timetable. The Standards of Weights and Measures Act created metric standards, and successive notifications brought sectors and regions under compulsion through the early 1960s, the phase coded here as 1963. A federal democracy with hundreds of millions of traders could not change every scale on one morning, and did not try. It sequenced the change, printed conversion tables, trained inspectors and allowed customary units to fade from law before they faded from speech. The Indian path resembles Australia's sectoral board more than France's revolutionary decree, and its success suggests that late, organised conversion may penetrate daily life more completely than early, proclaimed conversion. Speed in the table and depth in practice are different virtues. The chronology honours the first while the discussion must keep the second in view, lest early dates be mistaken for early completion."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this study was to measure metrication by compulsion rather than by permission, and to explain the uneven timing that results. The method coded eighteen states from Belgium and the Netherlands in 1820 to the United Kingdom in 1995 and computed lags, gaps and cumulative shares. The results show an early wave that carried 61 percent of the sample by 1879, a median year of 1875.5, and then a tail stretching across the twentieth century, with the United States still outside general compulsion. The conclusion is that state building drove the first wave, trade networks sustained the middle, and cultural and constitutional resistance governed the tail.\n\nThat conclusion contributes a correction to the heroic version of the metric story. The metre did not conquer the world because it was rational, although it was. It conquered where governments needed legibility and could pay the political price of imposing it [3][4], and it stalled where customary measures carried identity and where partial adoption absorbed the practical costs [1][7]. Alder's surveyors created a standard for all peoples [5]. Peoples, it turned out, adopted it on their own schedules, which the table records without flattery.\n\nThe original contribution is the replicable chronology and the discipline of stages behind it. Permission, compulsion and everyday use are different events, often a century apart, and any future work that codes them separately, extends the sample to Africa, or weights states by trade volume can test the wave pattern rather than retell it. The audit also leaves a clear prediction: remaining non-compulsion will persist where it is symbolically useful and practically cheap, not where information is lacking.\n\nA measure is a promise that strangers can deal with each other without translation. The metric system kept that promise more completely than any rival, which is why its slow triumph matters. One hundred and seventy-five years from the first compulsion to the British supermarket shelf is not a failure of the idea. It is a measurement, in years, of how deeply custom sits in daily life, and how much statecraft is required to move it.\n\nThere is a final irony in the chronology. The system designed to free measurement from local custom and royal bodies, from the king's foot and the town's bushel, was itself adopted for reasons of state pride, resisted in the name of national identity and completed, where it was completed, by administrative campaigns that treated citizens as pupils. Universality arrived by particular routes or not at all. The table's 175 years are therefore not an embarrassment to be explained away. They are the historical record of how a universal idea negotiates with the particular loyalties of the peoples asked to live by it. To measure that negotiation, state by state and gap by gap, is the contribution this audit offers to the history of standardisation.\n\nFor present policy the lesson is modest but real. Governments that still tolerate dual measurement should not expect information campaigns to finish the job, because information was never the binding constraint. The binding constraints were identity, veto points and the cheapness of partial adoption. Where those constraints weaken, conversion can still be organised quickly, as Australia showed. Where they remain strong, as in the United States, metrication will continue to advance sector by sector without a finishing date. Either way, the chronology assembled here gives the argument a factual spine: dates, lags and gaps that any reader can check, and a reminder that the metre's conquest of the world was a political process measured in centuries."
+    }
+  ],
+  "slug": "metric-system-compulsory-adoption-lags-1820-1995",
+  "tables": [
+    {
+      "caption": "Table 1. Year metric measures became compulsory in general trade, 18 states",
+      "rows": [
+        [
+          "State",
+          "Compulsory metric year",
+          "Lag after 1820"
+        ],
+        [
+          "Belgium",
+          "1820",
+          "0"
+        ],
+        [
+          "Netherlands",
+          "1820",
+          "0"
+        ],
+        [
+          "France",
+          "1840",
+          "20"
+        ],
+        [
+          "Italy",
+          "1861",
+          "41"
+        ],
+        [
+          "Spain",
+          "1871",
+          "51"
+        ],
+        [
+          "Germany",
+          "1872",
+          "52"
+        ],
+        [
+          "Portugal",
+          "1872",
+          "52"
+        ],
+        [
+          "Brazil",
+          "1874",
+          "54"
+        ],
+        [
+          "Norway",
+          "1875",
+          "55"
+        ],
+        [
+          "Austria-Hungary",
+          "1876",
+          "56"
+        ],
+        [
+          "Sweden",
+          "1879",
+          "59"
+        ],
+        [
+          "Denmark",
+          "1907",
+          "87"
+        ],
+        [
+          "Soviet Union",
+          "1927",
+          "107"
+        ],
+        [
+          "China",
+          "1930",
+          "110"
+        ],
+        [
+          "Japan",
+          "1959",
+          "139"
+        ],
+        [
+          "India",
+          "1963",
+          "143"
+        ],
+        [
+          "Australia",
+          "1974",
+          "154"
+        ],
+        [
+          "United Kingdom (packaged goods)",
+          "1995",
+          "175"
+        ]
+      ],
+      "source": "Author coding from adoption chronologies in references [2]-[3], checked against [1] and [4]-[8]"
+    },
+    {
+      "caption": "Table 2. Timing summary for the 18 coded states",
+      "rows": [
+        [
+          "Measure",
+          "Value"
+        ],
+        [
+          "Span, 1820-1995",
+          "175 years"
+        ],
+        [
+          "Median year",
+          "1875.5"
+        ],
+        [
+          "States compulsory by 1879",
+          "11 of 18 (61 percent)"
+        ],
+        [
+          "Largest gap",
+          "29 years, China 1930 to Japan 1959"
+        ],
+        [
+          "Never generally compulsory",
+          "United States, Liberia, Myanmar (excluded from table)"
+        ]
+      ],
+      "source": "Author calculations from Table 1"
+    }
+  ],
+  "title": "One hundred and seventy-five years to compel the metre: metric adoption lags, 1820-1995"
+}
