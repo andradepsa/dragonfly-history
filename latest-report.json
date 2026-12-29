@@ -1,43 +1,43 @@
 {
   "approved": [
     {
-      "slug": "decimal-currency-diffusion-gaps-russia-nigeria-1704-1973",
-      "title": "Two hundred and sixty-nine years to divide by one hundred: decimal currency and its two great gaps, 1704-1973",
+      "slug": "metric-system-compulsory-adoption-lags-1820-1995",
+      "title": "One hundred and seventy-five years to compel the metre: metric adoption lags, 1820-1995",
       "discipline": "History",
       "bncc": "",
       "article_type": "research",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-29T00:15:00Z",
-      "published_long": "29 December 2026, 00:15 UTC (GMT)",
-      "abstract": "Objective: This study measures the spread of decimal currency from Peter the Great's Russia in 1704 to Nigeria in 1973, and asks why an arithmetic reform took 269 years to become nearly universal. Method: The analysis codes the decimalisation year for 18 states, computes lags, gaps and cumulative shares, and reads the chronology against national money making, empire and the practical problem of small change. Results: The median year is 1874 and ten states, 56 percent of the sample, were decimal by 1875. Two vast gaps structure the story: 88 years between Russia and the United States, and 82 years between Denmark in 1875 and India in 1957, after which the remaining sterling-area states converted within sixteen years. Conclusion: Decimal currency spread by isomorphism and state building rather than by arithmetic merit alone, and it finished only when the British imperial currency system that had sustained pounds, shillings and pence was dismantled. This original audit contributes a replicable chronology separating invention, diffusion and completion.",
+      "published_at": "2026-12-29T00:10:00Z",
+      "published_long": "29 December 2026, 00:10 UTC (GMT)",
+      "abstract": "Objective: This study measures how long the metric system took to become compulsory, rather than merely legal, and asks why a reform designed for universal use spread so unevenly. Method: The analysis codes the year metric measures became compulsory in general trade for 18 states, from Belgium and the Netherlands in 1820 to the United Kingdom for packaged goods in 1995, computes lags, gaps and cumulative shares, and reads the chronology against state capacity, empire and popular resistance. Results: The span is 175 years and the median year is 1875.5. Eleven states, 61 percent of the sample, were compulsory by 1879, after which adoption slowed sharply: Denmark waited until 1907, Japan until 1959, Australia until 1974, and the United States has never made metric measures generally compulsory. Conclusion: The timing evidence shows an early continental wave carried by state building, followed by a long tail in which custom, federalism and imperial identity outweighed the arithmetic advantages of decimal measure. This original audit contributes a replicable chronology that separates permission, compulsion and everyday use.",
       "keywords": [
-        "decimal currency",
-        "decimalisation",
-        "diffusion",
-        "national money",
-        "sterling area"
+        "metric system",
+        "metrication",
+        "compulsory adoption",
+        "standardisation",
+        "state building"
       ],
-      "code": "qIwNES9Dgq58"
+      "code": "GAI0tMQI8bNh"
     }
   ],
   "rejected": [
     {
-      "file": "driving-side-switches-left-right-traffic-1858-1974.json",
+      "file": "seat-belt-compulsory-wearing-diffusion-1970-1998.json",
       "reasons": [
-        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/8 references count on this theme (theme 3, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[8]'] with references about the exact theme and cite each in the text)"
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: driving-side-switches-left-right-traffic-1858-1974 | discipline: History | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/8 references count on this theme (theme 3, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[8]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: seat-belt-compulsory-wearing-diffusion-1970-1998 | discipline: History | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 81167,
+  "batch_inbox_bytes": 82730,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-qIwNES9Dgq58"
+    "Dragonfly-GAI0tMQI8bNh"
   ]
 }
