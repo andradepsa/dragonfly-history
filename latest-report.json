@@ -1,58 +1,44 @@
 {
   "approved": [
     {
-      "slug": "embrapa-agricultural-research-cerrado-farming-brazil-1973-2000",
-      "title": "Embrapa Agricultural Research and Cerrado Farming in Brazil, 1973-2000",
+      "slug": "central-park-seneca-village-1853-1876-urban-green-space-eminent-domain",
+      "title": "Central Park and Seneca Village, 1853-1876: Urban Green Space, Eminent Domain and Black Property",
       "discipline": "History",
       "bncc": "",
       "article_type": "case-study",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T17:20:00Z",
-      "published_long": "22 December 2026, 17:20 UTC (GMT)",
-      "abstract": "The objective of this article is to examine embrapa agricultural research and cerrado farming in brazil as a problem of institutions, economy and environment in Brazil. It asks how soil chemists correcting aluminium toxicity, plant breeders selecting soybean varieties and extension agents visiting new farms used lime and fertiliser recommendations and soybean cultivars adapted to low latitudes amid food and export production against cerrado biodiversity. The method is a structured review of scholarship, chronology and evidence from field trial yields for soybean and pasture and land cover series for cerrado conversion. Selection criteria favoured peer reviewed research, official series and credible traces of implementation in cerrado plateaus with deep acidic soils. Results show that liming transforming acidic soils into productive fields and breeding shifting soybean flowering for tropical day length changed bargaining power before aggregate indicators moved. Evidence also reveals soybean production established across tropical latitudes, alongside cerrado land values transformed by research and credit and persistent disputes over public research benefits against private land appreciation. Findings indicate that visibility, credible consequences and organised beneficiaries separated durable change from formal reform. The conclusion is that green revolution should be understood through routines, records and feedback rather than decrees alone. This contribution offers a new framework linking Embrapa, cerrado, agricultural research, implementation and distributive conflict for historians of modern Brazil.",
+      "published_at": "2026-12-22T00:13:00Z",
+      "published_long": "22 December 2026, 00:13 UTC (GMT)",
+      "abstract": "This article's objective is to explain Central Park and Seneca Village between 1853 and 1876 through urban green space, eminent domain, and Black property. Its method compares park advocacy, land acquisition, census and property records, the Greensward Plan, construction labour, public use, and later archaeology and memory. Evidence indicates that Frederick Law Olmsted and Calvert Vaux created a democratic pastoral landscape intended to refresh crowded New Yorkers, while the city displaced about sixteen hundred residents including a predominantly Black village of homeowners, churches, and a school. Compensation recognised some property but not community, voting power, or cultural continuity. The conclusion offers an original interpretation of the park as both public good and racialised taking. It extends environmental history by linking landscape design, health, property, and green gentrification. Construction labour, park rules, archaeology, climate refuge, and repair are treated as connected parts of the landscape history. The analysis asks how a celebrated commons can acknowledge and repair the community removed to create it.",
       "keywords": [
-        "Embrapa",
-        "cerrado",
-        "agricultural research",
-        "soybean",
-        "Brazil"
+        "central park",
+        "seneca village",
+        "urban green space",
+        "eminent domain",
+        "black property"
       ],
-      "code": "ZedPeqy8xqQ0"
+      "code": "vYht4VqRSKQl",
+      "republished": true
     }
   ],
   "rejected": [
     {
-      "file": "embraer-state-aircraft-enterprise-privatisation-brazil-1969-1994.json",
+      "file": "mine-labour-recruitment-quito-1500-1700.json",
       "reasons": [
-        "already published as Dragonfly-7Ae62emMnHW7; redundant inbox copy removed"
-      ]
-    },
-    {
-      "file": "trinidad-indentured-labour-estates-development-dependency-and-memory-politics.json",
-      "reasons": [
-        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text; broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)",
-        "abstract too similar to published 'french-fifth-republic-de-gaulle-constitution-welfare-integration-and-contested-memory' (abstract similarity 0.60, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: trinidad-indentured-labour-estates-development-dependency-and-memory-politics | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text; broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)\n2. abstract too similar to published 'french-fifth-republic-de-gaulle-constitution-welfare-integration-and-contested-memory' (abstract similarity 0.60, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "tswana-chiefdom-kgotla-assemblies-colonial-conquest-labour-and-resistance.json",
-      "reasons": [
-        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)",
-        "abstract too similar to published 'napoleonic-code-legal-export-revolution-reform-and-counter-revolution' (abstract similarity 0.64, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: tswana-chiefdom-kgotla-assemblies-colonial-conquest-labour-and-resistance | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)\n2. abstract too similar to published 'napoleonic-code-legal-export-revolution-reform-and-counter-revolution' (abstract similarity 0.64, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: mine-labour-recruitment-quito-1500-1700 | discipline: History | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 209670,
+  "batch_inbox_bytes": 92876,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-ZedPeqy8xqQ0"
+    "Dragonfly-vYht4VqRSKQl"
   ]
 }
