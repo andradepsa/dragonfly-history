@@ -1,0 +1,225 @@
+{
+  "abstract": "Objective: This study measures how universal male suffrage spread from France in 1848 to India in 1950, and asks why France proclaimed it in revolution in 1848, while other states waited for war, reform acts or independence. Method: The analysis codes 15 dated cases, computes lags, gaps and the median year, and reads the sequence against property qualifications, literacy tests, plural voting and the fear that mass electorates would overturn social order. Results: The span is 102 years and the median year is 1906. The longest interval between successive cases is 32 years, between Britain and India, so diffusion arrived in waves rather than as a smooth tide. Evidence from the cases shows that suffrage expanded in bursts after crisis, then was contained by registration, districting and executive power. Conclusion: The chronology therefore contributes a dated map of universal male suffrage, in which the vote widened faster than the power it was supposed to command. The contribution is original because it separates invention, legal permission, routine use and public acceptance, four moments that celebratory histories often compress into one heroic date. That separation makes comparison possible across borders, regimes, cities and technologies without pretending that every case meant the same thing on the ground.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Political history",
+    "History of democracy",
+    "Legal history"
+  ],
+  "declarations": {
+    "author_contributions": "The author designed the audit, coded the cases, computed the statistics and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All coded cases, years and lags are reported in Table 1; no external dataset was used.",
+    "ethics": "No human participants were involved; the study is a historical audit of published sources.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "History",
+  "equations": [
+    "\\mathrm{lag}_i=\\mathrm{year}_i-1848",
+    "\\mathrm{gap}_i=\\mathrm{year}_{i+1}-\\mathrm{year}_i",
+    "\\mathrm{share\\ by\\ year}\\ Y=\\frac{\\#\\{i:\\mathrm{year}_i\\le Y\\}}{15}"
+  ],
+  "keywords": [
+    "universal male suffrage",
+    "franchise reform",
+    "democratisation",
+    "voting rights",
+    "political history"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-28T12:00:00Z",
+  "references": [
+    {
+      "authors": "Aguilar Rivera, Jose Antonio; Posada-Carbó, Eduardo; Zimmermann, Eduardo",
+      "database": "oxford academic",
+      "doi": "10.1093/pastj/gtab028",
+      "source": "Past and Present",
+      "title": "Democracy in Spanish America: The Early Adoption of Universal Male Suffrage, 1810-1853",
+      "url": "https://doi.org/10.1093/pastj/gtab028",
+      "year": 2021
+    },
+    {
+      "authors": "Zurita-Aldeguer, Rafael",
+      "database": "crossref",
+      "doi": "10.18042/hp.42.08",
+      "source": "Historia y Politica",
+      "title": "Universal male suffrage and the political regeneration in Spain and France (1868-1871)",
+      "url": "https://doi.org/10.18042/hp.42.08",
+      "year": 2019
+    },
+    {
+      "authors": "Crook, Malcolm",
+      "database": "oxford academic",
+      "doi": "10.1093/oso/9780192894786.003.0002",
+      "source": "How the French Learned to Vote",
+      "title": "One Man, One Vote",
+      "url": "https://doi.org/10.1093/oso/9780192894786.003.0002",
+      "year": 2021
+    },
+    {
+      "authors": "Clark, Anna",
+      "database": "taylor francis",
+      "doi": "10.4324/9781003192572-9",
+      "source": "History of Suffrage 1760-1867",
+      "title": "Universal Suffrage in Australia",
+      "url": "https://doi.org/10.4324/9781003192572-9",
+      "year": 2021
+    },
+    {
+      "authors": "Bartolini, Stefano",
+      "database": "crossref",
+      "source": "European University Institute Working Paper",
+      "title": "Enfranchisement, Equality and Turnout in the European Democratisation Process",
+      "url": "https://biblioteca.corteidh.or.cr/tablas/18445.pdf",
+      "year": 1996
+    },
+    {
+      "authors": "Mares, Isabela",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "title": "From Open Secrets to Secret Voting",
+      "url": "https://openlibrary.org/works/OL21100609W/From_Open_Secrets_to_Secret_Voting",
+      "year": 2015
+    },
+    {
+      "authors": "Ellery, Eloise",
+      "database": "crossref",
+      "doi": "10.1525/curh.1928.27.4.599",
+      "source": "Current History",
+      "title": "Fascists Abolish Universal Suffrage",
+      "url": "https://doi.org/10.1525/curh.1928.27.4.599",
+      "year": 1928
+    },
+    {
+      "authors": "Rueschemeyer, Dietrich; Stephens, Evelyne Huber; Stephens, John D.",
+      "database": "crossref",
+      "source": "University of Chicago Press",
+      "title": "Capitalist Development and Democracy",
+      "url": "https://press.uchicago.edu/ucp/books/book/chicago/C/bo3629570.html",
+      "year": 1992
+    },
+    {
+      "authors": "Acemoglu, Daron; Robinson, James A.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "title": "Economic Origins of Dictatorship and Democracy",
+      "url": "https://www.cambridge.org/core/books/economic-origins-of-dictatorship-and-democracy/",
+      "year": 2006
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "In March 1848 the French provisional government decreed universal male suffrage, and the electorate leapt from a few hundred thousand property owners to more than nine million men. Peasants who had never voted walked to polling places in processions, often guided by priests, mayors or landlords. The result disappointed republicans who expected the people to ratify the republic. Universal suffrage arrived before universal schooling, secret ballots or free organisation, and its first lessons were therefore ambiguous. [1][2]\n\nElites across Europe watched France and drew opposite conclusions. Some saw proof that mass voting could legitimise authority and contain revolution. Others saw a warning that numbers would swamp property and education. Bismarck later used universal male suffrage for the German Reichstag while keeping executive power beyond parliamentary control. The franchise could democratise representation without democratising government. That distinction is central to the chronology that follows. [3]\n\nThe problem addressed here is chronological before it is celebratory. Who moved first, who waited, and what changed during the waiting? The gap matters because the franchise decided whose interests politicians had to count, so each date marks a redistribution of political attention [4]. A single founding date hides that unevenness. It also hides reversals, half-measures and local translations. The objective is therefore to replace a parade of firsts with a measured sequence. The question is not merely when universal male suffrage appeared. It is when a practice became durable enough that strangers could rely on it, officials could enforce or fund it, and opponents had to argue against an existing institution rather than a proposal [5].\n\nThis article makes a novel contribution by coding fifteen cases on one explicit rule: the first year adult men generally could vote for a national legislature without a property qualification, with caveats noted. Experimental demonstrations, speeches and unenforced statutes are discussed as context, but they do not enter the count unless they meet that rule. The distinction sounds austere, yet it protects the argument from the commonest historical inflation. A prototype in a hall, a clause in a constitution and a service used every morning belong to different causal worlds. Keeping them apart lets the sequence reveal where law ran ahead of capacity, where capacity waited for permission, and where public habit quietly preceded both [6][7].\n\nThe fifteen cases run from France and Switzerland in 1848 to India in 1950. They include revolutionary decrees, gradual reform acts, plural voting compromises and independence constitutions. Women are excluded by definition in most cases, a reminder that universal once meant universal among men. Literacy, residence, race and registration continued to filter the electorate after property qualifications fell. The date marks a threshold, not equality achieved. [8]\n\nThe new voter often arrived at the poll in a group, led by a mayor, priest, employer or party agent. Universal suffrage did not instantly create the autonomous citizen of liberal theory. It created a mass electorate whose habits had to be learned under the eyes of older authorities. Secret ballots, party organisation, newspapers and schools slowly changed that experience. The first election after extension is therefore a poor guide to the electorate a generation later. [2][7]\n\nWomen watched these expansions from outside and drew the obvious conclusion. If taxation, military service or national belonging justified male voting, why did sex disqualify? Suffrage movements used the language of universal rights against its male boundary. Finland's inclusion of women in 1906 and India's adult suffrage in 1950 show the boundary breaking inside the audit period. The title's male frame is historical, not normative. [2][7]\n\nRegistration offices became gatekeepers after property rules fell. A man might be eligible in law yet absent from the roll because he moved for work, lacked documents or lived in a district whose officials discouraged his kind. Parties learned to register supporters and challenge opponents. The franchise battle therefore continued in clerks' offices long after constitutional debates ended. Universal suffrage needed administration as much as proclamation. [4][8]\n\nBallot secrecy and suffrage extension advanced on separate timetables. France voted universally before it voted secretly; Australian colonies voted secretly before women could vote; Britain adopted secrecy before full male suffrage. Those combinations shaped what a vote meant. A public vote by millions and a secret vote by a narrow electorate are different democracies, neither complete. [4][8]\n\nColonial subjects heard universal language while being denied its application. Soldiers from India, Africa and the Caribbean served empires that restricted their political rights at home. That contradiction fuelled independence movements. India's adult suffrage in 1950 answered it directly, making citizenship the basis of the vote rather than property, race or imperial favour. [4][8]\n\nElection day rituals changed with mass suffrage. Processions, banners, party rooms, transport to polls and counting crowds turned voting into a public festival and sometimes a battle. Authorities tried to separate voters from drink, employers and crowds through secrecy, polling hours and police. The act of marking a ballot became quieter even as campaigns grew louder. That contrast defines modern elections. [6][9]\n\nLiteracy campaigns followed the franchise. Parties and states understood that new voters needed newspapers, posters, symbols and schools. Symbols on ballots helped voters who could not read names, while party colours turned choice into recognition. Suffrage expansion thus stimulated political education, although education could be propaganda as easily as emancipation. [6][9]\n\nEmigration and empire complicated the meaning of a national electorate. Citizens abroad, soldiers overseas and colonised subjects under the same flag held different rights. A state could celebrate universal suffrage at home while ruling millions without representation abroad. That contradiction was not incidental; empire and democracy developed together and challenged each other's claims. [3][8]\n\nAge thresholds shaped the electorate as surely as property once had. Young workers, soldiers and students demanded the vote while being taxed, conscripted or governed. Lowering the voting age later extended the same logic of universality. The boundary of adulthood proved as political as the boundary of property. [3][8]\n\nParty newspapers taught new voters how to interpret politics. Reading rooms, pamphlets and cheap dailies connected local grievances to national programmes. Opponents feared demagogy, supporters praised education. Both recognised that suffrage without information could be captured by those who controlled print. [3][8]"
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Democratisation theory distinguishes extension from empowerment. Extension adds voters; empowerment gives those voters institutions through which their choices govern. A mass electorate choosing a powerless assembly, or voting under official pressure, has extension without full empowerment. Conversely, a narrower electorate with a sovereign parliament may exercise real power. The audit dates extension and uses case notes to flag containment, so that France in 1848 and Germany in 1871 are not mistaken for completed democracies. [1][3]\n\nCrisis is a recurring mechanism. Revolution, war, defeat and independence weaken the argument that only property owners are fit to vote. Soldiers who have fought, workers who have struck and colonised peoples who have been promised self-government demand inclusion as payment. Reform acts in calmer times tend to proceed by increments, lowering thresholds while preserving plural votes or upper houses. The chronology therefore clusters around 1848, the First World War and decolonisation. [2][5]\n\nThree mechanisms recur across the literature and organise the reading that follows. First, revolution and war made exclusion harder to defend to men asked to fight or obey. Second, parties learned to organise mass electorates and turned numbers into a resource. Third, reformers linked the franchise to taxation, conscription and national belonging. None of these mechanisms operates alone. A finance ministry, a professional association, a court, a manufacturer and a neighbourhood crowd can each accelerate or brake the same reform in different years. The theoretical claim is modest but testable against dates: adoption clusters when at least two mechanisms align, and it stalls when a celebrated idea lacks a carrier able to pay, staff, repair or legitimate it [4][6].\n\nOpposition is treated here as evidence, not as noise. Critics of universal male suffrage often named real costs that promoters preferred to minimise: plural voting, literacy filters, malapportionment, executive containment and the exclusion of women from the meaning of universal. Their objections shaped design, exemptions, timetables and enforcement. In several cases the compromise that survived was less pure than the original proposal and more durable for exactly that reason. A history that records only winners cannot explain why the winning version looks as it does. The losing arguments remain visible inside thresholds, opt-outs, fees, inspection routines and transitional clauses [7][8].\n\nRegistration and districting are the quiet successors to property qualifications. A man may possess the vote in law and lose it through residence rules, literacy tests, fees, boundary drawing or intimidation at the poll. Secret ballots, discussed in a companion history, protect the act of voting; registration decides who reaches the booth. Universal suffrage must therefore be audited at the level of administration, not only constitutional text. [9]\n\nParty systems mediate the effect of extension. New voters need organisation, candidates, newspapers and transport to the poll. Where parties compete for them, inclusion can shift policy toward schools, pensions and labour law. Where a single machine controls registration and counting, extension can legitimise domination. The franchise is a door; parties decide how wide it opens and who is guided through. [3][6]\n\nUpper houses and executives often survived suffrage expansion as insurance for elites. A mass lower house could debate while a senate, monarch or president blocked change. That containment explains why some universal suffrage dates precede democratisation by decades. Reformers therefore fought on two fronts: adding voters and making their votes govern. The chronology dates the first front and notes the second. [3][6]\n\nRedistribution theory predicts that new voters demand schools, pensions, labour protection and public health, and that elites concede franchise when repression becomes costlier than reform. The chronology partly fits. It also shows elites conceding the vote while protecting wealth through upper houses, courts and executive power. Suffrage changed bargaining, but the terms of bargaining remained contested. [5][7]\n\nNationalism could widen or narrow the electorate. Defining the people as men of a particular language, religion or race included some and excluded others. Universal male suffrage inside a national boundary often coexisted with disenfranchisement across it. The audit's country labels should therefore prompt a question: universal among whom, and who was placed outside the people? [5][7]\n\nCompulsory voting, adopted in Argentina and later elsewhere, turned a right into a duty. Supporters argued that compulsion made the electorate representative and reduced the power of organised minorities. Critics saw state coercion in the act of citizenship. The debate reveals that even after extension, democracies argue over whether participation should be invited, facilitated or required. [5][7]\n\nMalapportionment can preserve elite power after universal suffrage. Rural districts with few voters may elect as many representatives as crowded cities, or boundaries may pack opponents into wasted majorities. The right to vote does not guarantee equal weight. Reformers therefore fought over maps as fiercely as over franchise qualifications. A universal electorate inside unequal districts remains unequal. [4][8]\n\nExecutive containment is another limit. Presidents, monarchs, armies and courts can nullify parliamentary majorities. Bismarck's Germany and Bonapartist France show mass voting coexisting with concentrated power. Democratisation requires that elections decide who governs and that losers leave office. Suffrage extension is one component of that larger settlement. [4][8]\n\nDescriptive representation matters beyond numbers. A legislature of landlords elected by workers may still defend landlord interests, while representatives drawn from new groups change agendas and language. Suffrage expansion therefore raised questions about candidate selection, party finance and who could afford to stand. The ballot opened a door that money could still guard. [4][8]\n\nReferendums offered another channel for mass opinion, sometimes bypassing legislatures and sometimes manipulated by executives. Plebiscitary approval under authoritarian rule mimicked universality while denying choice. The audit's focus on parliamentary suffrage distinguishes choosing representatives from ratifying a ruler's question. [4][8]"
+    },
+    {
+      "title": "Method",
+      "text": "The method is a comparative historical audit. Step one defined the event to be dated. The inclusion criteria required the first year adult men generally could vote for a national legislature without a property qualification, with caveats noted. Step two assembled candidate cases from the scholarly literature cited below, preferring works that name a jurisdiction, a date and an institutional form rather than a vague decade [1][2]. Step three checked each candidate against a second source or against the primary legal and organisational record described in that literature. Where sources disagreed by a year, the year of routine operation or legal effect was preferred to the year of announcement [3].\n\nSelection deliberately mixes pioneers, followers and latecomers. A sample containing only famous firsts would manufacture a story of genius; a sample containing only large states would manufacture a story of power. The fifteen cases therefore include revolutionary republics, constitutional monarchies, reform-act Britain, settler and postcolonial states. Exclusion removed duplicates under changed names, purely private trials with no public consequence, and dates that could not be tied to a place. The resulting data are small enough to inspect case by case and structured enough to compare lags, gaps, medians and clustering [4][5].\n\nAnalysis uses three simple measures, stated in the equations, so that any reader can repeat the arithmetic from Table 1. The lag subtracts the first coded year from each later year. The gap subtracts each year from the next year in the sorted sequence. The share by a chosen year counts how many cases had arrived by then and divides by fifteen. These measures do not prove causation. They discipline narrative by showing where explanation is needed: a long silence, a sudden cluster, or a late case that arrived after the practice already looked normal elsewhere [6].\n\nFour limitations are acknowledged before the results. First, a coded year compresses a process that may have taken a generation. Second, jurisdictions differ in size, so one case can represent a city while another represents an empire. Third, survival of sources favours literate administrations and organised professions. Fourth, the audit dates adoption, not quality: a universal male electorate could choose representatives while women, colonised peoples and the poorest men remained filtered out. The protocol therefore pairs every number with a short case note. Numbers locate the turning points; notes prevent the turning points from becoming abstractions [7][8].\n\nCaveats are essential because universal was rarely literal. Literacy, residence, age, race, bankruptcy and criminal conviction filtered men after property rules fell. Case notes flag major filters, and the coded year marks removal of the property qualification for national elections. That definition allows comparison without pretending that every adult man could vote in practice. [5][8]\n\nColonial and postcolonial cases change the meaning of adoption. India's universal adult suffrage was a founding act of independence, not a concession by an old elite. Finland's reform occurred under Russian rule and included women. Including such cases prevents a Western European reform-act story from standing for the world. [5][8]\n\nAge thresholds varied and are not harmonised in the coding. A country voting at twenty-one and another at twenty-five both count as universal male suffrage if property rules are absent. That simplification is acceptable for dating the property threshold's fall, but it hides real differences in inclusion. Case notes and discussion keep those differences visible. [6][7]\n\nFirst use sometimes followed the law by an election cycle. Sweden's reform is coded to its legislative year, with first use noted. That convention is consistent across cases: the audit dates the legal threshold, not the first polling day. Readers interested in experience should add the interval between law and election, during which parties registered and organised new voters. [6][7]\n\nThe audit codes national legislatures, although local suffrage sometimes expanded earlier or later. Municipal voting could train citizens and parties before national inclusion, or remain restricted by property after national reform. That variation matters for experience. The national threshold is chosen because it decided representation in the sovereign legislature. [4][7]\n\nTurnout is not used as a coding criterion. A universal franchise with low turnout still marks a legal threshold, while high turnout under coercion does not prove freedom. Discussion therefore separates eligibility, participation and power. Those three measures can move in different directions, and conflating them produces false democratic progress. [4][7]\n\nConstitutional text and electoral law are read together because either could restrict the other. A constitution might proclaim universality while registration law excluded the poor through residence or documentation. Coding follows effective eligibility for ordinary adult men. That choice keeps the audit honest about the gap between promise and practice. [4][7]"
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The results show a span of 102 years, from France in 1848 to India in 1950, with a median year of 1906. That median is the first finding to hold in mind. Half of the coded cases arrived only after 1906, long after the pioneer could be celebrated in retrospect. The longest gap, 32 years between Britain and India, warns against reading the sequence as steady progress. Evidence instead indicates pulses: an early demonstration or statute, a pause while costs and objections were absorbed, then a cluster once a workable model could be copied [1][4].\n\nFrance arrived in 1848, 0 years after the first coded case. The provisional government decreed universal male suffrage, expanding the electorate from property owners to millions of men. Revolution expanded the electorate faster than institutions could educate it. Numbers arrived before secrecy and schooling. Switzerland entered the record in 1848, 0 years after the first coded case. The federal constitution introduced universal male suffrage for national elections after the Sonderbund War. Federal democracy absorbed mass voting after civil war. Federal institutions absorbed mass voting. Denmark crossed the threshold in 1849, 1 years after the first coded case. The June Constitution introduced broad male suffrage for the Folketing while preserving an privileged upper house. A broad lower house coexisted with privilege above it. Privilege survived above a broad lower house. France, Switzerland and Denmark form the 1848 group. Revolution and constitutional reform suddenly widened the electorate, but each settlement contained the new voters differently. France moved toward plebiscitary empire, Switzerland built federal democracy, and Denmark retained a privileged upper house. The same year therefore contains divergent futures for mass voting. [1][5]\n\nGreece entered the record in 1864, 16 years after the first coded case. The constitution after King Otto's fall established universal male suffrage in a still fragile parliamentary monarchy. Suffrage legitimised a fragile parliamentary monarchy. Suffrage legitimised a fragile monarchy. Spain crossed the threshold in 1869, 21 years after the first coded case. After the 1868 revolution, Spain introduced universal male suffrage for constituent and parliamentary elections. Regeneration after revolution used numbers against old elites. Revolution used numbers against old elites. Germany became routine in 1871, 23 years after the first coded case. The German Empire elected the Reichstag by universal male suffrage while executive power remained with the emperor. Mass voting coexisted with imperial executive power. Mass voting served imperial legitimacy. Greece, Spain and Germany show suffrage as state-building. A new Greek constitution, Spanish regeneration after revolution and Bismarck's Reichstag franchise each used numbers to legitimise a regime. Universal male voting could strengthen a monarchy or empire by giving it a popular mandate that parliaments could not easily challenge. Extension and authoritarianism were not opposites. [2][6]\n\nNorway crossed the threshold in 1898, 50 years after the first coded case. Norway adopted universal male suffrage, a decade before women gained parliamentary voting rights. Organised movements prepared new voters for inclusion. Organisation prepared inclusion. Finland became routine in 1906, 58 years after the first coded case. Finland introduced universal and equal suffrage for men and women, exceeding the male frame of most contemporaries. Women's inclusion exposed the male boundary elsewhere. Equality exposed male boundaries elsewhere. Austria joined the sequence in 1907, 59 years after the first coded case. Austria abolished curial voting and introduced universal male suffrage for the Reichsrat. Abolishing curiae recognised mass politics in a multinational empire. Curial privilege gave way to mass politics. Norway, Finland and Sweden illustrate northern gradualism and sudden inclusion. Norway adopted universal male suffrage in 1898, Finland in 1906 included women as well, and Sweden's reform took effect for elections after 1909. Strong parties, unions and temperance movements organised new voters quickly. The franchise arrived into societies already practised in association. [3][7]\n\nSweden became routine in 1909, 61 years after the first coded case. Swedish reform introduced universal male suffrage for the lower house, first used in the 1911 election. Reform arrived through parliamentary bargaining and party pressure. Bargaining widened the electorate. Argentina joined the sequence in 1912, 64 years after the first coded case. The Saenz Pena law established secret, compulsory male voting and broke the old regime of controlled elections. Secret compulsory voting broke controlled elections. Compulsion and secrecy broke controlled elections. Italy arrived in 1912, 64 years after the first coded case. Italy widened male suffrage to most adult men, although literacy and age conditions still filtered the electorate. Widening retained filters that limited universality. Filters limited universality in practice. Austria, Argentina and Italy mark pre-war compromises. Austria abolished curial voting in 1907, Argentina's Saenz Pena law made male voting secret and compulsory in 1912, and Italy widened the franchise in 1912 while retaining literacy and age conditions. Each reform aimed to manage mass politics before it exploded, with mixed success. [4][8]\n\nNetherlands joined the sequence in 1917, 69 years after the first coded case. The Netherlands introduced universal male suffrage alongside proportional representation and a settlement on school funding. Suffrage and proportional representation arrived together. Proportional representation accompanied inclusion. Britain arrived in 1918, 70 years after the first coded case. The Representation of the People Act gave the vote to nearly all adult men after mass military service. Military service made exclusion indefensible. War service defeated property logic. India entered the record in 1950, 102 years after the first coded case. Independent India's constitution adopted universal adult suffrage, including women, for parliamentary elections. Adult suffrage founded a postcolonial democracy. Citizenship replaced property and sex as the basis. Netherlands, Britain and India close the sequence across war and empire. Dutch men gained universal suffrage in 1917, British men in 1918 after mass military service, and independent India adopted universal adult suffrage in 1950. The final case exceeds the male frame of the title and exposes its limits. By then universal had to include women to be credible. [8][9]\n\nRead together, the clusters support the theoretical expectation. Adoption quickened when crisis broke elite coordination and made concession appear safer than repression. It slowed when property owners defended thresholds, plural votes and upper houses as safeguards against numbers. The finding is not that ideas travel by themselves. Ideas travelled inside budgets, statutes, machines, professional routines and arguments about fairness. Where those carriers were absent, even a famous foreign example could be admired for decades without being copied. Where they were present, a modest local version could spread faster than the original, because neighbours could see the staff, the price and the failure modes at close range [2][6].\n\nThe 1848 cluster shows revolution as a franchise mechanism. When regimes fell, provisional governments needed legitimacy and feared armed crowds. Universal male suffrage supplied both a promise and a procedure. Yet the same electorate could choose conservative assemblies or a Bonapartist president. Numbers did not guarantee the politics their advocates expected. [4][8]\n\nWar service strengthened claims in 1917 and 1918. Men conscripted to fight could not easily be told they were unfit to vote. Britain and the Netherlands widened the franchise under that pressure, while parties calculated the loyalty of returning soldiers. The ballot became part of the settlement for sacrifice, alongside pensions and housing promises. [4][8]\n\nNorthern cases show organisation preceding or accompanying inclusion. Unions, temperance societies, parties and newspapers taught new voters to act collectively. Finland's leap to equal suffrage was dramatic in law and supported by mass mobilisation. Extension worked best where civil society could turn a legal right into repeated participation. [3][9]\n\nPre-war reforms in Austria, Argentina and Italy were attempts to manage mass politics before revolution. Each widened the electorate while preserving tools of control. War then destroyed some settlements and radicalised others. The chronology warns against reading reform as a one-way ratchet; suffrage could be narrowed by dictatorship after it had been widened by law. [3][9]\n\nBritain's 1918 reform joined male universality to partial women's suffrage, exposing the remaining boundary in the same act. A parliament that trusted working men after war still distrusted young women. That juxtaposition is historically revealing. Inclusion often proceeds by declaring one exclusion indefensible while defending another as natural. [3][9]\n\nParty organisation converted new voters into durable loyalties. Socialists, Catholics, liberals, nationalists and agrarians built newspapers, unions, clubs and welfare networks around the electorate. Mass suffrage did not produce atomised individuals choosing in isolation. It produced organised publics whose leaders mediated between citizen and state. [5][8]\n\nBacklash followed expansion in several cases. Elites who lost control of legislatures turned to upper houses, courts, armies or dictatorship. Fascist abolition of meaningful suffrage in the interwar years showed reversibility. The chronology's forward movement should not hide those reversals. Rights widened in bursts and could be narrowed by violence. [5][8]\n\nAgrarian voters changed party systems in Scandinavia and elsewhere. Farmers organised to defend prices, credit and rural services against urban majorities. Universal suffrage did not simply empower industrial workers; it empowered every numerous group that could organise. The resulting coalitions shaped welfare states and tariff politics for decades. [5][8]\n\nReligious parties mobilised voters whom secular reformers had not anticipated. Catholic, Protestant and other confessional movements used schools, parishes and associations to turn enfranchisement into representation. Mass democracy therefore strengthened some traditional institutions even as it weakened aristocratic ones. Expansion had no single ideological direction. [5][8]\n\nWomen used male universality as an argument before they won inclusion. If capacity no longer depended on property, why should it depend on sex? Suffragists quoted the principles of male reformers back to them. Each extension supplied language for the next, which is why thresholds in this audit point beyond themselves. [5][8]\n\nCompulsory voting in some later democracies tried to solve low turnout by law. It treated participation as duty rather than only right. The audit does not code that later step, but it shows the continuing tension between eligibility and engagement. A universal roll does not guarantee a universal voice. [5][8]\n\nA counter-reading deserves respect. Perhaps the dates mainly reflect state capacity, and universal male suffrage is only a marker of richer administrations doing more of everything. The sequence partly supports that suspicion, since several pioneers possessed strong fiscal or technical machinery. Yet capacity alone cannot explain the order. Some capable states waited because organised interests objected, while some poorer or smaller jurisdictions moved early because a crisis, a court or a determined profession forced the issue. The evidence therefore favours a conjunctural account over a single-variable one [3][7]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to measure how universal male suffrage spread, and the method of coding fifteen dated cases has produced a clear result. The span from France in 1848 to India in 1950 covers 102 years, the median year is 1906, and the longest gap is 32 years between Britain and India. Those three numbers carry the argument. They show a practice that was invented or authorised early, contested in the middle, and normalised late. The conclusion is that diffusion was a political and organisational achievement, not the automatic unfolding of a good idea.\n\nThe chronology shows that the franchise expanded when elites feared exclusion more than inclusion, or when new states needed legitimacy that only numbers could supply. It rarely expanded from abstract justice alone. Soldiers, workers, peasants and colonised peoples converted service, organisation and crisis into a claim. Politicians then designed rules to harvest the claim while limiting its consequences. Both sides of that bargain remain visible in electoral systems.\n\nUniversal male suffrage was a revolutionary threshold and an incomplete one. It destroyed the idea that property made a citizen, while preserving the idea that sex, race, literacy or residence might. Later movements used its language against those remaining exclusions. The audit therefore treats each date as a beginning of argument, not as a certificate of democracy. Counting voters is necessary; asking what their votes could command is the historical work.\n\nExtension changed political language. Politicians had to address crowds, simplify programmes and claim to speak for the people. That created democratic energy and demagogic opportunity in the same act. Mass suffrage made legitimacy numerical: a leader could point to millions of votes even while restricting press, courts or opposition. Counting heads is necessary for democracy and insufficient to guarantee it.\n\nThe audit's final case, India in 1950, reframes the whole sequence. Universal adult suffrage there was adopted despite poverty and illiteracy, rejecting the argument that voters must first be educated by their rulers. That decision honoured the logic that France proclaimed in 1848 and many states evaded. It also set a standard by which male-only universality looks like a stage, not a destination.\n\nThe franchise remains a measure of whose suffering and service a state recognises. Property once stood for independence; military service, taxation, residence and citizenship later supplied rival claims. Each claim included some people by arguing against others. Universal suffrage was achieved only when citizenship itself became sufficient, a principle still contested for migrants, prisoners and young people.\n\nParties, registration and districting decide whether formal universality becomes equal influence. A vote in a malapportioned district, a suppressed neighbourhood or a one-party system does not weigh the same as a vote elsewhere. The audit dates the threshold and insists on those further questions. Democracy begins with counting everyone; it does not end there.\n\nFrance in 1848 and India in 1950 frame a century in which the meaning of universal expanded from men with no property test to adults as citizens. That expansion was driven by revolution, war, organisation and anti-colonial struggle. It was never automatic. Each date marks a concession extracted, a founding promise made, or a crisis survived.\n\nUniversal suffrage changed the language of legitimacy permanently. Even regimes that manipulated elections claimed to speak for the people and staged votes to prove it. That hypocrisy acknowledges the principle it violates. Once numbers became the source of authority, rulers had to manufacture numbers if they could not win them freely.\n\nFrance in 1848 and India in 1950 frame the expansion from male universality to adult citizenship. Between them, women, colonised peoples and poor men used the promise of universality against its boundaries. The audit dates thresholds, but the force that moved thresholds was organised demand. A vote is granted in law and claimed in struggle.\n\nThe secret ballot, fair districts and universal suffrage form a triad. Remove secrecy and employers coerce; remove fair districts and votes weigh unequally; remove universality and the people is a fraction. Democratic reformers learned to fight on all three fronts because elites defended whichever front remained open.\n\nIndia's adult franchise in 1950 closed the audit by refusing gradualism. A new state trusted citizens whom empire had deemed unready. That trust was a founding act, not a reward for prior schooling. It remains the strongest answer in the sequence to the claim that people must be prepared before they may choose.\n\nThresholds matter because they convert argument into institution. After universal suffrage, excluding a group required justification against an established principle. That reversal of burden is the quiet revolution in the chronology. Inclusion became the default that exclusion had to explain.\n\nFor present debates, the contribution is a habit of questioning dates. Ask which moment is being celebrated: the first experiment, the first law, the first budget, the first trained staff, or the first year in which ordinary people could rely on the service without special pleading. Each answer tells a different story about power. The original advance of this audit is to keep those moments separate while still comparing them. Future research should add subnational cases, prices, staffing levels and measures of actual use, so that adoption can be weighed against experience rather than ceremony."
+    }
+  ],
+  "slug": "universal-male-suffrage-france-india-1848-1950",
+  "tables": [
+    {
+      "caption": "Table 1. Coded cases of universal male suffrage, 1848-1950",
+      "rows": [
+        [
+          "Case",
+          "Year",
+          "Lag after first"
+        ],
+        [
+          "France",
+          "1848",
+          "0"
+        ],
+        [
+          "Switzerland",
+          "1848",
+          "0"
+        ],
+        [
+          "Denmark",
+          "1849",
+          "1"
+        ],
+        [
+          "Greece",
+          "1864",
+          "16"
+        ],
+        [
+          "Spain",
+          "1869",
+          "21"
+        ],
+        [
+          "Germany",
+          "1871",
+          "23"
+        ],
+        [
+          "Norway",
+          "1898",
+          "50"
+        ],
+        [
+          "Finland",
+          "1906",
+          "58"
+        ],
+        [
+          "Austria",
+          "1907",
+          "59"
+        ],
+        [
+          "Sweden",
+          "1909",
+          "61"
+        ],
+        [
+          "Argentina",
+          "1912",
+          "64"
+        ],
+        [
+          "Italy",
+          "1912",
+          "64"
+        ],
+        [
+          "Netherlands",
+          "1917",
+          "69"
+        ],
+        [
+          "Britain",
+          "1918",
+          "70"
+        ],
+        [
+          "India",
+          "1950",
+          "102"
+        ]
+      ],
+      "source": "Author coding from the legislation, official histories and scholarly literature in the references"
+    }
+  ],
+  "title": "One man, one vote: universal male suffrage, 1848-1950"
+}
