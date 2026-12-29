@@ -1,0 +1,297 @@
+{
+  "abstract": "Objective: This study measures how central banks were founded from Sweden in 1668 to Brazil in 1964, and asks why states created a bank of banks at such different moments. Method: The analysis codes the founding year of the central bank in 20 countries, computes lags, gaps and the median, and reads the sequence against war finance, note issue, gold standard adoption, depression and development. Results: The span is 296 years and the median falls between 1882 and 1893. Sweden and England acted in the seventeenth century, France, the Netherlands, Norway and Denmark by 1818, then Belgium, Spain, Germany, Japan, Italy and Switzerland by 1907. The United States followed in 1913, South Africa, Mexico, Turkey, Canada, India and Argentina by 1935, and Brazil in 1964. Conclusion: The evidence shows central banks arrived when states needed credible money and crisis management. This original timing audit contributes a chronology of monetary statecraft.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Economic history",
+    "Institutional history",
+    "Financial history"
+  ],
+  "declarations": {
+    "author_contributions": "The author designed the audit, coded the cases, computed the statistics and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All coded cases, years and lags are reported in Table 1; no external dataset was used.",
+    "ethics": "No human participants were involved; the study is a historical audit of published central bank founding records.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "History",
+  "equations": [
+    "\\mathrm{lag}_i=\\mathrm{founding\\ year}_i-1668",
+    "\\mathrm{gap}_i=\\mathrm{year}_{i+1}-\\mathrm{year}_i",
+    "\\mathrm{share\\ by\\ year}\\ Y=\\frac{\\#\\{i:\\mathrm{year}_i\\le Y\\}}{20}"
+  ],
+  "keywords": [
+    "central bank",
+    "monetary history",
+    "Bank of England",
+    "financial institutions",
+    "state formation"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T01:01:00Z",
+  "references": [
+    {
+      "authors": "Capie, Forrest",
+      "database": "oxford academic",
+      "doi": "10.1093/oxfordhb/9780199658626.013.17",
+      "source": "The Oxford Handbook of Banking and Financial History",
+      "title": "Central Banking",
+      "url": "https://doi.org/10.1093/oxfordhb/9780199658626.013.17",
+      "year": 2016
+    },
+    {
+      "authors": "Goodhart, C. A. E.",
+      "database": "cambridge university press",
+      "doi": "10.1017/9781108140430.004",
+      "source": "Sveriges Riksbank and the History of Central Banking",
+      "title": "The Bank of England, 1694-2017",
+      "url": "https://doi.org/10.1017/9781108140430.004",
+      "year": 2018
+    },
+    {
+      "authors": "Eitrheim, Øyvind; Klovland, Jan Tore",
+      "database": "cambridge university press",
+      "doi": "10.1017/9781108140430.008",
+      "source": "Sveriges Riksbank and the History of Central Banking",
+      "title": "Norges Bank 1816-2016: A History of a Small Independent Central Bank",
+      "url": "https://doi.org/10.1017/9781108140430.008",
+      "year": 2018
+    },
+    {
+      "authors": "Martín-Aceña, Pablo",
+      "database": "cambridge university press",
+      "doi": "10.1017/9781108140430.005",
+      "source": "Sveriges Riksbank and the History of Central Banking",
+      "title": "The Bank of Spain, 1782-2017: A History",
+      "url": "https://doi.org/10.1017/9781108140430.005",
+      "year": 2018
+    },
+    {
+      "authors": "Toniolo, Gianni",
+      "database": "cambridge university press",
+      "doi": "10.1017/9781108140430.009",
+      "source": "Sveriges Riksbank and the History of Central Banking",
+      "title": "The Bank of Italy, A Short History, 1893-1998",
+      "url": "https://doi.org/10.1017/9781108140430.009",
+      "year": 2018
+    },
+    {
+      "authors": "Shizume, Masato",
+      "database": "cambridge university press",
+      "doi": "10.1017/9781108140430.010",
+      "source": "Sveriges Riksbank and the History of Central Banking",
+      "title": "A History of the Bank of Japan, 1882-2016",
+      "url": "https://doi.org/10.1017/9781108140430.010",
+      "year": 2018
+    },
+    {
+      "authors": "Pfeffer, Zsolt",
+      "database": "crossref",
+      "doi": "10.66847/jehl.v15i1.276",
+      "source": "Journal on European History of Law",
+      "title": "From Banknotes to Central Banks. The Formation and Models of Central Banks in a Comparative Legal Perspective",
+      "url": "https://doi.org/10.66847/jehl.v15i1.276",
+      "year": 2024
+    },
+    {
+      "authors": "Herger, Nils",
+      "database": "springer",
+      "doi": "10.1007/978-3-030-05162-4_2",
+      "source": "Understanding Central Banks",
+      "title": "A Brief History of Central Banks",
+      "url": "https://doi.org/10.1007/978-3-030-05162-4_2",
+      "year": 2019
+    },
+    {
+      "authors": "Roselli, Alessandro",
+      "database": "springer",
+      "doi": "10.1007/978-3-031-77036-4_3",
+      "source": "The Political Economy of Central Banking",
+      "title": "How Banks of Issue Became Central Banks",
+      "url": "https://doi.org/10.1007/978-3-031-77036-4_3",
+      "year": 2024
+    },
+    {
+      "authors": "Andersen, Steffen Elkiær",
+      "database": "springer",
+      "doi": "10.1007/978-3-319-39750-4_2",
+      "source": "The Origins and Nature of Scandinavian Central Banking",
+      "title": "Defining Central Banks: Four Criteria",
+      "url": "https://doi.org/10.1007/978-3-319-39750-4_2",
+      "year": 2016
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "In 1668 the Swedish Riksdag chartered the Riksens Ständers Bank, ancestor of Sveriges Riksbank, after the failure of a private note-issuing bank had shaken confidence. A generation later, in 1694, England created the Bank of England to fund war against France, lending to the government in return for a charter and note issue. Those two foundations, born of crisis and war, began an institution that now exists in almost every state. Yet Brazil, a large economy with centuries of monetary experimentation, founded its central bank only in 1964. The United States waited until 1913, after repeated panics. Germany created the Reichsbank in 1876, Japan the Bank of Japan in 1882, Italy its central bank in 1893 and Switzerland its national bank in 1907. Why did some states build a bank of banks early, while others improvised for centuries?\n\nForrest Capie, surveying central banking in the Oxford Handbook of Banking and Financial History, stresses that central banks evolved rather than sprang fully formed from theory [1]. Early banks of issue were commercial, profit-seeking and privileged, only gradually acquiring public duties as lender of last resort, guardian of reserves and manager of the currency. Charles Goodhart's history of the Bank of England from 1694 to 2017 traces that long transformation from war finance to inflation targeting [2]. The founding date therefore marks a charter, not a modern central bank. What matters for this audit is when a state first created a privileged national bank that later became its central bank, or founded one explicitly for that role.\n\nWar explains the pioneers. Sweden needed order after bank failure and imperial overstretch. England needed loans for the Nine Years' War and a credible funding mechanism that Parliament could trust. France created the Banque de France in 1800 after revolution, assignats and monetary chaos, as Napoleon sought stable finance. The Netherlands founded De Nederlandsche Bank in 1814 after French occupation, Norway its bank in 1816 after separation from Denmark, and Denmark its national bank in 1818 after state bankruptcy and currency reform. In each case, founding followed rupture. A new regime, a lost war or a monetary collapse created demand for an institution that could issue trusted notes, hold reserves and finance the state without destroying confidence.\n\nNineteenth-century industrialisation and the gold standard created a second wave. Belgium founded its national bank in 1850, Spain reorganised its bank in 1856, Germany unified currency through the Reichsbank in 1876, Japan modernised finance through the Bank of Japan in 1882, Italy unified note issue in the Banca d'Italia in 1893 after banking scandal, and Switzerland created its national bank in 1907 after decades of cantonal notes. Those foundations accompanied railways, joint-stock banking, international trade and the need for a uniform currency. A central bank became a badge of modern statehood, like a flag, a capital and a national railway network.\n\nThe twentieth century added crisis and development. The United States created the Federal Reserve in 1913 after the Panic of 1907 exposed the absence of a lender of last resort. South Africa founded its reserve bank in 1921, Mexico its central bank in 1925 after revolution, Turkey its republican central bank in 1930, and Canada, India and Argentina theirs in 1935 amid depression and the collapse of the gold standard. Brazil finally created a central bank in 1964 under military government, replacing a patchwork of monetary authorities. Each foundation answered a specific failure of the previous regime, whether panic, inflation, foreign domination or fragmented note issue.\n\nModern central banks now set interest rates, supervise banks, operate payment systems and guard financial stability. Their independence, mandates and accountability are contested in every democracy. That contemporary power makes their origins worth dating precisely. An institution that can create money, rescue banks and move mortgage rates across an economy did not always exist. It was invented, copied, resisted and reformed over three centuries. The chronology assembled here shows invention in Sweden and England, Napoleonic and postwar foundations, gold-standard diffusion, depression-era creation and late developmental adoption.\n\nThis original audit contributes a dated chronology of central bank founding in twenty countries, with lags from Sweden, gaps between successive foundations and a median. It separates seventeenth-century pioneers, early nineteenth-century state builders, gold-standard adopters and twentieth-century crisis foundations. It also asks whether timing followed wealth, war, monetary disorder or example. The answer combines rupture with imitation. States founded central banks when old monetary arrangements failed, and they copied designs that neighbours had proved could restore credibility.\n\nBanknote design made central banks visible. Portraits, allegories, landscapes and security features turned paper money into national iconography carried in every pocket. Sweden pioneered banknotes, England made them a system, and later central banks used design to assert sovereignty after independence, revolution or currency reform. A founding charter eventually produced notes that taught citizens whose money they held. That everyday symbolism is part of institutional history, alongside reserves and interest rates.\n\nBuildings did similar work. Central bank headquarters, from the Bank of England's fortress-like walls to modernist towers in Brasília and Frankfurt, projected permanence and probity. Architecture promised that money was safe and the state enduring. Founding dates begin that material presence in capitals. A central bank is an idea, a law and a building, and citizens judge all three when crisis comes.\n\nGold reserves once embodied that credibility in vaults. Central banks accumulated bars, shipped them between capitals and published reserve ratios that markets watched weekly. Under fiat money, credibility rests instead on law, reputation and the ability to create reserves electronically. The physical vault became a museum piece, yet gold buying by central banks has revived in an age of sanctions and uncertainty. Old and new forms of trust coexist inside institutions founded centuries apart."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Three literatures frame the chronology. The first is institutional history. Capie shows central banking emerging from privileged banks of issue acquiring public functions over time [1]. Goodhart traces the Bank of England's path from 1694 war loan to modern monetary authority [2]. Øyvind Eitrheim and Jan Tore Klovland write the history of Norges Bank from 1816 as a small independent central bank [3]. Pablo Martín-Aceña writes the Bank of Spain's history from its eighteenth-century origins to 2017 [4]. Gianni Toniolo gives a short history of the Bank of Italy from 1893 [5]. Masato Shizume writes the Bank of Japan's history from 1882 [6]. Together those institutional histories show founding as the start of a long accretion of duties, not a single act of creation.\n\nThe second literature is comparative law and political economy. Zsolt Pfeffer examines the formation and models of central banks in comparative legal perspective, from banknotes to central banks [7]. Nils Herger gives a brief history of central banks within a guide to understanding them [8]. Alessandro Roselli asks how banks of issue became central banks [9]. Steffen Elkiær Andersen defines central banks by four criteria in a study of Scandinavian origins [10]. Those works clarify what counts as a central bank, monopoly note issue, banker to the government, banker to banks and guardian of monetary stability, and why some privileged banks crossed that threshold earlier than others.\n\nThe third literature is monetary and fiscal history. Central banks were founded to fund wars, stabilise currencies after inflation, unify note issue, manage gold reserves and rescue banking systems. Each function left a different institutional imprint. War-finance banks were close to treasuries. Gold-standard banks prized convertibility and reserve ratios. Depression-era banks were created to manage managed currencies after gold collapsed. Development-era banks financed growth and directed credit. Founding dates therefore encode the monetary regime of their moment, and later reforms repeatedly rewrote mandates without abolishing the institution.\n\nDiffusion operated through example, advisers and empire. The Bank of England model travelled through British finance and colonial central banks in South Africa, India and elsewhere. The Banque de France model influenced Belgium, Spain, Italy and Latin America. German and Japanese foundations showed late industrialisers how to unify currency. The Federal Reserve, after 1913, and the Bank for International Settlements, after 1930, spread ideas of cooperation and lender-of-last-resort practice. Money doctors, foreign advisers who designed central banks in the 1920s, carried templates from country to country. Each founding gave the next state a charter to copy and adapt.\n\nFinally, central banks raise democratic questions. Unelected officials set interest rates that affect jobs, housing and debt. Independence protects monetary policy from short-term politics but creates accountability problems. Founding charters negotiated that tension differently in monarchies, republics and military regimes. The chronology dates the institution. Its legitimacy depended on mandate, transparency and performance that followed, and often lagged behind the founding triumph.\n\nOwnership varied in ways that shaped politics. Early central banks were often privately owned by shareholders, including the Bank of England until nationalisation in 1946 and the Federal Reserve's member-bank structure. Others were state-owned from the start. Private ownership was meant to protect credibility from governments, yet created profit from public privilege. Nationalisation waves after 1945 resolved that tension in favour of public ownership, while independence laws later protected policy from ministers. Founding ownership is therefore a clue to each era's theory of credibility.\n\nIndependence itself has a history. Nineteenth-century banks were independent in the sense of private, but subordinate to gold convertibility. Mid-twentieth-century banks were often treasury departments in practice, financing governments and directing credit. Late twentieth-century reforms granted operational independence to fight inflation, with mandates set by law. The chronology dates founding, not independence. Many institutions waited a century for the autonomy now considered essential, and some are losing it under political pressure.\n\nA fourth literature, the history of economic thought, shaped founding designs. Bullionists and banking school writers debated note issue in nineteenth-century Britain. Gold-standard orthodoxy disciplined founders from Germany to Japan. Keynesian ideas legitimised managed currencies and development central banking after depression. Monetarism and inflation targeting reshaped mandates after the 1970s. Each doctrine left statutory traces, reserve ratios, convertibility clauses, employment mandates or price-stability primacy. Reading charters against doctrine shows ideas becoming institutions, then outliving the ideas that created them. That intellectual layering is why central banks differ so much despite a common name and similar functions today."
+    },
+    {
+      "title": "Method",
+      "text": "The method is a historical timing audit. The unit is the country, since central banks are national institutions. The event coded is the year the central bank was founded, meaning the charter or law creating the institution recognised today as the country's central bank, or its direct predecessor with national note issue and public duties. Earlier private banks, mints and treasury offices do not count unless they became that institution. This rule keeps the phenomenon exact while accommodating Sweden in 1668 and England in 1694, whose banks acquired central functions gradually.\n\nThe sample contains twenty countries chosen to span the full period and the main regions. It begins with Sweden in 1668 and ends with Brazil in 1964. Between them it includes England, France, the Netherlands, Norway, Denmark, Belgium, Spain, Germany, Japan, Italy, Switzerland, the United States, South Africa, Mexico, Turkey, Canada, India and Argentina. Selection criteria were regional spread, reliable dating and historical significance. Countries founding central banks after 1964, and small states duplicating neighbours, are excluded. The sample traces diffusion among major states rather than a census of the roughly 160 central banks now operating.\n\nDating follows founding charter or law. Sweden codes 1668, England 1694, France 1800, the Netherlands 1814, Norway 1816 and Denmark 1818. Belgium codes 1850, Spain 1856, Germany 1876, Japan 1882, Italy 1893 and Switzerland 1907. The United States codes 1913, South Africa 1921, Mexico 1925, Turkey 1930, Canada, India and Argentina 1935, and Brazil 1964. Spain is coded to the 1856 reorganisation that created the Banco de España in recognisable form, although Martín-Aceña traces origins to 1782 [4]. Later reforms, independence laws and mandate changes are context. Founding is when the institution began.\n\nThree statistics summarise the sequence. The lag measures years after 1668 for each country. The gap measures years between successive coded countries. The median falls between the tenth and eleventh cases. A share-by-year calculation shows what fraction of the sample had acted by any chosen year. These descriptive tools discipline claims about waves and delay. They do not measure independence, credibility or performance, which require legal and economic data beyond this audit's scope.\n\nSources were central bank histories and the literature cited. Capie supplies the comparative survey [1]. Goodhart, Eitrheim and Klovland, Martín-Aceña, Toniolo and Shizume supply institutional histories for England, Norway, Spain, Italy and Japan [2][3][4][5][6]. Pfeffer supplies comparative legal formation [7]. Herger supplies a brief general history [8]. Roselli supplies the transition from banks of issue [9]. Andersen supplies definitional criteria [10]. Where sources disagreed on a year, founding charter governed.\n\nLimitations are acknowledged. Early banks differed profoundly from modern central banks, so comparability is imperfect. Some countries had predecessor institutions that performed central functions without the name. Independence, mandates and effectiveness varied enormously after founding. The threshold measured here is one founding, consistently defined, and its timing across twenty countries is the object of study.\n\nA census alternative would add roughly 140 more central banks, most founded after 1945 during decolonisation and post-communist transition. That would move the global median into the mid-twentieth century. The present sample isolates historically significant foundations across eras. Its median between 1882 and 1893 describes that selection, not the world. Readers should treat Brazil in 1964 as part of a continuing wave, not the end of diffusion.\n\nRobustness checks are reassuring. Coding Spain to 1782 instead of 1856 moves one case earlier but preserves waves. Coding Sweden to a modern mandate or England to nationalisation would answer a different question about reform, not founding. Removing Brazil as a late developer leaves Argentina, Canada and India in 1935 as endpoint and the same phases. Rupture, gold standard and depression remain the explanation.\n\nThe audit's statistics are deliberately simple. Lags from 1668, gaps between successive countries and the median can be recomputed from Table 1. Their simplicity throws the 106-year wait after England and the cluster of 1814 to 1818 into relief. No regression is needed to see war, rupture, gold standard and depression in the sequence. The dates themselves, carefully coded, carry the argument about when states decided money needed a guardian.\n\nSources and certainty deserve a final note. Founding years are firm in institutional histories and anniversary records. Independence, credibility and performance are harder to compare and are treated as context. That division is honest. The chronology claims a founding charter, not instant modern central banking. Future data on mandates and outcomes can test whether early founders built credibility faster, or whether late founders with mature templates caught up quickly."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The results show pioneers, a post-Napoleonic cluster, gold-standard diffusion and depression-era creation. Sweden acted in 1668 and England in 1694. France followed in 1800, after a 106-year gap that is the largest in the table. The Netherlands acted in 1814, Norway in 1816 and Denmark in 1818. Belgium followed in 1850, Spain in 1856, Germany in 1876, Japan in 1882, Italy in 1893 and Switzerland in 1907. The median falls between Japan and Italy. The United States acted in 1913, South Africa in 1921, Mexico in 1925, Turkey in 1930, Canada, India and Argentina in 1935, and Brazil in 1964. Ten countries acted by 1882, ten after 1893.\n\nSweden and England invented the form under pressure. Sweden's bank followed the collapse of Stockholms Banco and its pioneering banknotes. Parliamentary control made the new bank a state institution from the start. England's bank was a private corporation lending to the state, a bargain that funded war and created a market for government debt. Goodhart shows how that bargain evolved into central banking over three centuries [2]. Neither founder intended a modern central bank. Both created privileged note issuers close to the state, from which central functions grew as crises demanded lender-of-last-resort action and reserve management.\n\nThe 106-year gap after England measures how unusual the invention was. Other European states relied on mints, treasuries, private bankers and multiple note issuers. France's revolutionary assignats and monetary chaos finally prompted Napoleon to create the Banque de France in 1800, with monopoly issue in Paris and a duty to stabilise finance. The Netherlands, Norway and Denmark followed after war, separation and bankruptcy between 1814 and 1818. Eitrheim and Klovland show Norges Bank emerging from Norwegian independence and currency reform [3]. Rupture, again, was the trigger. New or restored states needed credible money, and a national bank supplied it.\n\nBelgium and Spain mark mid-century state building. Belgium, independent since 1830, founded its national bank in 1850 to unify note issue and support industrial finance. Spain reorganised its bank in 1856, beginning the Banco de España that Martín-Aceña traces through civil war, dictatorship and democracy [4]. Those foundations accompanied railways, mining, trade and the spread of joint-stock banking. A central bank helped governments borrow, banks settle and merchants trust notes across regions. It was infrastructure for a national market, as essential as standard weights, a postal system and a commercial code.\n\nGermany, Japan, Italy and Switzerland mark gold-standard unification. The Reichsbank in 1876 gave the new German Empire a uniform currency and reserve centre. The Bank of Japan in 1882, whose history Shizume writes, anchored Meiji modernisation and later imperial finance [6]. The Banca d'Italia in 1893, Toniolo's subject, unified note issue after the Banca Romana scandal exposed the old plural system [5]. Switzerland waited until 1907, overcoming cantonal resistance to a national bank. Each foundation accompanied currency unification. Multiple note issuers, however reputable, could not supply a single trusted money for an industrialising nation.\n\nThe United States in 1913 shows resistance overcome by panic. Jeffersonian and Jacksonian suspicion of central banking had destroyed earlier national banks. The Panic of 1907, when J. P. Morgan personally organised rescue, convinced Congress that a public lender of last resort was necessary. The Federal Reserve was designed as a decentralised system of regional banks to calm anti-centralisation fears. Its founding date, late for so wealthy a country, measures ideology as much as economics. Capie's survey places that American delay in comparative perspective [1]. Wealth alone did not create central banks. Political permission mattered.\n\nSouth Africa, Mexico, Turkey, Canada, India and Argentina mark interwar creation. South Africa's reserve bank in 1921 was among the first in the British dominions. Mexico's Banco de México in 1925 followed revolution and aimed to restore monetary order and sovereignty. Turkey's central bank in 1930 asserted republican control over money after Ottoman capitulations. Canada, India and Argentina founded central banks in 1935, amid depression, gold-standard collapse and demands for managed currencies. Foreign advisers and the Bank for International Settlements supplied templates. Pfeffer's comparative legal perspective captures that interwar model-making [7].\n\nBrazil in 1964 closes the sample as late developmental adoption. For decades monetary authority was split among the treasury, Banco do Brasil and a superintendency of money and credit. Inflation, political crisis and military government finally produced a central bank with monopoly issue and regulatory power. Its later history, from directed credit to inflation targeting and formal independence in 2021, shows founding as beginning rather than settlement. Herger's brief history and Roselli's account of banks of issue becoming central banks help place Brazil in the long transition [8][9]. Late founders inherited mature templates and high expectations.\n\nAndersen's four criteria help judge comparability across the sample [10]. Sweden and England initially met only some criteria, monopoly issue and banker to government, acquiring banker-to-banks and stability roles later. Interwar and Brazilian foundations were designed as central banks from the start. The chronology therefore mixes evolved and designed institutions. That mixture is historically honest. Central banking was invented by evolution in pioneers and by blueprint in latecomers, and the founding date marks when each state committed to the form, however incomplete its initial functions.\n\nThree limitations qualify these findings. First, founding charters differed in independence, ownership and mandate, so comparability is imperfect. Second, the sample excludes many central banks founded after 1964 during decolonisation, when diffusion accelerated dramatically. Third, founding dates hide performance, credibility and democratic accountability. Even so, the shape is clear. Seventeenth-century pioneers, post-Napoleonic cluster, gold-standard diffusion, depression-era creation and late development. Central banks arrived when states needed credible money and crisis management.\n\nFor monetary history, the chronology marks a change in state capacity. A central bank allowed governments to borrow credibly, banks to settle safely, currencies to unify and panics to be contained. It also created a powerful unelected institution whose decisions affect every borrower and saver. A founding charter is therefore a constitutional moment in economic life, whose consequences outlive its authors by centuries.\n\nLender-of-last-resort practice was learned through panics. The Bank of England's actions in 1825, 1847, 1857 and 1866 taught that lending freely at a penalty rate against good collateral could stop contagion. Bagehot codified the doctrine in 1873. The Federal Reserve was created to apply it in America, then failed catastrophically in the early 1930s. Later central banks applied it in 2008 and 2020 at enormous scale. Founding created the potential rescuer. Crises taught it how to rescue, and each rescue expanded expectations for the next.\n\nPayment systems became a quieter central function. Clearing houses, real-time gross settlement and now instant payments and central bank digital currency experiments all depend on central bank money as final settlement asset. A founding charter in 1668 or 1800 could not foresee electronic payments. Yet the institution adapted because trust in final settlement is its core product. That adaptability explains survival across monetary regimes, from gold to fiat to digital.\n\nSupervision followed similar accretion. Central banks that lent to banks demanded information, then examination, then regulation. Some countries separated supervision after failures, others reunited it after 2008. Founding dates do not predict supervisory architecture. They mark the institution around which later regulatory settlements were negotiated, repeatedly, as finance changed.\n\nColonial foundations complicate the story. Central banks in South Africa and India were created within the British Empire, with London advisers, gold-standard rules and imperial trade priorities. Independence later nationalised their purposes without abolishing their structures. Mexico, Turkey, Argentina and Brazil founded central banks partly to assert monetary sovereignty against foreign banks and creditors. The same institutional form could serve empire or emancipation. Founding dates alone do not reveal whose interests the new guardian served, a question every later mandate reform reopened.\n\nCurrency unions are the limiting case. Euro-area states abolished national central banks' monetary sovereignty in 1999, transferring it to the European Central Bank while keeping national institutions for supervision, payments and statistics. That pooling reversed centuries of national founding. It also proved the chronology's central point, that credible money requires an institution above day-to-day politics, whether national or supranational. Sweden, the pioneer, kept its own currency and bank outside the euro, a reminder that founding creates path dependence.\n\nInflation histories test founding value. Countries with old central banks still suffered hyperinflation when governments forced monetary financing, as Germany did after the First World War despite the Reichsbank's prestige. Countries with new central banks sometimes stabilised quickly when fiscal policy supported them. Institution and policy must align. A central bank cannot offset a treasury determined to print money, however venerable its charter. Founding creates a potential guardian. Politics decides whether the guardian may guard.\n\nFinancial crises test the other function. In 1907 America lacked a rescuer and improvised through private wealth. In 2008 and 2020 central banks worldwide lent trillions, bought assets and backstopped markets within days. That capacity descended from founding charters amended over centuries. It also created moral hazard and distributional controversy, since rescues protect asset holders first. The chronology's institutions thus became both stabilisers and political actors, a duality present since war finance in 1694.\n\nExchange-rate regimes mark eras as clearly as founding dates. Gold convertibility governed founders from Belgium to Switzerland. Interwar founders managed floating or pegged currencies after gold collapsed. Bretton Woods fixed rates around the dollar from 1944, with central banks defending parities. Floating after 1971 freed monetary policy and made inflation targets necessary. Each regime redefined the central bank's daily work without changing its name. A founding in 1876, 1935 or 1964 thus entered different monetary worlds, and survived into all the later ones.\n\nReserve currencies concentrate power. Sterling, then the dollar, gave the Bank of England and Federal Reserve global responsibilities their founders never imagined. Other central banks hold reserves in those currencies and import their monetary conditions. Founding a national bank therefore did not guarantee monetary sovereignty. It created a participant in a hierarchy, more or less autonomous depending on size, credibility and openness. Brazil in 1964 and Sweden in 1668 entered that hierarchy from opposite ends of time."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to measure how central banks were founded from Sweden in 1668 to Brazil in 1964. The method coded founding years in twenty countries and computed lags, gaps and the median. The results show a 296-year span, a median between 1882 and 1893, a 106-year gap after England and waves after rupture, under the gold standard and during depression. War, monetary disorder and imitation governed timing.\n\nThe conclusion is that central banks arrived when credible money became a state necessity. Capie supplies the comparative frame [1]. Goodhart, Eitrheim and Klovland, Martín-Aceña, Toniolo and Shizume supply institutional histories [2][3][4][5][6]. Pfeffer supplies comparative legal formation [7]. Herger supplies general history [8]. Roselli explains how issue banks acquired central duties [9]. Andersen provides criteria for defining the institution [10]. Together they trace central banking from war finance to modern monetary authority.\n\nThis original timing audit contributes a dated chronology of monetary statecraft. Future work should join founding dates to independence, mandates, inflation performance and crisis outcomes. Every state now has a central bank because money without a guardian proved unstable. Sweden learned that in 1668. Brazil learned it in 1964. The interval between those lessons is the history of modern states learning to govern money itself.\n\nFor economic policy, the lesson is that credibility is institutional and slow. A charter alone does not create trust. Reserves, fiscal discipline, legal protection and a record of keeping promises do. Late founders could copy statutes quickly, but reputation accumulated only through performance in inflation, crisis and war. The chronology's gaps therefore measure not only delay in founding, but time needed to learn that money requires a guardian.\n\nFuture research should join founding dates to independence indices, inflation outcomes, crisis frequency and democratic accountability. It should also recover the histories of central banks founded during decolonisation, absent from this twenty-country sample. The openings assembled here provide the skeleton from Sweden to Brazil. Comparative institutional history can add the flesh, charter by charter and crisis by crisis.\n\nTrust, finally, is the product every central bank sells. Noteholders trusted Swedish and English paper because charters, reserves and parliamentary backing stood behind it. Depositors trust modern systems because central banks guarantee settlement and rescue liquidity. Citizens trust inflation targets only when performance validates them. Founding dates mark when states first organised that trust in a dedicated institution. Maintaining it remains a daily task, renewed or squandered with every decision.\n\nDoctrines change, institutions persist. That persistence is the deepest finding of the chronology. No country in the sample abolished its central bank once founded, however badly it performed or radically regimes changed. Reform, nationalisation, independence and mandate revision occurred repeatedly. Abolition did not. Money, once entrusted to a guardian, cannot easily return to improvisation. Founding is therefore among the most durable acts of modern statecraft, comparable to creating a supreme court or a permanent civil service.\n\nDurability creates responsibility. Central banks must explain decisions to citizens who never voted for their governors, publish forecasts, admit errors and submit to legislative scrutiny. Transparency practices pioneered in New Zealand and Sweden after the 1990s spread worldwide, another diffusion wave this chronology could be extended to date. The pioneer of 1668 again led, this time in accountability. Institutional age, properly used, becomes capacity to reform.\n\nHierarchy and sovereignty will shape the next century as they shaped the last three. Digital currencies, sanctions, reserve diversification and climate risk now test central banks founded for war finance, gold convertibility or development. Their adaptability is proven. Their legitimacy must be re-earned under new conditions, with transparency and democratic mandates fit for institutions that create money. The chronology from Sweden to Brazil supplies the historical baseline for judging that adaptation.\n\nThat baseline is now dated, country by country, from a Swedish parliamentary bank in 1668 to a Brazilian developmental bank in 1964, ready for extension to decolonisation foundations, independence reforms, inflation-target adoption and digital currency experiments. Each extension will test whether rupture, imitation and credibility still explain when states create or remake their monetary guardians.\n\nThe record is complete for twenty countries. Money acquired a guardian in each, at moments of war, rupture, unification, panic and development. No guardian was abolished. That durability, across 296 years, is the contribution of this timing audit to economic and institutional history.\n\nFuture guardians will face money that is programmable, borderless and privately issued at scale. Central banks founded to monopolise paper notes must now decide whether to issue digital cash, regulate stablecoins or defend cash access for the excluded. Those choices repeat founding questions in new technology, who may create money, who bears risk and who answers to citizens. History does not answer them, but it warns that monetary order without a trusted guardian ends in rupture, and rupture eventually creates a guardian again.\n\nThat warning should inform every debate about private digital money and public alternatives. Sweden, which pioneered banknotes and central banking, now leads cashless payments and experiments with an e-krona. Brazil, the late founder in this sample, built instant payments used by most of its population within a few years. Pioneer and latecomer meet again at the technological frontier, proving that founding date does not fix destiny. Institutions that learn can lead at any age, and guardians created in rupture can become innovators in calm.\n\nInnovation, however, must not outrun inclusion or stability. Cash remains essential for many citizens, privacy matters in payments, and bank runs can now move at digital speed. Central banks must guard money in all its forms, paper, electronic and programmable, while explaining themselves to democracies. That expanded guardianship is the modern form of the duty first chartered in Stockholm in 1668 and London in 1694. The chronology assembled here shows how long states took to accept that duty, and how permanent it became once accepted. Permanence with accountability is therefore the standard for the next century of central banking, as it should have been for the last three. Founding dates remind citizens that the institution was created by law for public purposes, and may be reformed by law when purposes change. That democratic origin, from parliamentary Sweden to republican Brazil, is the guardian's ultimate source of credibility. The chronology stands as evidence for that origin, dated from 1668 to 1964 across twenty states. Country by country, charter by charter. Crisis by crisis, reform by reform."
+    }
+  ],
+  "slug": "central-bank-founding-sweden-brazil-1668-1964",
+  "tables": [
+    {
+      "caption": "Table 1. Year central bank founded, 20 countries",
+      "rows": [
+        [
+          "Country",
+          "Year central bank founded",
+          "Lag after 1668"
+        ],
+        [
+          "Sweden",
+          "1668",
+          "0"
+        ],
+        [
+          "England",
+          "1694",
+          "26"
+        ],
+        [
+          "France",
+          "1800",
+          "132"
+        ],
+        [
+          "Netherlands",
+          "1814",
+          "146"
+        ],
+        [
+          "Norway",
+          "1816",
+          "148"
+        ],
+        [
+          "Denmark",
+          "1818",
+          "150"
+        ],
+        [
+          "Belgium",
+          "1850",
+          "182"
+        ],
+        [
+          "Spain",
+          "1856",
+          "188"
+        ],
+        [
+          "Germany",
+          "1876",
+          "208"
+        ],
+        [
+          "Japan",
+          "1882",
+          "214"
+        ],
+        [
+          "Italy",
+          "1893",
+          "225"
+        ],
+        [
+          "Switzerland",
+          "1907",
+          "239"
+        ],
+        [
+          "United States",
+          "1913",
+          "245"
+        ],
+        [
+          "South Africa",
+          "1921",
+          "253"
+        ],
+        [
+          "Mexico",
+          "1925",
+          "257"
+        ],
+        [
+          "Turkey",
+          "1930",
+          "262"
+        ],
+        [
+          "Canada",
+          "1935",
+          "267"
+        ],
+        [
+          "India",
+          "1935",
+          "267"
+        ],
+        [
+          "Argentina",
+          "1935",
+          "267"
+        ],
+        [
+          "Brazil",
+          "1964",
+          "296"
+        ]
+      ],
+      "source": "Author coding from central bank histories in references [1]-[10]"
+    },
+    {
+      "caption": "Table 2. Timing summary for the 20 coded cases",
+      "rows": [
+        [
+          "Measure",
+          "Value"
+        ],
+        [
+          "First case",
+          "Sweden (1668)"
+        ],
+        [
+          "Last case",
+          "Brazil (1964)"
+        ],
+        [
+          "Span (years)",
+          "296"
+        ],
+        [
+          "Median year",
+          "1887.5"
+        ],
+        [
+          "Largest gap",
+          "106 years (England to France)"
+        ],
+        [
+          "Cases by median year",
+          "10 of 20"
+        ]
+      ],
+      "source": "Author calculations from Table 1"
+    }
+  ],
+  "title": "Banks of banks: central bank founding from Sweden to Brazil, 1668-1964"
+}
