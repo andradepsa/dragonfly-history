@@ -1,8 +1,8 @@
 {
   "approved": [
     {
-      "slug": "railway-electrification-first-public-lines-germany-new-zealand-1881-1929",
-      "title": "Copper over the rails: first electric railways, 1881-1925",
+      "slug": "street-lighting-electric-arc-paris-campos-1878-1883",
+      "title": "Arc light over the avenue: electric street lighting, 1878-1883",
       "discipline": "History",
       "bncc": "",
       "article_type": "research",
@@ -10,19 +10,19 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-28T12:00:00Z",
       "published_long": "28 December 2026, 12:00 UTC (GMT)",
-      "abstract": "Objective: This study measures how public railway electrification spread from Germany in 1881 to New Zealand in 1929, and asks why electric traction conquered tramways and tunnels quickly, yet main-line steam survived for generations on the same networks. Method: The analysis codes 15 dated cases, computes lags, gaps and the median year, and reads the sequence against power supply, coal prices, tunnel ventilation, urban land values and the competing standards of direct and alternating current. Results: The span is 48 years and the median year is 1895. The longest interval between successive cases is 11 years, between Norway and Australia, so diffusion arrived in waves rather than as a smooth tide. Evidence from the cases shows that cities and mountain lines electrified first, because smoke, gradients and frequent stops made steam's weaknesses impossible to ignore. Conclusion: The chronology therefore contributes a dated map of public railway electrification, in which the wire followed pain points rather than national prestige. The contribution is original because it separates invention, legal permission, routine use and public acceptance, four moments that celebratory histories often compress into one heroic date. That separation makes comparison possible across borders, regimes, cities and technologies without pretending that every case meant the same thing on the ground.",
+      "abstract": "Objective: This study measures how electric street lighting spread from Paris in 1878 to Campos in 1883, and asks why arc lamps lit famous avenues within five years across three continents, yet most streets stayed with gas for decades. Method: The analysis codes 15 dated cases, computes lags, gaps and the median year, and reads the sequence against gas contracts, municipal finance, lamp technology and the politics of safety, spectacle and night-time order. Results: The span is 5 years and the median year is 1880. The longest interval between successive cases is 1 years, between Wabash and Godalming, so diffusion arrived in waves rather than as a smooth tide. Evidence from the cases shows that the first electric streets were showcases chosen for prestige and crowds, not the districts where darkness was most dangerous. Conclusion: The chronology therefore contributes a dated map of electric street lighting, in which illumination arrived as theatre before it became a universal service. The contribution is original because it separates invention, legal permission, routine use and public acceptance, four moments that celebratory histories often compress into one heroic date. That separation makes comparison possible across borders, regimes, cities and technologies without pretending that every case meant the same thing on the ground.",
       "keywords": [
-        "railway electrification",
-        "electric traction",
-        "tramway history",
-        "transport history",
-        "power systems"
+        "street lighting",
+        "arc lamp",
+        "urban history",
+        "electricity history",
+        "night history"
       ],
-      "code": "KK0KFERw4XNe"
+      "code": "FZB3sLY7QqWQ"
     },
     {
-      "slug": "secret-ballot-adoption-tasmania-france-1856-1913",
-      "title": "Marking in private: adoption of the secret ballot, 1856-1913",
+      "slug": "telegraph-electric-lines-britain-china-1839-1881",
+      "title": "Wires before voices: first electric telegraph lines, 1839-1881",
       "discipline": "History",
       "bncc": "",
       "article_type": "research",
@@ -30,45 +30,27 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-28T12:00:00Z",
       "published_long": "28 December 2026, 12:00 UTC (GMT)",
-      "abstract": "Objective: This study measures how the secret ballot spread from Tasmania in 1856 to France in 1913, and asks why a reform invented in Australian colonies travelled to Britain within sixteen years, yet France needed until 1913 to make secrecy physically secure. Method: The analysis codes 15 dated cases, computes lags, gaps and the median year, and reads the sequence against landlord influence, party organisation, electoral corruption and the design of ballot papers, envelopes and polling booths. Results: The span is 57 years and the median year is 1874. The longest interval between successive cases is 15 years, between Massachusetts and Germany, so diffusion arrived in waves rather than as a smooth tide. Evidence from the cases shows that secrecy succeeded when the state printed the ballot and controlled the room, not merely when a law declared voting free. Conclusion: The chronology therefore contributes a dated map of the secret ballot, in which privacy at the poll is an administrative technology before it is a slogan. The contribution is original because it separates invention, legal permission, routine use and public acceptance, four moments that celebratory histories often compress into one heroic date. That separation makes comparison possible across borders, regimes, cities and technologies without pretending that every case meant the same thing on the ground.",
+      "abstract": "Objective: This study measures how the electric telegraph spread from Britain in 1839 to China in 1881, and asks why messages outran horses within a decade in Europe and America, while some empires waited a generation to trust the wire. Method: The analysis codes 15 dated cases, computes lags, gaps and the median year, and reads the sequence against state monopolies, railway finance, military secrecy and the training of operators who turned clicks into language. Results: The span is 42 years and the median year is 1847. The longest interval between successive cases is 14 years, between Spain and Japan, so diffusion arrived in waves rather than as a smooth tide. Evidence from the cases shows that railways and governments built the first lines for control, and public messaging followed the needs of command. Conclusion: The chronology therefore contributes a dated map of the electric telegraph, in which speed arrived first as an instrument of administration. The contribution is original because it separates invention, legal permission, routine use and public acceptance, four moments that celebratory histories often compress into one heroic date. That separation makes comparison possible across borders, regimes, cities and technologies without pretending that every case meant the same thing on the ground.",
       "keywords": [
-        "secret ballot",
-        "Australian ballot",
-        "electoral reform",
-        "voting history",
-        "democratisation"
+        "electric telegraph",
+        "telecommunications history",
+        "Morse code",
+        "railway signalling",
+        "information history"
       ],
-      "code": "QckrOGoHcTkC"
+      "code": "fYck3Pqnv22H"
     }
   ],
-  "rejected": [
-    {
-      "file": "local-archive-school-partnerships-sources-inquiry-and-classroom-scaffolding.json",
-      "reasons": [
-        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text; broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)",
-        "abstract too similar to published 'napoleonic-code-legal-export-revolution-reform-and-counter-revolution' (abstract similarity 0.64, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: local-archive-school-partnerships-sources-inquiry-and-classroom-scaffolding | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text; broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)\n2. abstract too similar to published 'napoleonic-code-legal-export-revolution-reform-and-counter-revolution' (abstract similarity 0.64, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "lozi-floodplain-cattle-economy-kingdoms-trade-and-material-culture.json",
-      "reasons": [
-        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)",
-        "theme already published or too similar to published 'somali-piracy-maritime-security-history-kingdoms-trade-and-material-culture' title 'Somali piracy maritime security history: kingdoms trade and material culture' (title word overlap 50%/31%, must be under 40%; shared words: ['culture', 'kingdoms', 'material', 'trade']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
-        "abstract too similar to published 'somali-piracy-maritime-security-history-kingdoms-trade-and-material-culture' (abstract similarity 0.74, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: lozi-floodplain-cattle-economy-kingdoms-trade-and-material-culture | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)\n2. theme already published or too similar to published 'somali-piracy-maritime-security-history-kingdoms-trade-and-material-culture' title 'Somali piracy maritime security history: kingdoms trade and material culture' (title word overlap 50%/31%, must be under 40%; shared words: ['culture', 'kingdoms', 'material', 'trade']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n3. abstract too similar to published 'somali-piracy-maritime-security-history-kingdoms-trade-and-material-culture' (abstract similarity 0.74, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 186728,
+  "batch_inbox_bytes": 85778,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-KK0KFERw4XNe",
-    "Dragonfly-QckrOGoHcTkC"
+    "Dragonfly-FZB3sLY7QqWQ",
+    "Dragonfly-fYck3Pqnv22H"
   ]
 }
