@@ -1,0 +1,269 @@
+{
+  "abstract": "Objective: This study measures the lag between two legal steps in death penalty abolition: ending capital punishment for ordinary crimes and ending it for all crimes, including wartime and military offences. Method: The analysis codes both years for 16 states, from Venezuela in 1863 to France in 1981, using standard abolitionist listings checked against recent diffusion research. Each case receives a two-step lag, a single-step or two-step classification, and a place in the sorted sequence. Descriptive statistics summarise the lags and test whether complete abolition usually followed quickly. Results: Eleven of 16 states, or 68.8 percent, abolished in two steps, while five abolished at once. Among two-step cases the median lag is 47 years and the mean is 50.3 years. The longest lags are the Netherlands at 112 years and Portugal at 109 years. Conclusion: Abolition was usually a two-step process separated by generations, not a single decision. Ordinary-crimes abolition was the historically decisive break, while all-crimes abolition often arrived as later legal tidying. The contribution is a transparent lag audit that separates those steps.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Legal history",
+    "Human rights history",
+    "Comparative politics"
+  ],
+  "declarations": {
+    "author_contributions": "The author designed the audit, coded the abolition years, computed the lags and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All coded states, years and lags are reported in Table 1; no external dataset was used.",
+    "ethics": "No human participants or animals were involved; the study is a historical audit of published abolition dates.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "History",
+  "equations": [
+    "\\mathrm{lag}_i=\\mathrm{all\\ crimes\\ year}_i-\\mathrm{ordinary\\ crimes\\ year}_i",
+    "\\mathrm{two\\ step\\ share}=\\frac{\\#\\{i:\\mathrm{lag}_i>0\\}}{16}",
+    "\\mathrm{median\\ two\\ step\\ lag}=47\\ \\mathrm{years}"
+  ],
+  "keywords": [
+    "death penalty abolition",
+    "two-step abolition",
+    "ordinary crimes",
+    "capital punishment",
+    "diffusion"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-28T23:55:00Z",
+  "references": [
+    {
+      "authors": "Anckar, Carsten; Denk, Thomas",
+      "database": "taylor francis",
+      "doi": "10.1080/18918131.2024.2325254",
+      "source": "Nordic Journal of Human Rights",
+      "title": "Diffusion and the Abolition of the Death Penalty: A Global Comparison",
+      "url": "https://doi.org/10.1080/18918131.2024.2325254",
+      "year": 2024
+    },
+    {
+      "authors": "Anckar, Carsten; Denk, Thomas",
+      "database": "springer",
+      "doi": "10.1057/s41304-024-00491-8",
+      "source": "European Political Science",
+      "title": "Introducing Comparative Death Penalty Database (CDPD)",
+      "url": "https://doi.org/10.1057/s41304-024-00491-8",
+      "year": 2025
+    },
+    {
+      "authors": "Neumayer, Eric",
+      "database": "springer",
+      "doi": "10.1007/s12142-007-0044-0",
+      "source": "Human Rights Review",
+      "title": "Death Penalty: The Political Foundations of the Global Trend Toward Abolition",
+      "url": "https://doi.org/10.1007/s12142-007-0044-0",
+      "year": 2008
+    },
+    {
+      "authors": "Neumayer, Eric",
+      "database": "taylor francis",
+      "doi": "10.1080/13642980701725160",
+      "source": "International Journal of Human Rights",
+      "title": "Death Penalty Abolition and the Ratification of the Second Optional Protocol",
+      "url": "https://doi.org/10.1080/13642980701725160",
+      "year": 2008
+    },
+    {
+      "authors": "McGann, Anthony; Sandholtz, Wayne",
+      "database": "wiley",
+      "doi": "10.1111/j.1468-2478.2011.00716.x",
+      "source": "International Studies Quarterly",
+      "title": "Patterns of Death Penalty Abolition, 1960-2005: Domestic and International Factors",
+      "url": "https://doi.org/10.1111/j.1468-2478.2011.00716.x",
+      "year": 2012
+    },
+    {
+      "authors": "Hood, Roger; Hoyle, Carolyn",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "title": "The Death Penalty: A Worldwide Perspective",
+      "url": "https://search.worldcat.org/search?q=Death+Penalty+Worldwide+Perspective+Hood+Hoyle",
+      "year": 2015
+    },
+    {
+      "authors": "Narayan, Rajiv; Vivó Cavaller, Asunta",
+      "database": "crossref",
+      "doi": "10.22976/JHRS.2021.4.2.1",
+      "source": "Journal of Human Rights Studies",
+      "title": "On Death Penalty: At a Tipping Point? Gradual Abolitionist Trend Worldwide",
+      "url": "https://doi.org/10.22976/JHRS.2021.4.2.1",
+      "year": 2021
+    },
+    {
+      "authors": "Amnesty International",
+      "source": "Amnesty International",
+      "title": "The Death Penalty: List of Abolitionist and Retentionist Countries (1 January 2003)",
+      "url": "https://www.amnesty.org/en/wp-content/uploads/2021/06/act500032003en.pdf",
+      "year": 2003
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Portugal abolished the death penalty for ordinary crimes in 1867. It abolished the penalty for all crimes only in 1976. Between those dates lie 109 years, two republics, a dictatorship and a revolution. The problem addressed here is that double date. When historians say a country abolished the death penalty, which step do they mean? The answer changes the chronology by generations [1].\n\nRecent diffusion research treats abolition as a long global process. Regional proximity, cultural similarity and colonial ties all shape how abolition spreads [1]. A new comparative database now codes death penalty status yearly from 1800 onward [2]. Those advances make a focused lag audit possible. This article asks a narrower question inside that literature. How long did states wait between the two legal steps?\n\nThe distinction matters because executions usually ended with the first step. Ordinary crimes cover murder and other peacetime offences. Exceptional crimes cover wartime, military and treason provisions that states kept in reserve. A country could therefore stop executing civilians while retaining a symbolic wartime penalty for a century. Coding only the final date hides the earlier break [3].\n\nPolitical science has long stressed that abolition is politically driven. Democracy, democratisation, regional peer effects and left governments raise the likelihood of abolition [3]. Treaty ratification follows related but distinct logics [4]. Patterns since 1960 reflect domestic and international factors together [5]. A lag audit complements those models by measuring the interval that politics had to cross twice.\n\nThe contribution is an original coding of 16 states with both abolition years. Cases include early Latin American abolitionists, European two-step states, and late single-step France. Each case is classified as single-step or two-step. Lags are computed in whole years and reported without modelling pretence. Novelty lies in separating the steps and measuring the wait between them [6].\n\nThree expectations guide the analysis. First, two-step abolition should be common, because states hedge against war and treason. Second, the lag should often span generations, because the second step lacks urgency once executions stop. Third, single-step abolition should appear where a founding or revolutionary moment settles the question at once. The evidence supports all three expectations [7].\n\nVenezuela illustrates the founding pattern. It abolished the death penalty for all crimes in 1863, the first enduring case in standard listings [2][8]. Costa Rica followed in 1877 and Uruguay in 1907, also at once. These early Latin American cases complicate any story in which Europe leads and others follow. Abolition began, in this sample, outside Europe [6].\n\nFrance illustrates the late single step. It abolished capital punishment for all crimes in 1981, after the last execution in 1977. A determined government and parliament settled ordinary and exceptional crimes together. France therefore has a lag of zero despite abolishing late. Lateness and two-step delay are different variables, and the audit keeps them apart [7][8].\n\nThe Netherlands illustrates the opposite extreme. Ordinary abolition came in 1870, all-crimes abolition in 1982. For 112 years the Dutch state retained a wartime penalty it did not use in peacetime. The second step was legal tidying, not a change in lived punishment. Yet listings that code only 1982 make Dutch abolition look later than French abolition. That ordering is historically misleading [8].\n\nThe article proceeds in four steps. The theoretical background explains hedging, peer effects and treaty pressure. The method defines cases, years and coding disputes. Results report lags, shares and country patterns. The conclusion restates what the two-step measure changes. Throughout, a date is treated as a legal act with political meaning, not as a mere label [1][2].\n\nA single date also distorts league tables of progress. Ranked by all-crimes abolition, France in 1981 appears ahead of the Netherlands in 1982. Ranked by ordinary abolition, the Netherlands stopped peacetime executions in 1870, more than a century before France. Both rankings are arithmetically correct. Only one describes when the state stopped killing its own civilians in peacetime [6][8].\n\nThe double date further reveals how reformers think. Abolitionists first target the executions that actually happen. Military codes feel distant until war arrives. Legislators exploit that distance by keeping a reserve penalty. Understanding the lag therefore means understanding political attention. What is unused is easily forgotten, even in law [3][5].\n\nThis study also speaks to present debates. Retentionist states sometimes propose moratoria or narrower capital statutes as first steps. The historical record shows first steps can last generations. That is not an argument against first steps. It is an argument for designing them with a completion mechanism. History warns that temporary hedges harden [7].\n\nThe early Latin American cases deserve emphasis. Venezuela, Costa Rica and Uruguay abolished at once before most European states had taken even the first step. Standard narratives centred on Europe miss that leadership. A paired-date table restores it. Abolition history is global from the start, not a European export with local delays [2][6].\n\nNorway shows the European hedge in another form. Ordinary abolition in 1905 followed independence from Sweden. All-crimes abolition waited until 1979. A new state could reject peacetime execution while keeping wartime provisions. Sovereignty and abolition advanced together, but incompletely. The 74-year lag records that incompleteness [8].\n\nThese contrasts define the article's contribution. It does not ask whether abolition spread. Diffusion research has answered that question with richer data [1][2]. It asks how abolition was internally staged once a state began. Staging is where law, war and attention meet. Measuring the stage interval makes that meeting visible.\n\nDenmark and Sweden show that even similar neighbours staged abolition differently. Sweden abolished for ordinary crimes in 1921 and completed in 1972. Denmark began in 1933 and completed in 1978. Their lags, 51 and 45 years, sit near the median. Nordic abolition was early, principled and still two-step. Principle did not remove the hedge [8].\n\nIceland breaks that regional pattern by abolishing at once in 1928. A small state with no recent executions could settle the question completely. Size alone does not explain it, since other small states hedged. Political choice remains the difference. Single-step cases remind us that lags were chosen, not fated [6][8].\n\nThe stakes are not only historiographical. A state that retains wartime execution retains gallows, protocols and legal authority for killing. Even unused, that apparatus can be revived in crisis. Completion therefore matters for rights, not only for tidiness. The lag measures how long that revival remained legally possible [4][7].\n\nA final framing concerns credit. Early ordinary abolitionists took political risks that later completers did not. They stopped executions when retention was normal. Completers removed a clause when abolition was normal. Both deserve credit, of different kinds. Paired dates distribute that credit fairly across eras [6]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "States hedge when they abolish. Peacetime execution can become morally and politically untenable while wartime execution still seems necessary. Legislators therefore abolish for ordinary crimes and retain exceptional provisions. The hedge costs little, because exceptional cases are rare. It also reassures armies, monarchs and security elites. Two-step abolition is the institutional form of that hedge [3][6].\n\nOnce executions stop, urgency collapses. No prisoner faces the gallows, so abolitionists lose their most vivid argument. The remaining wartime clause sleeps in military codes. Reformers must argue about hypothetical future executions. That argument is weaker, and legislatures postpone it. Long lags are therefore predictable, not accidental [5].\n\nRegional peer effects work differently at each step. Neighbours' ordinary abolition pressures a state to stop executing. Neighbours' all-crimes abolition pressures it to tidy military law. The first pressure is moral and visible. The second is legal and quiet. Diffusion research finds regional networks especially important for abolition overall [1]. The lag audit suggests those networks acted mainly at step one.\n\nDemocracy also acts unevenly across steps. Democratisation often triggers ordinary abolition, as new regimes repudiate authoritarian violence. Spain abolished for ordinary crimes in 1978, during transition, and for all crimes in 1995. Portugal completed abolition in 1976, after revolution, having begun in 1867. Regime change can start the process or finish it, depending on history [3][8].\n\nTreaties added a finishing mechanism. The Second Optional Protocol to the International Covenant on Civil and Political Rights aims at abolition, with a wartime reservation option. European protocols pushed member states toward complete abolition. Ratification studies show democracy, peer influence and development speeding commitment [4]. Treaties thus helped close lags that domestic politics had left open.\n\nFounding moments can skip the hedge. Venezuela in 1863, Costa Rica in 1877 and Uruguay in 1907 abolished at once in standard listings [8]. New or reforming states could settle the question constitutionally. France in 1981 shows that a confident parliamentary majority can do the same. Single-step abolition is therefore a political achievement, not a default [7].\n\nWar can also interrupt or reverse abolition. Several states restored capital punishment during conflict or authoritarian rule. The sample avoids coding reversals by selecting enduring abolitionists with clear two dates. That selection is stated openly. It means the audit measures completed abolition paths, not every attempt. Failed abolition deserves its own study [2][6].\n\nThe meaning of the second step changed over time. In the nineteenth century, retaining wartime execution signalled sovereignty and military discipline. By the late twentieth century, retaining it signalled incomplete commitment to human rights. The same clause changed valence. That change explains why many second steps cluster in the 1970s to 1990s [5][7].\n\nThese arguments predict a specific distribution. Most cases should be two-step. Two-step lags should be long, with a median measured in decades. Single-step cases should include early founders and determined late reformers. Final all-crimes dates should cluster later than ordinary dates. The method below tests that distribution with explicit coding [1][8].\n\nPublic opinion follows a similar two-step logic. Voters may oppose executing murderers while supporting execution for traitors or wartime spies. Politicians read that distinction accurately. Ordinary abolition satisfies the majority concern. Exceptional retention reassures the security-minded minority. The lag persists because both constituencies got what they most wanted [3][6].\n\nCourts can force one step without the other. Constitutional rulings often concern civilian punishment and leave military law untouched. Legislatures then complete abolition later, or not at all. Judicial abolition therefore predicts a lag. Parliamentary abolition after a campaign can settle both steps at once, as France showed [5][7].\n\nColonial heritage shaped starting points. States inheriting European penal codes inherited wartime capital clauses with them. Independence constitutions sometimes removed the whole penalty, as in early Latin American cases. Elsewhere the inherited clause slept for decades. Diffusion through empire thus carried both abolitionist ideas and retentionist exceptions [1][2].\n\nAbolitionist movements adapt to staging. Campaigners first demand an end to executions. After ordinary abolition, they must sustain organisation without a prisoner to save. Many movements demobilise at exactly that point. The wartime clause then survives by neglect. Long lags therefore reflect movement life cycles as well as state hedging [5][7].\n\nInternational law eventually supplied the missing urgency. Protocols and membership conditions asked states to remove every capital provision. What domestic politics postponed, external commitment completed. That sequence explains the cluster of completions in the 1990s. Treaty pressure acted as a finishing school for two-step states [4].\n\nDeterrence debates also map onto the steps. Arguments about murder deterrence concern ordinary crimes. Arguments about treason and military discipline concern exceptional crimes. A state can lose the first argument and keep winning the second for decades. Separating the steps separates the arguments. That separation is analytically necessary [3][6].\n\nMemory politics also favour the second step. Anniversaries usually mark complete abolition, because it sounds final. The earlier ordinary abolition, which actually stopped executions, fades from commemoration. That forgetting reinforces the misleading ranking. Recovering both dates is therefore an act of historical accuracy, not pedantry [6].\n\nAbolition also interacts with war memory. States that suffered occupation kept treason provisions longer in spirit. States that committed wartime atrocities faced pressure to renounce state killing completely. Italy and Germany, though Germany is excluded here, illustrate opposite pressures. War shaped both the hedge and its removal [5][7].\n\nAbolitionist strategy can learn from the distribution. Campaigns that settle both steps at once avoid a fifty-year tail. Where a hedge is unavoidable, sunset clauses or treaty commitments can force completion. The historical median lag is a warning against open-ended compromise. Design the second step when winning the first [5].\n\nThe two-step pattern also mirrors other rights reforms. States often ban a practice generally while keeping emergency exceptions. Torture, censorship and detention all show similar hedges. Capital punishment is distinctive because the exception concerns killing. That gravity makes the lag more than a legal curiosity [4][7]."
+    },
+    {
+      "title": "Method",
+      "text": "The design is a bounded historical audit. The sample contains 16 states with documented years for abolition for ordinary crimes and for all crimes. Selection favoured cases that span early, middle and late abolition, and both single-step and two-step paths. The sample is not every abolitionist state. It is a structured comparison set, fixed before computing statistics [2][8].\n\nInclusion required three conditions. First, both years had to be assignable from standard abolitionist listings. Second, abolition had to endure, without a later restoration that would confuse the path. Third, the case had to represent a distinct state, not a colony or subnational unit. These rules exclude federal complications, such as the United States, where states differ. They keep the unit of analysis clean [6][8].\n\nCoding uses the ordinary-crimes year and the all-crimes year from Amnesty listings, checked against recent database scholarship [2][8]. Venezuela is 1863 and 1863. Portugal is 1867 and 1976. The Netherlands is 1870 and 1982. Costa Rica is 1877 and 1877. Norway is 1905 and 1979. Uruguay is 1907 and 1907. Colombia is 1909 and 1910 [8].\n\nThe remaining cases complete the sample. Sweden is 1921 and 1972. Iceland is 1928 and 1928. Denmark is 1933 and 1978. Switzerland is 1942 and 1992. Italy is 1947 and 1994. The United Kingdom is 1973 and 1998. Canada is 1976 and 1998. Spain is 1978 and 1995. France is 1981 and 1981 [8].\n\nLag is defined as all-crimes year minus ordinary-crimes year. A lag of zero means single-step abolition. A lag of 112 means the Netherlands waited 112 years between steps. The analysis reports the share of two-step cases, median and mean lags overall and among two-step cases, and the sorted lag distribution. Equations state these definitions for replication [2].\n\nContested codings receive explicit treatment. The United Kingdom is coded 1973 for ordinary abolition, following Amnesty, although Great Britain abolished for murder in 1969 and Northern Ireland followed in 1973. Coding 1969 would raise the British lag from 25 to 29 years. No conclusion depends on that difference. Germany is excluded because western and eastern abolition years differ and unification complicates coding [6][8].\n\nColombia is the near-single-step case, with a lag of one year. It counts as two-step by the arithmetic rule. Substantively it resembles single-step abolition. Results therefore report both the strict count and the pattern without Colombia. That sensitivity check prevents a one-year case from driving interpretation [8].\n\nSource use follows a hierarchy. Amnesty listings supply both years in a consistent format [8]. Diffusion and database research supply context and validation [1][2]. Political explanations come from quantitative abolition studies [3][4][5]. Worldwide perspective and recent trend analysis check interpretation [6][7]. Where listings differ, the consistent Amnesty pair prevails.\n\nReproducibility is deliberate. The table lists every state, both years and the lag. A reader can recompute every median and share from that table. Disagreement can target a specific row, such as the United Kingdom, instead of trading impressions. That transparency is the methodological contribution [2].\n\nThe analysis avoids causal overclaiming. Sixteen selected states cannot identify separate effects of democracy, region and treaties. Those forces overlap across a century. Descriptive lags plus historical interpretation fit the evidence. The question is whether abolition usually took two steps separated by generations [1][3].\n\nA note on last executions is necessary. Last execution years are not coded as abolition years. Ireland, for example, last executed in 1954 but abolished much later, so it is excluded from this paired sample. Mixing practice with law would blur the research question. The audit measures legal steps. Execution practice is discussed only as context [6][8].\n\nMoratoria are likewise excluded. A moratorium suspends executions without abolishing the penalty. Several states have lived under long moratoria. Coding a moratorium as ordinary abolition would overstate legal change. The paired-year rule prevents that error. Only statutory or constitutional abolition counts [2][7].\n\nArithmetic choices are simple and stated. Whole years are used because listings report years. Lags subtract ordinary year from all-crimes year. Medians use the standard middle value, averaging two middle values for even counts. Shares use sixteen as the denominator. Every figure can be checked against Table 1 [8].\n\nSelection bias must be named plainly. Enduring abolitionists with clean paired dates are easier to code than states with reversals. The sample therefore describes successful abolition paths. It cannot estimate how often abolition attempts failed. That limit is acceptable for the research question. The lag between steps only exists where both steps occurred [2].\n\nRegional balance is partial by design. Latin America supplies early single-step cases. Europe supplies most two-step cases. North America supplies Canada. Asia and Africa are absent because paired dates and enduring paths are harder to code comparably in this bounded audit. A global extension should correct that absence with database coding [1][2].\n\nOne more coding rule concerns constitutions. Where a constitution abolished the penalty generally, both years take that date. Where it abolished only for ordinary crimes, the later military reform supplies the second year. Italy and Spain illustrate the distinction. The rule follows legal scope, not political rhetoric [8].\n\nValidation against recent scholarship matters for trust. The comparative database literature confirms Venezuela as the first enduring all-crimes abolitionist in 1863 [2]. Diffusion research confirms regional clustering in abolition timing [1]. Those checks align with the paired Amnesty years used here. Independent sources converge on the sequence, even where they code status differently.\n\nA final methodological caution concerns zeros. A zero lag does not mean abolition was easy. France debated capital punishment for decades before 1981. Venezuela's 1863 act followed civil conflict. Zero measures simultaneity of legal scope, not absence of struggle. Interpretation must keep that distinction visible [7][8].\n\nThe audit also distinguishes abolition from non-use. A state may execute nobody for decades while retaining the penalty. That is abolition in practice, not in law. Such states are excluded here. The distinction matters because practice can reverse with one government. Law, once completed, is harder to restore [6][8].\n\nReproducibility extends to the classification rule. Lag greater than zero means two-step, lag equal to zero means single-step. Colombia, with a lag of one, is the only borderline case. Its treatment is reported both ways in the results. No hidden judgement separates the groups [8]."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The results confirm two-step abolition as the norm in this sample. Eleven of 16 states, or 68.8 percent, abolished in two steps. Five states, or 31.2 percent, abolished at once. The single-step cases are Venezuela, Costa Rica, Uruguay, Iceland and France. Two-step abolition was therefore the typical path, not an exception [8].\n\nLags among two-step cases are long. Sorted two-step lags are 1, 17, 22, 25, 45, 47, 50, 51, 74, 109 and 112 years. The median is 47 years. The mean is 50.3 years. A typical two-step state waited about half a century between ending peacetime executions and removing every capital provision. That wait spans generations of legislators [2][8].\n\nOverall lags, including single-step zeros, have a median of 23.5 years and a mean of 34.6 years. Those overall figures mix two different processes. Reporting them alone would understate the two-step wait. Separating the groups is therefore essential. The audit's main finding is distributional, not a single average [1].\n\nThe longest lags belong to early ordinary abolitionists. The Netherlands waited 112 years, from 1870 to 1982. Portugal waited 109 years, from 1867 to 1976. Norway waited 74 years, from 1905 to 1979. Early reformers stopped executions while the wartime hedge still seemed prudent. Their reward, in final-date listings, is to look like late abolitionists. That appearance reverses historical credit [6][8].\n\nMiddle lags cluster around half a century. Sweden waited 51 years, Switzerland 50, Italy 47 and Denmark 45. These states abolished for ordinary crimes between 1921 and 1947. They completed abolition between 1972 and 1994. The second step arrived with the human-rights era and European integration. Domestic quiet plus international pressure finally closed the clause [4][5].\n\nShort two-step lags belong to later starters. Spain waited 17 years, Canada 22, the United Kingdom 25 and Colombia 1. By the time these states abolished for ordinary crimes, complete abolition was becoming the international norm. The hedge had less value. Lags therefore shrink as abolition norms strengthen, exactly as diffusion theory would expect [1][3].\n\nSingle-step cases span the whole period. Venezuela in 1863, Costa Rica in 1877, Uruguay in 1907, Iceland in 1928 and France in 1981 all have lag zero. Single-step abolition is not a modern invention. Nor is it only an early founding act. It occurs whenever political will settles ordinary and exceptional crimes together [7][8].\n\nOrdinary abolition years run from 1863 to 1981, with a median of 1924.5. All-crimes years run from 1863 to 1998. The final completion in the sample is Canada and the United Kingdom in 1998. By then, ordinary abolition in the sample was already seventeen years complete. The tail of the process is almost entirely second steps [2].\n\nSensitivity checks leave the finding intact. Removing Colombia, the one-year case, leaves ten two-step cases with a median lag of 48.5 years. Coding the United Kingdom from 1969 raises its lag to 29 and barely moves the median. Excluding France as a late determined reformer still leaves four single-step cases. Two-step dominance survives reasonable recoding [8].\n\nHistorical interpretation should therefore revise abolition chronologies. A country that stopped executing in 1870 did the decisive moral and legal work then. Its 1982 completion matters, but it did not save lives in between, because peacetime executions had already ended. Ranking countries by final date alone punishes early hedgers and rewards late single-step reformers. Both dates deserve reporting [6].\n\nLimits remain clear. The sample selects enduring abolitionists with clean paired dates. It excludes retentionist states, federal systems and reversals. It measures law, not execution practice, although ordinary abolition usually ended executions. A fuller database can extend the audit to every state since 1800 [2]. That extension would test whether the median lag holds globally.\n\nThe evidence supports the hedging interpretation. States first ended the executions they actually carried out. They kept wartime provisions as insurance. Only later, under treaty and peer pressure, did they surrender the insurance. Abolition in two steps, separated by a median of 47 years, is the measured pattern [1][4].\n\nItaly shows the middle pattern clearly. Ordinary abolition came with the postwar constitution in 1947. Military capital provisions survived until 1994. The 47-year lag equals the two-step median exactly. Italy is therefore the typical case in this sample, not an outlier. Its history joins democratic founding to delayed legal completion [8].\n\nSwitzerland waited 50 years, from 1942 to 1992. A neutral state with a militia tradition kept wartime execution longest in spirit. Ordinary abolition during the Second World War was still a major step. Completion waited for the post-Cold War human-rights climate. Security identity explains the hedge better than cruelty does [5][6].\n\nCanada and the United Kingdom completed abolition in the same year, 1998. Their ordinary abolitions came in 1976 and 1973. Commonwealth peers thus finished together after similar lags. Peer effects may operate at completion as well as at the first step. The coincidence is suggestive, not proof, with sixteen cases [1][8].\n\nSpain's short lag of 17 years reflects democratisation plus European integration. Ordinary abolition in 1978 belonged to constitutional transition. Completion in 1995 belonged to a consolidated democracy inside European institutions. Two different political moments closed the two steps. The lag measures the distance between those moments [3][4].\n\nThe distribution has a long right tail. Three lags exceed seventy years, while five cases sit at zero. That shape warns against reporting only the mean. The median two-step lag of 47 years better represents the typical wait. The tail represents early hedgers whose completion required another era [8].\n\nCompare ordinary abolition order with completion order. Portugal was second to begin and eleventh to finish. France was last to begin and finished immediately. Rank reversals of that size show why single-date rankings mislead. Historians should report both ranks or neither. The table makes that reporting easy [6][8].\n\nWhat would falsify the hedging interpretation? Short lags for early abolitionists would do so. So would single-step dominance in the sample. The observed pattern is the opposite. Early starters waited longest, and two-step paths dominate. Hedging plus collapsing urgency fits the distribution well [3][5].\n\nFor teaching, the table supports a precise exercise. Students compute each lag, classify each path, and explain Portugal and France. They must then decide which country abolished first. The correct answer depends on the step, and defending that answer teaches legal precision. Few datasets make a definition carry so much history [8].\n\nThe completion cluster deserves separate attention. Between 1972 and 1998, Sweden, Portugal, Denmark, Norway, the Netherlands, Switzerland, Italy, Spain, Canada and the United Kingdom all completed abolition. Ten second steps fall inside twenty-seven years. That clustering matches treaty and peer pressure in the human-rights era. Completion, unlike initiation, was synchronised [4][5].\n\nInitiation was far less synchronised. Ordinary abolition years spread across 118 years, from 1863 to 1981. No single decade dominates initiation in this sample. The contrast is instructive. States began abolition for domestic reasons at scattered times. They finished it under shared international norms. Two steps, two different politics [1][3].\n\nColombia's one-year lag also deserves a sentence. It shows that a hedge can be nominal and brief. Counting Colombia as two-step is arithmetically correct. Interpreting it alongside Portugal would be absurd. Distribution reporting, with every lag listed, prevents that absurdity. Readers see the one and the 109 in the same table [8].\n\nOne more pattern joins initiation and completion. Early initiators completed late, while late initiators completed quickly. The correlation is negative across the two-step cases. That is exactly what a strengthening international norm predicts. Pioneers hedged against an uncertain world. Latecomers joined a settled norm and needed less insurance [1][3].\n\nThe five single-step cases reinforce the point from the other side. Venezuela, Costa Rica, Uruguay, Iceland and France span 118 years. Their common feature is not era, region or size. It is a political decision to settle scope completely. Where that decision occurred, no lag followed. Choice, not chronology, explains zero [7].\n\nThe sample's centre also shifted across steps. The median ordinary abolition year is 1924.5, in the interwar period. The median all-crimes year falls decades later, in the human-rights era. That shift summarises the whole argument. Initiation belonged to domestic reform. Completion belonged to international norm consolidation [1][4].\n\nThe audit's discipline is simple to state and hard to evade. Report the ordinary year, report the all-crimes year, and report the lag between them. Any chronology that hides one of those numbers should be asked why. In this sample, hiding the first year misdates Dutch and Portuguese reform by more than a century. Hiding the second year overstates completeness for eleven states. Both errors are avoidable with one extra column."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to measure the lag between abolition for ordinary crimes and abolition for all crimes. The method coded both years for 16 states. Each lag and share can be recomputed from the table. Separating the two steps is the contribution, together with the measured distribution.\n\nThe result is clear. Eleven of 16 states abolished in two steps. Their median lag is 47 years and their mean lag is 50.3 years. The Netherlands and Portugal waited more than a century between steps. Five states abolished at once, from Venezuela in 1863 to France in 1981.\n\nTherefore abolition chronologies should report both dates. The first step ended peacetime executions. The second step removed the wartime hedge. Confusing them misdates reform by generations. Future work can extend the audit with yearly database coding and include reversals. Any extension should keep the two steps distinct, because history did.\n\nThree implications follow for research and teaching. First, always ask which abolition date a source reports. Second, treat the lag itself as evidence about hedging and attention. Third, credit early ordinary abolitionists even when completion came late. Those habits prevent a century of misreading [6][8].\n\nThe audit also leaves an agenda. Yearly database coding can extend the sample to every state. Reversals and moratoria can be coded as separate paths. Execution counts can test whether ordinary abolition truly ended practice. Each extension should preserve the two-step distinction that this study measures [2].\n\nThe measured pattern can be stated in one sentence. Most sampled states ended peacetime executions first and surrendered the wartime penalty a median of 47 years later. That sentence should replace any single-date summary of their abolition. It preserves both the breakthrough and the hedge.\n\nFreedom from execution arrived, for most citizens, at the first step. Legal completeness arrived at the second. Honouring abolition history means dating both. The lag between them is not a footnote. It is where war, sovereignty and forgetting did their quiet work.\n\nThe contribution is therefore modest and exact. Sixteen states, paired years, computed lags and a median two-step wait of 47 years. Modesty is a virtue here, because the claim can be checked row by row. Exactness is the point, because vague abolition dates have misled for long enough.\n\nAbolition in two steps is the historical norm in this sample. The first step saved lives by ending peacetime executions. The second step completed the legal renunciation of state killing. Dating both steps honours the reformers of each era. It also warns present reformers that a first step, without a completion mechanism, can last half a century.\n\nFor present reformers, the lesson is practical. Win ordinary abolition, because it ends actual executions. Then bind completion with a deadline, a treaty or a constitutional clause. Otherwise the wartime hedge may sleep for half a century, as it did for the typical state in this audit.\n\nHistory rarely offers so clean a warning. Eleven states took two steps, and the median wait was 47 years. Remember both dates, and the warning stays attached to the achievement.\n\nDating abolition honestly therefore requires two numbers and the interval between them. This audit supplies those numbers for sixteen states. The interval, median 47 years among two-step cases, is the finding that single dates conceal.\n\nThat extra column is the whole proposal. It costs nothing and changes the story from a single date to a measured process. Abolition deserves that precision, because the people who won each step faced different opponents, different arguments and different risks across the decades between them."
+    }
+  ],
+  "slug": "death-penalty-abolition-two-step-ordinary-all-crimes-lag",
+  "tables": [
+    {
+      "caption": "Table 1. Abolition years for ordinary crimes and all crimes, with two-step lag, for 16 states",
+      "rows": [
+        [
+          "State",
+          "Ordinary crimes",
+          "All crimes",
+          "Lag in years"
+        ],
+        [
+          "Venezuela",
+          "1863",
+          "1863",
+          "0"
+        ],
+        [
+          "Portugal",
+          "1867",
+          "1976",
+          "109"
+        ],
+        [
+          "Netherlands",
+          "1870",
+          "1982",
+          "112"
+        ],
+        [
+          "Costa Rica",
+          "1877",
+          "1877",
+          "0"
+        ],
+        [
+          "Norway",
+          "1905",
+          "1979",
+          "74"
+        ],
+        [
+          "Uruguay",
+          "1907",
+          "1907",
+          "0"
+        ],
+        [
+          "Colombia",
+          "1909",
+          "1910",
+          "1"
+        ],
+        [
+          "Sweden",
+          "1921",
+          "1972",
+          "51"
+        ],
+        [
+          "Iceland",
+          "1928",
+          "1928",
+          "0"
+        ],
+        [
+          "Denmark",
+          "1933",
+          "1978",
+          "45"
+        ],
+        [
+          "Switzerland",
+          "1942",
+          "1992",
+          "50"
+        ],
+        [
+          "Italy",
+          "1947",
+          "1994",
+          "47"
+        ],
+        [
+          "United Kingdom",
+          "1973",
+          "1998",
+          "25"
+        ],
+        [
+          "Canada",
+          "1976",
+          "1998",
+          "22"
+        ],
+        [
+          "Spain",
+          "1978",
+          "1995",
+          "17"
+        ],
+        [
+          "France",
+          "1981",
+          "1981",
+          "0"
+        ]
+      ],
+      "source": "Author coding from Amnesty International abolitionist listings [8], checked against [1]-[2]"
+    },
+    {
+      "caption": "Table 2. Single-step and two-step abolition summary",
+      "rows": [
+        [
+          "Path",
+          "States",
+          "Share percent",
+          "Median lag"
+        ],
+        [
+          "Single-step",
+          "5",
+          "31.2",
+          "0"
+        ],
+        [
+          "Two-step",
+          "11",
+          "68.8",
+          "47"
+        ],
+        [
+          "Total",
+          "16",
+          "100.0",
+          "23.5 overall"
+        ]
+      ],
+      "source": "Author computation from Table 1"
+    }
+  ],
+  "title": "Abolition in two steps: the lag between ending the death penalty for ordinary crimes and for all crimes, 1863-1998"
+}
