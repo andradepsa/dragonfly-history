@@ -1,0 +1,285 @@
+{
+  "abstract": "Objective: This study measures how bans on all corporal punishment of children, including in the home, spread from Sweden in 1979 to Japan in 2020, and asks why a reform with strong health evidence remains incomplete. Method: The analysis codes the year of explicit legal prohibition in 22 states, computes lags, gaps and the median year, and reads the sequence against the Convention on the Rights of the Child and research on physical punishment outcomes. Results: The span is 41 years and the median year is 2001.5. Only four states had banned corporal punishment when the Convention was adopted in 1989, eighteen had done so by 2007, and a seven-year gap separates Portugal, Spain, the Netherlands and New Zealand in 2007 from Brazil in 2014. Conclusion: The evidence shows slow, norm-led diffusion. Bans followed children's-rights law and changing attitudes rather than crisis, and most of the world still permits parental corporal punishment. This original timing audit contributes a chronology separating school bans, which came earlier, from full prohibition including the home.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Childhood history",
+    "Legal history",
+    "Social policy"
+  ],
+  "declarations": {
+    "author_contributions": "The author designed the audit, coded the cases, computed the statistics and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All coded states, years and lags are reported in Table 1; no external dataset was used.",
+    "ethics": "No human participants were involved; the study is a historical audit of published child-protection legislation.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "History",
+  "equations": [
+    "\\mathrm{lag}_i=\\mathrm{ban\\ year}_i-1979",
+    "\\mathrm{gap}_i=\\mathrm{year}_{i+1}-\\mathrm{year}_i",
+    "\\mathrm{share\\ by\\ year}\\ Y=\\frac{\\#\\{i:\\mathrm{year}_i\\le Y\\}}{22}"
+  ],
+  "keywords": [
+    "corporal punishment",
+    "children's rights",
+    "physical punishment",
+    "legal prohibition",
+    "parenting"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T01:30:00Z",
+  "references": [
+    {
+      "authors": "Gershoff, Elizabeth Thompson",
+      "database": "crossref",
+      "doi": "10.1037/0033-2909.128.4.539",
+      "source": "Psychological Bulletin",
+      "title": "Corporal punishment by parents and associated child behaviors and experiences: A meta-analytic and theoretical review",
+      "url": "https://doi.org/10.1037/0033-2909.128.4.539",
+      "year": 2002
+    },
+    {
+      "authors": "Gershoff, Elizabeth T.; Durrant, Joan E.",
+      "database": "crossref",
+      "doi": "10.1037/0000162-016",
+      "source": "Ending the physical punishment of children: A guide for clinicians and practitioners",
+      "title": "Legal prohibitions of physical punishment",
+      "url": "https://doi.org/10.1037/0000162-016",
+      "year": 2020
+    },
+    {
+      "authors": "Hassall, Ian",
+      "database": "crossref",
+      "doi": "10.1163/9789004355972_009",
+      "source": "Corporal Punishment of Children",
+      "title": "New Zealand's Landmark Law Change to Prohibit Corporal Punishment of Children",
+      "url": "https://doi.org/10.1163/9789004355972_009",
+      "year": 2018
+    },
+    {
+      "authors": "Elgar, Frank J.; Donnelly, Peter D.; Michaelson, Valerie; Gariepy, Genevieve; Riehm, Kira E.",
+      "database": "crossref",
+      "doi": "10.1136/bmjopen-2018-021616",
+      "source": "BMJ Open",
+      "title": "Corporal punishment bans and physical fighting in adolescents: an ecological study of 88 countries",
+      "url": "https://doi.org/10.1136/bmjopen-2018-021616",
+      "year": 2018
+    },
+    {
+      "authors": "Cramm, Laura; Elgar, Frank J.; Pickett, William",
+      "database": "elsevier",
+      "doi": "10.1016/j.chiabu.2023.106022",
+      "source": "Child Abuse & Neglect",
+      "title": "Corporal punishment bans and adolescent suicide rates: An international ecological study",
+      "url": "https://doi.org/10.1016/j.chiabu.2023.106022",
+      "year": 2023
+    },
+    {
+      "authors": "Gershoff, Elizabeth T.; Lee, Shawna J.; Durrant, Joan E.",
+      "database": "elsevier",
+      "doi": "10.1016/j.chiabu.2017.01.017",
+      "source": "Child Abuse & Neglect",
+      "title": "Promising intervention strategies to reduce parents' use of physical punishment",
+      "url": "https://doi.org/10.1016/j.chiabu.2017.01.017",
+      "year": 2017
+    },
+    {
+      "authors": "Lansford, Jennifer E.; Chang, Lei; Dodge, Kenneth A.; Malone, Patrick S.; Oburu, Paul",
+      "database": "wiley",
+      "doi": "10.1111/j.1467-8624.2005.00847.x",
+      "source": "Child Development",
+      "title": "Physical Discipline and Children's Adjustment: Cultural Normativeness as a Moderator",
+      "url": "https://doi.org/10.1111/j.1467-8624.2005.00847.x",
+      "year": 2005
+    },
+    {
+      "authors": "Grogan-Kaylor, Andrew",
+      "database": "sage journals",
+      "doi": "10.1177/1077559505277803",
+      "source": "Child Maltreatment",
+      "title": "Corporal Punishment and the Growth Trajectory of Children's Antisocial Behavior",
+      "url": "https://doi.org/10.1177/1077559505277803",
+      "year": 2005
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "On 1 July 1979 Sweden amended its Parenthood and Guardianship Code to state that children may not be subjected to corporal punishment or other humiliating treatment. It was the world's first explicit ban on all corporal punishment of children, including by parents in the home. In 2020 Japan's revised child-abuse prevention law prohibited corporal punishment by parents and guardians, making Japan one of the latest large states in this sample to cross the threshold. Between those dates lie 41 years and a still-unfinished global reform.\n\nThe question is why prohibition spread so slowly when research evidence accumulated against physical punishment. Gershoff's meta-analytic review in 2002 found corporal punishment associated with increased aggression, antisocial behaviour and mental-health problems, with no evidence of long-term benefit [1]. Later reviews strengthened that conclusion. Yet most states still permit parents to hit children within limits, even where hitting an adult would be assault. The timing therefore maps the boundary between children's rights and parental authority, a boundary that law defended long after schools abandoned the cane.\n\nSchool corporal punishment fell earlier in many places. Sweden banned it in schools in 1958, Finland in 1914, and much of Europe followed during the twentieth century. The home proved harder. Parents claimed a right to discipline, religious and cultural traditions endorsed physical correction, and legislators feared criminalising ordinary families. Gershoff and Durrant's account of legal prohibitions stresses that bans aim less at prosecuting parents than at setting a standard and enabling early support [2]. That distinction, between norm-setting and punishment of parents, was central to every successful campaign.\n\nFinland followed Sweden in 1983, Norway in 1987 and Austria in 1989. Those four were the only full prohibitions in the world when the United Nations Convention on the Rights of the Child was adopted in 1989. The Convention required protection from all forms of physical or mental violence, and its monitoring committee later interpreted that to require prohibition of corporal punishment. A treaty norm thus arrived after the pioneers, as with smoke-free laws, and gave later campaigners an authoritative argument. Adoption accelerated in the 1990s and 2000s, but never became universal.\n\nCyprus in 1994, Denmark in 1997, Latvia in 1998 and Croatia in 1999 form the next cluster. Bulgaria, Germany and Israel all acted in 2000. Germany's reform gave children a right to a non-violent upbringing, after long debate about parental discipline and the legacy of authoritarian child-rearing. Israel's Supreme Court and legislature moved against corporal punishment in the same period. By the end of 2000, eleven of the twenty-two sample states had banned the practice. The median year, 2001.5, sits just after that cluster.\n\nIceland in 2003, Ukraine in 2004 and Greece in 2006 continued the sequence. Then 2007 produced four adoptions in this sample: the Netherlands, New Zealand, Spain and Portugal. New Zealand's reform, removing the legal defence for force used to correct a child, followed a fierce public debate and a later referendum that campaigners for the old law won in wording but parliament did not reverse. Hassall's account calls it a landmark law change precisely because it survived that backlash [3]. The 2007 cluster marks the high point of norm-led diffusion in the sample.\n\nAfter 2007 the sequence pauses for seven years, the largest gap in Table 1, until Brazil in 2014. Brazil's law, nicknamed the Menino Bernardo law after a murdered child, prohibited physical punishment and cruel or degrading treatment in upbringing. Ireland followed in 2015 by removing the reasonable chastisement defence. France legislated in 2019, requiring mayors at civil weddings to remind couples that violence against children is unlawful. Japan followed in 2020. The tail thus includes large states where debate was long and cultural resistance strong.\n\nAttitudes changed alongside law, but unevenly. In Sweden, adult support for corporal punishment fell from a majority in the 1960s to a small minority by the 2000s, as the ban, parenting support and generational change reinforced each other. Elsewhere, majorities still endorse smacking even where schools prohibit it. Elgar and colleagues found that countries with bans had lower rates of adolescent physical fighting in an ecological study of 88 countries [4]. Cramm and colleagues later reported associations between bans and adolescent suicide rates that require careful interpretation [5]. Law, norms and outcomes move together, but causation is contested.\n\nThis study contributes a timing audit of full prohibition in 22 states. It does not measure prevalence of hitting, which surveys track imperfectly, and it does not claim that a ban alone ends violence against children. Its contribution is chronological: to separate school bans from home bans, to date the explicit threshold, and to show clustering after the Convention on the Rights of the Child. That chronology helps explain why a reform supported by health evidence remains a minority practice worldwide, adopted by roughly seventy states and rejected or ignored by the rest.\n\nA scope note is essential. Full prohibition here means an explicit legal ban on corporal punishment in all settings, including the home, without a parental defence of reasonable punishment. Partial bans in schools, care settings or penal systems do not count, however important they are. That strict rule is why some states with early school bans appear late or not at all. The threshold studied is equality of legal protection: a child may not be hit in circumstances where hitting an adult would be unlawful.\n\nThe human stake is ordinary and daily. Corporal punishment is not only severe abuse; it is smacking, slapping and hitting with objects, often by loving parents who were hit themselves. Bans therefore ask families to change habits transmitted across generations. Gershoff, Lee and Durrant's review of intervention strategies stresses support for positive discipline alongside legal change [6]. A date in Table 1 marks when the state withdrew legal permission. Whether parents received help to parent differently decided how much practice followed law.\n\nReligion and culture are often invoked to explain delay, but the chronology complicates that claim. Catholic Spain, Portugal, France, Ireland and Brazil all legislated; Orthodox Greece, Bulgaria and Ukraine legislated; Jewish-majority Israel legislated; Japan legislated after debate about discipline and abuse deaths. States that have not legislated include wealthy democracies such as the United States, Canada, Australia and the United Kingdom as a whole, although Scotland and Wales have banned physical punishment. Culture matters, but institutions and campaigns decide when cultural change becomes law.\n\nChildren's ombudsmen and universal services formed part of the pioneer context. Sweden created a children's ombudsman in 1993, after the ban, but the idea of the child as a citizen with independent interests was already present in family law. Parenting support, preschool provision and health visiting gave parents alternatives to physical discipline. Prohibition therefore arrived inside a service state, not as an isolated command. Later adopters without those services faced a harder task: withdrawing legal permission while offering little help to families under stress.\n\nPublic debate often turned on a single image: a parent prosecuted for a smack. Campaigners answered that bans in civil law do not create such prosecutions, and that serious assault was already illegal. Opponents answered that removing the defence would invite state intrusion into ordinary family life. That exchange, repeated from New Zealand to France, shows why legal design and communication mattered as much as evidence. A ban framed as protection and support could pass; a ban framed as criminalisation of parents usually stalled.\n\nThe distinction between discipline and violence was the conceptual battleground. Defenders of corporal punishment claimed that moderate hitting, done calmly and in love, taught boundaries without harm. Research challenged that claim by showing average harms and no long-term benefit [1][7]. Rights law challenged it differently, by asking why a child should have less protection from being hit than an adult. Successful campaigns combined both arguments. Evidence answered the claim of benefit; equality answered the claim of parental entitlement."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Child-development theory begins with outcomes. Gershoff's 2002 meta-analysis linked parental corporal punishment to aggression, delinquency, mental-health problems and damaged parent-child relationships [1]. Lansford and colleagues showed that cultural normativeness moderated some associations, with weaker effects where physical discipline was common, but not a reversal into benefit [7]. That nuance matters for campaigning: evidence does not claim every smack causes trauma. It claims that, on average, hitting children predicts worse outcomes and teaches that violence solves conflict.\n\nRights theory supplies the legal frame. The Convention on the Rights of the Child treats children as rights holders, not parental property. Article 19 requires protection from all forms of physical or mental violence, and the Committee on the Rights of the Child has repeatedly said corporal punishment must be prohibited. Gershoff and Durrant explain that bans typically sit in civil or family law, setting a standard and triggering support rather than creating a new crime of smacking [2]. Rights language thus reframes the question from parental entitlement to equal protection.\n\nNorm-diffusion theory predicts slow spread where a practice is private and intergenerational. Unlike smoke-free workplaces, hitting children occurs at home, defended as love, discipline or tradition. Demonstration by Sweden helped, but parents elsewhere could dismiss Sweden as culturally different. Each adoption therefore required domestic campaigning, often after a child death or abuse scandal opened a window. Brazil's Menino Bernardo law and Japan's reform after abuse cases fit that pattern. Crisis can accelerate norm change, but the norm must already have been prepared by research and advocacy.\n\nLegal-design theory distinguishes prohibition from criminalisation. Most bans remove defences and state a right to non-violent upbringing, leaving assault law for serious harm. That design answers the fear that parents will be prosecuted for a tap. Hassall's New Zealand account shows how opponents nevertheless campaigned on that fear, forcing a referendum [3]. Successful reformers therefore paired the ban with parenting support and clear guidance. Timing depended on whether that package could be assembled against a simple, emotional defence of parental rights.\n\nEcological studies link bans to youth outcomes at population level. Elgar and colleagues found lower adolescent physical fighting in countries with full bans [4]. Cramm and colleagues reported lower adolescent suicide rates in ban countries, while urging caution about confounding [5]. Those studies do not prove that a ban alone caused the differences, because ban countries differ in wealth, welfare and violence levels. They do, however, counter the claim that prohibition makes children uncontrollable. At minimum, bans coexist with better youth outcomes, which removes a common objection.\n\nIntervention theory stresses that law without support is incomplete. Gershoff, Lee and Durrant reviewed strategies to reduce physical punishment, including parent education and home visiting [6]. Grogan-Kaylor's work on corporal punishment and antisocial behaviour trajectories likewise points to early patterns that support can interrupt [8]. A ban date therefore marks legal permission withdrawn, not behaviour transformed. States that paired prohibition with universal parenting support, as Sweden did, saw attitudes move faster. States that legislated after scandal without support risked symbolic law.\n\nTogether, these theories predict pioneers with strong children's-rights institutions, clustering after the 1989 Convention, and a long tail where parental-rights politics is strong. They predict backlash referendums and restrictive compromises, and they predict that most of the world will remain outside prohibition for decades. The evidence below tests those predictions against dates, gaps and the identity of late adopters.\n\nSocial-learning theory explains one mechanism behind the outcome evidence. Children who are hit learn that hitting is how authority solves conflict, and they practise that lesson with siblings and peers. Grogan-Kaylor's trajectory work links corporal punishment to growth in antisocial behaviour over time [8]. That mechanism connects home practice to school and adolescent outcomes studied ecologically by Elgar and colleagues [4]. It also explains why bans aim at norms, not only at severe abuse: ordinary hitting teaches the lesson most often.\n\nAttachment and stress theory adds a second mechanism. Physical punishment can damage trust, raise fear and model poor emotion regulation, especially when parents hit in anger. Intervention programmes therefore teach alternatives for the moments when parents are most likely to hit: conflict over sleep, food, homework and defiance [6]. A ban without those alternatives asks stressed parents to improvise. A ban with support gives them a repertoire. Timing of legal change and timing of service provision should therefore be studied together.\n\nComparative legal theory distinguishes three designs: explicit prohibition in family law, removal of a defence in criminal law, and court rulings that limit reasonable punishment. Sweden, Germany and France used explicit statements of children's rights. Ireland and New Zealand removed defences. Israel combined court and legislative action. Design affected public understanding. Explicit rights language communicated the norm clearly, while defence removal could be portrayed as a technical change with hidden consequences, fuelling backlash campaigns."
+    },
+    {
+      "title": "Method",
+      "text": "The method is a historical timing audit of explicit bans on all corporal punishment of children. The sample contains 22 states that adopted between 1979 and 2020, chosen to include pioneers, the post-Convention cluster, the 2007 wave and late large states. It is purposive, not a census of the roughly seventy prohibiting states today. Its purpose is to compare timing across regions and legal traditions among clear cases. A full census would add many small and later adopters without changing the pioneer or median story materially.\n\nThe coding rule is the year explicit prohibition covering the home entered law, whether by family code, child-protection act or removal of a reasonable-punishment defence. School-only bans do not count. Court decisions count where they removed the parental defence and were followed by legal clarity, as in Israel in 2000. Where legislation and entry into force differ by a year, the year of legal prohibition is coded. Japan is 2020, when the revised law prohibiting corporal punishment took effect, rather than 2019, when it was enacted.\n\nSweden is coded to 1979, the explicit ban, although the parental defence had been removed from the penal code in 1966 and school corporal punishment banned in 1958. That choice follows the international prohibition lists and the study's threshold of explicitness. Finland is 1983, Norway 1987 and Austria 1989. Those four pre-Convention pioneers are distinguished in discussion from later adopters who could cite the Convention. The distinction tests whether treaty norm accelerated diffusion after 1989.\n\nThree statistics summarise the sequence. Lag is measured from Sweden in 1979. Gaps show clustering and pauses, including the seven-year gap after 2007. The median year and cumulative shares show concentration. No regression is attempted on 22 purposive cases. Dates are read against rights law, research evidence and domestic campaigns, using the literature cited [1][2][4][6]. The numbers establish pace; interpretation explains it.\n\nSelection excludes subnational bans, such as Scotland in 2020 and Wales in 2022, because the unit is the nation state. It also excludes states whose prohibition is implicit or contested, where courts have limited punishment without explicit ban. Those exclusions keep the threshold clear. They also mean the audit understates legal change in federal states, where provinces or states may move first. That limitation is stated so the chronology is not mistaken for a map of all protection.\n\nSources were checked against prohibition lists maintained by children's-rights organisations and the scholarly literature [2][3][4]. Where lists differ by a year, explicit legal prohibition was preferred over campaign or court milestones. Germany is 2000, the right to non-violent upbringing; New Zealand is 2007, removal of the correction defence; France is 2019, the law prohibiting physical punishment; Brazil is 2014. Those dates are standard in comparative lists and robust to small disputes.\n\nThe main limitation is that law does not measure practice. Surveys show hitting persists after bans, especially in the first generation, and enforcement rarely targets ordinary smacking. Conversely, prevalence can fall without a ban as norms change. Timing therefore records legal permission withdrawn, not behaviour eliminated. Attitude and prevalence data are the necessary complement, and the discussion treats them as related but distinct outcomes.\n\nA second limitation is sample bias toward adopters. By construction, every case banned corporal punishment, while most states have not. The median year of 2001.5 describes adopters in the sample, not the world. A global median does not exist, because prohibition remains minority practice. That contrast is central to the conclusion: diffusion is real but incomplete, unlike leaded petrol or smoke-free workplaces where completion or near-completion occurred in the sample.\n\nReplicability is straightforward from Table 1. Adding later adopters such as South Korea in 2021 or Zambia in 2022 would extend the tail without moving the pioneer or the 2007 cluster. Recoding Sweden to 1966 would lengthen the span and emphasise implicit prohibition, but would blur the explicit threshold. No reasonable recoding makes full prohibition a rapid or universal reform. That robustness supports the slow-diffusion interpretation.\n\nAttitude and prevalence data were used only as context, because survey questions differ across countries and decades. Swedish attitude series, New Zealand referendum results and French prevalence reports are cited qualitatively in discussion. No attempt was made to construct a harmonised prevalence dataset. That restraint keeps the audit focused on legal timing, which can be coded consistently, while acknowledging that behaviour is the ultimate outcome of interest. A companion study joining law to surveys would be valuable and is proposed in the conclusion.\n\nLegal design was recorded in discussion for the main types: explicit family-law prohibition, defence removal and court-led change. That classification is interpretive and is not a separate table column. It matters because two states with the same adoption year may communicate the norm differently. Germany's right to non-violent upbringing and New Zealand's removal of the correction defence both count as prohibition, but their public meanings differed. Timing plus design gives a fuller account than timing alone."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The headline result is slow, clustered diffusion. Twenty-two states adopted full prohibition within 41 years, from Sweden in 1979 to Japan in 2020. The median year is 2001.5. Four states had acted by the Convention year of 1989, eleven by 2000 and eighteen by 2007. Then adoption in the sample slowed, with a seven-year gap to Brazil in 2014. The shape is neither steady nor complete. It is a norm-led wave that reached a minority of states and then met stronger resistance.\n\nThe pioneer cluster is Nordic plus Austria. Sweden in 1979, Finland in 1983, Norway in 1987 and Austria in 1989 acted before or in the Convention year. Their welfare states, children's ombudsmen and parenting-support systems made prohibition thinkable as norm-setting rather than criminalisation [2]. No other region produced a pioneer. That concentration suggests institutional preconditions mattered: trust in state guidance on family life, universal services and a rights discourse already present in law. Demonstration from such states could be dismissed elsewhere as culturally specific, slowing imitation.\n\nAfter the Convention, adoption broadened. Cyprus in 1994, Denmark in 1997, Latvia in 1998, Croatia in 1999 and Bulgaria, Germany and Israel in 2000 make seven adoptions in seven years. Post-communist states rewriting family law, European states responding to Council of Europe pressure and Germany confronting authoritarian child-rearing legacies all moved. The Convention supplied language, monitoring supplied embarrassment, and domestic campaigners supplied pressure. By 2000 the ban was no longer a Nordic eccentricity, although it remained a minority position globally.\n\nIceland in 2003, Ukraine in 2004 and Greece in 2006 continued the European pattern. Then 2007 delivered four sample adoptions: the Netherlands, New Zealand, Spain and Portugal. New Zealand was the first English-speaking state to ban corporal punishment fully, after a campaign that opponents tried to reverse by referendum [3]. Spain and Portugal showed Catholic-majority states legislating. The Netherlands showed a liberal state removing ambiguity. Together, the 2007 cluster refuted claims that prohibition belonged to one culture or religion.\n\nThe seven-year gap from 2007 to Brazil in 2014 is the largest in the sequence. During those years, research evidence strengthened and more states banned school corporal punishment, yet full home prohibition stalled in this sample. That pause warns against assuming evidence automatically converts to law. Parental-rights mobilisation, fear of criminalisation and competing legislative priorities can freeze reform even after a wave. Brazil broke the pause through scandal-driven legislation after a child's murder, a pattern seen in other late adopters.\n\nBrazil in 2014, Ireland in 2015, France in 2019 and Japan in 2020 form the tail. Each is a large or culturally influential state where debate was prolonged. Ireland removed the reasonable chastisement defence without a referendum, after children's-rights constitutional change. France legislated despite high reported use of smacking, pairing prohibition with a symbolic reminder at weddings. Japan acted after abuse deaths exposed the line between discipline and violence. Late adoption thus required a window: scandal, constitutional change or a government willing to spend capital on children.\n\nAttitude change followed law unevenly. Sweden's support for corporal punishment collapsed over generations, aided by parenting support and the ban's clarity. New Zealand opinion remained divided after 2007, yet practice and professional guidance shifted. France legislated while many parents still reported smacking. Those contrasts support Gershoff and Durrant's view that bans set standards before behaviour fully follows [2]. Law can lead norms when paired with support; it rarely transforms habits by prohibition alone.\n\nOutcome studies give cautious encouragement. Elgar and colleagues' ecological analysis found less adolescent fighting in ban countries [4]. Cramm and colleagues found an association with lower adolescent suicide rates [5]. Neither study proves causation, and both compare countries differing in many respects. Their value for timing history is political: they answer the claim that bans produce unruly youth. At population level, prohibition coexists with equal or better youth outcomes. That answer helps campaigners, even though individual-level evidence from Gershoff's reviews remains the stronger basis [1][6].\n\nRegional patterns are stark. Europe dominates the sample, with Latin America represented by Brazil and Asia by Japan and Israel. Africa and most of Asia are absent from this purposive sample, although later adopters include states there. The United States, Canada and Australia have not enacted full national prohibition, despite extensive research and school bans. Wealth and democracy therefore do not predict adoption. Children's-rights institutions, party politics and the strength of parental-rights framing predict it better.\n\nComparison with other reforms clarifies the mechanism. Smoke-free laws spread in fifteen years because workers' exposure was visible and a first mover proved feasibility. Leaded petrol took thirty-five years because refineries and fleets had to change. Corporal-punishment bans have taken forty-one years in this sample and remain incomplete, because the practice is private, intergenerational and defended as love. Material capital is not the obstacle; moral identity is. Parents who were hit and believe they turned out well experience prohibition as criticism of their own upbringing.\n\nGender and power run through the practice. Mothers, who do more daily care, report more smacking in many surveys, while fathers' hitting may be more severe. Bans therefore regulate the everyday labour of care, disproportionately women's labour, and must offer support rather than blame. Intervention research stresses positive-discipline programmes for that reason [6][8]. A chronology of law should be read with that burden in mind. States that paired prohibition with universal parenting help treated families as needing support; states that only prohibited risked resentment.\n\nFor future research, the table invites joining dates to prevalence surveys, attitude series and child-protection data. It also invites a full census including post-2020 adopters and subnational bans in federal states. Those extensions would test whether diffusion is accelerating again or has plateaued at roughly seventy states. On present evidence, the pattern is a post-Convention wave, a 2007 peak in this sample, and a slow tail of large states. Completion is not in sight, which distinguishes this reform from the others in this audit series.\n\nThe remaining majority of states is the essential context. Most children in the world live where parental corporal punishment is lawful. School bans have spread further, but the home remains protected by parental authority in law. That fact should prevent triumphalism about the twenty-two dates in Table 1. They record a real norm change in adopting states and, by contrast, the persistence of legal permission elsewhere. Timing history must hold both truths at once.\n\nThe post-Convention cluster can be counted precisely. From Cyprus in 1994 to Israel, Germany and Bulgaria in 2000, seven sample states adopted in seven years. That rate, one per year, was never sustained again in the sample. It coincided with Convention monitoring, Council of Europe activity and post-communist family-law rewriting. Windows opened in several places at once because constitutions and codes were being revised. Reformers who had prepared draft language could insert prohibition into larger legal packages, reducing the need for a standalone battle.\n\nGermany in 2000 deserves separate attention because of its history. Authoritarian child-rearing had been linked in public debate to obedience and violence in the twentieth century. The right to a non-violent upbringing was therefore both family policy and democratic self-definition. Debate nevertheless took years, and the law was framed as guidance rather than criminalisation. Germany's date, twenty-one years after Sweden, shows that even a state consciously rejecting authoritarian discipline moved cautiously where parental authority was concerned.\n\nNew Zealand in 2007 shows backlash management. Opponents collected signatures for a referendum asking whether a smack should be a criminal offence, a wording campaigners considered loaded. The referendum voted no, yet parliament retained the law and police guidance avoided prosecution for minor smacks. Hassall's landmark account stresses that survival [3]. The episode teaches that adoption is not the end of politics. A ban must be defended through implementation, with data on prosecutions and child protection, or repeal pressure can return.\n\nFrance in 2019 shows late adoption in a state with high reported smacking and a strong republican tradition of family privacy. The law's wedding-reminder provision was mocked by some commentators, but it signalled that the state would state the norm at a universal civic moment. Japan in 2020 shows a different trigger: child-abuse deaths and the gap between discipline and violence in existing law. Both cases confirm that late adopters need a framing that connects prohibition to protection from serious harm, not only to abstract rights.\n\nThe seven-year gap after 2007 also reflects sample composition. Other states adopted full prohibition in those years outside the sample, including several in Latin America and Europe. The gap therefore should not be read as global silence. It marks the absence of large or regionally central adopters in this purposive set between the 2007 cluster and Brazil. That distinction matters for interpretation: diffusion continued, but the states whose adoption would signal a new wave waited. Brazil, Ireland, France and Japan eventually supplied that signal.\n\nA final quantitative check concerns lags. The median lag after Sweden is twenty-two and a half years, because the median year is 2001.5. Three quarters of the sample had adopted within twenty-eight years of the pioneer, by 2007. The final quarter then took thirteen more years, through Brazil, Ireland and France to Japan. That asymmetry mirrors other norm reforms: a prepared minority moves, a wave follows treaty and campaign pressure, and a resistant tail requires scandal or constitutional windows. Unlike leaded petrol, however, the tail here is not a handful of holdouts but most of the world, which is why completion cannot be inferred from the sample."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this study was to measure the spread of full corporal-punishment bans from Sweden in 1979 to Japan in 2020 and to explain its pace. The method coded explicit prohibition including the home in 22 states. The results show a span of 41 years, a median year of 2001.5, four pioneers by 1989, eighteen adopters by 2007 and a seven-year gap to Brazil in 2014. Diffusion clustered after the Convention on the Rights of the Child and then slowed.\n\nThe conclusion is that evidence and rights law were necessary but not sufficient. Research showed harm, the Convention supplied a norm, and pioneers supplied a model. Adoption still required domestic coalitions able to overcome parental-rights framing, often after scandal or constitutional change. Bans worked as norm-setting civil law paired with support, not as mass criminalisation of parents [2][6]. Where that package could not be assembled, prohibition waited, even in wealthy democracies.\n\nThis original audit contributes a replicable chronology and a caution. The chronology can be extended to a full census, joined to prevalence and attitude data, or compared with school-ban timing. The caution is that legal prohibition does not end hitting, and most of the world has not adopted it. A date in Table 1 marks withdrawal of legal permission in one state, not global norm completion.\n\nFor policy, the lesson is to pair prohibition with parenting support, professional guidance and clear communication that the aim is protection, not prosecution. Sweden's generational attitude change and New Zealand's survival of backlash both point that way [2][3]. Campaigners should expect private, intergenerational practices to change slower than workplace rules, and plan for sustained support after legislation. Law opens the door; services help families walk through it.\n\nSweden's explicit ban in 1979 began a reform that Japan joined in 2020 and most states have yet to join. Forty-one years of clustered, incomplete diffusion is the quantitative signature. Children in adopting states gained equal legal protection from being hit; children elsewhere remain subject to a parental defence. That unfinished map is why timing matters: each year of delay is another cohort raised under legal permission to hit them.\n\nThree extensions follow. First, a full census including post-2020 adopters and subnational bans would locate current diffusion accurately. Second, joining legal dates to prevalence and attitude surveys would show how quickly practice follows permission withdrawn. Third, comparing school-ban and home-ban timing within states would measure the parental-authority gap directly. Each extension builds on Table 1, which establishes the explicit threshold and its clustering.\n\nThe broader lesson is that private practices defended as love change slower than workplace rules or fuel standards. Evidence must overcome identity, memory and fear of state intrusion. Rights law, parenting support and scandal windows together can do that work, as the post-Convention cluster shows. Without that combination, prohibition waits even where research is clear. That is why forty-one years produced a minority reform rather than a universal one.\n\nIn short, corporal-punishment bans spread through norm change, not crisis management alone. Sweden pioneered, the Convention amplified, Europe clustered, and large states followed slowly through backlash and compromise. The chronology records real progress for children in adopting states and, by contrast, the persistence of legal permission elsewhere. Closing that gap remains the unfinished work.\n\nThat incompleteness should govern how the chronology is used. It is evidence that prohibition is feasible, survivable and associated with better youth outcomes in adopting states. It is not evidence that global norm change is automatic. Campaigners in non-adopting states still face parental-rights framing, religious and cultural defence, and fear of criminalising families. The Swedish-to-Japanese sequence gives them precedents, legal designs and support models. It does not spare them the domestic work of building a coalition.\n\nChildren's equal protection remains the principle at stake. Adults may not be hit to correct their behaviour; children in adopting states now share that protection in law. Extending it to the remaining majority is the unfinished reform that this forty-one-year chronology records. Each new adoption shortens the list of places where hitting a child is a legal right rather than a failure of care."
+    }
+  ],
+  "slug": "corporal-punishment-children-ban-sweden-japan-1979-2020",
+  "tables": [
+    {
+      "caption": "Table 1. Year of explicit ban on all corporal punishment of children including the home, 22 states",
+      "rows": [
+        [
+          "Case",
+          "Year",
+          "Lag after 1979"
+        ],
+        [
+          "Sweden",
+          "1979",
+          "0"
+        ],
+        [
+          "Finland",
+          "1983",
+          "4"
+        ],
+        [
+          "Norway",
+          "1987",
+          "8"
+        ],
+        [
+          "Austria",
+          "1989",
+          "10"
+        ],
+        [
+          "Cyprus",
+          "1994",
+          "15"
+        ],
+        [
+          "Denmark",
+          "1997",
+          "18"
+        ],
+        [
+          "Latvia",
+          "1998",
+          "19"
+        ],
+        [
+          "Croatia",
+          "1999",
+          "20"
+        ],
+        [
+          "Bulgaria",
+          "2000",
+          "21"
+        ],
+        [
+          "Germany",
+          "2000",
+          "21"
+        ],
+        [
+          "Israel",
+          "2000",
+          "21"
+        ],
+        [
+          "Iceland",
+          "2003",
+          "24"
+        ],
+        [
+          "Ukraine",
+          "2004",
+          "25"
+        ],
+        [
+          "Greece",
+          "2006",
+          "27"
+        ],
+        [
+          "Netherlands",
+          "2007",
+          "28"
+        ],
+        [
+          "New Zealand",
+          "2007",
+          "28"
+        ],
+        [
+          "Spain",
+          "2007",
+          "28"
+        ],
+        [
+          "Portugal",
+          "2007",
+          "28"
+        ],
+        [
+          "Brazil",
+          "2014",
+          "35"
+        ],
+        [
+          "Ireland",
+          "2015",
+          "36"
+        ],
+        [
+          "France",
+          "2019",
+          "40"
+        ],
+        [
+          "Japan",
+          "2020",
+          "41"
+        ]
+      ],
+      "source": "Author coding from prohibition lists and scholarly literature in references [1]-[8]"
+    },
+    {
+      "caption": "Table 2. Timing summary for the 22 coded cases",
+      "rows": [
+        [
+          "Measure",
+          "Value"
+        ],
+        [
+          "Span, 1979-2020",
+          "41 years"
+        ],
+        [
+          "Median year",
+          "2001.5"
+        ],
+        [
+          "States by 2007",
+          "18 of 22 (82 percent)"
+        ],
+        [
+          "Largest gap",
+          "7 years, 2007 cluster to Brazil 2014"
+        ],
+        [
+          "Pioneers by 1989",
+          "4 of 22"
+        ]
+      ],
+      "source": "Author calculations from Table 1"
+    }
+  ],
+  "title": "Forty-one years and unfinished: bans on corporal punishment of children, 1979-2020"
+}
