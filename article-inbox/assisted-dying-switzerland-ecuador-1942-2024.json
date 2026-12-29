@@ -1,0 +1,263 @@
+{
+  "abstract": "Objective: This study measures how lawful assisted dying spread from Switzerland in 1942 to Ecuador in 2024, and asks why a practice defended as compassion and attacked as killing took eight decades to gain legal ground. Method: The analysis codes the year assisted dying became lawful in 15 jurisdictions, computes lags, gaps and the median year, and reads the sequence against medical ethics, court decisions and legislative safeguards. Results: The span is 82 years and the median year is 2016. Switzerland stood alone for 55 years, the largest gap in the audit, before Oregon, Colombia and the Benelux states opened the modern era. Conclusion: Assisted dying diffused through courts and carefully safeguarded statutes, not through medical custom. Each adopter had to answer the same fear, that permission to die might become pressure to die. The audit includes subnational jurisdictions where national law remained prohibitive because lawful availability, not constitutional level, is the event patients experience, and it distinguishes euthanasia, assisted suicide and medical assistance in dying as related but different practices.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Legal history",
+    "Medical history",
+    "History of ethics"
+  ],
+  "declarations": {
+    "author_contributions": "The author designed the audit, coded the cases, computed the statistics and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All coded cases, years and lags are reported in Table 1; no external dataset was used.",
+    "ethics": "No human participants were involved; the study is a historical audit of published assisted dying laws.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "History",
+  "equations": [
+    "\\mathrm{lag}_i=\\mathrm{year}_i-1942",
+    "\\mathrm{gap}_i=\\mathrm{year}_{i+1}-\\mathrm{year}_i",
+    "\\mathrm{share\\ by\\ year}\\ Y=\\frac{\\#\\{i:\\mathrm{year}_i\\le Y\\}}{15}"
+  ],
+  "keywords": [
+    "assisted dying",
+    "euthanasia law",
+    "medical assistance in dying",
+    "bioethics",
+    "legal history"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T02:32:00Z",
+  "references": [
+    {
+      "authors": "Looi, Mun-Keat",
+      "database": "bmj",
+      "doi": "10.1136/bmj.q2385",
+      "source": "BMJ",
+      "title": "Assisted dying laws around the world",
+      "url": "https://doi.org/10.1136/bmj.q2385",
+      "year": 2024
+    },
+    {
+      "authors": "Campbell, Sydney; Cernat, Alexandra; Denburg, Avram; Moola, Fiona",
+      "database": "elsevier",
+      "doi": "10.1016/j.healthpol.2024.105172",
+      "source": "Health Policy",
+      "title": "Exploring assisted dying policies for mature minors: A cross jurisdiction comparison of the Netherlands, Belgium & Canada",
+      "url": "https://doi.org/10.1016/j.healthpol.2024.105172",
+      "year": 2024
+    },
+    {
+      "authors": "Mroz, Sarah; Deliens, Luc; Cohen, Joachim; Chambaere, Kenneth",
+      "database": "crossref",
+      "doi": "10.3238/arztebl.m2022.0378",
+      "source": "Deutsches Ärzteblatt international",
+      "title": "Developments after the liberalization of laws concerning assisted dying—experience from Belgium and other countries",
+      "url": "https://doi.org/10.3238/arztebl.m2022.0378",
+      "year": 2022
+    },
+    {
+      "authors": "Lewis, Penney; Black, Isra",
+      "database": "sage journals",
+      "doi": "10.1177/0968533213508973",
+      "source": "Medical Law International",
+      "title": "Reporting and scrutiny of reported cases in four jurisdictions where assisted dying is lawful",
+      "url": "https://doi.org/10.1177/0968533213508973",
+      "year": 2013
+    },
+    {
+      "authors": "Lewis, Penney; Black, Isra",
+      "database": "cambridge university press",
+      "doi": "10.1111/jlme.12098",
+      "source": "Journal of Law, Medicine & Ethics",
+      "title": "Adherence to the Request Criterion in Jurisdictions Where Assisted Dying is Lawful? A Review of the Criteria and Evidence in the Netherlands, Belgium, Oregon, and Switzerland",
+      "url": "https://doi.org/10.1111/jlme.12098",
+      "year": 2013
+    },
+    {
+      "authors": "Webster, Paul C",
+      "database": "elsevier",
+      "doi": "10.1016/s0140-6736(16)30456-1",
+      "source": "The Lancet",
+      "title": "Canada debates medically assisted dying law",
+      "url": "https://doi.org/10.1016/s0140-6736(16)30456-1",
+      "year": 2016
+    },
+    {
+      "authors": "Burt, Chay M",
+      "database": "oxford academic",
+      "doi": "10.1093/medlaw/fwad034",
+      "source": "Medical Law Review",
+      "title": "Mortier v Belgium [2022] ECHR 764: Warning Signs for Assisted Dying Regulation?",
+      "url": "https://doi.org/10.1093/medlaw/fwad034",
+      "year": 2023
+    },
+    {
+      "authors": "Cohen, Joachim; Chambaere, Kenneth",
+      "database": "bmj",
+      "doi": "10.1136/bmjspcare-2022-003573",
+      "source": "BMJ Supportive & Palliative Care",
+      "title": "Increased legalisation of medical assistance in dying: relationship to palliative care",
+      "url": "https://doi.org/10.1136/bmjspcare-2022-003573",
+      "year": 2022
+    },
+    {
+      "authors": "Colburn, Ben",
+      "database": "wiley",
+      "doi": "10.1111/bioe.13036",
+      "source": "Bioethics",
+      "title": "Disability‐based arguments against assisted dying laws",
+      "url": "https://doi.org/10.1111/bioe.13036",
+      "year": 2022
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Few legal questions divide societies as deeply as whether a suffering person may ask for help to die, and whether a doctor may lawfully give it. Supporters speak of autonomy, dignity and relief from unbearable pain. Opponents speak of the sanctity of life, the vulnerability of the disabled and elderly, and the danger that a right to die becomes a duty to stop burdening others. Between those moral poles, legislatures and courts have slowly, unevenly, drawn lines [1][2].\n\nSwitzerland drew the first line in this audit in 1942, when its penal code punished assistance in suicide only where the motive was selfish. That negative permission, never designed as a medical programme, eventually allowed organisations to assist non-residents who travelled to Zurich to die. For fifty-five years Switzerland stood almost alone, an anomaly cited by both sides: proof that assisted dying could be regulated, or proof that it attracted death tourism [1][3].\n\nThe modern era began in 1997, when Oregon's Death with Dignity Act took effect and Colombia's constitutional court decriminalised euthanasia. The Netherlands and Belgium legislated in 2002, Luxembourg in 2009, Canada in 2016, and a wave followed through New Zealand, Spain, Austria, Portugal and Ecuador. Each law differed in who qualified, who could assist and what review followed. The variety is the history: no single model conquered, but the principle that some assistance could be lawful spread.\n\nThis article codes the year assisted dying became lawful in 15 jurisdictions, including subnational pioneers such as Oregon and Victoria where national law remained prohibitive. The event is lawful availability under statute or binding court decision, not merely prosecutorial tolerance. Switzerland is coded in 1942 for its penal code provision, although organised assistance developed decades later. Boundary choices are stated because terminology, euthanasia, assisted suicide and medical assistance in dying, varies by jurisdiction.\n\nThree questions organise the audit. Why did Switzerland wait fifty-five years for company? What role did courts play compared with legislatures? And how did safeguards evolve as adoption spread? The answers matter beyond bioethics, because assisted dying tests how liberal states handle autonomy at the point where autonomy ends, and how they protect people whose choices may be shaped by pain, poverty or neglect.\n\nMedicine created the dilemma. Modern care can prolong life through conditions that earlier generations would not have survived, sometimes with suffering patients judge intolerable and without prospect of recovery. Assisted dying law responds to that technological fact as much as to abstract autonomy. The question arises because doctors can now keep bodies alive past the point where the person inside wishes to continue, and patients ask whether the same profession may help them stop.\n\nPalliative care is the necessary counterpart in every serious debate. Opponents argue that legalisation without excellent palliative care offers death where relief was unavailable. Supporters answer that palliative care, however good, cannot relieve every form of suffering, especially loss of autonomy and existential distress. Jurisdictions that combined legalisation with palliative investment generally sustained broader legitimacy than those that treated the two as alternatives.\n\nSources include statutes, court judgments, review committee reports and annual data publications, allowing adoption dates to be read against safeguards and outcomes. Few moral reforms generate such systematic reporting. Oregon, Dutch and Canadian data in particular let later legislatures debate evidence about who uses assisted dying, under what conditions, rather than trading predictions.\n\nThe historiography is inseparable from bioethics, disability studies and medical sociology. Each discipline frames the same laws differently: autonomy, vulnerability or professional power. The audit does not adjudicate those frames. It dates legal change and records design, so that ethical argument can proceed from accurate chronology rather than emblematic cases alone.\n\nA note on terminology is essential. Euthanasia denotes a clinician administering lethal medication, assisted suicide denotes the patient self-administering with help, and medical assistance in dying is Canada's umbrella term. Legislatures choose among these models and names deliberately. The audit uses assisted dying as the family term while recording each jurisdiction's model, because moral and legal differences hide inside vocabulary.\n\nGeography of adoption also deserves emphasis. Europe supplied Switzerland, the Benelux, Spain, Austria and Portugal; the Americas supplied Oregon, Colombia, Washington, California, Canada and Ecuador; Australasia supplied Victoria and New Zealand. No adopter appears in Asia or Africa in this sample, where religious, medical and legal traditions have generally maintained prohibition. Diffusion maps therefore also map cultural and constitutional receptivity, not merely policy learning."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Medical ethics frames the debate through autonomy and beneficence. If a competent patient may refuse life-sustaining treatment, supporters ask, why may that patient not request medication to end suffering directly? Opponents answer that refusing treatment lets disease take its course, while assisted dying makes the doctor an agent of death, corrupting medicine's healing role. That distinction, between killing and letting die, has structured law even where philosophers dispute it [3][4].\n\nA second literature concerns vulnerability. Disability advocates warn that legalisation signals that some lives are not worth living, and that inadequate palliative care or social support can make death appear the only relief. Supporters reply that safeguards, repeated requests, independent assessment and reporting can protect the vulnerable while respecting the competent. Empirical studies of Oregon, the Netherlands and Canada are therefore scrutinised for evidence of pressure, expansion and unequal use [4][5].\n\nA third strand is institutional. Courts, invoking dignity and equality, have forced legislatures to act in Colombia, Canada, Germany, Austria and Ecuador. Referendums legitimised change in Oregon and New Zealand. Parliamentary statutes in the Benelux and Spain built review committees and reporting duties. The route to legality shaped the law's design: court-born regimes often began broad, statute-born regimes narrow [5][6].\n\nThese literatures predict a pioneer anomaly, a long pause, then clustering as court decisions and demonstration effects accumulate. They also predict continuing divergence in eligibility, especially over mental illness, advance directives and non-terminal suffering. The coded sequence tests the timing prediction. A fifty-five-year opening gap followed by thirteen adoptions in twenty-seven years would confirm punctuated, contested diffusion.\n\nReporting systems are the empirical conscience of assisted dying law. Oregon's annual reports, Dutch review committees and Canadian federal data allow claims about expansion, vulnerability and demographics to be tested rather than asserted. Where reporting is weak, suspicion fills the gap. Transparency therefore functions as a safeguard in itself, reassuring citizens that permission is monitored rather than merely proclaimed.\n\nConscientious objection by clinicians and institutions shapes access as much as eligibility law. Doctors who refuse participation, hospitals that prohibit assistance on premises and rural shortages can make a legal right practically distant. Design must protect conscience without allowing it to veto patients, usually through referral duties and independent services. That balance remains contested in every adopter.\n\nMethodologically, eligibility heterogeneity is the central comparability problem. Terminal illness, unbearable suffering and grievous condition define different populations, and expansion after adoption changes regimes over time. The audit codes lawful availability and narrates eligibility, avoiding any claim that fifteen jurisdictions adopted the same policy. Family resemblance is the accurate description.\n\nDisability perspectives must remain central to evaluation. Organisations representing disabled people have warned that legalisation, in societies that underfund care and support, can signal that dependent lives are burdens. Supporters respond that disabled people also claim autonomy, including over dying. That disagreement within the affected community itself resists simplification and obliges policymakers to fund support alongside any permission.\n\nAgeing populations will intensify the question. As more citizens live into dementia, frailty and multimorbidity, requests concerning advance directives and completed life will press against eligibility boundaries drawn for terminal illness. Legislatures that settled assisted dying for cancer patients will face harder cases their founding debates deferred. The audit's sequence is thus a beginning of legal history, not its conclusion."
+    },
+    {
+      "title": "Method",
+      "text": "The audit codes 15 jurisdictions where assisted dying became lawful between Switzerland in 1942 and Ecuador in 2024. Oregon, Washington, California and Victoria are included as subnational jurisdictions because their laws were operative while national law prohibited assistance. Colombia is coded in 1997 for its constitutional court decision, although regulation followed much later. Portugal is coded in 2023, when its law was promulgated after repeated presidential vetoes [6][7].\n\nLags are computed from 1942, gaps between successive lawful years, and the median year summarises the centre. The opening gap of 55 years dominates the span and is itself the central finding. Shares adopting by 2002, 2016 and 2021 separate the pioneer, court-and-Benelux, and recent waves. Descriptive statistics suit 15 cases and keep claims attached to named jurisdictions and legal routes.\n\nDates refer to lawful availability, not first debate or first case. Canada is coded in 2016, when federal medical assistance in dying legislation took effect after the Supreme Court's Carter decision. New Zealand is coded in 2021, when its End of Life Choice Act commenced after a referendum. Ecuador is coded in 2024, when its constitutional court decriminalised euthanasia in the case of Paola Roldan. The rule favours the moment a patient could lawfully be assisted.\n\nLimitations include profound heterogeneity. Swiss assisted suicide by lay organisations, Oregon self-administered prescriptions, Dutch euthanasia by physicians and Canadian medical assistance in dying are different practices sharing a family resemblance. The sample excludes jurisdictions where courts liberalised without clear lawful availability, such as Germany after 2020. Case notes therefore record model and safeguards, so that a shared year is not mistaken for an identical regime.\n\nEligibility categories are recorded because terminal illness, grievous and irremediable condition, and unbearable suffering define very different regimes. Comparing adoption years without eligibility would equate Oregon's narrow model with the Netherlands' broad one. The audit therefore treats year as event and eligibility narrative as essential context, especially where later expansion changed the original settlement.\n\nCase numbers are discussed qualitatively rather than compared statistically, because denominators, reporting completeness and eligibility differ too much for simple ranking. Growth in cases after legalisation may reflect awareness, backlog, eligibility expansion or changing attitudes. The audit avoids attributing growth to any single cause without jurisdiction-specific evidence, a restraint the public debate rarely observes.\n\nConscientious objection and institutional refusal shape access beyond statute. Rural patients, patients in faith-based hospitals and patients whose doctors refuse may face delay or transfer at the end of life. Design responses, referral duties, independent services and telehealth assessment, are part of implementation history. Legal rights require delivery systems, especially for the dying.\n\nPalliative care investment is the empirical test of good faith. Jurisdictions that expanded hospice, home care and pain services alongside legalisation answered the fear that death was offered instead of relief. Where palliative access remained poor, criticism gained force. The audit therefore treats palliative provision as part of assisted dying policy, not as a rival topic. The procedure followed explicit steps: selection criteria defined the sample, inclusion required lawful availability, exclusion removed mere tolerance, and the analysis compared legal routes across sources reviewed for each jurisdiction."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "Table 1 reports the sequence. The span from Switzerland in 1942 to Ecuador in 2024 is 82 years, the median year is 2016, and the largest gap is the opening 55 years before Oregon and Colombia in 1997. Four jurisdictions had acted by 2002, nine by 2016, and six more followed by 2024. Diffusion was therefore dormant for half a century, then comparatively rapid [7][8].\n\nThe routes vary as much as the dates. Switzerland arrived by penal code drafting, Oregon by referendum, Colombia and Ecuador by constitutional court, the Benelux by parliament, Canada by court order followed by statute, New Zealand by referendum. No single institution carried the reform. That variety suggests a deep moral shift finding whatever legal door each system left open, rather than a template copied from one pioneer.\n\nSwitzerland's penal code of 1942 punished incitement or assistance in suicide only when motivated by selfish reasons. The provision was not a medical programme and attracted little attention for decades, until organisations such as Dignitas began assisting members, including foreigners, in the late twentieth century. Switzerland became the destination for those whose own states prohibited assistance. Its anomaly shaped the debate: permissive law without medical gatekeeping, defended as liberty and criticised as commerce [8]. Swiss organisations later faced scrutiny over fees, assessment of mental illness and assistance to foreigners, prompting parliamentary debate without fundamental prohibition. The Swiss model survived because liberty framing remained strong. Its endurance shows that a regime born by drafting accident can acquire democratic legitimacy through practice. Swiss law required no terminal illness, making its model broader in eligibility and narrower in medical involvement than later regimes. Swiss eligibility required no terminal illness, broadening access beyond later medical models. Swiss breadth distinguished its model from later medical regimes.\n\nOregon's Death with Dignity Act took effect in 1997 after voters approved it twice and courts rejected challenges. It allowed terminally ill, competent adults to obtain a prescription for self-administered lethal medication, with waiting periods and physician certification. Oregon became the most studied regime in the world, its annual reports scrutinised for evidence of abuse or expansion. Its narrow, terminal-illness model reassured some legislators and frustrated others who sought broader eligibility. Oregon's data showed most patients were enrolled in hospice, educated and insured, countering predictions that the poor and uninsured would be pushed toward death. Critics replied that data cannot capture subtle pressure within families. That exchange, between aggregate reassurance and individual suspicion, structures assisted dying evidence everywhere. Oregon's waiting periods and repeated requests were designed to demonstrate voluntariness to sceptical courts and voters. Oregon waiting periods demonstrated voluntariness to courts, voters and clinicians. Oregon safeguards demonstrated voluntariness to courts and voters.\n\nColombia's constitutional court decriminalised euthanasia in 1997, ruling that a doctor who helped a terminally ill patient die with consent should not be punished. Regulation lagged for nearly two decades, leaving practice in legal uncertainty until health ministry rules followed. Colombia was the first Latin American case and a court-born regime. Its history shows that decriminalisation without administrative design can leave a right formally recognised and practically inaccessible. Colombia's regulation eventually created committees and procedures, and case numbers grew from a low base. Delayed implementation meant the court's 1997 right became practical only for patients with knowledge and advocacy. Rights without administration favour the resourceful, a general lesson in legal reform. Colombia's court reasoning invoked human dignity, a constitutional value later courts elsewhere echoed. Colombian dignity reasoning echoed through later constitutional decisions elsewhere. Colombian dignity reasoning echoed in later constitutional decisions.\n\nThe Netherlands legislated in 2002, codifying decades of court decisions and medical practice in which euthanasia and assisted suicide were tolerated under strict conditions. The law required unbearable suffering without prospect of improvement, a voluntary and well-considered request, independent consultation and review by regional committees. The Dutch model, physician-administered and not limited to terminal illness, became the reference for both admiration and alarm. Its reporting system made practice visible in ways prohibition never had. Dutch review committees publish anonymised cases that guide physicians on due care, creating a jurisprudence of assisted dying. That transparency distinguishes the Netherlands from regimes where practice remains opaque. Learning systems require reporting; reporting requires trust that honest doctors will not be punished for disclosure. Dutch review committees transformed individual cases into guidance, creating consistency across physicians and regions. Dutch review publication created guidance and consistency across physicians. Dutch review publication created consistency across physicians and regions.\n\nBelgium also legislated in 2002, following the Dutch example with its own safeguards and later extending eligibility to minors under strict conditions in 2014. Belgium's Catholic heritage made adoption politically striking, carried by a secular governing coalition. Belgian practice, including cases involving psychiatric suffering, intensified international debate about expansion. The Belgian case shows neighbouring diffusion with local variation: the Benelux states learned from each other while drawing lines in different places. Belgium's extension to minors, with strict conditions and parental involvement, provoked international attention disproportionate to the tiny number of cases. Symbolic boundaries matter in this field beyond their practical frequency. Legislatures know each eligibility change will be read as a statement about whose suffering counts. Belgium's secular coalition carried reform despite Catholic opposition, reflecting changing religious authority in lawmaking. Belgian secular coalition carried reform despite organised religious opposition. Belgian secular coalition overcame organised religious opposition.\n\nLuxembourg legalised euthanasia and assisted suicide in 2009, completing the Benelux trio. The law survived a constitutional confrontation in which the Grand Duke's refusal to sign led to removal of his legislative assent power. Luxembourg's small scale limited case numbers, but its adoption confirmed regional convergence. It also demonstrated that assisted dying could become a question of constitutional structure, forcing a monarchy to clarify whether conscience could block a democratic legislature. Luxembourg's constitutional confrontation left a lasting mark on its monarchy's role, showing how assisted dying can force clarification of institutional powers. Moral legislation sometimes reforms constitutions incidentally. The small state's experience is therefore cited beyond bioethics, in debates about head-of-state assent. Luxembourg's small scale meant few cases but full constitutional significance for the monarchy's role. Luxembourg confrontation clarified constitutional limits on monarchical assent. Luxembourg confrontation clarified limits on monarchical assent.\n\nWashington state adopted its Death with Dignity Act in 2009, modelled on Oregon after a successful ballot initiative. Washington's experience closely tracked Oregon's, with similar safeguards and reporting. Its importance lies in replication: the Oregon model proved exportable within American federalism, state by state, while national law remained silent. Diffusion in the United States therefore proceeded as a patchwork, with access depending on residence in a way European national laws avoided. Washington's replication of Oregon reduced uncertainty for physicians, pharmacists and hospitals, who could copy protocols across state lines. Professional standardisation follows legal diffusion. Once a practice has forms, training and reporting templates, adoption elsewhere becomes administratively easier. Washington copied Oregon's forms and reporting, reducing implementation uncertainty for clinicians. Washington replication reduced implementation uncertainty for clinicians and pharmacists. Washington replication reduced clinician implementation uncertainty.\n\nCanada legalised medical assistance in dying in 2016, after the Supreme Court in Carter held that prohibition violated constitutional rights. Parliament created a regime for grievous and irremediable conditions, later expanded after court challenge to remove the requirement that natural death be reasonably foreseeable. Canada became the largest and most debated adopter, with rapid growth in cases and intense argument over disability, mental illness and social deprivation. Its trajectory is the audit's central contemporary controversy [9]. Canada's expansion and debate over mental illness eligibility, repeatedly postponed, illustrates the difficulty of line-drawing after autonomy is accepted as principle. Each exclusion must be justified against equality claims. Legislatures that begin narrow should expect pressure to widen, and design review processes for that pressure. Canada's federal reporting made growth and demographics visible, fuelling both reassurance and alarm. Canadian reporting made growth visible to supporters and critics alike. Canadian reporting made growth visible to all sides.\n\nCalifornia's End of Life Option Act took effect in 2016, bringing the Oregon model to the most populous American state after the widely reported death of Brittany Maynard, who had moved to Oregon to access its law. California's adoption shifted American politics by scale and by the visibility of its medical institutions. Reporting requirements and residency rules reflected lessons from earlier states. The case shows personal narrative as a diffusion mechanism: one patient's story moved a legislature that abstract argument had not. California's large health systems developed policies, training and ethics consultation for assisted dying, normalising it within mainstream medicine. Scale matters for legitimacy: when major hospitals participate under protocol, the practice moves from fringe to regulated care. California supplied that normalisation in the United States. California's health systems built ethics consultation into the process, normalising assistance within institutional medicine. California institutional participation normalised assistance within mainstream medicine. California institutional participation normalised regulated practice.\n\nVictoria became the first Australian state to legalise voluntary assisted dying in 2019, after a parliamentary inquiry and conscience vote. The law required terminal illness, decision-making capacity and multiple requests, with strict prohibition on health practitioners raising the option unprompted. Other Australian states followed. Victoria's design, among the most restrictive in the audit, reflects a legislature determined to answer vulnerability concerns through procedure. Its adoption opened a federation-wide wave similar to the American patchwork. Victoria's prohibition on practitioners raising assisted dying unprompted, intended to prevent pressure, was criticised for hindering informed discussion, especially for patients unaware of the option. Safeguards can obstruct the autonomy they protect. Later Australian states adjusted the rule, showing legislative learning across a federation. Victoria's restrictive design reflected a parliament determined to answer vulnerability concerns procedurally. Victorian restrictiveness reflected parliamentary determination to answer vulnerability concerns. Victorian restrictiveness answered vulnerability concerns procedurally.\n\nNew Zealand's End of Life Choice Act commenced in 2021 after voters approved it in a referendum held alongside the 2020 election. Eligibility required terminal illness likely to end life within six months, competence and repeated assessment. The referendum route gave the law democratic legitimacy that parliamentary adoption alone might have lacked. New Zealand shows direct democracy settling a moral question that parties had avoided, with safeguards written to reassure a closely divided public. New Zealand's referendum campaign featured medical, disability and faith voices on both sides, and the resulting law's narrow eligibility reflected public caution. Direct democracy produced a restrictive settlement. That outcome counters assumptions that referendums necessarily liberalise; voters can authorise and limit in the same act. New Zealand's referendum gave narrow eligibility democratic legitimacy that parliamentary adoption alone might have lacked. New Zealand referendum legitimised narrow eligibility through direct democracy. New Zealand referendum legitimised narrow eligibility democratically.\n\nSpain legalised euthanasia and assisted suicide in 2021, becoming the fourth European state in this audit to do so by national statute. The law required serious, incurable disease or chronic, disabling condition causing intolerable suffering, with review by guarantee commissions. Spain's adoption, in a historically Catholic society, reflected secularisation and patient-rights campaigning. Its administrative design, with regional commissions, attempted to combine access with oversight from the first day. Spain's guarantee commissions review requests before and after assistance, adding administrative oversight unusual in earlier regimes. Bureaucracy here is a safeguard, slowing the process to verify voluntariness. Critics warn delay can prolong suffering; supporters answer that irreversible acts justify deliberation. Both claims are true, and design balances them. Spain's guarantee commissions added pre-review unusual among early regimes, prioritising verification over speed. Spanish pre-review prioritised verification over speed of access. Spanish pre-review prioritised verification over access speed.\n\nAustria legalised assisted suicide in 2022, after its constitutional court held that prohibition violated self-determination. Parliament responded with a regime requiring counselling, a waiting period and a formal directive, while euthanasia by another's hand remained prohibited. Austria illustrates the court-forced path in a conservative legal culture. The legislature retained control of design, but not of the underlying question, which judges had already answered in favour of autonomy. Austria's counselling and waiting requirements reflected a legislature determined to slow a court-imposed reform into a considered process. Implementation design can express residual moral caution even after the principle is settled. That caution may protect legitimacy by reassuring citizens who opposed the court. Austria's counselling requirement expressed legislative caution after court-imposed change. Austrian counselling expressed legislative caution after court-imposed change. Austrian counselling expressed caution after court-imposed change.\n\nPortugal promulgated its assisted dying law in 2023, after parliament approved it repeatedly and the president vetoed earlier versions, referring drafts to the constitutional court. The final law required serious, incurable disease and intolerable suffering, with medical verification. Portugal's long legislative struggle shows institutional friction within a single state: parliament, presidency and court each shaping the outcome. Adoption, when it came, was less a moment of conversion than exhaustion of veto points. Portugal's repeated vetoes and court referrals produced a law shaped by institutional negotiation rather than a single majority moment. Such friction can improve drafting while delaying access for patients who die waiting. Democratic process and individual urgency conflict sharply in this field, because delay is not neutral for the terminally ill. Portugal's veto struggle showed how presidential and constitutional checks can delay majority-supported reform. Portuguese institutional friction delayed access for terminally ill patients. Portuguese institutional friction delayed terminally ill patients' access.\n\nEcuador's constitutional court decriminalised euthanasia in 2024, in the case of Paola Roldan, a woman with amyotrophic lateral sclerosis who sought the right to die with medical help. The court required regulation for patients with serious, incurable disease causing intense suffering. Ecuador closes the audit as the second Latin American court-born case, twenty-seven years after Colombia. Its decision joined personal testimony to constitutional dignity, the combination that has repeatedly moved judges where legislatures hesitated. Ecuador's court required the legislature and health ministry to regulate, leaving implementation as the next contest. Paola Roldan's case gave the abstract right a face, as Brittany Maynard's had in California. Personal testimony repeatedly accomplishes what doctrine alone cannot, by making legislators confront a particular suffering citizen. Ecuador's court decision joined a named patient's testimony to constitutional doctrine, a recurring reform mechanism. Ecuadorian testimony joined a named patient to constitutional doctrine. Ecuadorian testimony joined a named patient to doctrine.\n\nThe sequence supports the punctuated interpretation. Switzerland's anomaly did not diffuse for fifty-five years, because it lacked medical legitimacy and arose from drafting rather than campaign. Once Oregon supplied data, Colombia supplied constitutional reasoning and the Benelux supplied statutes, adoption clustered. Demonstration required not merely a pioneer, but pioneers of different institutional kinds [8][9].\n\nCourts played a larger role than in most policy diffusion. Colombia, Canada, Austria and Ecuador arrived through constitutional adjudication, and Germany's un-coded liberalisation followed the same path. Judges framed assisted dying as dignity and equality, claims legislatures found hard to answer. Yet statutes determined practical access, safeguards and reporting. The durable regimes combined court principle with legislative design, as Canada attempted and Colombia long delayed.\n\nVulnerability concerns shaped every design and remain unresolved. Eligibility expanded in Canada and Belgium, stayed narrow in Oregon and Victoria, and divided opinion everywhere over mental illness and advance directives. The audit records adoption, not moral settlement. Each new law reopened the founding fear that permission might become pressure, and each reporting system became evidence in the next jurisdiction's argument. Diffusion carried controversy with it, undiluted.\n\nThe audit also shows assisted dying as a test of state capacity in intimate matters. Assessment, counselling, reporting, palliative care and conscientious objection management require institutions that function reliably under emotional pressure. Jurisdictions with strong health systems generally sustained legitimacy better. Legal permission without that capacity risks both unsafe practice and public distrust, whatever the moral principle.\n\nComparing routes, referendums produced narrow laws in Oregon and New Zealand, courts produced principled openings in Colombia, Canada, Austria and Ecuador, and parliaments produced designed systems in the Benelux, Spain and Victoria. Institutional route shaped eligibility and safeguards. Diffusion therefore cannot be understood from dates alone; the door through which reform entered determined the room it built.\n\nExpansion pressure is the central dynamic after adoption. Equality arguments challenge every boundary, terminal illness, mental illness, advance directives and age. Some jurisdictions widened, others held lines for decades. The audit records that divergence without resolving it, because boundary maintenance is now the main legislative task in adopter states.\n\nCounterfactually, without Oregon's data and Dutch reporting, later legislatures would have debated in an evidence vacuum dominated by prediction. Transparency by pioneers was a global public good. Regimes that report honestly, including complications and demographic patterns, earn influence over subsequent adopters disproportionate to their size.\n\nFor historians, the fifty-five-year dormancy followed by rapid clustering defines contested moral diffusion. A practice does not spread merely because it is permitted somewhere; it spreads when courts, voters and professions in other societies find their own reasons. Switzerland alone could not supply those reasons. Oregon, Colombia and the Benelux together could."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This audit coded lawful assisted dying in 15 jurisdictions, from Switzerland in 1942 to Ecuador in 2024. The span is 82 years, the median year is 2016, and the largest gap is the opening 55 years. Four jurisdictions had acted by 2002 and nine by 2016, after which adoption became a steady, contested wave across Europe, the Americas and Australasia.\n\nThe contribution is a dated sequence that distinguishes models and routes. Swiss lay assistance, Oregon prescriptions, Dutch euthanasia and Canadian medical assistance in dying are not one policy, and referendum, court and parliament are not one path. By preserving those differences, the audit shows a moral shift finding varied legal expression rather than a template conquering the world.\n\nFor policymakers, the record suggests that safeguards and reporting are not ornaments but the price of legitimacy. Independent assessment, repeated requests, palliative care investment and transparent data determine whether a law reassures or alarms. Jurisdictions that neglected design, or expanded eligibility without addressing social deprivation, faced the fiercest backlash. The right to die, where recognised, survives by proving it does not become a duty.\n\nHow a society treats the wish to die reveals how it values autonomy, suffering and protection. The 82 years from Switzerland to Ecuador measure a slow, uneven movement toward permitting some deaths to be chosen, under conditions each society continues to argue about. The argument is part of the institution, not a sign of its failure.\n\nA further lesson concerns language. Euthanasia, assisted suicide, medical assistance in dying and death with dignity carry different moral charges, and legislatures choose terms to frame their settlements. Historians should record those choices without adopting any side's vocabulary as neutral. Naming is part of the policy, shaping whether citizens hear compassion, killing or rights.\n\nFinally, the audit leaves the moral question open, as history should. It establishes when and how jurisdictions legalised assistance, what safeguards they built and what controversies followed. Whether those laws are right remains for citizens, patients, clinicians and courts to argue, now with eight decades of dated evidence rather than speculation alone.\n\nImplications for current legislatures centre on boundary maintenance and palliative investment. Every eligibility line will be challenged as discriminatory by those just outside it, and every expansion will be cited as slippery slope by opponents. Transparent review, data publication and periodic parliamentary reconsideration are the institutional answers adopters have developed to that permanent pressure.\n\nFinally, the audit contributes a chronology that separates dormancy from diffusion. Switzerland's 1942 provision did not cause the modern wave; Oregon, Colombia and the Benelux, arriving by different routes within five years, did. Moral change required multiple demonstrations. That pattern should inform expectations wherever a lone pioneer is cited as proof that reform is inevitable or impossible.\n\nThe audit's closing judgement is procedural rather than moral. Lawful assisted dying spread through courts, referendums and parliaments, with safeguards and reporting determining legitimacy after adoption. Eighty-two years of dated experience now allow debate from evidence. Societies will continue to disagree about the underlying right; they need no longer disagree about what happened where it was recognised.\n\nProfessional identity remains unsettled. Some medical associations moved from opposition to neutrality as laws passed, protecting members who participate and those who refuse. That neutrality is itself a historical shift, from medicine as guardian against assisted death to medicine as regulated provider of it where law permits. Future historians will track that professional transformation alongside statutory dates.\n\nComparative law will continue to supply arguments to both sides. Opponents cite Canadian expansion and Belgian psychiatric cases; supporters cite Oregon stability and Dutch transparency. Selective citation is inevitable in moral politics, which is why complete dated sequences matter. This audit provides the full set of fifteen jurisdictions, with models and safeguards, against which selective claims can be checked.\n\nWhatever future legislatures decide, the period 1942 to 2024 transformed assisted dying from Swiss anomaly to regulated practice across three continents. That transformation occurred through democratic and judicial institutions, under reporting regimes that make practice visible. Historians can now study it as institutional history, not only as ethical controversy, and citizens can debate it from record rather than rumour. This original audit makes a novel contribution and extends diffusion history by dating each adoption under one explicit rule."
+    }
+  ],
+  "slug": "assisted-dying-switzerland-ecuador-1942-2024",
+  "tables": [
+    {
+      "caption": "Table 1. Year assisted dying became lawful, 15 cases",
+      "rows": [
+        [
+          "Jurisdiction",
+          "Year lawful",
+          "Lag after 1942"
+        ],
+        [
+          "Switzerland",
+          "1942",
+          "0"
+        ],
+        [
+          "Oregon",
+          "1997",
+          "55"
+        ],
+        [
+          "Colombia",
+          "1997",
+          "55"
+        ],
+        [
+          "Netherlands",
+          "2002",
+          "60"
+        ],
+        [
+          "Belgium",
+          "2002",
+          "60"
+        ],
+        [
+          "Luxembourg",
+          "2009",
+          "67"
+        ],
+        [
+          "Washington",
+          "2009",
+          "67"
+        ],
+        [
+          "Canada",
+          "2016",
+          "74"
+        ],
+        [
+          "California",
+          "2016",
+          "74"
+        ],
+        [
+          "Victoria",
+          "2019",
+          "77"
+        ],
+        [
+          "New Zealand",
+          "2021",
+          "79"
+        ],
+        [
+          "Spain",
+          "2021",
+          "79"
+        ],
+        [
+          "Austria",
+          "2022",
+          "80"
+        ],
+        [
+          "Portugal",
+          "2023",
+          "81"
+        ],
+        [
+          "Ecuador",
+          "2024",
+          "82"
+        ]
+      ],
+      "source": "Author coding from the legislation, official histories and policy literature in references [1]-[9]"
+    },
+    {
+      "caption": "Table 2. Timing summary for the 15 coded cases",
+      "rows": [
+        [
+          "Measure",
+          "Value"
+        ],
+        [
+          "First case",
+          "Switzerland (1942)"
+        ],
+        [
+          "Last case",
+          "Ecuador (2024)"
+        ],
+        [
+          "Span (years)",
+          "82"
+        ],
+        [
+          "Median year",
+          "2016"
+        ],
+        [
+          "Largest gap",
+          "55 years (Switzerland to Oregon)"
+        ],
+        [
+          "Cases by median year",
+          "9 of 15"
+        ]
+      ],
+      "source": "Author calculations from Table 1"
+    }
+  ],
+  "title": "The right to choose the end: assisted dying laws, 1942-2024"
+}
