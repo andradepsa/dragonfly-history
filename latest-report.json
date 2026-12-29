@@ -1,56 +1,54 @@
 {
-  "approved": [],
+  "approved": [
+    {
+      "slug": "mozambique-independence-1975-frelimo-portuguese-colonial-war-lusaka",
+      "title": "Mozambique Independence in 1975: FRELIMO, Portuguese Colonial War and the Lusaka Accord",
+      "discipline": "History",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T16:00:00Z",
+      "published_long": "22 December 2026, 16:00 UTC (GMT)",
+      "abstract": "The objective of this research is to explain how Mozambique independence in 1975 resulted from FRELIMO armed struggle, Portuguese colonial war and the Lusaka Accord after revolution in Lisbon. The method compares forced labour and settler development, guerrilla organization in the north, Portuguese counterinsurgency and the negotiations that transferred power without elections. The result shows that FRELIMO won sovereignty because it survived a decade of war, governed liberated zones and became the only credible successor when the Portuguese regime collapsed. Evidence also shows that settler flight, economic sabotage and South African and Rhodesian hostility shaped the socialist state that followed. The conclusion is that Mozambican independence was a liberation victory whose terms reflected both guerrilla strength and metropolitan revolution. Therefore the case contributes a model of decolonization in which an empire's domestic collapse completes what armed resistance began.\n\nLiberated zones, aldeamentos and the Lisbon barracks are therefore treated as connected arenas. A school in Cabo Delgado, a fortified village in Tete and a conspiratorial meeting of Portuguese officers each decided whether empire could continue. FRELIMO governed where Portugal bombed, Portugal concentrated peasants where it had lost consent and officers withdrew obedience where the regime demanded endless war [10].",
+      "keywords": [
+        "Mozambique independence",
+        "FRELIMO",
+        "Portuguese colonial war",
+        "Lusaka Accord",
+        "Samora Machel"
+      ],
+      "code": "PeWO9Rzocj5H"
+    }
+  ],
   "rejected": [
     {
-      "file": "aztec-pochteca-merchants-tlatelolco-market-tribute.json",
+      "file": "magdeburg-law-town-charters-eastern-europe-1188-1400.json",
       "reasons": [
-        "theme already published or too similar to published 'tlatelolco-market-judges-aztec-commerce-history-review' title 'Market judges at Tlatelolco and the regulation of Aztec commerce' (title word overlap 50%/25%, must be under 40%; shared words: ['aztec', 'market', 'tlatelolco']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
-        "theme already published or too similar to published 'aztec-tenochtitlan-lake-city-empire' title 'Tenochtitlan: A Lake City and the Aztec Tributary Empire' (title word overlap 50%/25%, must be under 40%; shared words: ['aztec', 'city', 'lake']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
-        "theme already published or too similar to published 'aztec-chinampa-causeways-lake-transport-and-tribute-canoes' title 'Aztec chinampa causeways lake transport and tribute canoes' (title word overlap 43%/23%, must be under 40%; shared words: ['aztec', 'lake', 'tribute']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: aztec-pochteca-merchants-tlatelolco-market-tribute | discipline: History | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'tlatelolco-market-judges-aztec-commerce-history-review' title 'Market judges at Tlatelolco and the regulation of Aztec commerce' (title word overlap 50%/25%, must be under 40%; shared words: ['aztec', 'market', 'tlatelolco']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n2. theme already published or too similar to published 'aztec-tenochtitlan-lake-city-empire' title 'Tenochtitlan: A Lake City and the Aztec Tributary Empire' (title word overlap 50%/25%, must be under 40%; shared words: ['aztec', 'city', 'lake']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n3. theme already published or too similar to published 'aztec-chinampa-causeways-lake-transport-and-tribute-canoes' title 'Aztec chinampa causeways lake transport and tribute canoes' (title word overlap 43%/23%, must be under 40%; shared words: ['aztec', 'lake', 'tribute']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "coastal-fortresses-artillery-ports-brazil-1530-1822.json",
-      "reasons": [
-        "already published as Dragonfly-fB9eI61gAN1H; redundant inbox copy removed"
+        "already published as Dragonfly-kNZYD0KYEKTQ; redundant inbox copy removed"
       ]
     },
     {
-      "file": "fiji-independence-1970-mara-indigenous-indofijian-sugar-politics.json",
+      "file": "novgorod-birch-bark-letters-veche-fur-trade.json",
       "reasons": [
-        "already published as Dragonfly-NDD3USm7Wksk; redundant inbox copy removed"
+        "already published as Dragonfly-xLpifAbf9BpS; redundant inbox copy removed"
       ]
     },
     {
-      "file": "habsburg-multinational-army-conscription-state-formation-borders-and-belonging.json",
+      "file": "triple-frontier-iguazu-smuggling-river-trade-1900-1982.json",
       "reasons": [
-        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)",
-        "abstract too similar to published 'somali-piracy-maritime-security-history-kingdoms-trade-and-material-culture' (abstract similarity 0.66, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: habsburg-multinational-army-conscription-state-formation-borders-and-belonging | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)\n2. abstract too similar to published 'somali-piracy-maritime-security-history-kingdoms-trade-and-material-culture' (abstract similarity 0.66, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "indigenous-demarcation-yanomami-territory-colonization-slavery-and-resistance.json",
-      "reasons": [
-        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[3]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)",
-        "abstract too similar to published 'somali-piracy-maritime-security-history-kingdoms-trade-and-material-culture' (abstract similarity 0.61, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: indigenous-demarcation-yanomami-territory-colonization-slavery-and-resistance | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[3]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'somali-piracy-maritime-security-history-kingdoms-trade-and-material-culture' (abstract similarity 0.61, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "sasanian-fire-temples-zoroastrian-priests-land.json",
-      "reasons": [
-        "already published as Dragonfly-NxhP7N8Eadkn; redundant inbox copy removed"
+        "already published as Dragonfly-hwoId7bj7wCa; redundant inbox copy removed"
       ]
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 289745,
+  "batch_inbox_bytes": 190037,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-PeWO9Rzocj5H"
+  ]
 }
