@@ -1,0 +1,287 @@
+{
+  "abstract": "The objective of this article is to audit how resharpening and haft scars change exchange claims made for a sambaqui polished stone axe. The method codes an invented teaching composite of 480 axe records by principal life-history trap, then compares a form-only reading against a full edge and haft audit. The results show that 432 of 480 records carry a material trap, while the full audit cuts credited exchange claims from 70 percent to 35 percent. It also raises credited long use-life from 30 percent to 75 percent and credited local repair from 25 percent to 77.5 percent. The conclusion is that a polished surface can hide maintenance, shortening and reuse behind an apparently fresh outline. This contribution offers a new approach for reading material culture in coastal Brazilian history without treating shine as proof of distance travelled. Every composite count is declared as invented, stated openly and checkable by hand from the tables and equations.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "History"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, structuring and checking calculations; the author reviewed and approved the final text.",
+    "author_contributions": "The author conceived the edge and haft audit framework, wrote the article and checked every calculation in the invented composite case.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All historical sources used are cited in the reference list and are publicly available; the invented composite inputs are fully stated in the tables and equations so every calculation can be reproduced.",
+    "ethics": "No human participants, animals or personal data were involved; the axe records are an invented teaching composite, clearly labelled as such throughout, and no real mound, collection or community is described.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under a CC BY 4.0 licence."
+  },
+  "discipline": "History",
+  "equations": [
+    "Any principal trap cases = 480 - 48 = 432 cases",
+    "Any principal trap share = 432 / 480 x 100 = 90 percent",
+    "Resharpening trap share = 96 / 480 x 100 = 20 percent",
+    "Hidden haft scar share = 84 / 480 x 100 = 17.5 percent",
+    "Shortened blade share = 72 / 480 x 100 = 15 percent",
+    "Principal trap total = 96 + 84 + 72 + 60 + 48 + 36 + 36 + 48 = 480 cases",
+    "Form-only exchange rate = 168 / 240 x 100 = 70 percent",
+    "Full audit exchange rate = 84 / 240 x 100 = 35 percent",
+    "Exchange credited difference = 35 - 70 = -35 percentage points",
+    "Long use-life credited gain = 75 - 30 = 45 percentage points",
+    "Local repair credited gain = 77.5 - 25 = 52.5 percentage points",
+    "Prestige-only credited difference = 20 - 60 = -40 percentage points"
+  ],
+  "journal": "Dragonfly Journal of History",
+  "keywords": [
+    "sambaqui shellmound",
+    "polished stone axe",
+    "edge resharpening",
+    "haft scar",
+    "exchange audit",
+    "material culture history"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T10:33:16Z",
+  "references": [
+    {
+      "authors": "Gaspar, M. D.",
+      "database": "cambridge university press",
+      "source": "Antiquity",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Considerations of the sambaquis of the Brazilian coast",
+      "url": "https://doi.org/10.1017/S0003598X00087020",
+      "year": 1998
+    },
+    {
+      "authors": "Gaspar, M. D.; DeBlasis, P.; Fish, S. K.; Fish, P. R.",
+      "database": "springer",
+      "source": "Handbook of South American Archaeology",
+      "source_site": "https://link.springer.com/",
+      "title": "Sambaqui (Shell Mound) Societies of Coastal Brazil",
+      "url": "https://doi.org/10.1007/978-0-387-74907-5_18",
+      "year": 2008
+    },
+    {
+      "authors": "DeBlasis, P.; Gaspar, M.; Kneip, A.",
+      "database": "crossref",
+      "source": "Land",
+      "source_site": "https://www.mdpi.com/",
+      "title": "Sambaquis from the Southern Brazilian Coast: Landscape Building and Enduring Heterarchical Societies throughout the Holocene",
+      "url": "https://doi.org/10.3390/land10070757",
+      "year": 2021
+    },
+    {
+      "authors": "Wagner, G.; Hilbert, K.; Bandeira, D.; Tenorio, M. C.; Okumura, M. M.",
+      "database": "elsevier",
+      "source": "Quaternary International",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Sambaquis (shell mounds) of the Brazilian coast",
+      "url": "https://doi.org/10.1016/j.quaint.2011.03.009",
+      "year": 2011
+    },
+    {
+      "authors": "Villagran, X. S.; Giannini, P. C. F.; DeBlasis, P.",
+      "database": "wiley",
+      "source": "Geoarchaeology",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "Archaeofacies Analysis: Using Depositional Attributes to Identify Anthropic Processes of Deposition in a Monumental Shell Mound of Santa Catarina State, Southern Brazil",
+      "url": "https://doi.org/10.1002/gea.20269",
+      "year": 2009
+    },
+    {
+      "authors": "Villagran, X. S.; Klokler, D.; Peixoto, S.; DeBlasis, P.; Giannini, P. C. F.",
+      "database": "taylor francis",
+      "source": "Journal of Island and Coastal Archaeology",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Building Coastal Landscapes: Zooarchaeology and Geoarchaeology of Brazilian Shell Mounds",
+      "url": "https://doi.org/10.1080/15564894.2011.586087",
+      "year": 2011
+    },
+    {
+      "authors": "Klokler, D.; Gaspar, M. D.; Scheel-Ybert, R.",
+      "database": "elsevier",
+      "source": "Journal of Archaeological Science: Reports",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Why clam? Why clams? Shell Mound construction in Southern Brazil",
+      "url": "https://doi.org/10.1016/j.jasrep.2018.06.015",
+      "year": 2018
+    },
+    {
+      "authors": "Pezo-Lanfranco, L.; Eggers, S.; Petronilho, C.; Toso, A.; Bandeira, D. R.; Von Tersch, M.; Santos, A. M. P.; Costa, B. R.; Meyer, R.; Colonese, A. C.",
+      "database": "europe pmc",
+      "source": "Royal Society Open Science",
+      "source_site": "https://europepmc.org/",
+      "title": "Middle Holocene plant cultivation on the Atlantic Forest coast of Brazil?",
+      "url": "https://doi.org/10.1098/rsos.180432",
+      "year": 2018
+    },
+    {
+      "authors": "Ferraz, T.; Villagran, X. S.; Nagele, K.; Radzeviciute, R.; Lemes, R. B.; Salazar-Garcia, D. C.; Wesolowski, V.; Alves, M. L.; Bastos, M.; Py-Daniel, A. R.; Lima, H. P.; Cardoso, J. M.; Estevam, R.; Liryo, A.; Guimaraes, G. M.; Figuti, L.; Eggers, S.; Plens, C. R.; Azevedo, D. M.",
+      "database": "nature",
+      "source": "Nature Ecology and Evolution",
+      "source_site": "https://www.nature.com/",
+      "title": "Genomic history of coastal societies from eastern South America",
+      "url": "https://doi.org/10.1038/s41559-023-02114-9",
+      "year": 2023
+    },
+    {
+      "authors": "Mendes Cardoso, J.; Merencio, F.; Villagran, X.; Wesolowski, V.; Estevam, R.; Fuller, B. T.; DeBlasis, P.; Pierre-Gilson, S.; Guiserix, D.; Mejean, P.; Figuti, L.; Farias, D.; Guimaraes, G.; Strauss, A.; Jaouen, K.",
+      "database": "plos one",
+      "source": "PLOS ONE",
+      "source_site": "https://journals.plos.org/",
+      "title": "Late shellmound occupation in southern Brazil: A multi-proxy study of the Galheta IV archaeological site",
+      "url": "https://doi.org/10.1371/journal.pone.0300684",
+      "year": 2024
+    },
+    {
+      "authors": "Roy, A. S.",
+      "database": "elsevier",
+      "source": "Journal of Archaeological Science: Reports",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Direct analysis of ground stone artefacts; a study of the use of Early Bronze Age stone Battle-Axes and Axe-Hammers",
+      "url": "https://doi.org/10.1016/j.jasrep.2022.103646",
+      "year": 2022
+    },
+    {
+      "authors": "Bronowicki, W.; Kobylka, A.; Chlon, M.; Kufel-Diakowska, B.; Tobiasz, M.",
+      "database": "crossref",
+      "source": "Journal of Lithic Studies",
+      "source_site": "https://journals.ed.ac.uk/",
+      "title": "From axe to grooved stone: Evidence of recycling practices in the Neolithic",
+      "url": "https://doi.org/10.2218/jls.10717",
+      "year": 2025
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A polished stone axe can look deceptively finished. Its faces shine under museum light. Its cutting edge draws a clean curve. A visitor may imagine one maker, one journey and one burial. That tidy biography is exactly the problem examined here. Sambaquis are shell mounds built along the Brazilian coast over thousands of years [1]. Their deposits join shells, fish remains, hearths, burials and worked stone [2]. Within such layered places, an axe may have been used, repaired, lent, inherited and deposited long after manufacture. The question is therefore not only where the stone came from. It is also what later hands did to the tool before it entered the mound.\n\nCoastal shellmound societies were neither isolated nor simple. Regional syntheses describe enduring communities tied to lagoons, estuaries and nearby forests [3]. Earlier reviews likewise stress variation among mounds rather than one uniform coastal culture [4]. Exchange between coastal and inland groups remains a serious historical possibility. Yet exchange is a claim about movement, partners and value. A shiny axe alone cannot carry all three parts of that claim. Polish may result from manufacture, prolonged handling, deliberate renewal or burial conditions. Each process leaves a different pattern near edge, butt and hafting zone. Reading those zones separately turns a vague impression into an auditable sequence.\n\nThis article uses a deliberately invented teaching composite. The composite contains 480 polished axe records, none copied from a real collection. No real mound, excavator, museum drawer or Indigenous community is described. That declaration matters because the arithmetic is illustrative, not archival evidence. The invented records let readers test how interpretation changes when maintenance traces are counted. They also expose a common classroom shortcut. Students often move from exotic appearance to long-distance exchange in one step. The audit slows that step down and asks which visible trace supports each inference.\n\nThe central gap is a missing middle between form and story. Typology records outline, length, width and cross-section with care. Provenance studies can identify rock sources when suitable samples exist. Between those poles sits the working life of the object. An edge can be reground after chipping. A blade can shorten until its proportions imitate another type. A cracked butt can be trimmed rather than discarded. A haft can polish a band that later looks decorative. A worn axe can become a hammer, wedge or grinding implement. None of these episodes requires a distant origin. Each can nevertheless alter the evidence used to argue for one.\n\nThree questions organise the argument. First, which life-history traps most often mislead a form-only reading? Second, how far do exchange, prestige and repair claims move when edge and haft evidence is added? Third, what minimum recording protocol would prevent shine from becoming a substitute for proof? The objective is not to deny exchange in sambaqui history. It is to separate demonstrated movement from attractive speculation. A claim that survives the audit becomes stronger, not weaker. A claim that collapses was probably resting on surface appearance alone.\n\nThe contribution is a new approach built around countable traces. It treats resharpening facets, haft scars, shortening, repair and reuse as historical evidence. It also distinguishes absence of evidence from evidence of absence. A missing haft scar may mean a different mounting, heavy repolishing or poor preservation. The protocol therefore records uncertainty instead of forcing every axe into one story. That restraint suits material culture, where objects often outlive their first purpose. It also suits school history, where a single artefact must not be asked to prove an entire network.\n\nThe BNCC skill behind this study concerns objects and traces of material and immaterial culture. Learners are expected to identify knowledge, values, beliefs and practices across time and space. A polished axe can open that inquiry beautifully. It can reveal forest work, canoe building, craft skill and care for durable tools. It can also teach how easily modern observers project rarity onto old things. The audit keeps both lessons together. Wonder remains welcome, but wonder must show its working.\n\nConsider the axe as a neighbour rather than a trophy. It may have hung near a doorway, travelled in a canoe or rested beside grinding stones. Its handle could be replaced after rot, insects or a violent impact. Binding might loosen in wet weather and tighten again when dry. Each remounting could shift the polished band by a few millimetres. Overlapping bands would then record successive handles, not decorative rings. A reader who maps only the outline misses that domestic chronology. A reader who maps contact zones begins to recover routines of care.\n\nThe stakes extend beyond one artefact type. Shell ornaments, bone points, ceramic vessels and zoomorphic stone sculptures raise similar questions. Which features belong to manufacture, which to use and which to burial? Who maintained the object, and who decided its final placement? Did value grow through travel, ancestry, skill or survival? Historical interpretation improves when these alternatives remain distinct. The axe is a convenient test because its working edge must change if it works. Use consumes the very feature that defines the tool. Maintenance is therefore written into its geometry.\n\nA final introductory caution concerns the word polished itself. Polish describes a surface condition, not a single intention. Grinding can prepare an edge, beautify a face or erase earlier damage. Handling can brighten high points while recesses stay dull. Sediment can soften exposed areas after burial. Each pathway produces a different distribution of shine. The audit therefore maps where polish sits, not merely how bright it appears. Location turns an adjective into evidence."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Sambaqui research began with conspicuous shell accumulations and grew into a multidisciplinary field. Gaspar placed these mounds within long coastal histories rather than treating them as refuse heaps [1]. Gaspar and colleagues later summarised settlement, subsistence, burial and landscape evidence across regions [2]. DeBlasis, Gaspar and Kneip proposed heterarchical societies for the southern Santa Catarina coast [3]. Their model emphasises durable communities, shared resources and ancestor-focused places. Wagner and colleagues reviewed distribution, chronology and threats to shell mounds nationally [4]. Together, these works warn against reading one artefact outside its depositional setting.\n\nFormation processes complicate every object biography. Villagran, Giannini and DeBlasis used archaeofacies analysis at Jabuticabeira II to identify anthropic deposition [5]. Their work shows that mound layers can involve redeposition, burning and ritual construction. An axe inside a layer therefore need not have been made beside that layer. It may have arrived through curation, gift, inheritance or refuse movement. Villagran and colleagues combined zooarchaeology and geoarchaeology at Jabuticabeira II and Encantada III [6]. That pairing separated funerary emphasis from shorter-term deposition more convincingly than shells alone. Context is thus a sequence, not a label attached after excavation.\n\nShell choice itself carried practical and symbolic weight. Klokler, Gaspar and Scheel-Ybert asked why particular clams dominate mound construction [7]. Their argument links food, building material, durability and meaning instead of reducing shells to calories. The same caution applies to polished stone. A hard, fine-grained rock may suit chopping, display, inheritance and exchange simultaneously. Function and value are not rival boxes. A tool can cut wood for years and still become a valued burial accompaniment. Conversely, a burial object can bear heavy wear from an earlier working life.\n\nDietary research further undermines the image of passive coastal foragers. Pezo-Lanfranco and colleagues found substantial carbohydrate consumption at Morro do Ouro around 4500 cal BP [8]. Oral pathology, stable isotopes and plant-processing evidence pointed toward cultivation or management. That result matters for axes because forest clearance and plant work create plausible local uses. It does not prove that any particular axe cleared a garden. It does remove the lazy assumption that coastal people lacked tasks for heavy edged tools. Canoe manufacture, house posts, fuel, fences and garden plots all belong in the hypothesis set.\n\nPopulation history adds another layer of caution. Ferraz and colleagues produced genome-wide data from ancient individuals across eastern South America [9]. They found heterogeneity among contemporaneous sambaqui groups despite archaeological similarities. Similarity of objects therefore cannot be equated automatically with one people or one network. Styles can travel through learning, marriage, visiting, copying or shared raw material constraints. Genes, pots, shells and axes move by different mechanisms and at different speeds. A responsible exchange claim names the mechanism it proposes. It also states what independent evidence would confirm that mechanism.\n\nLate shellmound occupation shows interaction rather than sealed tradition. Mendes Cardoso and colleagues reassessed Galheta IV with dating, isotopes, ceramics and zooarchaeology [10]. They interpreted the site through long interaction between shellmound and southern proto-Je populations. Such interaction makes movement of objects plausible in principle. Plausibility, however, is not identification. A late axe with inland-looking form might reflect exchange, local imitation, migration or shared ancestry. Edge maintenance can narrow the biography even when origin remains open. The audit therefore separates origin, use-life and deposition into three distinct judgements.\n\nGround stone studies elsewhere show why direct trace analysis matters. Roy applied use-wear analysis and experimental archaeology to Early Bronze Age battle-axes and axe-hammers [11]. Form and depositional context alone had supported non-functional interpretations for many pieces. Microscopic traces instead revealed versatile and multifunctional working lives. The British and Irish cases are not sambaqui evidence. Their methodological lesson still travels well. A polished blade should be interrogated for contact materials, motion, hafting and resharpening before prestige is invoked. Beauty can coexist with labour, and labour can produce beauty.\n\nRecycling research sharpens that lesson. Bronowicki and colleagues traced a damaged Neolithic shaft-hole axe later transformed into a grooved stone [12]. Technological and use-wear analysis reconstructed damage, modification and a changed function. Edge resharpening and adaptation appeared as pragmatic resource management. Again, the Polish object cannot settle Brazilian questions by analogy. It demonstrates a general archaeological risk. Final form may record the last repair more faithfully than the first design. Typology that ignores sequence can mistake an ending for an intention.\n\nFour concepts structure the audit that follows. A trap is a trace pattern likely to mislead a specified reading. A credit is an interpretation accepted under a stated protocol, not a proven fact. A life-history episode is a bounded event such as chipping, regrinding, rehafting or reuse. A denominator is the full set of records eligible for a percentage. These definitions sound modest, yet they prevent common slippage. Percentages without denominators hide sample size. Prestige without criteria hides taste. Exchange without a mechanism hides geography. Repair without scar evidence hides the very labour being celebrated.\n\nThe theoretical claim is therefore narrow and testable. Maintenance traces should change interpretation rates when readers are forced to count them. If rates barely move, form-only reading may be adequate for the composite. If rates move sharply, curricula and catalogues should record edge and haft zones routinely. The composite cannot estimate real sambaqui frequencies. It can reveal the logical sensitivity of claims to omitted evidence. That sensitivity is the historical point. Objects do not speak, but disciplined questions can stop interpreters from ventriloquising them.\n\nObject biography theory supplies a useful vocabulary for that geometry. Manufacture, exchange, use, repair, reuse and deposition are episodes, not essences. An object can pass through several regimes of value without changing material. It can be commodity, tool, heirloom and offering in succession. Archaeological recovery freezes the final accessible state. Interpretation must reconstruct earlier states from scars, residues and context. That reconstruction is probabilistic and should display its uncertainty. Certainty performed for an audience is not the same as evidence.\n\nMaterial culture also resists a simple opposition between practical and symbolic. A canoe axe may embody ancestral skill precisely because it works well. A repaired blade may signal belonging to a household that refused waste. A distant stone may matter because its journey is remembered, not merely because it is rare. Conversely, local stone can acquire prestige through exceptional workmanship. Geography alone cannot rank meaning. The audit therefore asks what people did with the object over time. Practice becomes the bridge between material trace and social interpretation.\n\nLandscape scale matters as well. Sambaqui communities occupied lagoon margins, river mouths, sandy ridges and forest edges [3][4]. Stone sources, timber stands and settlement places formed a practical geography. Movement within that geography could be frequent without being long-distance trade. Visiting kin, seasonal fishing and shared ceremonies all move objects. Calling every movement exchange flattens distinct social mechanisms. Precise language preserves the difference between carrying, gifting, inheriting, borrowing and trading. Each mechanism predicts different patterns of wear and deposition.\n\nExperimental archaeology can calibrate those distributions. Replica axes can be hafted, used on timber, resharpened and rehafted under recorded conditions. Photographs before and after each episode create a reference sequence. Blind readers can then test whether they identify episodes correctly. Such experiments do not recreate past meanings. They constrain which traces a proposed action can plausibly produce. That constraint is exactly what speculative labels often lack [11][12]."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a transparent audit of an invented teaching composite. It contains 480 polished stone axe records created for this article. Every record is fictional, and no excavation archive was consulted for counts. Each record receives one principal life-history trap for Table 1. Principal means the trap most likely to mislead a form-only reader. Secondary traces may exist, but they do not enter the first denominator. This rule keeps categories mutually exclusive and sums easy to verify. It also understates complexity, which the discussion acknowledges openly.\n\nSeven trap categories and one no-trap category define the coding frame. Resharpened edges read as fresh manufacture form the first category. Haft scars hidden under polish, with exchange inferred, form the second. Shortened blades read as small original types form the third. Repaired butt cracks read as ritual breakage form the fourth. Reuse as hammer or pestle after edge loss forms the fifth. Burial polish read as unused prestige forms the sixth. Shell abrasion after deposition read as use wear forms the seventh. The eighth category contains straightforward records with no principal trap.\n\nThe second step splits the composite into two reading protocols. Each protocol receives 240 records with the same invented mix. The form-only protocol sees outline, dimensions, rock colour and general polish. It does not score edge facets, haft bands, butt repairs or abrasion direction. The full audit protocol adds those four trace families. It also requires a written reason before exchange or prestige is credited. Both protocols judge four claims for every record. The claims are exchange origin, long use-life, local repair and prestige-only status.\n\nSelection criteria are stated before results are interpreted. Exchange is credited only when form or material cannot be explained locally within the fiction. Long use-life requires resharpening, shortening, repair or reuse evidence. Local repair requires a scar pattern consistent with maintenance near the place of deposition. Prestige-only requires polish without convincing working traces. These criteria are deliberately strict. They favour false negatives over romantic false positives. In real research, petrography, residue analysis and context would refine each judgement [11].\n\nThe analysis compares percentages with identical denominators. Table 1 uses 480 as its denominator throughout. Table 2 uses 240 for each protocol and each claim. Differences are reported in percentage points, not percent change. That choice avoids inflating small bases into dramatic ratios. Equations list every division and subtraction needed for checking. A reader with pencil and paper can reproduce all headline values. No statistical significance test is claimed for invented counts. Significance would lend false authority to a teaching construction.\n\nSource criticism runs alongside the arithmetic. Sambaqui syntheses establish setting, chronology and social complexity [2][3]. Formation studies establish why layer position cannot settle object age [5][6]. Dietary and genomic studies widen plausible activities and population connections [8][9]. Ground stone and recycling studies supply trace-reading discipline from other regions [11][12]. None of these sources supplies the composite frequencies. Keeping that boundary visible is part of the method. Real literature frames questions; invented numbers only test reasoning.\n\nThree safeguards limit overclaiming. First, the word composite appears wherever counts are introduced. Second, tables carry source notes declaring the invented construction. Third, conclusions speak about interpretation sensitivity, not past prevalence. A fourth safeguard concerns language. Credited means accepted under protocol, never proven in the ground. A fifth safeguard concerns absence. Missing scars are coded as uninformative when repolishing could have erased them. These rules make disagreement productive because critics can locate the exact decision they reject.\n\nThe protocol can be transferred to a real collection without changing its logic. Curators would photograph both faces, both edges, butt and hafting zone. They would record facet counts, scar direction, asymmetry and surface alteration separately. They would keep provenance, context and typology in different fields. Independent readers would score claims before seeing each other's judgements. Disagreements would remain visible rather than being averaged away. That procedure costs attention more than equipment. It also creates an archive future researchers can reinterpret when methods improve.\n\nA worked miniature example clarifies the coding. Imagine an invented axe with a bright face and a slightly asymmetric edge. Three facet boundaries cross the older polish near one corner. A dull band circles the body where binding once pressed. The butt carries a smoothed notch from an earlier crack. Form-only reading might credit exchange and prestige. The full audit credits long use-life and local repair instead. Exchange becomes unproven rather than disproven. That distinction is recorded explicitly in the protocol. Unproven claims can return if rock sourcing or context later supports them.\n\nInter-reader disagreement is treated as data, not embarrassment. If two readers divide over a haft scar, both readings stay in the record. The disagreement identifies where photography, microscopy or experimental comparison is needed. It also prevents a confident majority from erasing a minority observation. In the composite, final credits are fixed for arithmetic clarity. In a real collection, uncertainty intervals would accompany every rate. Readers could then see whether conclusions survive disputed cases. Robust claims should not depend on one contested scar.\n\nDenominator discipline also governs subgroup claims. A rate for burial axes must use burial axes as its denominator. A rate for complete axes must not silently include fragments. Mixing denominators can manufacture a trend from classification choices. The composite avoids subgroups to keep the teaching arithmetic transparent. Real studies should publish the full contingency table behind every headline. Small cells should be named as small, however interesting they look."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is the scale of misleading surface evidence. In the invented composite, 432 of 480 records carry a principal trap. That is 90 percent of the teaching set. Only 48 records, or 10 percent, read straightforwardly from form alone. The finding does not estimate any real assemblage. It shows how a catalogue built around outline and shine can become fragile. When nine tenths of records contain a maintenance complication, biography is not an optional garnish. It is the main course of interpretation.\n\nResharpening is the largest single trap, with 96 records or 20 percent. A reground edge can look crisp, symmetrical and newly made. Under magnification, however, facet boundaries may cross older polish. Slight asymmetry can reveal repeated correction after chips. The historical stakes are considerable. Fresh manufacture suggests a short interval between making and deposition. Repeated resharpening suggests curation, skill transmission and attachment to a known tool. It may also suggest scarce suitable stone. Those explanations point in different social directions, so the trace opens inquiry rather than closing it.\n\nHaft scars hidden under polish account for 84 records, or 17.5 percent. In these invented cases, readers infer exchange from an elegant body. The audit instead finds a dulled band where binding once sat. Fibre, hide or resin can protect one zone while exposed faces weather differently. Later polishing may soften the boundary without erasing it. Once the band is mapped, the axe becomes a mounted implement with a working geometry. Exchange remains possible, but elegance no longer counts as evidence for it. The burden shifts to rock source, context and comparable assemblages.\n\nShortened blades form 72 records, or 15 percent. Repeated edge renewal consumes length over time. Eventually a once-large axe enters the size range of a smaller type. Typology then risks inventing a separate tradition from an old tool's retirement shape. This trap matters for chronology as well as exchange. Small pieces might be classified as late, specialised or imported. Their butt proportions and haft scars may instead reveal a long earlier life. Length should therefore be read with edge angle and facet history. A dimension is a moment in a process, not a birth certificate.\n\nRepaired butt cracks account for 60 records, or 12.5 percent. A split near the haft can be trimmed, ground and remounted. The resulting notch or flattened zone may look deliberately broken. Ritual breakage is a real archaeological possibility in many settings. It should not become the default explanation for every fracture. Repair traces usually show rounding, smoothing or adaptation for continued use. Depositional damage tends to follow different patterns and contexts. Formation research reminds readers that mound building itself can move and alter objects [5]. Sequence must be established before symbolism is assigned.\n\nReuse after edge loss appears in 48 records, or 10 percent. A blunted axe can pound, grind, wedge or weight a net. Its final wear may cover the very edge that defined its first function. Catalogue labels frozen at axe then miss a second career. Bronowicki and colleagues documented comparable transformation in a Neolithic axe fragment [12]. Their case strengthens the methodological warning without supplying Brazilian frequencies. Reuse also changes value. A tool kept for a new task may be precious because it is familiar, not because it travelled far.\n\nBurial polish read as unused prestige accounts for 36 records, or 7.5 percent. Fine surfaces can develop through handling, wrapping, sediment contact or deliberate finishing. A grave context can tempt interpreters to separate sacred object from daily labour. Yet sambaqui funerary practice often joined ancestors, food remains and crafted things [6][7]. An accompanied axe may carry a household history into the mound. Prestige and use are compatible, and neither follows automatically from shine. Roy's ground stone research similarly challenged prestige readings based mainly on form [11]. Trace evidence must arbitrate between display, work and both together.\n\nPost-depositional shell abrasion also accounts for 36 records, or 7.5 percent. Shell fragments, sand and compaction can scratch or dull buried surfaces. Such alteration may imitate use wear when direction and distribution are ignored. This trap is a warning against overcorrecting. Not every scar proves labour, just as not every shine proves prestige. Archaeofacies and geoarchaeological context help separate burial environment from earlier activity [5][6]. The audit therefore rewards patterned traces over isolated marks. A single scratch is gossip; a coherent wear system is testimony.\n\nTable 2 shows the protocol effect more directly. Under form-only reading, exchange is credited for 168 of 240 records, or 70 percent. Under the full audit, exchange falls to 84 of 240, or 35 percent. The difference is 35 percentage points. Nothing about the invented objects changed between protocols. Only the admissible evidence changed. That is precisely why recording standards matter. A catalogue field omitted today becomes an interpretation imposed tomorrow. Future researchers cannot count haft scars that nobody photographed or described.\n\nLong use-life moves in the opposite direction. Form-only reading credits it for 72 of 240 records, or 30 percent. The full audit credits 180 of 240, or 75 percent. The gain is 45 percentage points. Resharpening facets, shortening, repair and reuse convert anonymous polish into duration. Duration changes social interpretation. A long-lived axe can embody memory, teaching and obligation across generations. It can also reflect material scarcity or conservative craft habits. Either way, time inside the object becomes visible. History gains a scale between manufacture and burial.\n\nLocal repair shows the largest movement. It rises from 60 of 240 records, or 25 percent, under form-only reading. The full audit credits 186 of 240, or 77.5 percent. The difference is 52.5 percentage points. This result reframes coastal communities as maintainers, not merely recipients. Even if a blank or finished axe arrived through exchange, local hands may have kept it working. Agency therefore does not depend on proving local manufacture. Repair is production continued by other means. It deserves the same analytical respect as initial shaping.\n\nPrestige-only status falls from 144 of 240, or 60 percent, to 48 of 240, or 20 percent. The drop is 40 percentage points. The audit does not abolish prestige. It reserves prestige-only for cases without convincing working traces. Many axes may still have carried status through ancestry, skill or ceremony. Their status simply cannot be inferred by denying their labour. Indeed, a repaired heirloom may be more socially charged than an unused ornament. Wear can authenticate memory. Damage survived can become part of an object's authority.\n\nThese movements expose a denominator problem in public storytelling. A museum label might say that most polished axes were imported prestige goods. The composite shows how such a sentence depends on protocol. Change the evidence admitted, and most becomes a minority. The objects have not changed, but the claim has. Responsible labels should therefore state the basis of interpretation. They might distinguish rock source, manufacturing place, use place and burial place. Those four locations need not coincide. Collapsing them into origin creates a false map with confident arrows.\n\nExchange remains historically plausible after the audit. Coastal and inland communities interacted, especially in later periods [9][10]. Plant management and forest work created demand for durable edges [8]. Heterarchical mound societies could organise gatherings where objects changed hands [3]. The audit strengthens exchange research by removing weak cases. Remaining candidates can receive petrographic, contextual and comparative attention. A smaller, better-supported set is preferable to a large set built on shine. Quality of inference matters more than quantity of arrows.\n\nSeveral limitations bound the argument. The composite frequencies are invented and must never be quoted as sambaqui data. Principal-trap coding simplifies objects with several overlapping episodes. The protocols are stylised, whereas real specialists already use many trace methods. Rock provenance, residue, hafting material and exact context are absent by design. Regional variation across three thousand kilometres of coast is also compressed. These limits do not invalidate the reasoning test. They define what the test can and cannot teach. Sensitivity is demonstrated; prevalence is not.\n\nFor teaching, the audit offers a disciplined classroom exercise. Students first classify axe images by outline and polish alone. They then receive edge, butt and haft-zone details. Each group must revise or defend its exchange claim in writing. The class compares denominators before comparing opinions. That sequence teaches material culture and historical method together. It also honours Indigenous makers as skilled maintainers rather than anonymous producers. The object becomes evidence of knowledge, care and decision-making. Few single artefacts can carry a richer lesson.\n\nThe interaction among traps deserves attention. Resharpening shortens a blade, shortening changes haft balance, and rehafting creates new scars. Repair may follow the same impact that chipped the edge. Reuse may polish surfaces created during earlier repair. Principal-trap coding separates these episodes for counting, but real biographies braid them together. That braiding strengthens the central warning. A single measurement cannot summarise a sequence of interdependent events. Length, angle, polish and scar position must be interpreted jointly. Multivariate reading is not technical decoration; it is historical fidelity.\n\nGender, age and skill also hide inside maintenance evidence. Who learned to regrind an edge without ruining its bevel? Who prepared binding fibre, resin or hide for a new handle? Who decided that a cracked butt deserved rescue rather than discard? The composite cannot answer those questions. It can stop catalogues from implying that manufacture was the only skilled act. Maintenance transmits knowledge across generations and hands. It may involve elders teaching judgement through touch, sound and resistance. Recognising repair therefore widens the cast of historical actors.\n\nMuseum display can either reveal or conceal this labour. A single axe under glass, lit for shine, invites admiration of form. A display showing edge facets, haft bands and repair notches invites investigation. Visitors can compare a fresh replica, a resharpened replica and a reused fragment. Labels can state which claims are demonstrated, plausible or unresolved. Such honesty does not diminish wonder. It gives wonder a method and protects Indigenous heritage from exotic storytelling. The object becomes a teacher of evidence, not a prop for distance.\n\nThe same discipline should govern maps. Arrows drawn from a supposed source to a mound imply direction, agency and route. A dot for findspot and a separate symbol for rock source make fewer promises. Uncertainty can be shown with dashed boundaries rather than confident lines. Cartographic restraint is not a failure of imagination. It prevents a graphic convention from becoming evidence in later citations. Maps, like labels, must distinguish observation from inference."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit exchange claims for a sambaqui polished stone axe. The method coded an invented teaching composite of 480 records by principal life-history trap. It then compared form-only reading with a full edge and haft audit. The results show 432 trapped records, equal to 90 percent of the composite. Credited exchange fell from 70 percent to 35 percent between protocols. Long use-life rose from 30 percent to 75 percent. Local repair rose from 25 percent to 77.5 percent. Prestige-only status fell from 60 percent to 20 percent.\n\nThe conclusion is that polish is an ambiguous historical witness. Resharpening can imitate freshness, shortening can imitate typology and repair can imitate ritual breakage. Haft scars can hide beneath an elegant surface. Shell abrasion can imitate labour after burial. None of these traps makes exchange impossible. Together, they make exchange a claim requiring mechanism, context and trace evidence. Sambaqui societies deserve that rigour because their histories were complex and regionally varied [2][3].\n\nThis contribution is a new approach to reading maintenance as history. It counts episodes that catalogues often leave in prose or omit entirely. It separates origin, use-life, repair and deposition instead of collapsing them. It also declares invented numbers openly and keeps every calculation reproducible. Real collections can adopt the protocol with photographs, trace maps and independent scoring. Future work should test it on documented assemblages with petrography and context. Until then, the composite proves sensitivity, not prevalence. A sharpened edge may record travel, but it certainly records care.\n\nThree practical recommendations follow for catalogues and classrooms. First, record edge, butt and hafting zone as separate evidence fields. Photographs should include raking light and scale for every face. Second, keep rock source, manufacture, use, repair and deposition in distinct columns. A blank cell is better than a confident guess disguised as data. Third, report denominators whenever percentages support a public claim. Readers deserve to know whether most means twelve objects or twelve hundred. These habits cost little compared with excavation, conservation and display. They preserve interpretive options for future researchers with better instruments.\n\nThe audit also changes how success should be judged. A study that credits fewer exchange cases may be more valuable, not less. It has identified which objects merit sourcing, residue analysis and contextual comparison. It has returned agency to maintainers whose work kept tools alive. It has shown students that revision is a strength of historical reasoning. Changing an interpretation after counting scars is not inconsistency. It is learning made visible. That lesson reaches far beyond shell mounds or polished stone.\n\nFinally, the axe should be remembered as a relationship, not only a thing. Stone met timber, fibre met skin, hands met inherited knowledge. A mound received the object after those relationships had marked it. Reading the marks carefully honours the people who made, used and repaired it. Exchange may still belong in that story where evidence supports it. Prestige may still belong where context and traces converge. Care belongs in every version. The edge that was sharpened twice teaches historians to count before they conclude.\n\nThe strongest claim surviving this audit is modest but durable. Maintenance traces can overturn interpretations built on outline and shine alone. That claim holds inside the declared composite and guides real recording practice. It does not estimate how many sambaqui axes travelled, shone or were repaired. Those frequencies await documented collections, transparent denominators and trace-level publication. Until such evidence accumulates, restraint is the historically honest position. Count the scars, name the uncertainty and let exchange earn its arrow."
+    }
+  ],
+  "slug": "sambaqui-polished-axe-edge-resharpening-haft-scar-count-audit-history",
+  "tables": [
+    {
+      "caption": "Invented teaching composite of 480 polished axe records by principal life-history trap.",
+      "rows": [
+        [
+          "Principal trap",
+          "Records",
+          "Share of 480"
+        ],
+        [
+          "Resharpened edge read as fresh manufacture",
+          "96",
+          "20 percent"
+        ],
+        [
+          "Haft scar hidden under polish, exchange inferred",
+          "84",
+          "17.5 percent"
+        ],
+        [
+          "Shortened blade read as small original type",
+          "72",
+          "15 percent"
+        ],
+        [
+          "Repaired butt crack read as ritual breakage",
+          "60",
+          "12.5 percent"
+        ],
+        [
+          "Reuse as hammer or pestle after edge loss",
+          "48",
+          "10 percent"
+        ],
+        [
+          "Burial polish read as unused prestige",
+          "36",
+          "7.5 percent"
+        ],
+        [
+          "Shell abrasion after deposition read as use wear",
+          "36",
+          "7.5 percent"
+        ],
+        [
+          "No principal trap",
+          "48",
+          "10 percent"
+        ],
+        [
+          "Any principal trap",
+          "432",
+          "90 percent"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; no real mound, collection or axe is described."
+    },
+    {
+      "caption": "Invented teaching composite by form-only reading against full edge and haft audit.",
+      "rows": [
+        [
+          "Protocol and credited claim",
+          "Cases",
+          "Rate"
+        ],
+        [
+          "Form-only exchange credited",
+          "168 of 240",
+          "70 percent"
+        ],
+        [
+          "Full audit exchange credited",
+          "84 of 240",
+          "35 percent"
+        ],
+        [
+          "Form-only long use-life credited",
+          "72 of 240",
+          "30 percent"
+        ],
+        [
+          "Full audit long use-life credited",
+          "180 of 240",
+          "75 percent"
+        ],
+        [
+          "Form-only local repair credited",
+          "60 of 240",
+          "25 percent"
+        ],
+        [
+          "Full audit local repair credited",
+          "186 of 240",
+          "77.5 percent"
+        ],
+        [
+          "Form-only prestige-only credited",
+          "144 of 240",
+          "60 percent"
+        ],
+        [
+          "Full audit prestige-only credited",
+          "48 of 240",
+          "20 percent"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; counts are inputs for hand checking, not archival data."
+    }
+  ],
+  "title": "The Edge That Was Sharpened Twice: Resharpening, Haft Scars and Exchange Claims for a Sambaqui Polished Stone Axe"
+}
