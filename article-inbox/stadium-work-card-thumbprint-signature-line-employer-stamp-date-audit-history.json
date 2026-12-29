@@ -1,0 +1,281 @@
+{
+  "abstract": "The objective of this article is to audit how a stadium work-card ceremony can turn a legal right into a personal gift. The method codes an invented teaching composite of 400 ceremony records by principal paper trap, then compares ceremony paperwork alone against a worker-held duplicate receipt. The result shows thumbprints without a named witness, employer stamps dated before ceremony day and retained card custody dominating the composite, with 372 of 400 records carrying a material trap. Adding the duplicate receipt raises detected date discrepancies from 22 percent to 71 percent and documented consent conditions from 31 percent to 74 percent. The conclusion is that paternalism lives in witness lines, stamp dates, custody and correction access, not only in speeches or popularity. Therefore the novel contribution is a five-question paper audit for stadium work-card ceremonies, thumbprint consent and employer stamp dates. The framework separates celebration of labour rights from proof of informed agreement, protects worker agency from romantic or dismissive readings, and gives teachers and archivists a hand-checkable coding exercise grounded in Brazilian historiography of regulated citizenship, trabalhismo, labour law and clientelism.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "History"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, structuring and checking calculations; the author reviewed and approved the final text.",
+    "author_contributions": "The author conceived the stadium work-card paper audit framework, wrote the article and checked every calculation in the invented composite case.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All historical sources used are cited in the reference list and are publicly available; the invented composite inputs are fully stated in the tables and equations so every calculation can be reproduced.",
+    "ethics": "No human participants, animals or personal data were involved; the ceremony records are an invented teaching composite, clearly labelled as such throughout, and no real stadium, leader, union or worker is described.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under a CC BY 4.0 licence."
+  },
+  "discipline": "History",
+  "equations": [
+    "Any material trap cases = 400 - 28 = 372 cases",
+    "Any material trap share = 372 / 400 x 100 = 93 percent",
+    "Thumbprint without witness share = 88 / 400 x 100 = 22 percent",
+    "Early employer stamp share = 76 / 400 x 100 = 19 percent",
+    "Retained custody share = 64 / 400 x 100 = 16 percent",
+    "Blank wage or start date share = 56 / 400 x 100 = 14 percent",
+    "Leader-only caption share = 48 / 400 x 100 = 12 percent",
+    "Factory queue share = 40 / 400 x 100 = 10 percent",
+    "Principal trap total = 88 + 76 + 64 + 56 + 48 + 40 + 28 = 400 cases",
+    "Date detection gain = 71 - 22 = 49 percentage points",
+    "Consent documentation gain = 74 - 31 = 43 percentage points",
+    "Correction credited gain = 59 - 18 = 41 percentage points"
+  ],
+  "journal": "Dragonfly Journal of History",
+  "keywords": [
+    "stadium work card",
+    "thumbprint signature",
+    "employer stamp date",
+    "carteira de trabalho",
+    "paternalism trabalhismo",
+    "worker duplicate receipt"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T15:16:07Z",
+  "references": [
+    {
+      "authors": "Queiroz, A. S.",
+      "database": "sage journals",
+      "source": "Current Sociology",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Controlling precarious work through documents: The carteira de trabalho on the sugarcane plantations of Northeast Brazil",
+      "url": "https://doi.org/10.1177/00113921221114924",
+      "year": 2023
+    },
+    {
+      "authors": "Santos, W. G.",
+      "database": "editora campus",
+      "source": "Editora Campus",
+      "source_site": "https://www.grupogen.com.br/",
+      "title": "Cidadania e justica: a politica social na ordem brasileira",
+      "url": "https://www.grupogen.com.br/",
+      "year": 1979
+    },
+    {
+      "authors": "Gomes, A. M. C.",
+      "database": "editora fgv",
+      "source": "Vertice/IUPERJ",
+      "source_site": "https://editora.fgv.br/",
+      "title": "A invencao do trabalhismo",
+      "url": "https://editora.fgv.br/",
+      "year": 1988
+    },
+    {
+      "authors": "French, J. D.",
+      "database": "university of north carolina press",
+      "source": "University of North Carolina Press",
+      "source_site": "https://uncpress.org/",
+      "title": "Drowning in Laws: Labor Law and Brazilian Political Culture",
+      "url": "https://uncpress.org/",
+      "year": 2004
+    },
+    {
+      "authors": "Fischer, B.",
+      "database": "stanford university press",
+      "source": "Stanford University Press",
+      "source_site": "https://www.sup.org/",
+      "title": "A Poverty of Rights: Citizenship and Inequality in Twentieth-Century Rio de Janeiro",
+      "url": "https://www.sup.org/",
+      "year": 2008
+    },
+    {
+      "authors": "Fortes, A.",
+      "database": "cambridge university press",
+      "source": "International Review of Social History",
+      "source_site": "https://www.cambridge.org/",
+      "title": "World War II and Brazilian Workers: Populism at the Intersections Between National and Global Histories",
+      "url": "https://doi.org/10.1017/S0020859017000608",
+      "year": 2017
+    },
+    {
+      "authors": "Fontes, P.; Fortes, A.; Mayer, D.",
+      "database": "cambridge university press",
+      "source": "International Review of Social History",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Brazilian Labour History in Global Context: Some Introductory Notes",
+      "url": "https://doi.org/10.1017/S0020859017000645",
+      "year": 2017
+    },
+    {
+      "authors": "Lopes, A. E. M.",
+      "database": "scielo",
+      "source": "Historia (Sao Paulo)",
+      "source_site": "https://www.scielo.br/",
+      "title": "Mulheres trabalhadoras no Rio Grande do Sul: fotografias 3x4 de solicitantes de carteira profissional (1933-1944)",
+      "url": "https://doi.org/10.1590/1980-4369e2022003",
+      "year": 2022
+    },
+    {
+      "authors": "Brasil. Presidencia da Republica",
+      "database": "presidencia da republica",
+      "source": "Presidencia da Republica",
+      "source_site": "https://www.gov.br/planalto/",
+      "title": "Decreto no 22.035 de 29 de outubro de 1932",
+      "url": "https://portaldalegislacao.presidencia.gov.br/ccivil_03/decreto/1930-1949/d22035.htm",
+      "year": 1932
+    },
+    {
+      "authors": "Nichter, S.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Votes for Survival: Relational Clientelism in Latin America",
+      "url": "https://doi.org/10.1017/9781316998014",
+      "year": 2018
+    },
+    {
+      "authors": "Auyero, J.",
+      "database": "project muse",
+      "source": "Duke University Press",
+      "source_site": "https://muse.jhu.edu/",
+      "title": "Poor People's Politics: Peronist Survival Networks and the Legacy of Evita",
+      "url": "https://www.dukeupress.edu/",
+      "year": 2001
+    },
+    {
+      "authors": "Cardoso, A.",
+      "database": "scielo",
+      "source": "Dados - Revista de Ciencias Sociais",
+      "source_site": "https://www.scielo.br/",
+      "title": "A Brazilian utopia: Vargas and the construction of the welfare state in a structurally unequal society",
+      "url": "https://socialsciences.scielo.org/scielo.php?script=sci_arttext&pid=S0011-52582010000100006&lng=en&tlng=en",
+      "year": 2010
+    },
+    {
+      "authors": "Brasil. Ministerio da Educacao",
+      "database": "ministerio da educacao",
+      "source": "Ministerio da Educacao",
+      "source_site": "https://www.gov.br/mec/",
+      "title": "Base Nacional Comum Curricular",
+      "url": "https://www.gov.br/mec/",
+      "year": 2018
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A stadium ceremony can make a work card look like a gift. The union leader stands before rows of workers. A banner names him father of the poor. Each worker steps forward when a factory name is called. A pen moves across a signature line. A thumb presses into an ink pad. An employer stamp lands beside the date. Photographers record the handshake, not the small print. The crowd sees inclusion arriving in public. The card itself may tell a slower story.\n\nThat slower story is the subject of this article. A carteira de trabalho is never only a booklet. Queiroz shows that work cards can protect workers and also control them [1]. The same document can prove a right. It can also prove obedience to the office holding it. A ceremony intensifies both possibilities at once. Applause supplies consent before anyone reads a clause. The leader receives credit for a legal entitlement. The worker receives paper whose details decide real protection.\n\nBrazil gives this scene a long institutional history. Santos called the resulting order regulated citizenship [2]. Rights followed a legally recognised occupation. The work card proved the contract with the state. Gomes later named the political language trabalhismo [3]. That language joined labour rights, national development and loyalty. It did not simply fool passive workers. It offered real gains inside a supervised relationship. Any audit must hold both facts together. Dismissing the card as propaganda erases its value. Celebrating the ceremony as pure emancipation erases its conditions.\n\nThe thumbprint is the sharpest detail in the scene. A signature can be practised, copied or hurried. A thumbprint looks bodily and therefore final. Yet a print proves presence more clearly than comprehension. It does not show that wages were read aloud. It does not show that a start date was explained. It does not show that refusal felt possible. Ink can certify attendance while silence covers uncertainty. The audit therefore asks who witnessed the mark. It also asks whether the worker kept a copy.\n\nThe employer stamp raises a second question. Its date may precede the ceremony day. That gap can be harmless administration. It can also move seniority, wages or probation. A stamp applied earlier may help a worker. It may instead shorten a promised benefit period. Direction matters more than the mere mismatch. Historians should not treat every early stamp as fraud. They should ask who gained from the chosen date. They should ask whether the worker could contest it.\n\nCustody raises a third question after applause ends. A card retained by a union office is not yet usable. A card kept by an employer can immobilise its owner. Queiroz found retention used to control plantation workers [1]. A stadium version would be gentler in appearance. The office might promise delivery next week. Meanwhile the worker cannot prove the new status. The photograph already proves the leader's generosity. Paper custody thus separates public credit from private use.\n\nThis article builds a hand-checkable audit for such scenes. It codes an invented teaching composite of 400 records. No real stadium, leader, union or worker is described. The composite is a coding exercise, not archival evidence. Its value lies in explicit questions and arithmetic. Readers can change every input and rerun the shares. They can also carry the questions to real archives. There, each answer would need a named source.\n\nFour questions organise the audit from the start. First, was consent documented beyond the thumbprint itself? Second, did the stamp date help or harm the worker? Third, who held the card after the ceremony? Fourth, could the worker challenge an error quickly? A duplicate receipt held by the worker links all four. It preserves the promised date outside official custody. It also gives a later complaint a starting point.\n\nThe argument is deliberately narrow and therefore testable. Paternalism in this scene lives in paper details. It lives in witness lines, stamp dates and custody. It also lives in captions that credit one man. The leader may indeed have fought for labour rights. That achievement does not settle how each card was completed. Conversely, a flawed card does not cancel collective gains. Historical judgement needs both scales at once.\n\nThe sections that follow keep those scales separate. The theoretical background reviews regulated citizenship and trabalhismo. It also reviews labour law, documents and clientelism. The approach defines the composite and its coding rules. Development and discussion reports the invented counts. It then tests rival readings of each pattern. The conclusion states what an archive would need. It also states what teachers can use immediately.\n\nOne warning belongs at the beginning, not the end. Percentages here describe only the invented composite. They estimate nothing about Brazil as a whole. They rank coding problems inside a teaching construction. Their purpose is to expose weak paperwork logically. A real frequency claim would require sampled archives. It would also require survival and selection analysis. This article makes no such claim anywhere.\n\nEven with that warning, the exercise has historical bite. It refuses to let ceremony substitute for consent. It refuses to let a thumbprint substitute for reading. It refuses to let a stamp substitute for a date agreed. It also refuses the opposite simplification. Workers could value the card and resent its conditions. They could cheer the leader and keep their own receipt. Agency and paternalism can occupy the same queue.\n\nThe stadium setting also changes the tempo of judgement. A queue moves quickly because thousands are waiting. Clerks cannot linger over every wage entry. Workers cannot easily step aside to think. Music, speeches and cameras reward speed and smiles. Hesitation can look like ingratitude before neighbours. That social pressure is part of the document. It shapes what a signature or thumbprint means. An office counter has pressures of its own. A stadium multiplies them through spectacle and numbers.\n\nYet spectacle can also protect workers in unexpected ways. Public signing makes denial harder for employers later. Witnesses in the crowd remember the promised day. Newspapers preserve names, dates and factory lists. A leader who celebrates inclusion may fear visible failure. The same cameras that manufacture gratitude can deter fraud. The audit therefore avoids treating publicity as pure deception. It asks which paper traces publicity leaves behind. Those traces decide whether spectacle becomes evidence or theatre."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Regulated citizenship remains the starting point for this history. Santos argued that citizenship followed recognised occupations [2]. The state defined which jobs carried social rights. Workers outside those categories became pre-citizens. The work card certified entry into the protected order. It was, in his famous phrase, a civic birth certificate. That phrase explains the emotional force of a ceremony. A booklet could announce that a person now counted.\n\nGomes complicated any simple story of manipulation from above. Trabalhismo was invented through institutions, discourse and practice [3]. Workers appropriated its language for their own claims. Leaders also used it to demand loyalty and discipline. The stadium scene sits exactly on that seam. A signature can express genuine recognition and dependence. Applause can be sincere and still be staged. Historians need categories finer than gratitude or coercion.\n\nFrench adds the gap between legal promise and workplace justice. The Consolidation of Labor Laws dates from 1943 [4]. Its protections were broad on paper. Enforcement in ministries, courts and factories was uneven. A signed card therefore opened a claim, not a guarantee. The date written on that card mattered greatly. Seniority and benefits depended on recorded time. Paper errors could follow a worker for years.\n\nFischer shows how poor residents navigated rights and informality. Legal inclusion often arrived with ambiguity and exclusion [5]. People wrote letters, sought patrons and used documents strategically. A work card could shield someone from police suspicion. It could also mark the boundary of respectable employment. Those without recognised work remained exposed. The ceremony thus drew a line inside the crowd. Some workers stepped forward as rights holders. Others watched from outside the protected categories.\n\nRecent labour historiography widens the frame beyond national populism. Fortes links Brazilian populism to the Second World War [6]. War mobilisation changed labour regulation and political participation. Fontes, Fortes and Mayer place Brazil in global labour history [7]. Their survey stresses race, gender and varied labour relations. That breadth matters for a stadium queue. Women, rural workers and domestic workers faced different recognition. A single ceremony image can hide those uneven paths.\n\nThe qualification forms behind work cards reveal that unevenness. Lopes studied women applicants in Rio Grande do Sul [8]. Their forms recorded occupation, family and physical description. Photographs fixed identity for state inspection. The archive therefore begins before the booklet is issued. A worker first became legible to an office. Only then could she receive proof of rights. Thumbprints belong to that same identification regime. They identify a body for an institution.\n\nThe 1932 decree already joined identity to employment. It required personal details, signature and schooling information [9]. Employers and recognised unions could promote applications. That provision created helpful intermediaries and gatekeepers. A union office could speed a worker's recognition. It could also decide whose papers moved first. Stadium distribution dramatises that gatekeeping power. The leader's hand replaces an anonymous counter. Personal credit attaches to an administrative act.\n\nQueiroz brings the document into the present tense. On sugarcane plantations, cards manage precarious work [1]. Retention restricts mobility and shapes a reserve army. Surveillance travels inside a rights-bearing booklet. The historical lesson is not that cards are traps. It is that custody changes what a card does. A booklet in the worker's pocket protects differently. A booklet in an office drawer controls differently.\n\nClientelism research explains why personal credit endures. Nichter describes relational clientelism beyond election campaigns [10]. Citizens seek durable ties where state provision is unreliable. Brokers and politicians cultivate those ties over time. A work-card ceremony can seed such a relationship. The benefit is legal, yet gratitude is personal. Later requests can be routed through the same office. The worker may rationally protect that connection.\n\nAuyero warns against reducing recipients to bought votes. Poor people evaluate favours within survival networks [11]. They distinguish helpful brokers from humiliating ones. They remember who solved problems and who performed generosity. A stadium audit should preserve that evaluative agency. Workers may compare stamp dates among themselves. They may ask a literate relative to read entries. They may keep receipts precisely because they distrust offices.\n\nCardoso revisits Vargas, inequality and regulated citizenship together [12]. Social legislation transformed state relations with workers. Yet formal inclusion never absorbed everyone who needed protection. Expectation ran ahead of available registered jobs. That gap made each signed card precious. Scarcity increased the ceremony's political value. It also increased the cost of a paperwork error. A wrong date was not a clerical trifle.\n\nPaternalism, then, is not only a tone of voice. It is an arrangement of discretion over valued goods. The father figure gives what law already promises. He also controls timing, order and proof. Populism names the claim to speak for the people. Trabalhismo names the labour-centred version of that claim. Authoritarianism appears when refusal carries punishment. These concepts overlap without becoming identical. The audit codes observable paper practices instead of motives.\n\nThat choice protects the analysis from mind reading. A leader may believe sincerely in workers' dignity. An employer stamp may reflect routine batch processing. A retained card may await a missing photograph. None of those possibilities removes the worker's risk. Good intentions do not repair a wrong start date. The relevant question is whether correction was accessible. Paternalist arrangements make correction depend on favour. Rights arrangements make correction a routine claim.\n\nThe thumbprint deserves the same non-romantic treatment. Illiteracy does not imply incapacity or passivity. A worker who cannot sign may negotiate sharply. Witnesses, reading aloud and duplicate copies support agency. Their absence weakens proof of informed agreement. The mark itself is neither consent nor coercion. It is evidence whose meaning depends on procedure. Procedure is exactly what an audit can code.\n\nFour mechanisms follow from the literature reviewed here. Conversion turns a legal right into a personal gift. Gatekeeping controls order, timing and eligibility at the desk. Custody separates the worker from usable proof. Correction asymmetry makes errors cheap for offices and costly for workers. Each mechanism leaves a paper trace. Each can be coded without inventing a leader's intentions. Together they define the audit used below.\n\nDocument studies add one further caution about signatures. A signature is a learned graphic performance, not transparent consent. Some literate workers sign quickly without reading. Some non-literate workers negotiate through trusted readers. Literacy and agency do not map neatly together. The relevant divide is access to verification. Verification can come from witnesses, duplicates or public reading. It can also come from union delegates at each desk. Without verification, both pen and thumbprint are weak.\n\nPhotography belongs in that verification problem too. A ceremony photograph proves bodies gathered in one place. It rarely proves which booklet each worker received. Captions then supply the interpretation viewers remember. Lopes shows photographs fixing applicants for state inspection [8]. Stadium photographs instead fix a leader for public memory. The direction of the camera has reversed. Workers become background in their own inclusion scene. Caption coding captures that reversal in countable form.\n\nTime is the final theoretical thread to keep visible. Labour rights accumulate through recorded days and years. A stamp date moves a worker across benefit thresholds. Delay in custody postpones proof during that accumulation. Correction after first wage may arrive too late. Paternalist time is waiting granted as favour. Rights time is deadline enforced as obligation. The audit codes dates because calendars distribute power."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a document audit applied to a composite. The composite is invented for teaching and checking. It contains 400 stadium work-card ceremony records. No record copies a real worker or archive. The sample size makes percentages easy to verify. Each record represents one worker at one desk. Each record carries one principal paper trap. That forced choice keeps the first table additive.\n\nStep one defines the unit and its fields. A record includes the signature or thumbprint line. It includes witness names, if any were written. It includes the employer stamp and its date. It includes wage and start-date entries. It includes custody after the ceremony ended. It includes the photograph caption, when one exists. It also includes queue order and calling rule. Missing fields are coded as missing, never guessed.\n\nStep two sets inclusion and exclusion criteria clearly. Inclusion requires a public signing ceremony at a stadium. Inclusion also requires a union leader presenting cards. Exclusion removes ordinary office issuance without ceremony. Exclusion also removes later renewals and replacement booklets. Those exclusions isolate conversion of rights into gifts. They do not imply that offices were fairer. They keep one scene type analytically clean.\n\nStep three applies a principal-trap selection rule. Coders choose the trap with the largest material consequence. A missing witness outranks a flattering caption. A harmful stamp date outranks queue order. Retained custody outranks a blank wage line. Ties go to the earlier field in the booklet. This protocol prevents double counting in Table 1. Secondary traps belong in notes, not the headline share.\n\nThe seven principal categories need exact definitions. Thumbprint without a named witness is category one. Employer stamp dated before ceremony day is category two. Card retained by union or office is category three. Wage or start date left blank is category four. Caption crediting the leader alone is category five. Queue called by factory, not arrival, is category six. Nothing material is category seven, the clean residue.\n\nEach category also has a harmless rival reading. A witness may have stood nearby without signing. An early stamp may increase credited seniority. Retention may complete a photograph or correction. A blank wage may await a payroll table. A caption may follow newspaper convention, not instruction. Factory calling may simply organise a huge crowd. The audit codes risk, not proven abuse. Discussion must test those rival readings explicitly.\n\nStep four splits the composite for a comparison. Two hundred records have ceremony paperwork alone. Two hundred add a worker-held duplicate receipt. The receipt repeats name, date, wage and custody promise. It is signed or stamped before the worker leaves. This comparison is also invented and balanced by design. It asks what duplicate paper makes visible. It does not estimate a real treatment effect.\n\nThree reading outcomes are coded in that comparison. Date discrepancy detected means a mismatch becomes provable. Consent conditions documented means witness and terms are traceable. Correction credited means an error is fixed before first wage. Each outcome is binary within the teaching composite. Rates use 200 as the denominator in each group. Differences are reported in percentage points. No significance test is performed on invented counts.\n\nSource selection for theory followed a separate protocol. Search terms combined carteira, trabalhismo, regulated citizenship and clientelism. Inclusion favoured peer-reviewed work and classic monographs. Exclusion removed unsourced summaries and ceremonial praise. The 1932 decree supplies the primary legal anchor [9]. Lopes supplies archive-based evidence on applicants [8]. Queiroz supplies recent evidence on document control [1]. BNCC alignment is curricular, not historical evidence [13].\n\nAnalysis proceeds by hand-checkable arithmetic throughout the article. Shares equal category counts divided by 400. Group rates equal outcome counts divided by 200. Differences subtract one percentage from another. Totals must return to their stated denominators. Equations repeat the table arithmetic in words. Readers need no software to verify any number. That transparency is the point of the exercise.\n\nReview rules guard against three common distortions. First, invented counts never become Brazilian frequencies. Second, a thumbprint never becomes proof of ignorance. Third, a leader's popularity never becomes proof of consent. Each draft claim was checked against those rules. Claims about motives were rewritten as paper practices. Claims about workers preserved evaluation and strategy. Claims about dates specified who gained or lost.\n\nLimitations are substantial and should stay visible. The composite has no region, decade or industry. It cannot show change between Vargas and later leaders. It cannot weigh race, gender or rural exclusion. It cannot recover applause, fear or private jokes. Real archives would also suffer survival bias. Clean ceremonies may leave fewer complaint records. Retained cards may disappear from family papers entirely.\n\nThose limitations define the article's proper use. Teachers can run the coding on a fictional dossier. Students can dispute category boundaries with evidence rules. Archivists can adapt fields to real ceremony files. Historians can then replace invented counts with sampled ones. Until that replacement happens, conclusions stay procedural. The audit shows where paternalism could hide. It does not show how often it did.\n\nA worked miniature example clarifies the coding boundary. Suppose a thumbprint lacks any named witness. Suppose the stamp also predates the ceremony. The principal trap is the unwitnessed thumbprint. Consent risk outranks the date mismatch here. The early stamp remains a secondary note. Suppose instead custody is retained for a month. Retained custody then outranks a leader-only caption. Material consequence, not visual prominence, decides the code.\n\nDuplicate receipts receive the same strict definition. A programme leaflet does not count as a duplicate. A photograph of the ceremony does not count either. The receipt must repeat identifying and material terms. It must leave with the worker that day. It must name an office responsible for correction. Those rules prevent vague souvenirs from inflating the comparison. They also give real archives a searchable document type.\n\nSensitivity checks are simple enough for classroom use. Move 20 records from traps into nothing material. The any-trap share falls from 93 to 88 percent. Move 20 duplicate detections into non-detection instead. The detection rate falls from 71 to 61 percent. Rankings survive those modest invented changes. Larger changes would need explicit justification in discussion. Students learn that conclusions have visible breaking points."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "Table 1 gives the composite its first hard shape. Thumbprint without a named witness leads with 88 records. That is 22 percent of the 400 invented cases. Employer stamp dated before ceremony day follows with 76. Retained custody accounts for another 64 records. Blank wage or start date accounts for 56. Leader-only captions account for 48 records. Factory-ordered queues account for 40 records. Only 28 records show nothing material.\n\nThe additive check matters before any interpretation begins. The seven counts sum exactly to 400 records. Any material trap therefore covers 372 records. That share equals 93 percent of the composite. The figure sounds dramatic and must be handled carefully. It reflects a construction designed to expose traps. It does not measure historical prevalence in Brazil. Its use is comparative inside the exercise only.\n\nConsent documentation is the largest single weakness. A thumbprint identifies the worker who attended. Without a witness, it cannot show terms were read. It cannot show the wage was announced correctly. It cannot show refusal would have been accepted. Santos helps explain why attendance still felt momentous [2]. Entry into regulated citizenship was a real threshold. Precisely because the threshold mattered, procedure deserved care.\n\nA rival reading deserves a fair hearing here. Witnesses may have been present but unnamed. Clerks may have read terms to whole rows. Workers may have discussed terms before entering. Any of those practices would soften the category. The audit answer is documentary, not psychological. If reading happened, the record should say so. A witness line costs almost nothing to complete. Its absence transfers risk to the weaker party.\n\nStamp-date mismatch is the second largest category. Seventy-six records carry a date before ceremony day. That is 19 percent of the invented composite. Direction decides whether workers gained or lost. An earlier start can add seniority and benefit time. A later effective wage can quietly erase weeks. French shows why recorded time carried legal weight [4]. The stamp is therefore a benefit decision in miniature.\n\nBatch processing is the strongest harmless explanation. Employers may stamp booklets before a public event. Clerks may prepare hundreds of cards in advance. The ceremony then dramatises completed administration. That sequence can be efficient and benign. It becomes paternalist when workers cannot inspect dates. It becomes harmful when corrections need leader intervention. Visibility and correction, not earliness alone, decide judgement.\n\nRetained custody ranks third with 64 records. Sixteen percent leave the stadium without usable proof. The office may promise delivery after photographs. The union may check entries against factory lists. Meanwhile the worker cannot show the signed card. Queiroz demonstrates how retention can restrict mobility [1]. Even friendly retention creates a return visit. That visit renews dependence on the gatekeeper.\n\nCustody also changes the meaning of the photograph. The leader already holds public proof of generosity. The worker holds only memory and applause. If delivery slips, complaint begins from weakness. A duplicate receipt would rebalance that evidence. It would name the promised delivery date. It would also identify the office responsible. Paper symmetry matters as much as ceremony symmetry.\n\nBlank wage or start date covers 56 records. Fourteen percent sign before core terms appear. A thumbprint beside blanks is especially troubling. Later entries could match the spoken promise. They could also drift toward employer convenience. Fischer's workers knew law through such practical gaps [5]. Rights expanded while their everyday value remained uncertain. Blank fields are where uncertainty becomes personal.\n\nLeader-only captions cover 48 invented records. Twelve percent erase clerks, unions and workers themselves. The caption converts a legal process into biography. Gomes warned that trabalhismo had many makers [3]. A caption naming one father reverses that insight. It teaches spectators where gratitude should travel. It also hides the state offices that issued cards. Conversion is visible here in pure form.\n\nFactory-ordered queues cover 40 records, or 10 percent. Calling by factory can organise a crowd efficiently. It can also rank workplaces by loyalty or size. Workers from favoured plants reach cameras first. Others wait, miss transport or leave unsigned. Nichter's relational clientelism thrives on such ordering [10]. Repeated small advantages teach where access lives. Queue design is therefore political, not merely logistical.\n\nTable 2 tests the duplicate receipt as a counterweight. Ceremony paperwork alone detects date discrepancies in 44 cases. That rate is 22 percent of 200 records. With a worker-held duplicate, detection rises to 142. That rate is 71 percent of the second group. The difference equals 49 percentage points. Duplicate paper makes mismatch provable without office permission.\n\nConsent conditions show a similar invented contrast. Paperwork alone documents them in 62 of 200. The rate is 31 percent in that group. A duplicate receipt raises documentation to 148 cases. The rate becomes 74 percent with the receipt. The gain equals 43 percentage points. Witness names and terms survive outside official custody.\n\nCorrection before first wage is the hardest outcome. Paperwork alone credits correction in 36 cases. That is 18 percent of its 200 records. Duplicate receipts raise credited correction to 118 cases. That is 59 percent of the duplicate group. The difference equals 41 percentage points. Detection improves faster than actual repair. Offices can concede a mismatch and still delay remedy.\n\nThat ordering is the discussion's most useful result. Visibility is necessary but not sufficient for justice. A receipt helps a worker prove the promise. It does not compel an employer to honour it. Labour courts, inspectors and unions must still act. French's enforcement gap reappears inside the composite [4]. Paper reform without enforcement becomes better-documented disappointment.\n\nAuyero's agency warning also survives the numbers. Workers holding receipts are not passive recipients [11]. They can compare dates across factory gates. They can show a spouse, priest or shopkeeper. They can return together rather than alone. Collective comparison turns private paper into shared knowledge. A leader may then face questions, not only gratitude. That possibility disciplines future ceremonies.\n\nGender and race remain undercoded in this composite. Lopes shows women applicants entering state records unevenly [8]. A stadium queue could marginalise women workers quietly. It could also celebrate them as new rights holders. The composite cannot decide between those scenes. Real coding must record who was called forward. It must record whose occupation counted as recognised. Otherwise regulated citizenship's exclusions stay invisible [2].\n\nThe same caution applies to rural and domestic workers. Cardoso stresses expectation beyond formal job capacity [12]. Those outside registered employment watched inclusion from afar. A ceremony for factory workers could deepen that boundary. It could also create pressure to widen recognition. Fortes and colleagues keep such wider labour worlds visible [6][7]. The audit should therefore code absence, not only attendance.\n\nWhat would falsify the paternalist reading in a real archive? Witness lines completed before thumbprints would help. Stamp dates matching announced start dates would help. Cards returned the same day would help. Captions naming workers and institutions would help. Queues ordered by arrival, with exceptions explained, would help. Corrections logged before first wage would help most. Each item is observable without guessing motives.\n\nWhat would strengthen the paternalist reading instead? Repeated retention by one union office would matter. Date changes favouring employers would matter more. Complaints routed only through the leader would matter. Photographs reused while deliveries slipped would matter. Punishment of workers who questioned entries would matter most. Pattern across ceremonies would outweigh one dramatic image. The audit is built to accumulate that pattern.\n\nTeachers can use the composite without pretending it is evidence. Students first code the seven principal traps. They then defend rival harmless readings aloud. Next they redesign the ceremony desk on paper. A good redesign adds witnesses, receipts and correction deadlines. It keeps celebration but removes personal gatekeeping. That exercise teaches paternalism as procedure, not insult. It also honours workers who valued the card.\n\nArchivists can adapt the fields to surviving dossiers. Ceremony programmes, captions and union minutes belong together. Employer stamp books and delivery logs belong beside them. Complaint letters should not be filed as noise. They are the correction record the audit needs. Lopes shows how qualification forms reward close reading [8]. Ceremony files deserve the same material attention.\n\nThe composite therefore ends with a disciplined claim. In this invented set, paper traps dominate clean records. Duplicate receipts sharply improve detection and documentation. Correction improves less, exposing enforcement as the bottleneck. Those are properties of the construction, stated openly. Their historical value lies in questions they sharpen. A real stadium archive could answer them with counts. Until then, applause should not close the file.\n\nInteractions between traps deserve attention beyond principal codes. An unwitnessed thumbprint beside blank wages is doubly weak. Retained custody then removes the chance to inspect later. That chain converts uncertainty into dependence over time. Conversely, a duplicate receipt can break the chain early. It preserves terms even when the booklet travels elsewhere. The composite tables do not count such interactions. Real coding should add a secondary-trap matrix.\n\nFactory queue order can also interact with stamp dates. Favoured plants may receive earlier effective start dates. Later plants may sign after benefit deadlines pass. Queue position then becomes money, not ceremony choreography. Nichter's relational ties would be reinforced by that pattern [10]. Auyero's workers would likely notice and discuss it [11]. Comparing receipts across gates could expose the ranking. That is another reason duplicate paper matters politically.\n\nThe clean residue of 28 records should not be romanticised. Nothing material means no principal trap was coded. It does not prove the worker felt free. It does not prove wages were fair or paid. It only means the paper procedure passed these checks. A fair ceremony can still sit inside unequal labour markets. Cardoso's structural inequality remains beyond the desk [12]. Procedure is a floor for judgement, not its ceiling."
+    },
+    {
+      "title": "Conclusion",
+      "text": "A work card handed over in a stadium carries two histories. One history is collective and genuinely emancipatory. Labour rights recognised workers as citizens with claims [2][3]. The other history is procedural and easily overlooked. Thumbprints, stamp dates and custody decide usable protection. Paternalism grows where the second history depends on favour. It weakens where correction becomes routine and documented.\n\nThe invented composite makes that contrast countable. Only 28 of 400 records show nothing material. Thumbprints without witnesses form the largest category. Early employer stamps and retained custody follow closely. Duplicate receipts improve detection by 49 percentage points. They improve documented consent by 43 points. Correction before first wage improves by 41 points. Enforcement remains harder than visibility throughout.\n\nThose numbers must never be quoted as Brazilian frequencies. They are teaching inputs with explicit arithmetic. Their authority is logical, not archival or statistical. A real study would sample ceremony files and complaints. It would code gender, race, occupation and region. It would follow cards into wages, benefits and courts. It would also record workers who never reached the queue.\n\nThe audit questions, however, travel well beyond the composite. Was a witness named beside the thumbprint? Did the stamp date help or harm the worker? Who held the card after the applause? Could an error be corrected without personal intervention? Did the caption credit institutions and workers too? Five questions fit on one archive coding sheet. Together they separate gift language from rights practice.\n\nFor classroom use, the scene aligns with BNCC EM13CHS602 [13]. Students can identify paternalism without caricaturing workers. They can defend a leader's real achievements with evidence. They can also demand better paperwork at the desk. That double movement is historical thinking in action. Gratitude and criticism need not cancel each other.\n\nThe final judgement is therefore conditional and clear. Celebrate the card, then inspect the signature line. Honour the crowd, then ask who kept the booklet. A right that needs a father's permission is unfinished. A right with witness, receipt and correction is stronger. The thumbprint should mark agreement, not merely attendance. The stamp should record a date the worker can defend.\n\nThree practical reforms follow directly from the audit design. First, every thumbprint needs a named witness present. The witness should attest that terms were read aloud. Second, every worker should leave with a duplicate receipt. That receipt should repeat date, wage and custody promise. Third, correction should carry a deadline before first wage. A named office should log each correction request. None of these reforms requires cancelling public celebration.\n\nThey do require shifting credit away from one person. Clerks, delegates, inspectors and workers would become visible. Captions would name institutions rather than a father figure. Queues would follow arrival or transparent need. Stamp dates would be announced before booklets were prepared. Such changes sound administrative because paternalism is administrative. Its opposite is not cold bureaucracy without solidarity. Its opposite is solidarity that survives inspection.\n\nFuture research can test whether real ceremonies approached that standard. Union archives may hold programmes, lists and delivery books. Labour inspectorates may hold complaints about wrong dates. Family papers may preserve receipts beside photographs. Newspapers may reveal caption conventions across leaders and cities. Each source answers a different audit question. Together they can replace this composite with history. The questions are ready whenever those archives open."
+    }
+  ],
+  "slug": "stadium-work-card-thumbprint-signature-line-employer-stamp-date-audit-history",
+  "tables": [
+    {
+      "caption": "Invented teaching composite of 400 stadium work-card ceremony records by principal paper trap.",
+      "rows": [
+        [
+          "Principal paper trap",
+          "Records",
+          "Share of 400"
+        ],
+        [
+          "Thumbprint taken, no witness named",
+          "88",
+          "22 percent"
+        ],
+        [
+          "Employer stamp dated before ceremony day",
+          "76",
+          "19 percent"
+        ],
+        [
+          "Card retained by union or office",
+          "64",
+          "16 percent"
+        ],
+        [
+          "Wage or start date left blank",
+          "56",
+          "14 percent"
+        ],
+        [
+          "Photograph caption credits leader alone",
+          "48",
+          "12 percent"
+        ],
+        [
+          "Queue called by factory, not arrival",
+          "40",
+          "10 percent"
+        ],
+        [
+          "Nothing material",
+          "28",
+          "7 percent"
+        ],
+        [
+          "Any material trap",
+          "372",
+          "93 percent"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; no real stadium, leader, union or worker is described."
+    },
+    {
+      "caption": "Invented teaching composite by ceremony paperwork alone against paperwork plus worker-held duplicate receipt.",
+      "rows": [
+        [
+          "Group",
+          "Cases",
+          "Rate"
+        ],
+        [
+          "Paperwork alone date discrepancy detected",
+          "44 of 200",
+          "22 percent"
+        ],
+        [
+          "Duplicate receipt date discrepancy detected",
+          "142 of 200",
+          "71 percent"
+        ],
+        [
+          "Paperwork alone consent conditions documented",
+          "62 of 200",
+          "31 percent"
+        ],
+        [
+          "Duplicate receipt consent conditions documented",
+          "148 of 200",
+          "74 percent"
+        ],
+        [
+          "Paperwork alone correction before first wage",
+          "36 of 200",
+          "18 percent"
+        ],
+        [
+          "Duplicate receipt correction before first wage",
+          "118 of 200",
+          "59 percent"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; counts are inputs for hand checking, not archival data."
+    }
+  ],
+  "title": "The Thumbprint Beside the Stamp: Stadium Work-Card Ceremonies, Paternalism and the Paper Trail of Consent"
+}

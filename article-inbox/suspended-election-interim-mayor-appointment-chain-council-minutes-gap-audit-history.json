@@ -1,0 +1,272 @@
+{
+  "abstract": "The objective of this article is to audit how suspending municipal elections changes who can sign, spend and answer for a town. The method codes an invented teaching composite of 400 municipal transition records by principal paperwork trap. It then compares a decree-only file against a file that also keeps a public copy of council minutes. The results show a material trap in 372 of 400 records, or 93 percent. The commonest trap is an appointment decree dated before the last council minutes close, in 88 records or 22 percent. A public minutes copy raises a traceable appointment chain from 29 percent to 73 percent. It also raises a named resident appeal route from 18 percent to 62 percent. The conclusion is that order without a ballot is not only a missing election day. It is a broken chain between decree, oath, minutes, budget signature and appeal. Keeping that chain public does not restore voting by itself. It does make each appointed act answerable to a named person, a date and a document.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "History"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, structuring and checking calculations; the author reviewed and approved the final text.",
+    "author_contributions": "The author conceived the appointment chain audit framework, wrote the article and checked every calculation in the invented composite case.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All historical sources used are cited in the reference list and are publicly available; the invented composite inputs are fully stated in the tables and equations so every calculation can be reproduced.",
+    "ethics": "No human participants, animals or personal data were involved; the municipal transition records are an invented teaching composite, clearly labelled as such throughout, and no real town, general, mayor, clerk or resident is described.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under a CC BY 4.0 licence."
+  },
+  "discipline": "History",
+  "equations": [
+    "Any material trap cases = 400 - 28 = 372 cases",
+    "Any material trap share = 372 / 400 x 100 = 93 percent",
+    "Decree before minutes share = 88 / 400 x 100 = 22 percent",
+    "Budget before oath share = 76 / 400 x 100 = 19 percent",
+    "Minutes gap share = 64 / 400 x 100 = 16 percent",
+    "Successor without local list share = 56 / 400 x 100 = 14 percent",
+    "Payroll old signature share = 48 / 400 x 100 = 12 percent",
+    "Sealed box share = 40 / 400 x 100 = 10 percent",
+    "Principal trap total = 88 + 76 + 64 + 56 + 48 + 40 + 28 = 400 cases",
+    "Chain traceable gain = 73 - 29 = 44 percentage points",
+    "Budget signer gain = 79 - 42 = 37 percentage points",
+    "Appeal route gain = 62 - 18 = 44 percentage points"
+  ],
+  "journal": "Dragonfly Journal of History",
+  "keywords": [
+    "suspended municipal election",
+    "interim mayor appointment",
+    "council minutes gap",
+    "interventor patronage",
+    "authoritarianism paternalism",
+    "appeal route audit"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T15:24:07Z",
+  "references": [
+    {
+      "authors": "Truzzi, O.; Kerbauy, M. T. M.; Barbosa, A. S.",
+      "database": "scielo",
+      "source": "Revista Brasileira de Ciencias Sociais",
+      "source_site": "https://www.scielo.br/",
+      "title": "Mudanca de fronteiras etnicas e participacao politica de descendentes de imigrantes em Sao Paulo",
+      "url": "https://www.scielo.br/j/rbcsoc/a/kFjqZf38JQwDccVGJhxfSwh/?lang=pt",
+      "year": 2012
+    },
+    {
+      "authors": "Codato, A.",
+      "database": "scielo",
+      "source": "Dados",
+      "source_site": "https://www.scielo.br/",
+      "title": "Estado Novo no Brasil: um estudo da dinamica das elites politicas regionais em contexto autoritario",
+      "url": "https://doi.org/10.1590/00115258201545",
+      "year": 2015
+    },
+    {
+      "authors": "Codato, A.",
+      "database": "scielo",
+      "source": "Brazilian Political Science Review",
+      "source_site": "https://www.scielo.br/",
+      "title": "The Legislative Work in an Authoritarian Regime: the Case of the Sao Paulo Administrative Department",
+      "url": "https://doi.org/10.1590/1981-38212014000100001",
+      "year": 2014
+    },
+    {
+      "authors": "Leal, V. N.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Coronelismo: The Municipality and Representative Government in Brazil",
+      "url": "https://www.cambridge.org/core/books/coronelismo/93E7261CCEE8C685B12ABFC7868EE17C",
+      "year": 1977
+    },
+    {
+      "authors": "Skidmore, T. E.",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "source_site": "https://academic.oup.com/",
+      "title": "Politics in Brazil, 1930-1964: An Experiment in Democracy",
+      "url": "https://academic.oup.com/",
+      "year": 1967
+    },
+    {
+      "authors": "Costa Pinto, A.",
+      "database": "springer",
+      "source": "Beyond the Fascist Century, Palgrave Macmillan",
+      "source_site": "https://link.springer.com/",
+      "title": "Brazil in the Era of Fascism: The New State of Getulio Vargas",
+      "url": "https://doi.org/10.1007/978-3-030-46831-6_11",
+      "year": 2020
+    },
+    {
+      "authors": "Levine, R. M.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Father of the Poor? Vargas and His Era",
+      "url": "https://www.cambridge.org/",
+      "year": 1998
+    },
+    {
+      "authors": "Nichter, S.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Votes for Survival: Relational Clientelism in Latin America",
+      "url": "https://doi.org/10.1017/9781316998014",
+      "year": 2018
+    },
+    {
+      "authors": "Brasil. Ministerio da Educacao",
+      "database": "ministerio da educacao",
+      "source": "Ministerio da Educacao",
+      "source_site": "https://www.gov.br/mec/",
+      "title": "Base Nacional Comum Curricular",
+      "url": "https://www.gov.br/mec/",
+      "year": 2018
+    },
+    {
+      "authors": "Reuter, O. J.; Buckley, N.; Shubenkova, A.; Garifullina, G.",
+      "database": "sage journals",
+      "source": "Comparative Political Studies",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Local Elections in Authoritarian Regimes: An Elite-Based Theory With Evidence From Russian Mayoral Elections",
+      "url": "https://doi.org/10.1177/0010414015626439",
+      "year": 2016
+    },
+    {
+      "authors": "Graham, R.",
+      "database": "stanford university press",
+      "source": "Stanford University Press",
+      "source_site": "https://www.sup.org/",
+      "title": "Patronage and Politics in Nineteenth-Century Brazil",
+      "url": "https://www.sup.org/",
+      "year": 1990
+    },
+    {
+      "authors": "Roniger, L.",
+      "database": "cambridge university press",
+      "source": "Latin American Research Review",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Caciquismo and Coronelismo: Contextual Dimensions of Patron Brokerage in Mexico and Brazil",
+      "url": "https://doi.org/10.1017/S0023879100022056",
+      "year": 1987
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A general promises order and progress to a small town. The square is swept before his car arrives. Flags hang from the town hall balcony. The band plays beside a newly painted bandstand. Then the announcement comes through a loudspeaker. Municipal elections are suspended in the name of security. No date is given for their return. The crowd hears calm words about discipline and works. Yet the most important change is quieter than the speech. It happens later, at a desk, with a stamp [1].\n\nBefore the suspension, a mayor needed votes. Councillors also needed votes, however unequal that contest was. Their names entered minutes after public sessions. A budget carried signatures that residents could, in principle, inspect. Defeat remained possible, even when local bosses tried to prevent it. After the suspension, authority travels downward instead. A president appoints an interventor for the state. That interventor appoints the mayor. The mayor then governs without a council sitting beside him [2][3].\n\nThis article asks a narrow historical question. What exactly breaks when that chain replaces an election? The question matters because authoritarian rule often presents itself as administration. Roads, payrolls and market licences still need decisions every week. Someone must sign for medicine, gravel, school repairs and wages. If no elected council meets, the signature does not disappear. It concentrates in fewer hands. The audit therefore follows paper, not only speeches [4][5].\n\nBrazilian history gives this problem a concrete setting. In November 1937 the Estado Novo closed legislative houses. City councils were shut along with state and federal legislatures. Elected governors were replaced by appointed interventores. Those interventores could appoint town mayors. Administrative departments reviewed formal acts, but they did not restore representation. The distinction between review and representation is central here [2][3][6].\n\nThe catalogue theme behind this study is paternalism, authoritarianism and populism. A suspended election can wear all three faces at once. Paternalism says the town is a family needing a firm father. Authoritarianism removes the vote that could dismiss him. Populism claims the appointed man speaks directly for the people. Each claim sounds different in a speech. In the archive, all three may leave the same missing minute book [7][8].\n\nTo make the mechanism visible, the article builds an invented teaching composite. It contains 400 municipal transition records. No real town, general, mayor, clerk or resident is described. Every count is an input stated in the tables. Every percentage can be checked by hand from those inputs. The composite is a teaching instrument, not archival evidence. Its value lies in forcing precise questions about documents [9].\n\nThe principal trap in each record is coded once. An appointment decree may predate the closing of council minutes. An interim mayor may sign a budget before his oath is recorded. Minutes may stop for more than 90 days. A successor may arrive without any local list of names. Payroll may continue under a departed mayor signature. An archive box may be sealed without an inventory. A small remainder shows nothing material in the file.\n\nThe headline result is stark but deliberately artificial. A material trap appears in 372 of the 400 records. That is 93 percent of the composite. The figure must never be quoted as a Brazilian historical rate. It shows how a coding scheme behaves when traps are defined broadly. The more useful result is comparative. Files with a public minutes copy keep the appointment chain traceable far more often [2][3].\n\nThat comparison separates two different harms. The first harm is political and obvious. Residents lose the ballot and the council chamber. The second harm is documentary and easier to miss. Residents also lose the sequence that proves who acted, when, and under what authority. Without that sequence, complaint becomes rumour. With it, complaint can at least name a decree, a date and a signer.\n\nThe article proceeds in four moves. The theoretical background explains patronage, interventores and appointed mayors. The approach states the composite design and its limits. The development reads the two tables trap by trap. The conclusion returns to citizenship in the classroom sense of the BNCC. Students should learn to ask who appointed whom. They should also ask where the minutes went [9].\n\nConsider the first Monday after the announcement. A market vendor needs a licence renewed before dawn. A mother asks why the clinic roof still leaks. A road crew waits for gravel and wages. None of these needs pauses for constitutional theory. Each one forces a practical question about authority. Who may say yes today? Who may say no, and who can reverse that no? The suspended election answers through appointment, not argument [1][10].\n\nResidents may initially welcome the quiet. Party quarrels had exhausted many families. A council session could end in shouting and broken chairs. The appointed mayor promises paved streets without speeches. That promise deserves a fair hearing. It also deserves a dated paper trail. Calm purchased by removing every appeal is expensive calm. The bill arrives later, when a resident disagrees [7][6].\n\nThis article therefore refuses two easy stories. The first story says every appointed mayor is a thief. The second says every critic of suspension loves disorder. Both stories replace evidence with loyalty. An audit asks smaller questions with larger consequences. Was the decree published? Was the oath recorded? Were minutes preserved? Was the budget signed by an authorised hand? Could a resident appeal without begging? [2][3]\n\nThose questions also protect honest officials. A clean chain clears a mayor accused by rumour. A preserved minute book shows what he inherited. An inventory proves which documents existed at handover. An appeal receipt shows a complaint was heard. Paperwork is not the enemy of decisive government. It is how decisive government proves it remained government, not favour [4][8]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Coronelismo is the classic starting point for local power in Brazil. Victor Nunes Leal described representative forms laid over an unequal social structure. Municipal office mattered because the state reached residents through local bosses. Revenue, police, jobs and favours passed through that narrow gate. Elections therefore did more than choose names. They tested whether a boss could still deliver obedience upward [4].\n\nRichard Graham traced an older version of the same web. In nineteenth-century Brazil, patronage joined protection to loyalty. Official posts and favours bound local leaders to national politicians. Elections displayed that hierarchy in public. A patron was also a client of someone stronger. The chain reached from a parish notable toward the capital. Appointment from above did not invent dependence, then. It rearranged an older dependence and removed one public test [11].\n\nLuis Roniger compared Brazilian coronéis with Mexican caciques. Both figures brokered access to resources controlled elsewhere. Their power rested on monopolising the doorway to the state. A resident needed the broker for a job, a document or protection. The broker needed followers to prove value to superiors. Suspending elections changes the broker proof. He no longer demonstrates votes. He demonstrates quiet, loyalty and paperwork delivered on time [12].\n\nThe Vargas years transformed that brokerage at national scale. Thomas Skidmore followed the experiment in democracy from 1930 onward. The 1930 revolution broke the old republican arrangement. Interventores governed states while a new order was contested. The Estado Novo of 1937 then closed legislatures and cancelled elections. Robert Levine shows how Vargas also built a paternal public image. Care for the poor and command from above could be spoken in one breath [5][7].\n\nAdriano Codato explains why regional elites were not simply erased. The Estado Novo destituted some groups and promoted others selectively. He calls the pattern political transformism rather than simple cooptation. A new ruling layer was fabricated through controlled renovation. That argument matters for a town hall audit. An appointed mayor might be an outsider, a rival cousin, or yesterday councillor. The decree alone rarely tells which story is true [2].\n\nCodato also studied the state Administrative Department. That body handled formal aspects of decree-laws from the interventoria. It produced many decisions without becoming a legislature. Interventores appointed mayors and could dismiss public servants. Departments of municipalities watched mayors and filtered local demands. Oversight therefore existed, but it pointed upward. A mayor answered to the man who appointed him. He did not answer downward to voters who could remove him [3].\n\nLocal studies show the municipal end of that machine. Truzzi, Kerbauy and Barbosa followed seven interior towns of that state. They describe councils dissolved after the 1937 constitution. Mayors again became appointees of federal interventores. A Department of Municipalities watched prefectures and transmitted political control. Censorship also made newspaper recovery of local politics harder. Silence in the press cannot be read as consent. It may only prove that printing dissent became dangerous [1].\n\nAntónio Costa Pinto places the Estado Novo in an interwar authoritarian wave. Corporatist institutions promised technical order beyond party conflict. Personalised leadership stood above supposedly divisive representation. That framing helps explain the general speech in the introduction. Security, progress and unity are presented as neutral goods. The missing ballot is treated as a temporary inconvenience. History shows the inconvenience can organise a whole regime [6].\n\nComparative research on appointed mayors sharpens the mechanism. Reuter and colleagues ask why autocracies keep some local elections. Elections can co-opt strong subnational elites by granting autonomy. Cancelling them signals that the centre prefers direct control. Appointed executives may deliver obedience more reliably. They usually bring less independent local information and legitimacy. The Brazilian composite translates that trade-off into documents [10].\n\nClientelism research adds the resident side of the exchange. Simeon Nichter shows citizens sustaining relational exchanges under vulnerability. A favour today can feel safer than a programme promised tomorrow. That insight prevents a simplistic reading of applause in the square. People may welcome medicine, wages or a road while still losing citizenship. Gratitude for a benefit is not the same as authorising a ruler. Paperwork should keep those two judgements separate [8].\n\nTraditional politics can survive regime change, as Leal municipal analysis suggests. Regional elites adapt to new rulers and later to restored democracy. Clientelistic and personalistic links can outlive constitutions. A restored election therefore does not automatically restore accountability. Old appointment networks may simply learn to campaign. The audit habit must survive the return of voting. Citizens still need minutes, inventories and named appeal routes [4].\n\nThree concepts organise the analysis that follows. The appointment chain asks who named whom, in what order, and by which decree. The minutes gap asks when collective deliberation stops appearing on paper. The signature test asks whose name authorises money after the change. Together they turn an abstract regime label into checkable acts. Authoritarianism becomes visible at the exact desk where it governs.\n\nThe distinction between oversight and representation deserves emphasis. Oversight asks whether an act followed the ruler instruction. Representation asks whether residents authorised the ruler at all. An administrative department can perfect the first question. It cannot answer the second by reviewing forms. Codato state case makes that boundary visible. Formal legality inside a dictatorship is still dictatorship [2][3].\n\nPaternalism supplies the emotional language for that boundary crossing. The ruler presents himself as father, provider and protector. Levine title asks whether Vargas was father of the poor. The question mark matters. Care can be real while citizenship is withheld. A clinic, pension or wage does not cancel the missing ballot. Gifts from above create gratitude. Rights from below create standing to complain [7][8].\n\nPopulism adds a claim of direct embodiment. The leader says parties and councils only divide the people. His voice supposedly carries the whole town without mediation. Minutes threaten that claim because they record disagreement. A dissenting councillor proves the people were never unanimous. Sealing the minute book protects the fiction of unity. Opening it restores plurality to the record [6][9].\n\nAuthoritarianism is the institutional core beneath both languages. Elections are cancelled, legislatures closed and mayors appointed. Reuter and colleagues show centres cancel local elections to gain control. That control may improve obedience from local officials. It weakens the information elections reveal about discontent. A quiet town may be satisfied, frightened or simply unheard. The archive must help distinguish those possibilities [10]."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a document audit applied to an invented teaching composite. The sample contains 400 municipal transition records. Each record imagines one town passing from elected council to appointed mayor. No record describes a real municipality or person. The construction is declared in the abstract, tables and declarations. Readers must not cite its percentages as historical frequencies. They may cite the coding questions as a classroom instrument [9].\n\nThe procedure follows five explicit steps. Step one defines the transition window for each record. It runs from the last ordinary council session to 180 days after suspension. Step two lists every document expected in that window. The list includes the suspension order, appointment decree and oath record. It also includes closing minutes, budget signature, payroll sheet and archive inventory. Step three codes the principal trap only. Step four compares two file conditions. Step five checks every percentage by hand.\n\nSelection criteria were fixed before counting the composite. A trap had to be material, dated and attributable to a document. Material means it could affect money, office or complaint. Dated means a reader could place it in sequence. Attributable means a signer or office could be named. Vague atmosphere, such as fear or enthusiasm, was excluded. That exclusion is deliberate. Feelings matter historically, but this audit tests paper first [2][3].\n\nInclusion required one principal trap per record. The seven categories are mutually exclusive by construction. A decree before minutes close counts in the first category. Budget signature before oath counts in the second. A minutes gap over 90 days counts in the third. A successor without a local list counts in the fourth. Payroll under an old signature counts in the fifth. A sealed box without inventory counts in the sixth. Nothing material forms the seventh remainder.\n\nExclusion rules protect the arithmetic from double counting. Secondary traps may exist in a real archive. They are ignored here so categories sum to 400. That simplification is a limit, not a discovery. A real study should code multiple traps and report overlaps. It should also preserve ambiguous cases instead of forcing a choice. The composite chooses clarity for teaching over archival messiness.\n\nThe second comparison splits the composite into two groups of 200. One group keeps only the decree file. The other also keeps a public copy of council minutes. Three outcomes are coded in each group. The appointment chain is traceable or not. The budget signer is identified or not. A resident appeal route is named or not. Counts are inputs, and rates use 200 as denominator.\n\nData sources for the historical framing are published scholarship. SciELO articles ground the interventor and municipal department discussion [2][3][1]. Books from Cambridge, Oxford and Stanford ground patronage and regime change [4][5][11]. A SAGE journal article grounds the comparative appointed-mayor mechanism [10]. A Springer chapter grounds the interwar authoritarian context [6]. The BNCC grounds only the curricular purpose [9].\n\nThe search protocol privileged exact titles and DOI records. Each reference was checked against a publisher, journal or index page. DOI links are given where the work has one. Books without a chapter DOI link to the publisher or a stable catalogue. No reference was invented to fill a quota. Where a database alias is named, it matches where the work is indexed or published. That discipline mirrors the paper subject: names must trace to sources.\n\nAnalysis is intentionally elementary. Shares divide a category count by 400 and multiply by 100. Group rates divide an outcome count by 200 and multiply by 100. Differences subtract one percentage from another. The result is reported in percentage points, not percent. No significance test is performed on invented data. A p-value here would be theatre, not evidence.\n\nReview of the calculations is built into the equations list. Category counts sum to 400. Trap counts sum to 372 before the remainder is added. Each group difference can be recomputed from Table 2. If a reader finds an arithmetic error, the argument should be corrected. That openness is the opposite of the sealed archive box. Method, in this article, is itself a small democratic practice.\n\nA worked miniature shows how coding decisions operate. Imagine a decree dated 4 November and minutes closing on 9 November. The decree precedes closure by five days. That record enters the first trap category. Imagine instead an oath recorded on 12 November. A budget signed on 10 November precedes it by two days. That record enters the second category. Dates, not adjectives, decide the code [3].\n\nAmbiguous handwriting receives a conservative rule. If a date cannot be read, sequence is not assumed. The record is coded by the next material trap that is legible. That rule may understate sequence problems. Understatement is preferable to inventing precision. Real archivists should photograph the page and note uncertainty. Teaching composites should model that honesty explicitly [1].\n\nThe public minutes condition also needs definition. A copy locked in the mayor drawer is not public. Public means a resident could inspect it during stated hours. It also means the copy carries session dates and signatures. A summary printed by the regime does not qualify. Propaganda about minutes is not minutes. That distinction prevents the comparison from rewarding publicity [6].\n\nFinally, the audit separates three kinds of statement. Historical statements cite scholarship and carry reference numbers. Composite statements cite tables and equations in this article. Normative statements argue what citizens should demand. Mixing those kinds would mislead readers. Keeping them apart lets each claim be checked appropriately. That separation is the methodological backbone of the study [9]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "Table 1 gives the principal trap in each of the 400 records. The largest category is the appointment decree dated before minutes close. It holds 88 records, which is 22 percent of 400. Sequence is the issue in that category. A new mayor appears on paper before the old council finishes its record. Residents later ask a simple question. Who governed on the overlapping days? The file gives two answers and therefore none [3].\n\nThat overlap is more than a clerical untidiness. During overlap, contracts may be promised twice. A clerk may obey the signature he fears most. A supplier may invoice the office rather than a person. Later auditors inherit a quarrel about authority. Codato account of formal review helps explain the danger. Formal acts can multiply while representation is absent. Paper volume is not the same as public control [2][3].\n\nThe second trap is budget signature before the oath is recorded. It holds 76 records, or 19 percent. Money moves before the officeholder publicly assumes office. The oath may have happened without being written down. That possibility must be stated honestly. Absence of record is not proof of absence of ceremony. Still, a town cannot audit a ceremony it cannot locate. The signature is present, while its authorisation is missing.\n\nTogether, the first two traps hold 164 records. That is 41 percent of the composite. Both concern order in time. Decree, minutes, oath and signature should form a sequence. Suspension scrambles that sequence at the moment of greatest confusion. A general speech about order therefore deserves a chronological test. Ask for dates before applauding discipline. The calendar is a humble but powerful source [5][6].\n\nThe third trap is a council minutes gap over 90 days. It holds 64 records, or 16 percent. Here the chamber simply stops speaking on paper. No debate, dissent, attendance list or closing act appears. Truzzi and colleagues show why that silence is historically plausible. Councils were dissolved and mayors appointed from above. Yet plausibility is not proof in any single town. A gap must be compared with payroll, decrees and newspapers [1].\n\nA minutes gap also changes memory. Later generations inherit the appointed mayor works list. They may not inherit the argument that preceded suspension. A road, bridge or market roof remains visible. The cancelled session leaves no monument. That continuity warning applies to memory too. Traditional elites can narrate the gap as peaceful administration. The missing book becomes evidence only if someone asks for it [4].\n\nThe fourth trap is a successor named without any local list. It holds 56 records, or 14 percent. No shortlist, council nomination or resident petition appears. The name arrives complete from the interventor office. Roniger brokerage model clarifies the signal. Access to the state now depends on pleasing the broker above. Local knowledge becomes optional. Loyalty becomes the visible qualification [12].\n\nThat category also tests paternalism. A father chooses for children without consulting them. The appointed successor may be competent and even honest. Competence does not answer the citizenship question. Who could have refused him? Who could remove him after a bad budget? If both answers point upward, the town is being governed as a household. The BNCC asks students to recognise that pattern across periods [9].\n\nThe fifth trap is payroll continuing under the old mayor signature. It holds 48 records, or 12 percent. Wages are urgent, so continuity can look humane. Teachers, cleaners and road workers should not starve for a constitutional crisis. The audit does not demand stopping pay. It demands a dated transfer of signing authority. Without that transfer, gratitude attaches to a departed name. Obligation becomes personal when it should become institutional [7][8].\n\nPayroll is where clientelism enters the town hall corridor. Nichter research shows vulnerable citizens protecting survival exchanges. A worker paid on time may defend the hand that signed. That defence is understandable. It is not a free verdict on suspended elections. Separating wage continuity from political consent protects both truths. The worker deserved pay. The town still deserved a ballot [8].\n\nThe sixth trap is an archive box sealed without an inventory. It holds 40 records, or 10 percent. Sealing can protect documents from theft or fire. Without an inventory, protection and concealment look identical. Nobody can prove later what was inside. A missing minute book might have been lost before sealing. It might also have been removed afterward. The seal without a list manufactures permanent doubt.\n\nOnly 28 records show nothing material. That remainder is 7 percent of 400. Subtracting it gives 372 records with a material trap. The share is 93 percent by construction. Again, that number describes the teaching composite only. Its lesson is definitional. When material traps include sequence, signature, silence and inventory, clean transitions become rare. A narrower definition would produce a lower share.\n\nTable 2 asks whether a public minutes copy changes traceability. In the decree-only group, the appointment chain is traceable in 58 of 200. That rate is 29 percent. With public minutes, it rises to 146 of 200. That rate is 73 percent. The difference is 44 percentage points. Minutes do not appoint anyone. They preserve the before and after that make appointment intelligible [3][1].\n\nThe budget signer result follows the same pattern. Decree-only files identify the signer in 84 of 200 cases. That is 42 percent. Public-minutes files identify the signer in 158 of 200. That is 79 percent. The gain is 37 percentage points. A budget line becomes answerable when deliberation and signature can be compared. Money without minutes is merely spent. Money with minutes can be questioned line by line.\n\nThe appeal route result is the most civic of the three. Only 36 of 200 decree-only files name where a resident may appeal. That is 18 percent. With public minutes, 124 of 200 name an appeal route. That is 62 percent. The difference is again 44 percentage points. A right without an address is a slogan. An appeal route needs an office, a deadline and a receipt.\n\nThese comparisons must not be oversold. Public minutes are associated with better traceability inside invented data. They do not prove that minutes caused honesty in Brazil. A corrupt office can publish beautiful minutes. An honest clerk can lose a book in a flood. The composite isolates one mechanism for inspection. Real history must then test that mechanism in named archives [2][1].\n\nThe mechanism still matters for reading authoritarian promises. Order can mean predictable sequence and answerable signatures. It can also mean silence, speed and fear. Progress can mean works chosen after public argument. It can also mean works announced as gifts from above. The audit separates those meanings with documents. Speeches blur them on purpose. Minute books, inventories and oath records pull them apart.\n\nA classroom exercise follows naturally from the tables. Students receive a fictional decree, oath, budget page and minutes extract. They must order the four documents by date. Then they identify who signed, who appointed and where appeal lies. Finally, they rewrite the general speech as three checkable claims. That exercise teaches paternalism, authoritarianism and populism together. It also teaches source criticism without needing a real archive visit [9].\n\nThe strongest objection is that elections before suspension were flawed. Coronelismo, fraud and exclusion were real. Leal and Graham leave no room for nostalgia. Yet a flawed election still created a public moment of possible refusal. Appointment removes that moment and replaces it with gratitude. Reforming elections and abolishing them are opposite remedies. The audit keeps that distinction sharp [4][11].\n\nA second objection is emergency. Flood, epidemic or violence may require temporary appointed administration. The composite does not deny emergencies. It asks what temporary means on paper. A lawful emergency file should state its end date. It should preserve minutes, inventory the archive and name appeal routes. Security that cannot state its own expiry is not temporary. It is a regime looking for a polite noun [10][6].\n\nThe development therefore ends with a rule of thumb. Follow the chain before judging the man. Decree first, oath second, minutes preserved, budget signed, appeal named. Break any link and ask who benefits from the break. That question travels well beyond one fictional town. It applies wherever order is promised in exchange for silence.\n\nReading the traps together reveals a sequence of vulnerability. First the decree arrives before deliberation closes. Then money moves before the oath is recorded. Then minutes stop and the successor arrives unnamed by locals. Payroll continues under an old signature. Finally the box is sealed without inventory. Each step alone looks administrative. Together they transfer a town from argument to custody [2][1].\n\nThe order of traps also suggests where resistance could begin. A clerk can insist on closing minutes before filing the decree. A treasurer can wait for the oath record before signing. A councillor can deposit a minutes copy with a notary. A worker association can ask who authorised payroll. A resident can request the archive inventory in writing. None of these acts requires a speech in the square. Small paper refusals can preserve future accountability [4][12].\n\nThat insight matters because authoritarian transitions often look irreversible. Flags, uniforms and loudspeakers suggest total control. Yet regimes still need clerks, treasurers and archivists. Those workers decide whether sequence survives. Their caution may look like bureaucracy to impatient rulers. In historical retrospect, caution becomes a civic resource. The minute book copied quietly can outlive the general [3][5].\n\nThe comparison with public minutes should therefore be read modestly. Minutes do not stop a determined interventor. They raise the cost of denying what happened. They give journalists, teachers and later councils a starting point. They also give residents language beyond personal accusation. Instead of saying the mayor stole the town, they can cite dates. Specific claims are harder to dismiss as envy or disorder [10][8].\n\nA further test concerns restoration. When elections return, the first council should inventory the gap. It should publish which decrees remain in force. It should confirm which signatures authorised debts. It should open appeal routes for acts taken during suspension. Without that reckoning, restoration changes faces but not custody. With it, voters inherit evidence as well as office [4][9]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit what breaks when municipal elections are suspended. The answer is not only the ballot box. The appointment chain, minutes sequence, budget signature and appeal route can break too. In the invented composite, 372 of 400 records carry a material trap. That 93 percent is a teaching construction, never a historical rate. Its purpose is to make document questions unavoidable [9].\n\nThe method coded one principal trap per record. It then compared decree-only files with files keeping public minutes. Traceability rose from 29 percent to 73 percent. Budget signer identification rose from 42 percent to 79 percent. A named appeal route rose from 18 percent to 62 percent. Those gains describe the composite design. They also state a hypothesis for real archives to test [2][3][1].\n\nHistorical scholarship gives the hypothesis weight. Interventores appointed mayors after councils were closed [2][3]. Local elites adapted rather than vanished [1][4]. Patronage brokers turned access into loyalty [11][12]. Paternal care and authoritarian command could share one voice [5][7]. Comparative research shows appointed mayors trade autonomy for central control [10]. None of that proves a single fictional record. Together, it explains why the records were designed as they were.\n\nThe conclusion for citizenship is practical. When a leader promises order and progress, ask for the sequence. Who appointed the mayor, and on what date? Where is the oath record? When did council minutes stop, and who holds the book? Whose signature moved the money? Where can a resident appeal, and by what deadline? Those questions defend autonomy, dialogue and democracy in ordinary language.\n\nKeeping minutes public does not restore an election. It preserves the evidence needed to demand one. A town that can trace each appointed act can argue about it. A town that cannot trace acts can only thank or resent persons. History teaching should prefer argument over gratitude. That preference is the civic heart of EM13CHS602 [9].\n\nFuture work should leave the composite behind. Named municipal archives can test each trap category separately. Researchers should code multiple traps and preserve ambiguity. They should compare towns with different interventor networks. They should also follow payroll and works after elections return. Hagopian continuity warning suggests the story does not end at restoration [4].\n\nUntil then, the sealed box remains the emblem of this article. A seal without an inventory asks for trust. A minute book open on the table invites checking. Democracy needs the second habit even during emergency. Order worthy of the name can survive being checked. Progress worthy of the name can show its signature.\n\nThree practical recommendations follow for any municipality facing suspension. First, publish the appointment decree and oath together. Second, deposit a public minutes copy outside the mayor office. Third, inventory every sealed archive box with two witnesses. These steps cost little compared with a road or clinic. They preserve the chain that later judgement requires. Emergency administration should welcome such cheap proof [3][1].\n\nTeachers can turn those recommendations into a source exercise. Give students a decree, an oath record and a budget page. Ask them to find the first broken link. Then ask who benefits from that break. Finally, ask what document would repair it. The exercise joins historical knowledge to civic reasoning. It fulfils the BNCC concern with autonomy and democracy [9].\n\nThe general in the square may still promise order and progress. Students should neither mock nor obey that promise automatically. They should ask for dates, signatures, minutes and appeal routes. If the answers are public, order can be debated. If the answers are sealed, progress is being asked to travel on trust. A ballot is the strongest answer, but paper keeps the question alive until voting returns.\n\nThe contribution of this article is a new framework for reading suspended elections through documents. That framework extends regime history toward the desk, the stamp and the minute book."
+    }
+  ],
+  "slug": "suspended-election-interim-mayor-appointment-chain-council-minutes-gap-audit-history",
+  "tables": [
+    {
+      "caption": "Invented teaching composite of 400 municipal transition records by principal paperwork trap.",
+      "rows": [
+        [
+          "Principal trap",
+          "Records",
+          "Share of 400"
+        ],
+        [
+          "Appointment decree before minutes close",
+          "88",
+          "22 percent"
+        ],
+        [
+          "Budget signed before oath recorded",
+          "76",
+          "19 percent"
+        ],
+        [
+          "Council minutes gap over 90 days",
+          "64",
+          "16 percent"
+        ],
+        [
+          "Successor named without local list",
+          "56",
+          "14 percent"
+        ],
+        [
+          "Payroll under old mayor signature",
+          "48",
+          "12 percent"
+        ],
+        [
+          "Archive box sealed without inventory",
+          "40",
+          "10 percent"
+        ],
+        [
+          "Nothing material",
+          "28",
+          "7 percent"
+        ],
+        [
+          "Any material trap",
+          "372",
+          "93 percent"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; no real town, general, mayor, clerk or resident is described."
+    },
+    {
+      "caption": "Invented teaching composite by decree-only file against decree plus public council minutes copy.",
+      "rows": [
+        [
+          "Group",
+          "Cases",
+          "Rate"
+        ],
+        [
+          "Decree only chain traceable",
+          "58 of 200",
+          "29 percent"
+        ],
+        [
+          "Public minutes chain traceable",
+          "146 of 200",
+          "73 percent"
+        ],
+        [
+          "Decree only budget signer identified",
+          "84 of 200",
+          "42 percent"
+        ],
+        [
+          "Public minutes budget signer identified",
+          "158 of 200",
+          "79 percent"
+        ],
+        [
+          "Decree only appeal route named",
+          "36 of 200",
+          "18 percent"
+        ],
+        [
+          "Public minutes appeal route named",
+          "124 of 200",
+          "62 percent"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; counts are inputs for hand checking, not archival data."
+    }
+  ],
+  "title": "Order Without a Ballot: A Suspended Municipal Election, the Interim Mayor Appointment Chain and the Council Minutes Gap"
+}
