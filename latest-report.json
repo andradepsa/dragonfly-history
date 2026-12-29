@@ -1,55 +1,24 @@
 {
-  "approved": [
-    {
-      "slug": "feb-veteran-testimony-date-anchor-telescoping-timeline-card-audit-history",
-      "title": "The Winter That Moved: Date Anchors, Telescoping and a Timeline Card in FEB Veteran Testimony",
-      "discipline": "History",
-      "bncc": "",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-29T17:05:00Z",
-      "published_long": "29 December 2026, 17:05 UTC (GMT)",
-      "abstract": "The objective of this article is to audit the winter that moved in FEB veteran testimony. It asks how date anchors drift when a spoken account recorded seventy years later meets a military report written near the event. The method codes an invented teaching composite of 400 dated testimony segments by principal anchor trap. It then compares a transcript read alone against the same transcript paired with a one-page timeline card. The result shows battle names, shifted seasons and feast-day anchors dominating the composite, with 360 of 400 segments carrying a material date trap. The timeline card raises dates placed within thirty days of the report from 46 percent to 77 percent. It also lifts correct winter assignment from 54 percent to 83 percent, while preserving stated meaning almost unchanged. The conclusion is that telescoping is a dating problem, not a verdict on truthfulness. Therefore the novel contribution is a four-question audit of anchor, direction, distance and custody for veteran testimony, military reports and classroom source work. The framework protects subjectivity, separates event order from calendar precision, and gives teachers a hand-checkable exercise grounded in oral history and memory research.",
-      "keywords": [
-        "FEB veteran testimony",
-        "date anchor telescoping",
-        "military report timeline",
-        "oral history memory",
-        "Brazilian Expeditionary Force",
-        "event history calendar"
-      ],
-      "code": "Xq834BjnWXhN"
-    },
-    {
-      "slug": "valve-radio-1955-idle-on-between-programmes-warm-up-wait-audit-history",
-      "title": "Left Warm Between Programmes: Idle-On Current, Warm-Up Waiting and the Valve Radio in the Paulista Capital, 1955",
-      "discipline": "History",
-      "bncc": "",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-29T16:54:39Z",
-      "published_long": "29 December 2026, 16:54 UTC (GMT)",
-      "abstract": "The objective of this article is to audit why a valve radio in a Paulista working family in 1955 might stay idle-on between programmes instead of being switched off. The method codes an invented teaching composite of 400 evening intervals from 100 imagined households over four evenings each, with stated assumptions for set power, gap length and warm-up waiting. The results show 380 intervals, or 95 percent, left warm, mainly to avoid warm-up waiting, preserve the dial position, keep company during chores, or avoid a feared restart. At an assumed 60 watts, those gaps use 13.392 kilowatt-hours while avoiding only 4.222 hours of waiting, about 52.85 watt-hours for each minute of waiting avoided. Long gaps produce most idle energy, although objections and remembered cost rise there. The conclusion is that idle-on current bought readiness, household company and control of the dial, not energy savings. Reading the warm cabinet as material culture therefore reveals a small domestic bargain among electricity, time, gendered work and listening pleasure in 1955.",
-      "keywords": [
-        "valve radio listening",
-        "material culture history",
-        "household technology Brazil",
-        "standby power practices",
-        "social practices consumption",
-        "working class Brazil"
-      ],
-      "code": "ruY8GjgWEKlp"
-    }
-  ],
+  "approved": [],
   "rejected": [
+    {
+      "file": "feb-veteran-testimony-date-anchor-telescoping-timeline-card-audit-history.json",
+      "reasons": [
+        "already published as Dragonfly-Xq834BjnWXhN; redundant inbox copy removed"
+      ]
+    },
     {
       "file": "uruguay-women-vote-1932-credential-photo-retake-return-visit-audit-history.json",
       "reasons": [
         "PDF missing title: expected text 'The Photograph That Sent Her Back: Credential Photo Retakes, Return Visits and W' not found in extracted PDF text"
       ],
       "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: uruguay-women-vote-1932-credential-photo-retake-return-visit-audit-history | discipline: History | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF missing title: expected text 'The Photograph That Sent Her Back: Credential Photo Retakes, Return Visits and W' not found in extracted PDF text\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "valve-radio-1955-idle-on-between-programmes-warm-up-wait-audit-history.json",
+      "reasons": [
+        "already published as Dragonfly-ruY8GjgWEKlp; redundant inbox copy removed"
+      ]
     }
   ],
   "deferred": [],
@@ -59,8 +28,5 @@
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-Xq834BjnWXhN",
-    "Dragonfly-ruY8GjgWEKlp"
-  ]
+  "code_check": []
 }
