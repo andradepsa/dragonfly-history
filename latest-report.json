@@ -1,65 +1,29 @@
 {
-  "approved": [
-    {
-      "slug": "central-park-seneca-village-1853-1876-urban-green-space-eminent-domain",
-      "title": "Central Park and Seneca Village, 1853-1876: Urban Green Space, Eminent Domain and Black Property",
-      "discipline": "History",
-      "bncc": "",
-      "article_type": "case-study",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T00:13:00Z",
-      "published_long": "22 December 2026, 00:13 UTC (GMT)",
-      "abstract": "This article's objective is to explain Central Park and Seneca Village between 1853 and 1876 through urban green space, eminent domain, and Black property. Its method compares park advocacy, land acquisition, census and property records, the Greensward Plan, construction labour, public use, and later archaeology and memory. Evidence indicates that Frederick Law Olmsted and Calvert Vaux created a democratic pastoral landscape intended to refresh crowded New Yorkers, while the city displaced about sixteen hundred residents including a predominantly Black village of homeowners, churches, and a school. Compensation recognised some property but not community, voting power, or cultural continuity. The conclusion offers an original interpretation of the park as both public good and racialised taking. It extends environmental history by linking landscape design, health, property, and green gentrification. Construction labour, park rules, archaeology, climate refuge, and repair are treated as connected parts of the landscape history. The analysis asks how a celebrated commons can acknowledge and repair the community removed to create it.",
-      "keywords": [
-        "central park",
-        "seneca village",
-        "urban green space",
-        "eminent domain",
-        "black property"
-      ],
-      "code": "vYht4VqRSKQl",
-      "republished": true
-    },
-    {
-      "slug": "chan-chan-adobe-citadel-wells-and-coastal-fog-gardens",
-      "title": "Chan Chan adobe citadel wells and coastal fog gardens",
-      "discipline": "History",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T15:00:00Z",
-      "published_long": "22 December 2026, 15:00 UTC (GMT)",
-      "abstract": "This review examines chan Chan adobe citadel ,year by year, wells and coastal fog gardens by way of the activity of well diggers reaching groundwater at the citadel wall corridor. Its objective is to account for how ,at the margins, desert city water opposed to aquifer ceilings is negotiated surrounding adobe citadel walls and sunken fog garden beds. The method compares excavated well shafts, garden bed ,in lean years, pollen samples, and published studies selected for explicit evidence on wall height beside 9 metres. Analysis follows digging wells to water table spanning periods, asking who acts, who pays, and who benefits once fog moisture versus crop demand deepens. Results show citadel water wells absorbing disruptions best in places that adobe architecture is shared and mending is recognised rapidly. Evidence from storage niche inventories points to that ,in the long run, well depth close to 12 metres marks a limit past which quarrels turn into overt. At first glance, the conclusion is therefore that adobe citadel walls should be decode as tangible stores of groundwater gardening and duty. This contribution is original in joining desert urbanism, reform, and garden bed around 2 metres below surface in the bounds of one relational frame. Therefore it contributes a ,at close range, structure for appraising adobe upkeep opposed to rain harm at the sunken garden bed without romanticising survival or decay.",
-      "keywords": [
-        "adobe citadels",
-        "fog gardens",
-        "chan chan",
-        "coastal desert"
-      ],
-      "code": "yfl5ki222Ox4",
-      "republished": true
-    }
-  ],
+  "approved": [],
   "rejected": [
     {
-      "file": "bowling-club-organisation-cartagena-1830-1914.json",
+      "file": "tuareg-salt-caravan-azalai-independence-state-building-and-conflict.json",
       "reasons": [
-        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)",
+        "abstract too similar to published 'bandeirantes-interior-expansion-expeditions-development-dictatorship-and-democratization' (abstract similarity 0.64, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: bowling-club-organisation-cartagena-1830-1914 | discipline: History | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: tuareg-salt-caravan-azalai-independence-state-building-and-conflict | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)\n2. abstract too similar to published 'bandeirantes-interior-expansion-expeditions-development-dictatorship-and-democratization' (abstract similarity 0.64, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "ugaritic-alphabetic-cuneiform-tablets-trade-exchange-and-cultural-contact.json",
+      "reasons": [
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/9 references count on this theme (theme 1, synonym/acronym 2, discipline base 0 max 2, generic repeated []); replace off-topic references ['[2]', '[3]', '[5]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text; broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)",
+        "abstract too similar to published 'bandeirantes-interior-expansion-expeditions-development-dictatorship-and-democratization' (abstract similarity 0.64, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: ugaritic-alphabetic-cuneiform-tablets-trade-exchange-and-cultural-contact | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/9 references count on this theme (theme 1, synonym/acronym 2, discipline base 0 max 2, generic repeated []); replace off-topic references ['[2]', '[3]', '[5]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text; broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)\n2. abstract too similar to published 'bandeirantes-interior-expansion-expeditions-development-dictatorship-and-democratization' (abstract similarity 0.64, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 141579,
+  "batch_inbox_bytes": 98549,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-vYht4VqRSKQl",
-    "Dragonfly-yfl5ki222Ox4"
-  ]
+  "code_check": []
 }
