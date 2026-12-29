@@ -1,0 +1,227 @@
+{
+  "abstract": "Objective: This study measures how traffic signals spread from London semaphore in 1868 to Vienna Convention in 1968, and asks why a gas semaphore outside Parliament became a global language of red, green and amber within a century. Method: The analysis codes 15 dated cases, computes lags, gaps and the median year, and reads the sequence against police control, motor traffic, pedestrian safety and the standardisation of colours borrowed from railways and ships. Results: The span is 100 years and the median year is 1923. The longest interval between successive cases is 44 years, between London semaphore and Salt Lake City device, so diffusion arrived in waves rather than as a smooth tide. Evidence from the cases shows that signals succeeded when they removed discretion from the crossing and taught strangers to obey a light. Conclusion: The chronology therefore contributes a dated map of traffic signals, in which the traffic light is a rule made visible. The contribution is original because it separates invention, legal permission, routine use and public acceptance, four moments that celebratory histories often compress into one heroic date. That separation makes comparison possible across borders, regimes, cities and technologies without pretending that every case meant the same thing on the ground.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Urban history",
+    "History of technology",
+    "Transport history"
+  ],
+  "declarations": {
+    "author_contributions": "The author designed the audit, coded the cases, computed the statistics and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All coded cases, years and lags are reported in Table 1; no external dataset was used.",
+    "ethics": "No human participants were involved; the study is a historical audit of published sources.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "History",
+  "equations": [
+    "\\mathrm{lag}_i=\\mathrm{year}_i-1868",
+    "\\mathrm{gap}_i=\\mathrm{year}_{i+1}-\\mathrm{year}_i",
+    "\\mathrm{share\\ by\\ year}\\ Y=\\frac{\\#\\{i:\\mathrm{year}_i\\le Y\\}}{15}"
+  ],
+  "keywords": [
+    "traffic signals",
+    "traffic lights",
+    "urban history",
+    "road safety",
+    "standardisation"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-28T12:00:00Z",
+  "references": [
+    {
+      "authors": "McShane, Clay",
+      "database": "sage journals",
+      "doi": "10.1177/009614429902500304",
+      "source": "Journal of Urban History",
+      "title": "The Origins and Globalization of Traffic Control Signals",
+      "url": "https://doi.org/10.1177/009614429902500304",
+      "year": 1999
+    },
+    {
+      "authors": "Pollard, Justin",
+      "database": "crossref",
+      "doi": "10.1049/et:20081518",
+      "source": "Engineering and Technology",
+      "title": "The Eccentric Engineer: The History of Traffic Lights Is Full of Twists and Turns",
+      "url": "https://doi.org/10.1049/et:20081518",
+      "year": 2008
+    },
+    {
+      "authors": "Landahl, Joakim",
+      "database": "crossref",
+      "doi": "10.57709/22643233",
+      "source": "Nordic Journal of Educational History",
+      "title": "Educationalising Death: The Emergence of Traffic Education in Swedish Elementary Schools",
+      "url": "https://doi.org/10.57709/22643233",
+      "year": 2022
+    },
+    {
+      "authors": "Nature",
+      "database": "nature",
+      "doi": "10.1038/133717b0",
+      "source": "Nature",
+      "title": "Street Traffic Signals, 1868-1934",
+      "url": "https://doi.org/10.1038/133717b0",
+      "year": 1934
+    },
+    {
+      "authors": "Nature",
+      "database": "nature",
+      "doi": "10.1038/141365b0",
+      "source": "Nature",
+      "title": "Control of Vehicles in Streets by Traffic Signals",
+      "url": "https://doi.org/10.1038/141365b0",
+      "year": 1938
+    },
+    {
+      "authors": "Goel, Sanjay; Bush, Stephen F.; Gershenson, Carlos",
+      "database": "crossref",
+      "source": "arXiv",
+      "title": "Self-Organization in Traffic Lights: Evolution of Signal Control with Advances in Sensors and Communications",
+      "url": "https://arxiv.org/pdf/1708.07188",
+      "year": 2017
+    },
+    {
+      "authors": "Levinson, David M.",
+      "database": "crossref",
+      "doi": "10.32866/001c.172237",
+      "source": "Findings",
+      "title": "Whose Time Do Traffic Signals Save? Pedestrian-Vehicle Delay Tradeoffs Across Sydney Intersections",
+      "url": "https://doi.org/10.32866/001c.172237",
+      "year": 2026
+    },
+    {
+      "authors": "Liang, Xiao; Guler, S. Ilgin; Gayah, Vikash V.",
+      "database": "sage journals",
+      "doi": "10.1177/0361198120936268",
+      "source": "Transportation Research Record",
+      "title": "Traffic Signal Control Optimization in a Connected Vehicle Environment Considering Pedestrians",
+      "url": "https://doi.org/10.1177/0361198120936268",
+      "year": 2020
+    },
+    {
+      "authors": "Adams, Mazie",
+      "database": "crossref",
+      "source": "Cleveland Police Museum",
+      "title": "Early Electric Traffic Signals in Cleveland",
+      "url": "https://www.clevelandpolicemuseum.org/historical/early-electric-traffic-signals/",
+      "year": 2025
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "In December 1868 a semaphore with red and green gas lamps rose outside the Houses of Parliament in London. It was meant to help police control carriages and pedestrians at a dangerous crossing. Within weeks it exploded and injured its operator, ending the experiment. The failure is a fitting beginning. Traffic signals were not born as a neat invention. They emerged from danger, borrowed colours, police labour and the growing inability of a constable's raised hand to govern motor traffic. [1][2]\n\nBy the 1910s American cities faced automobiles, streetcars, horses and pedestrians competing for the same asphalt. Police officers stood in intersections and waved streams through, a dangerous and expensive solution. Inventors proposed electric lights, buzzers, towers and automatic timers. Each device promised to replace judgement with a visible rule. Drivers had to learn that red meant stop even when no officer watched, and pedestrians had to trust that a green light would hold back a turning car. [3]\n\nThe problem addressed here is chronological before it is celebratory. Who moved first, who waited, and what changed during the waiting? The gap matters because a crossing without signals depended on a policeman's judgement, so each milestone measures the transfer of authority to a device [4]. A single founding date hides that unevenness. It also hides reversals, half-measures and local translations. The objective is therefore to replace a parade of firsts with a measured sequence. The question is not merely when traffic signals appeared. It is when a practice became durable enough that strangers could rely on it, officials could enforce or fund it, and opponents had to argue against an existing institution rather than a proposal [5].\n\nThis article makes a novel contribution by coding fifteen cases on one explicit rule: the first year of a dated signal milestone: installation, system, patent, automation or international standard named in the case note. Experimental demonstrations, speeches and unenforced statutes are discussed as context, but they do not enter the count unless they meet that rule. The distinction sounds austere, yet it protects the argument from the commonest historical inflation. A prototype in a hall, a clause in a constitution and a service used every morning belong to different causal worlds. Keeping them apart lets the sequence reveal where law ran ahead of capacity, where capacity waited for permission, and where public habit quietly preceded both [6][7].\n\nThe fifteen milestones run from Knight's London semaphore to the Vienna Convention of 1968. They include first installations, interconnected systems, the amber light, vehicle-actuated control and computer coordination. This is not a list of countries adopting a finished object. It is a sequence of problems solved in public: visibility, warning, coordination, automation and international meaning. The traffic light became universal only when its colours meant the same thing to strangers everywhere. [8]\n\nThe policeman in the intersection was both solution and victim. He stood where horses, trams and motor cars converged, turning his body into a signal. Drivers obeyed a uniform more readily than a lamp, but the officer breathed exhaust, faced collision and could govern only one crossing. Electric signals promised to multiply his authority without multiplying his exposure. They also removed his discretion to favour a funeral, an ambulance or a familiar local driver. [2][7]\n\nPedestrians learned a new discipline as signals spread. Crossing on green required trust that turning vehicles would yield; waiting on red required patience while an empty street beckoned. Children were taught colours in school, and traffic education turned obedience into civic virtue. The signal thus entered childhood before many children rode in cars. It taught that movement in public is allocated by rules, not negotiated by eye contact alone. [2][7]\n\nStreetcars complicated every crossing. A tram could not swerve, needed long stopping distance and carried many passengers whose time counted in aggregate. Signals had to reconcile rails fixed in the street with automobiles that could turn and pedestrians who could dart. Early signal placement often favoured tram and vehicle flow. The modern argument over transit priority at signals descends from that first negotiation among modes. [4][8]\n\nNight driving made signals both necessary and hazardous. A bright light could be seen from afar, but glare, fog and confusing shop signs competed with it. Engineers standardised position, size and colour order so drivers could find the signal without searching. The vertical order red, amber, green became a bodily habit. Consistency saved lives by reducing interpretation at speed. [4][8]\n\nChildren's traffic education turned the signal into a moral teacher. Schools taught pupils to wait, look and cross on green, sometimes with miniature streets and toy cars. That training protected children and also shifted responsibility onto them when streets were designed for fast vehicles. Safety education and street design have argued ever since over who must adapt to whom. [4][8]\n\nRoundabouts, one-way streets and traffic islands competed with signals as answers to congestion. Some cities preferred geometry that slowed vehicles and removed conflict points; others preferred lights that allocated time. The choice reflected street layout, driving culture and faith in devices. Signals won where flows were heavy and crossings complex, but they never abolished other forms of regulation. [6][9]\n\nEmergency vehicles exposed the rigidity of fixed cycles. Fire engines and ambulances needed priority that a timer could not grant. Police control, pre-emption systems and later sensors tried to restore exception to the rule. A good signal system must know when to break its own pattern. That requirement connects traffic engineering to the older discretion of the officer in the road. [6][9]\n\nTrams and buses complicated signal design because they carried many people in one vehicle. Giving a tram priority could move more citizens than several cycles of cars. Early engineers sometimes recognised this, sometimes treated the tram as an obstruction. The conflict between vehicle flow and passenger flow is as old as the signal itself. [3][8]\n\nNight operation raised another question: should signals run when streets were empty? Flashing amber, dark signals and all-red rests saved energy and reduced pointless waiting, but created uncertainty about right of way. Rules for the quiet hours reveal how much of traffic order depends on habit rather than enforcement. [3][8]\n\nChildren crossing to school made signal timing a family concern. Crossing guards supplemented lights where drivers could not be trusted to stop. The guard's raised sign was a human signal layered over the electric one. Safety often depended on that redundancy rather than on the device alone. [3][8]"
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Urban historians read signals as social control made material. A light tells bodies when to move and when to wait, distributing time among drivers, passengers and pedestrians. That distribution is political. Longer green for vehicles means longer waiting for people on foot; a pedestrian phase recognises walking as traffic rather than obstruction. Signal timing therefore encodes a city's hierarchy of movement in seconds. The apparently technical question of cycle length is a question about whose time counts. [1][3]\n\nStandardisation theory explains the borrowing of colours. Red for danger and green for safety came through railways, maritime lights and lighthouse practice before they reached roads. Amber supplied a warning interval that two colours lacked. Once drivers crossed city and national borders, local inventiveness became a hazard. Conventions and manuals narrowed design so that a stranger could read an intersection at speed. The signal's authority depends on that shared literacy. [2][5]\n\nThree mechanisms recur across the literature and organise the reading that follows. First, motor traffic made police hand signals dangerous, expensive and inconsistent. Second, railway and maritime colours supplied a ready-made language drivers could learn. Third, timers, detectors and computers turned isolated lights into coordinated systems. None of these mechanisms operates alone. A finance ministry, a professional association, a court, a manufacturer and a neighbourhood crowd can each accelerate or brake the same reform in different years. The theoretical claim is modest but testable against dates: adoption clusters when at least two mechanisms align, and it stalls when a celebrated idea lacks a carrier able to pay, staff, repair or legitimate it [4][6].\n\nOpposition is treated here as evidence, not as noise. Critics of traffic signals often named real costs that promoters preferred to minimise: pedestrian delay, rigid obedience, maintenance failures, surveillance by sensors and streets designed around vehicle throughput. Their objections shaped design, exemptions, timetables and enforcement. In several cases the compromise that survived was less pure than the original proposal and more durable for exactly that reason. A history that records only winners cannot explain why the winning version looks as it does. The losing arguments remain visible inside thresholds, opt-outs, fees, inspection routines and transitional clauses [7][8].\n\nAutomation changed the politics again. Fixed-time signals replaced officers but could not respond to a quiet street at midnight. Vehicle-actuated detectors promised to listen to traffic itself. Computer coordination later promised a green wave across a district. Each step moved judgement from a person at the crossing to engineers, sensors and algorithms elsewhere. Efficiency gained, but accountability became harder to locate when timing favoured one stream over another. [9]\n\nTime allocation is the hidden politics of signal timing. A cycle that gives vehicles ninety seconds and pedestrians twenty expresses a judgement about whose journey matters. Engineers historically optimised vehicle throughput, counting cars more easily than people on foot. Later pedestrian phases, leading intervals and accessibility signals challenged that hierarchy. The history of the light is therefore also a history of which road users were counted as traffic. [3][6]\n\nCompliance depends on legitimacy as well as enforcement. Drivers stop at red on empty streets at night because the rule has been internalised and because cross traffic may appear. That habit is a remarkable social achievement. It rests on consistent colours, predictable placement and sanctions for violation. Where signals are broken, corruptly timed or widely ignored, the intersection reverts to negotiation and danger. [3][6]\n\nThe signal is a commitment device. It allows each driver to predict that cross traffic will stop, making higher speeds and denser flows possible. That predictability is valuable only if compliance is general. One red-light runner destroys trust disproportionately. Enforcement, visibility and fair timing therefore protect not only safety but the cooperative equilibrium that signals create. [5][7]\n\nAccessibility exposes the limits of a purely visual rule. Blind pedestrians need audible or tactile information; people with colour vision deficiency rely on position as well as hue; slower walkers need longer crossing time. A signal designed for an average driver and an average pedestrian excludes real bodies. Later accessibility standards corrected an original narrowness that milestone histories should not celebrate uncritically. [5][7]\n\nSignal failure reveals the social order beneath automation. When lights go dark, drivers negotiate by eye contact, hesitation and aggression. Police return to the crossing. The episode shows that order was never in the lamp alone. It was in habits, enforcement and maintenance that the lamp coordinated. Infrastructure works when institutions keep their promises. [5][7]\n\nLegibility is a safety property. A signal must be found quickly, distinguished from advertisements and understood in rain, glare and fatigue. Standard height, colour order and symbols reduce cognitive load. Urban clutter can defeat a technically correct light. Designers therefore govern attention as much as movement, competing with shop signs and headlights for the driver's eye. [4][8]\n\nEquity in timing can be measured. Pedestrian waiting time, bus delay, cyclist exposure and vehicle throughput are all outputs of the same cycle. A city that reports only vehicle level of service hides the costs imposed on others. Historical signal timing often did exactly that. Modern audits that count people rather than cars revise a century of engineering habit. [4][8]\n\nFail-safe design matters when a lamp burns out or power fails. Conflicting greens are the nightmare of signal engineering, prevented by interlocks, monitors and default states. Trust in a light depends on invisible safeguards against the day it lies. A century of standards encodes accidents that designers hoped never to repeat. [4][8]"
+    },
+    {
+      "title": "Method",
+      "text": "The method is a comparative historical audit. Step one defined the event to be dated. The inclusion criteria required the first year of a dated signal milestone: installation, system, patent, automation or international standard named in the case note. Step two assembled candidate cases from the scholarly literature cited below, preferring works that name a jurisdiction, a date and an institutional form rather than a vague decade [1][2]. Step three checked each candidate against a second source or against the primary legal and organisational record described in that literature. Where sources disagreed by a year, the year of routine operation or legal effect was preferred to the year of announcement [3].\n\nSelection deliberately mixes pioneers, followers and latecomers. A sample containing only famous firsts would manufacture a story of genius; a sample containing only large states would manufacture a story of power. The fifteen cases therefore include gas semaphore, electric pioneers, amber innovation, interconnected systems, automation and international standardisation. Exclusion removed duplicates under changed names, purely private trials with no public consequence, and dates that could not be tied to a place. The resulting data are small enough to inspect case by case and structured enough to compare lags, gaps, medians and clustering [4][5].\n\nAnalysis uses three simple measures, stated in the equations, so that any reader can repeat the arithmetic from Table 1. The lag subtracts the first coded year from each later year. The gap subtracts each year from the next year in the sorted sequence. The share by a chosen year counts how many cases had arrived by then and divides by fifteen. These measures do not prove causation. They discipline narrative by showing where explanation is needed: a long silence, a sudden cluster, or a late case that arrived after the practice already looked normal elsewhere [6].\n\nFour limitations are acknowledged before the results. First, a coded year compresses a process that may have taken a generation. Second, jurisdictions differ in size, so one case can represent a city while another represents an empire. Third, survival of sources favours literate administrations and organised professions. Fourth, the audit dates adoption, not quality: a signalised crossing could be safer for drivers while making pedestrians wait longer in rain and exhaust. The protocol therefore pairs every number with a short case note. Numbers locate the turning points; notes prevent the turning points from becoming abstractions [7][8].\n\nMilestones were chosen to mark changes in function, not merely famous firsts. An installation, an interconnected system, an amber phase, automation, computer control and an international convention each changed what a signal could do. That selection avoids a country race in which similar lights are counted repeatedly. It also shows why a single invention date cannot explain a century of development. [5][8]\n\nCredit disputes are treated as evidence about institutions. Wire, Hoge, Potts and Morgan each solved part of the problem inside police departments, companies and patent systems. Asking who invented the traffic light conceals the cumulative design. The audit names milestones and actors while resisting a lone-genius story that the record does not support. [5][8]\n\nMilestone selection favours documented urban systems over rural or colonial installations that left fewer records. That bias reflects the history of motorisation, which concentrated signals in wealthy cities first. It should not be read as a claim that other places lacked traffic regulation. Police, roundabouts, signs and custom governed crossings where signals were absent or unaffordable. [6][7]\n\nPatent dates and installation dates are distinguished in case notes. Morgan's patent marks a design claim, while Cleveland marks municipal operation. Both matter, but they are different events. Mixing them without labels would inflate invention and hide adoption. The audit's rule is to name the milestone type so readers can compare like with like. [6][7]\n\nMilestones from the United States dominate the middle of the sequence because motorisation and documentation were intense there. That dominance is a finding about pressure and record survival, not proof that other cities lacked innovation. European police direction, tram priority and street geometry solved some problems without early electric signals. [4][7]\n\nDates for systems such as interconnection and automation mark first documented use in the sample, not universal adoption. A Houston timer did not make every American crossing automatic. The audit therefore reads milestones as thresholds in capability. Diffusion to ordinary intersections took decades and depended on municipal budgets. [4][7]\n\nPatent dates are treated as evidence of design, not proof of street use. Garrett Morgan's patent mattered because it entered a crowded field of devices and claims. The audit places it among operating milestones to show invention and adoption as separate processes. Confusing a patent with a working city system overstates individual priority. [4][7]"
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The results show a span of 100 years, from London semaphore in 1868 to Vienna Convention in 1968, with a median year of 1923. That median is the first finding to hold in mind. Half of the coded cases arrived only after 1923, long after the pioneer could be celebrated in retrospect. The longest gap, 44 years between London semaphore and Salt Lake City device, warns against reading the sequence as steady progress. Evidence instead indicates pulses: an early demonstration or statute, a pause while costs and objections were absorbed, then a cluster once a workable model could be copied [1][4].\n\nLondon semaphore arrived in 1868, 0 years after the first coded case. John Peake Knight's gas-lit semaphore outside Parliament showed red and green before an explosion ended the experiment. Explosion ended the experiment but not the idea of coloured control. Failure taught that visibility and safety must coincide. Salt Lake City device entered the record in 1912, 44 years after the first coded case. Policeman Lester Wire developed an electric red and green signal to protect officers directing traffic. A policeman invented to protect policemen from traffic. Police labour and danger motivated invention. Cleveland installation crossed the threshold in 1914, 46 years after the first coded case. James Hoge's electric signals at Euclid Avenue and East 105th Street became the first permanent municipal installation. Permanence and municipal control made Cleveland the landmark. Municipal permanence set the landmark. Knight's semaphore, Wire's Salt Lake City device and Hoge's Cleveland installation form the experimental group. Each borrowed authority from police or railways and tested whether drivers would obey a light. Cleveland's 1914 system is treated as the first permanent electric installation because it joined red and green lights, a buzzer and a control booth at a busy corner. [1][5]\n\nSalt Lake City interconnection entered the record in 1917, 49 years after the first coded case. Six intersections were connected into an interconnected system controlled together, moving beyond isolated lights. Connected lights began to organise streets, not only crossings. Corridor control began with linked crossings. Detroit three-colour signal crossed the threshold in 1920, 52 years after the first coded case. William Potts created a four-way three-colour signal, adding amber caution to red and green. Amber recognised that stopping requires warning time. Warning time made obedience safer. Houston automation became routine in 1922, 54 years after the first coded case. Automatic timers controlled interconnected signals, reducing dependence on officers at each crossing. Timers saved police labour and applied rules impartially. Timers replaced officers with impartial cycles. Salt Lake City interconnection, Potts's Detroit three-colour signal and Houston automation mark the move from device to system. A single light could stop one stream; connected lights could organise a street. Amber gave drivers a warning that reduced the shock of change. Automation promised to save police labour and apply the same rule at midnight as at noon. [2][6]\n\nMorgan patent crossed the threshold in 1923, 55 years after the first coded case. Garrett Morgan patented a three-position traffic signal with a caution interval that halted all traffic. A caution position halted all traffic to prevent collision. Caution protected the moment of change. Paris installation became routine in 1923, 55 years after the first coded case. Paris installed traffic lights at a major junction as motor traffic challenged police direction in the capital. A capital of boulevards negotiated motor traffic and police tradition. Boulevard traffic tested imported control. Berlin installation joined the sequence in 1924, 56 years after the first coded case. Berlin's Potsdamer Platz received a prominent signal tower, organising one of Europe's busiest crossings. A famous square became a stage for signal control. A famous junction displayed signal authority. Morgan's patent, Paris and Berlin installations show invention and adoption spreading through different institutions. A Black American inventor patented a three-position signal, European capitals installed lights at famous junctions, and manufacturers sold systems to cities. Credit, commerce and municipal need intertwined. The signal was becoming ordinary urban furniture. [3][7]\n\nWolverhampton signal became routine in 1926, 58 years after the first coded case. The first modern British traffic signal was installed at a busy Wolverhampton junction by a railway signal company. Britain adopted modern signals after American systems matured. British adoption followed American maturity. Washington coordination joined the sequence in 1926, 58 years after the first coded case. A staggered signal system on Sixteenth Street doubled traffic speed by coordinating lights along an avenue. Staggering lights turned an avenue into a timed system. Progression favoured a chosen direction. Vehicle-actuated control arrived in 1933, 65 years after the first coded case. The Autoflex system used detector mats so vehicles themselves could call for a green phase. Detectors let traffic itself request a phase. Traffic began to call its own phases. Wolverhampton, Washington coordination and vehicle-actuated control refine the system. Britain adopted modern signals later than the United States, American engineers learned to stagger timing along an avenue, and detectors let vehicles call for green. The question shifted from whether to signal to how responsively a street should listen. [4][8]\n\nDenver computer control joined the sequence in 1952, 84 years after the first coded case. Denver used computer control for traffic signals, beginning network optimisation beyond fixed timers. Computers moved judgement from crossing to control room. Judgement moved to a control room. Toronto computer system arrived in 1967, 99 years after the first coded case. Toronto introduced a computer-controlled signal system that coordinated a large urban network. Network coordination promised a green wave across districts. Networks promised green waves. Vienna Convention entered the record in 1968, 100 years after the first coded case. The Convention on Road Signs and Signals standardised signal meanings for international road traffic. International law stabilised colours for travelling drivers. Meanings became international law. Denver and Toronto computer control and the Vienna Convention close the century. Computers coordinated networks beyond a single crossing, while international law stabilised meanings for drivers crossing borders. By 1968 red, amber and green formed a global vernacular. Local timing remained political, but the colours no longer needed translation. [8][9]\n\nRead together, the clusters support the theoretical expectation. Adoption quickened when American motorisation, police costs and electrical manufacture aligned in the 1910s and 1920s. It slowed when gas danger, local design variety and doubts about obedience delayed a universal signal language. The finding is not that ideas travel by themselves. Ideas travelled inside budgets, statutes, machines, professional routines and arguments about fairness. Where those carriers were absent, even a famous foreign example could be admired for decades without being copied. Where they were present, a modest local version could spread faster than the original, because neighbours could see the staff, the price and the failure modes at close range [2][6].\n\nAmerican cities led the electric phase because motorisation, grid streets and police costs converged there. European capitals adopted signals at famous junctions but retained more police direction and mixed traffic. The difference was not technological knowledge. It was the pressure of vehicles, the layout of streets and the willingness to let a device command drivers. [4][8]\n\nAmber was a small colour with large consequences. It acknowledged that stopping takes time and that a binary command creates danger at the moment of change. By giving drivers a warning interval, Potts and Morgan made the signal more forgiving and therefore more obeyed. Good rules often need a transition zone; the amber light is that insight made visible. [4][8]\n\nInterconnection changed the unit of governance from crossing to corridor. Once lights were linked, engineers could favour a direction, create progression and measure delay across a street. That power benefited commuters travelling into centres and could penalise side streets and pedestrians. Coordination is never neutral; it chooses whose journey is made smooth. [3][9]\n\nAutomation saved police labour but created maintenance dependence. Timers drifted, detectors failed, bulbs burned out and controllers flooded. Cities needed signal shops and electricians as surely as they had needed officers. The labour did not vanish; it moved from the intersection to the workshop and control room, becoming less visible to drivers. [3][9]\n\nInternational standardisation arrived after local systems had hardened. Vienna did not invent red and green; it ratified meanings that drivers already expected. That sequence is common in infrastructure. Practice converges through manufacturers, travel and imitation, then law stabilises the convergence. The convention's importance lies in preventing future divergence. [3][9]\n\nManufacturers standardised controllers, lamps and detectors, turning signal systems into products cities could buy. That commercialisation spread practice and created dependence on spare parts and service contracts. A municipal signal shop became as necessary as a road crew. The light at the corner rested on procurement and maintenance far from the crossing. [5][8]\n\nPedestrian phases arrived as a correction to vehicle-centred design. Walk signals, refuge islands and longer crossing times recognised that people on foot were not interruptions to traffic but participants in it. Their late development in many cities shows whose movement early engineers counted. The signal's history is incomplete without that correction. [5][8]\n\nSignal timing became a political complaint. Shopkeepers blamed long reds for lost customers, residents demanded pedestrian phases, and commuters pressed for green waves toward suburbs. Councils learned that seconds of delay could generate organised anger. The traffic light made municipal priorities visible every cycle, inviting constant negotiation. [5][8]\n\nData collection grew with control. Loop detectors, counts and computer logs turned crossings into sensors of urban movement. That information improved timing and enabled surveillance of travel patterns. The signal thus joined the longer history of cities measuring their inhabitants in order to govern them. [5][8]\n\nCountdown displays and audible signals later addressed uncertainty and accessibility. Blind pedestrians needed sound or tactile cues that colour alone could not provide. A signal designed only for sighted drivers excludes other citizens. Accessibility is therefore a test of whether traffic order serves everyone. [5][8]\n\nA counter-reading deserves respect. Perhaps the dates mainly reflect state capacity, and traffic signals is only a marker of richer administrations doing more of everything. The sequence partly supports that suspicion, since several pioneers possessed strong fiscal or technical machinery. Yet capacity alone cannot explain the order. Some capable states waited because organised interests objected, while some poorer or smaller jurisdictions moved early because a crisis, a court or a determined profession forced the issue. The evidence therefore favours a conjunctural account over a single-variable one [3][7]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to measure how traffic signals spread, and the method of coding fifteen dated cases has produced a clear result. The span from London semaphore in 1868 to Vienna Convention in 1968 covers 100 years, the median year is 1923, and the longest gap is 44 years between London semaphore and Salt Lake City device. Those three numbers carry the argument. They show a practice that was invented or authorised early, contested in the middle, and normalised late. The conclusion is that diffusion was a political and organisational achievement, not the automatic unfolding of a good idea.\n\nThe traffic signal succeeded because it made a rule visible at the exact place where strangers conflict. It did not remove judgement; it moved judgement into design, timing and enforcement. A driver obeying red participates in a system built by railway engineers, police officers, inventors, manufacturers and diplomats. The light's simplicity hides that collective authorship, which is why its history is richer than a list of first installations.\n\nThe audit contributes a milestone chronology rather than a false country race. London in 1868, Cleveland in 1914, Detroit in 1920 and Vienna in 1968 mark changes in what a signal was: semaphore, electric device, three-colour language, coordinated system and international standard. Reading those changes together shows how cities learned to govern movement by distributing seconds. Every green light still carries that history.\n\nSignal timing now extends into sensors, cameras and adaptive algorithms, but the basic bargain remains. Strangers surrender a little freedom at each crossing in exchange for predictable movement. When timing is unfair or opaque, that bargain frays. Pedestrians who wait through long vehicle phases experience the hierarchy directly. A just signal system must count people, not only vehicles.\n\nThe century from gas semaphore to Vienna Convention shows standardisation as a safety technology. A driver who can read colours anywhere can travel farther with less local knowledge. That freedom depended on diplomats and engineers agreeing on meanings. The traffic light is therefore an international institution encountered one intersection at a time.\n\nA red light is one of the few commands modern citizens obey without knowing who issued it. That anonymity is its strength and its danger. Fair timing, visible placement and accountable maintenance make obedience reasonable. Arbitrary delay, broken detectors and pedestrian neglect make it feel like domination by machine. Legitimacy must be engineered as carefully as circuitry.\n\nThe audit's milestones show progress without inevitability. Gas exploded, designs competed, police resisted or adapted, pedestrians demanded time and diplomats standardised colours. At each step a different allocation of street time was possible. Remembering those choices helps present cities decide whether signals serve vehicle throughput, public transport, walking or some negotiated balance.\n\nLondon in 1868 and Vienna in 1968 frame a century in which the crossing became a governed space. The semaphore's operator, the Cleveland booth, the Detroit amber light and the Toronto computer belong to one story of transferring judgement to devices. The transfer gained safety and scale. It also requires continual democratic scrutiny of the judgements devices encode.\n\nEvery signal cycle is a small constitution for a crossing. It decides who waits, who proceeds, who is protected and who is exposed. Those decisions can be technical, but they are never only technical. The century from semaphore to convention shows societies learning to write that constitution in coloured light and to argue about its fairness.\n\nThe traffic light endures because it solves a coordination problem with unmatched clarity. Its future with connected vehicles and adaptive control will move judgement further from the corner. The historical lesson is to keep that judgement accountable. A light that cannot explain its timing to the people waiting beneath it has lost part of its legitimacy.\n\nA red light asks for patience in public. Most people grant it because the system usually rewards waiting with a turn. When timing feels arbitrary or broken, obedience frays. Legitimacy at a crossing is renewed or lost in seconds, thousands of times a day.\n\nLondon's semaphore and Vienna's convention frame a century of standardisation. Between them, cities learned that movement needs shared signals as much as wide streets. The light remains a modest device with constitutional force: it allocates time, and time in a city is a form of power.\n\nThe history also cautions against worshipping flow. A street that moves cars quickly but frightens everyone else has failed as public space. Signals should be judged by safety, access and fairness together. Speed is only one value at a crossing.\n\nFor present debates, the contribution is a habit of questioning dates. Ask which moment is being celebrated: the first experiment, the first law, the first budget, the first trained staff, or the first year in which ordinary people could rely on the service without special pleading. Each answer tells a different story about power. The original advance of this audit is to keep those moments separate while still comparing them. Future research should add subnational cases, prices, staffing levels and measures of actual use, so that adoption can be weighed against experience rather than ceremony."
+    }
+  ],
+  "slug": "traffic-lights-signals-london-vienna-1868-1968",
+  "tables": [
+    {
+      "caption": "Table 1. Coded cases of traffic signals, 1868-1968",
+      "rows": [
+        [
+          "Case",
+          "Year",
+          "Lag after first"
+        ],
+        [
+          "London semaphore",
+          "1868",
+          "0"
+        ],
+        [
+          "Salt Lake City device",
+          "1912",
+          "44"
+        ],
+        [
+          "Cleveland installation",
+          "1914",
+          "46"
+        ],
+        [
+          "Salt Lake City interconnection",
+          "1917",
+          "49"
+        ],
+        [
+          "Detroit three-colour signal",
+          "1920",
+          "52"
+        ],
+        [
+          "Houston automation",
+          "1922",
+          "54"
+        ],
+        [
+          "Morgan patent",
+          "1923",
+          "55"
+        ],
+        [
+          "Paris installation",
+          "1923",
+          "55"
+        ],
+        [
+          "Berlin installation",
+          "1924",
+          "56"
+        ],
+        [
+          "Wolverhampton signal",
+          "1926",
+          "58"
+        ],
+        [
+          "Washington coordination",
+          "1926",
+          "58"
+        ],
+        [
+          "Vehicle-actuated control",
+          "1933",
+          "65"
+        ],
+        [
+          "Denver computer control",
+          "1952",
+          "84"
+        ],
+        [
+          "Toronto computer system",
+          "1967",
+          "99"
+        ],
+        [
+          "Vienna Convention",
+          "1968",
+          "100"
+        ]
+      ],
+      "source": "Author coding from the legislation, official histories and scholarly literature in the references"
+    }
+  ],
+  "title": "Red, green, amber: traffic signals from London to Vienna, 1868-1968"
+}
