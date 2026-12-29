@@ -1,23 +1,74 @@
 {
-  "approved": [],
+  "approved": [
+    {
+      "slug": "standard-time-sweden-nepal-1879-1986",
+      "title": "Synchronising the day: standard time from Sweden to Nepal, 1879-1986",
+      "discipline": "History",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-29T02:28:00Z",
+      "published_long": "29 December 2026, 02:28 UTC (GMT)",
+      "abstract": "Objective: This study measures how national standard time spread from Sweden in 1879 to Nepal in 1986, and asks how local solar time, kept by towns for millennia, surrendered to the clock of the railway and the telegraph. Method: The analysis codes the year a state adopted a national standard time in 16 states, computes lags, gaps and the median year, and reads the sequence against railway timetables, imperial administration and national identity. Results: The span is 107 years and the median year is 1900. Sweden, Britain and the United States acted by 1883, most cases cluster before the First World War, and Nepal closed the sequence by asserting a distinctive offset. Conclusion: Standard time diffused through transport and communication networks, but its offsets remained political. States synchronised with the world while choosing, sometimes defiantly, how many minutes to differ. The audit codes national adoption rather than earlier railway practice because the event is the state claiming authority over civil time, and it records offset politics, from Dublin and Paris to Beijing and Kathmandu, as part of standardisation rather than as exceptions to it.",
+      "keywords": [
+        "standard time",
+        "time zones",
+        "Greenwich",
+        "railway history",
+        "timekeeping"
+      ],
+      "code": "INEzc8nvvQ7u"
+    },
+    {
+      "slug": "sugar-taxes-hungary-spain-2011-2021",
+      "title": "Taxing the sweet tooth: sugary drink taxes from Hungary to Spain, 2011-2021",
+      "discipline": "History",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-29T02:12:00Z",
+      "published_long": "29 December 2026, 02:12 UTC (GMT)",
+      "abstract": "Objective: This study measures how national taxes on sugar-sweetened beverages spread from Hungary in 2011 to Spain in 2021, and asks why this instrument diffused faster than most health taxes. Method: The analysis codes the year of national sugary drink tax introduction in 16 states, computes lags, gaps and the median year, and reads the sequence against obesity evidence, industry lobbying and tax design. Results: The span is only 10 years and the median year is 2017. No gap exceeds two years, and eight states acted in 2017 or 2018 alone. Conclusion: Sugary drink taxes diffused rapidly because they joined a clear villain, a measurable product and revenue that finance ministries welcomed. Tiered designs that rewarded reformulation, as in Britain, proved more durable than flat taxes that industry could portray as mere revenue raising. The audit excludes city taxes and older sugar duties because the event is the modern national public health tax, designed to reduce consumption or force reformulation, and it distinguishes flat excises from tiered levies that reward manufacturers for removing sugar.",
+      "keywords": [
+        "sugar tax",
+        "sugar-sweetened beverages",
+        "public health policy",
+        "obesity",
+        "policy diffusion"
+      ],
+      "code": "iFZdkhT4XE9R"
+    }
+  ],
   "rejected": [
     {
-      "file": "bossa-nova-apartment-records-rio-youth-culture-1958-1964.json",
+      "file": "mysore-tipu-rocket-artillery-bureaucracy-examinations-and-legitimacy.json",
       "reasons": [
-        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/12 references count on this theme (theme 2, synonym/acronym 1, discipline base 0 max 2, generic repeated []); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[9]', '[10]', '[12]'] with references about the exact theme and cite each in the text)",
-        "duplicate slug 'bossa-nova-apartment-records-rio-youth-culture-1958-1964' (already published or in this batch as 'Bossa Nova Apartments and Records: Rio Youth Culture, 1958-1964'); use a different slug/topic or controlled republish with republish=true and the same code",
-        "theme already published or too similar to published 'bossa-nova-apartment-records-rio-youth-culture-1958-1964' title 'Bossa Nova Apartments and Records: Rio Youth Culture, 1958-1964' (title word overlap 100%/100%, must be under 40%; shared words: ['1958', '1964', 'apartments', 'bossa', 'culture', 'nova', 'records', 'rio', 'youth']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
-        "abstract too similar to published 'bossa-nova-apartment-records-rio-youth-culture-1958-1964' (abstract similarity 1.00, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text; broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)",
+        "abstract too similar to published 'somali-piracy-maritime-security-history-kingdoms-trade-and-material-culture' (abstract similarity 0.61, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: bossa-nova-apartment-records-rio-youth-culture-1958-1964 | discipline: History | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/12 references count on this theme (theme 2, synonym/acronym 1, discipline base 0 max 2, generic repeated []); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[9]', '[10]', '[12]'] with references about the exact theme and cite each in the text)\n2. duplicate slug 'bossa-nova-apartment-records-rio-youth-culture-1958-1964' (already published or in this batch as 'Bossa Nova Apartments and Records: Rio Youth Culture, 1958-1964'); use a different slug/topic or controlled republish with republish=true and the same code\n3. theme already published or too similar to published 'bossa-nova-apartment-records-rio-youth-culture-1958-1964' title 'Bossa Nova Apartments and Records: Rio Youth Culture, 1958-1964' (title word overlap 100%/100%, must be under 40%; shared words: ['1958', '1964', 'apartments', 'bossa', 'culture', 'nova', 'records', 'rio', 'youth']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n4. abstract too similar to published 'bossa-nova-apartment-records-rio-youth-culture-1958-1964' (abstract similarity 1.00, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: mysore-tipu-rocket-artillery-bureaucracy-examinations-and-legitimacy | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text; broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)\n2. abstract too similar to published 'somali-piracy-maritime-security-history-kingdoms-trade-and-material-culture' (abstract similarity 0.61, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "norwegian-stave-church-carvings-revolution-reform-and-counter-revolution.json",
+      "reasons": [
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)",
+        "theme already published or too similar to published 'napoleonic-code-legal-export-revolution-reform-and-counter-revolution' title 'Napoleonic code legal export: revolution reform and counter-revolution' (title word overlap 43%/27%, must be under 40%; shared words: ['counter', 'reform', 'revolution']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "abstract too similar to published 'napoleonic-code-legal-export-revolution-reform-and-counter-revolution' (abstract similarity 0.71, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: norwegian-stave-church-carvings-revolution-reform-and-counter-revolution | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)\n2. theme already published or too similar to published 'napoleonic-code-legal-export-revolution-reform-and-counter-revolution' title 'Napoleonic code legal export: revolution reform and counter-revolution' (title word overlap 43%/27%, must be under 40%; shared words: ['counter', 'reform', 'revolution']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n3. abstract too similar to published 'napoleonic-code-legal-export-revolution-reform-and-counter-revolution' (abstract similarity 0.71, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 50106,
+  "batch_inbox_bytes": 187407,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-INEzc8nvvQ7u",
+    "Dragonfly-iFZdkhT4XE9R"
+  ]
 }
