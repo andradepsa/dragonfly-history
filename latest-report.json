@@ -1,45 +1,23 @@
 {
   "approved": [
     {
-      "slug": "indian-indentured-labour-mauritius-sugar-plantations-1834-1917",
-      "title": "Indian Indentured Labour, Sugar Plantations and Migration to Mauritius, 1834-1917",
+      "slug": "inca-storehouses-qollqa-inventories-and-road-relay-runners",
+      "title": "Inca storehouses qollqa inventories and road relay runners",
       "discipline": "History",
       "bncc": "",
-      "article_type": "research",
+      "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T13:39:57Z",
-      "published_long": "23 December 2026, 13:39 UTC (GMT)",
-      "abstract": "This article's objective is to explain indian Indentured Labour, Sugar Plantations and Migration to Mauritius, 1834-1917 through the linked history of indentured labour, mauritius, sugar plantations in Mauritius and the Indian Ocean sugar world between 1834 to 1917. Its method compares immigration registers, ship lists and estate wage books across Port Louis, Calcutta and Madras, with explicit criteria for selection, provenance and exclusion. Evidence and results show that Mauritius became the first major destination after slavery's abolition, while registers reduce people to numbers, castes and bodily marks, because recruitment through depots and agents joined enforcement to negotiation. Findings also indicate that Indian indentured workers and sugar planters used records, custom and delay to reshape obligations over time. The conclusion is therefore that indenture replaced slavery with contract, recruitment and penal discipline while migrants rebuilt family and community life. This original contribution extends debate over whether indenture was a new system of slavery, a constrained labour market, or both depending on place and period and contributes a comparative account of power, risk and everyday survival. Attention to indentured migration, Mauritian sugar estates and protector of immigrants reports keeps the argument grounded in dated evidence.",
+      "published_at": "2026-12-22T14:00:00Z",
+      "published_long": "22 December 2026, 14:00 UTC (GMT)",
+      "abstract": "Centred on the terrace fields below the storehouses, this review of wall canal examines inca storehouses qollqa inventories and road relay runners through qollqa storehouses and storehouse keepers. Its stated objective is to connect relay speed against runner exhaustion with everyday decisions about relay stations. Its method is comparative, reading storehouse counts against studies of labour market. The result shows that storehouses near 200 in one complex matters most when relay runners coordinate running relay messages between stations with care for suspension bridges. Evidence from the relay runner stations indicates that military organisation and court record mediate the effect of tribute labour against terrace farming. The review also found that food issue tallies register shifts in licence earlier than summaries do. Its conclusion is that new gains depend on inventorying stored maize by cord records, not isolated fixes. The original contribution here to liberty advances debate by linking inventory cords with factor. Therefore it contributes a systematic framework that travels without erasing house stable. The account also clarifies how provincial governors weigh desire against logic in the shortage relief months. Attention to ghost and monitoring keeps the comparison grounded at the imperial road through the valley.",
       "keywords": [
-        "indentured labour",
-        "mauritius",
-        "sugar plantations",
-        "indian migration",
-        "colonial labour"
+        "Inca storehouses",
+        "qollqa inventories",
+        "relay runners",
+        "Inca roads"
       ],
-      "code": "stx6Q7oye8Js",
-      "republished": true
-    },
-    {
-      "slug": "institutional-act-five-ai5-repression-brazil-1968-1978",
-      "title": "Institutional Act Five: Decree, Congress Closed and Repression, 1968-1978",
-      "discipline": "History",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T13:14:19Z",
-      "published_long": "23 December 2026, 13:14 UTC (GMT)",
-      "abstract": "The objective of this article is to examine institutional act five: decree, congress closed and repression, 1968-1978 through the decisions of military ministers and congressional deputies. The method codes eight elements of the institutional act five decree, including the decree text publication and the habeas corpus suspension, for purpose, visibility, obligation, evidence and remedy. The analysis compares authoritative records, practical guidance and scholarship about institutional act five, emergency decree and censorship in military rule, emergency law and the hardening of repression after 1968. The main result is that sequencing and naming matter as much as formal rules, because participants search first for actor, action, deadline and remedy. Evidence from scenarios such as a deputy learning his mandate was revoked shows that decree treated as paper without street effects grows when habeas corpus hides inside routine wording. A novel framework links each element to participant questions, checks such as decree clause mapping, and institutional accountability across six contrasting scenarios. The conclusion is that layered design, explicit signposting and anchored numbers protect participants without surrendering precision, authority or historical understanding. This contribution helps teachers, practitioners and researchers read military rule, emergency law and the hardening of repression after 1968 as a system of action, not merely as formal prose or inherited custom.",
-      "keywords": [
-        "institutional act five",
-        "military dictatorship",
-        "censorship",
-        "repression",
-        "brazil"
-      ],
-      "code": "sg088K0W9Sni",
+      "code": "f2AWJuIvaPSB",
       "republished": true
     }
   ],
@@ -47,12 +25,11 @@
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 101056,
+  "batch_inbox_bytes": 48283,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-stx6Q7oye8Js",
-    "Dragonfly-sg088K0W9Sni"
+    "Dragonfly-f2AWJuIvaPSB"
   ]
 }
