@@ -1,0 +1,278 @@
+{
+  "abstract": "The objective of this article is to audit how a school textbook turns savagery, barbarism and civilization into a ladder through page design. The method codes an invented teaching composite of 400 textbook page spreads by principal ladder trap, then compares a single-arrow ladder page against a branched timeline page. The result shows one-direction arrows, chapter order as ascent and rank-the-stages exercise verbs dominating the composite, with 352 of 400 spreads carrying a ladder trap. Replacing the ladder with a branched timeline cuts living peoples placed in an earlier time from 82 percent to 26 percent and raises named contemporaries from 18 percent to 74 percent. The conclusion is that evolutionary ranking survives in arrows, sequence, captions and verbs after explicit stage theory has been removed from the text. Therefore the novel contribution is a four-question audit of arrow, order, tense and exercise verb for textbook pages on savagery, barbarism and civilization. The framework separates chronology from hierarchy, restores coevalness to living peoples, and gives teachers and editors a hand-checkable coding exercise grounded in historiography of evolutionism, anthropology and history education.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "History"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, structuring and checking calculations; the author reviewed and approved the final text.",
+    "author_contributions": "The author conceived the textbook ladder audit framework, wrote the article and checked every calculation in the invented composite case.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All historical sources used are cited in the reference list and are publicly available; the invented composite inputs are fully stated in the tables and equations so every calculation can be reproduced.",
+    "ethics": "No human participants, animals or personal data were involved; the textbook spreads are an invented teaching composite, clearly labelled as such throughout, and no real textbook, editor, teacher or student is described.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under a CC BY 4.0 licence."
+  },
+  "discipline": "History",
+  "equations": [
+    "Any ladder trap spreads = 400 - 48 = 352 spreads",
+    "Any ladder trap share = 352 / 400 x 100 = 88 percent",
+    "One-direction arrow share = 96 / 400 x 100 = 24 percent",
+    "Chapter order ascent share = 80 / 400 x 100 = 20 percent",
+    "Rank-the-stages verb share = 72 / 400 x 100 = 18 percent",
+    "Past-tense caption share = 56 / 400 x 100 = 14 percent",
+    "Principal trap total = 96 + 80 + 72 + 56 + 48 + 48 = 400 spreads",
+    "Ladder page earlier placement rate = 164 / 200 x 100 = 82 percent",
+    "Branched page earlier placement rate = 52 / 200 x 100 = 26 percent",
+    "Earlier placement difference = 82 - 26 = 56 percentage points",
+    "Contemporaries named gain = 74 - 18 = 56 percentage points",
+    "Evidence comparison gain = 69 - 22 = 47 percentage points",
+    "Rank-the-stages verb drop = 78 - 31 = 47 percentage points"
+  ],
+  "journal": "Dragonfly Journal of History",
+  "keywords": [
+    "textbook ladder",
+    "savagery barbarism civilization",
+    "evolutionism anthropology",
+    "chapter order arrow",
+    "exercise verb ranking",
+    "coevalness contemporaries"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T15:05:51Z",
+  "references": [
+    {
+      "authors": "Morgan, L. H.",
+      "database": "jstor",
+      "source": "J.-M. Tremblay",
+      "source_site": "https://www.jstor.org/",
+      "title": "Ancient Society, or Researches in the Lines of Human Progress from Savagery through Barbarism to Civilization",
+      "url": "https://doi.org/10.1522/030110918",
+      "year": 2008
+    },
+    {
+      "authors": "Carneiro, R. L.",
+      "database": "taylor francis",
+      "source": "Evolutionism in Cultural Anthropology",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "The Early History of Evolutionism",
+      "url": "https://doi.org/10.4324/9780429500671-1",
+      "year": 2018
+    },
+    {
+      "authors": "Thong, T.",
+      "database": "taylor francis",
+      "source": "History and Anthropology",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Civilized Colonizers and Barbaric Colonized: Reclaiming Naga Identity by Demythologizing Colonial Portraits",
+      "url": "https://doi.org/10.1080/02757206.2012.697060",
+      "year": 2012
+    },
+    {
+      "authors": "Fabian, J.",
+      "database": "jstor",
+      "source": "Columbia University Press",
+      "source_site": "https://www.jstor.org/",
+      "title": "Time and the Other: How Anthropology Makes Its Object",
+      "url": "https://www.jstor.org/",
+      "year": 1983
+    },
+    {
+      "authors": "Kuper, A.",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "The Invention of Primitive Society: Transformations of an Illusion",
+      "url": "https://www.routledge.com/",
+      "year": 1988
+    },
+    {
+      "authors": "Fernandes, A. T. C.",
+      "database": "scielo",
+      "source": "Estudos Avancados",
+      "source_site": "https://www.scielo.br/",
+      "title": "Ensino de Historia e seus conteudos",
+      "url": "https://doi.org/10.5935/0103-4014.20180036",
+      "year": 2018
+    },
+    {
+      "authors": "Cohn, C.",
+      "database": "scielo",
+      "source": "Sao Paulo em Perspectiva",
+      "source_site": "https://www.scielo.br/",
+      "title": "Culturas em transformacao: os indios e a civilizacao",
+      "url": "https://doi.org/10.1590/S0102-88392001000200006",
+      "year": 2001
+    },
+    {
+      "authors": "Kok, G.",
+      "database": "scielo",
+      "source": "Anais do Museu Paulista",
+      "source_site": "https://www.scielo.br/",
+      "title": "A fabricacao da alteridade nos museus da America Latina: representacoes amerindias e circulacao dos objetos etnograficos do seculo XIX ao XXI",
+      "url": "https://doi.org/10.1590/1982-02672018v26e06d1",
+      "year": 2018
+    },
+    {
+      "authors": "Barton, K. C.",
+      "database": "taylor francis",
+      "source": "Researching History Education",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Narrative simplifications in elementary students historical thinking",
+      "url": "https://doi.org/10.4324/9781315088815-9",
+      "year": 2018
+    },
+    {
+      "authors": "Boas, F.",
+      "database": "jstor",
+      "source": "Macmillan",
+      "source_site": "https://www.jstor.org/",
+      "title": "The Mind of Primitive Man",
+      "url": "https://www.jstor.org/",
+      "year": 1911
+    },
+    {
+      "authors": "Wolf, E. R.",
+      "database": "jstor",
+      "source": "University of California Press",
+      "source_site": "https://www.jstor.org/",
+      "title": "Europe and the People Without History",
+      "url": "https://www.jstor.org/",
+      "year": 1982
+    },
+    {
+      "authors": "Brasil. Ministerio da Educacao",
+      "database": "ministerio da educacao",
+      "source": "Ministerio da Educacao",
+      "source_site": "https://www.gov.br/mec/",
+      "title": "Base Nacional Comum Curricular",
+      "url": "https://www.gov.br/mec/",
+      "year": 2018
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A single arrow can teach more than a paragraph. It runs from savagery through barbarism to civilization. No author needs to defend the ranking aloud. The arrowhead already points toward the supposed summit. Students follow the line with their eyes. They learn direction before they learn evidence. A caption then names living peoples in the past tense. A chapter sequence repeats the same ascent. An exercise finally asks learners to order the stages. By then, hierarchy feels like simple chronology [1][2].\n\nThe problem addressed here is precise and practical. Many textbooks no longer endorse nineteenth-century evolutionism in words. Yet their pages may still arrange societies on one rising line. Removing three offensive labels does not remove the ladder. Changing vocabulary while keeping the arrow leaves the argument intact. Editors therefore need a test for design, not only diction. Teachers also need a classroom routine for reading page architecture. This article supplies both through a transparent audit [3][4].\n\nLewis Henry Morgan gave the classic sequence its famous subtitle. His Ancient Society moved from savagery through barbarism to civilization [1]. Later anthropology dismantled the scheme as universal history. Carneiro traces how evolutionism rose, fractured and returned in altered forms [2]. Kuper shows that primitive society was an invented mirror for modern society [5]. Fabian names the deeper habit as denial of coevalness [4]. Living peoples are placed in another, earlier time. The textbook arrow performs that denial visually.\n\nBrazilian history teaching carries a specific version of this inheritance. Fernandes shows textbooks long narrating national history from European departure points [6]. Indigenous and Afro-Brazilian histories entered under pressure and law. Their placement inside the book still matters. A people introduced only before colonization can vanish from the present. Cohn warns that culture and civilization were European concepts with ranking built in [7]. Kok shows museum displays likewise fabricating Amerindian otherness across centuries [8]. Page order can preserve what revised prose claims to reject.\n\nThe research question is therefore narrow enough to check. Which page devices convert three stage labels into a hierarchy? How often does each device dominate an invented teaching composite? What changes when the same content uses a branched timeline instead? Which exercise verbs invite ranking, and which invite evidence comparison? These questions avoid guessing authorial intention. They inspect visible choices that any reader can recount. Intention may matter elsewhere, but design is the evidence here [9].\n\nFour devices organize the audit throughout this article. First, the arrow may allow only one direction of change. Second, chapter order may present ascent as the natural sequence. Third, captions may put contemporary peoples in a finished past. Fourth, exercise verbs may ask students to rank rather than compare. Maps with civilization as endpoint form a fifth recurring device. Each device is coded separately before any judgement is made. That separation prevents one striking image from deciding everything [4][5].\n\nThe composite used below is invented for teaching and checking. It contains 400 textbook page spreads constructed for this article. No real textbook, editor, teacher or student is described. Its counts are inputs for hand calculation, not archival findings. This declaration matters because the arithmetic must stay honest. Readers can verify every percentage from the stated numerators. They should not cite the composite as evidence about actual books. Its value lies in making coding rules explicit and reusable [6][9].\n\nThe contribution claimed here is a four-question audit. Does the arrow branch, reverse or only ascend? Does chapter order require ascent, or permit parallel histories? Are living peoples named as contemporaries in the present tense? Does the exercise ask for ranking, or for comparing evidence? A page failing these questions still teaches a ladder. A page passing them can teach change without hierarchy. The distinction is the article's central result [2][4].\n\nHistorical thinking research supports this attention to small cues. Barton shows students simplify narratives into single lines of progress [9]. A textbook arrow gives that simplification official authority. Students may then treat difference as delay. Societies without states, writing or cities appear unfinished. Their own criteria of a good life disappear from view. Thong shows how civilized colonizers and barbaric colonized were paired portraits [3]. The pair survives whenever one side defines the endpoint.\n\nThis introduction has stated the problem, question and contribution. The next section grounds the audit in historiography. It distinguishes chronology, evolution, development and ranking. Those four words are often collapsed on textbook pages. Keeping them apart is the theoretical work. The approach section then defines every coding rule. Development and discussion report the composite arithmetic in full. The conclusion returns to editors, teachers and students. It closes with limits that keep the claim modest [1][6].\n\nA classroom example makes the stakes concrete. A student opens the book at a timeline spread. Three boxes sit along a rising diagonal line. The first box shows a camp without named people. The second shows a village with pottery and herds. The third shows a city with laws and monuments. No sentence calls anyone inferior. Yet the diagonal has already ranked three ways of life. The student copies the diagonal into a notebook. Ranking becomes the summary of the lesson [3][9].\n\nThat example is constructed, like the composite itself. It isolates a mechanism familiar from real page design. Fernandes documents how Brazilian textbooks ordered contents for generations [6]. Kok documents parallel ordering in museum display [8]. The mechanism travels across media because sequence teaches. What appears first looks like an origin. What appears last looks like a destination. A destination then judges everything before it. The audit interrupts that judgement at its source [4][8]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Evolutionism began as a theory of universal stages. Morgan arranged inventions, kinship, property and government along one path [1]. Savagery, barbarism and civilization named successive conditions of mankind. Each condition supposedly contained the seeds of the next. Difference among living societies became distance along the path. A contemporary community could thus illustrate an ancient stage. That move converted geography into time. It also converted neighbours into ancestors [2][5].\n\nCarneiro's history prevents a simple story of error discarded. Evolutionism had empirical ambitions and internal disputes from the start [2]. Anti-evolutionists later attacked its speculative reconstructions and racial assumptions. Boas insisted that cultures had particular histories, not one ladder [10]. Historical particularism demanded evidence for each claimed connection. Diffusion, environment and local invention could explain resemblance. Similar tools did not prove identical stages. The universal sequence lost its scientific warrant [10].\n\nKuper adds a sharper warning about the primitive. The category was constructed as the opposite of civilized society [5]. When ideas of civilization changed, primitive society changed with them. The mirror image adjusted to preserve the contrast. Textbook pages repeat this mirroring in miniature. One side receives cities, writing, law and named individuals. The other receives nature, custom, anonymity and timelessness. Contrast then masquerades as description [3][5].\n\nFabian explains why the mirror is temporal. Anthropology denied coevalness to the peoples it studied [4]. Fieldwork required conversation in a shared present. Writing then relocated interlocutors into an earlier age. Textbook design performs the same relocation without fieldwork. A photograph of living people receives a caption about the past. Their present becomes an illustration of somebody else's origin. Coevalness is therefore a design criterion, not a courtesy [4].\n\nWolf widened the frame beyond isolated cultures. Europe and the People Without History restored connections among regions [11]. Trade, conquest, labour and disease linked supposedly separate stages. Societies classified as backward were often being impoverished by contact. Their condition was historical, not primordial. A ladder hides those relations by separating rungs. A branched timeline can show interaction, rupture and survival. Connection is thus the opposite of stage isolation [11].\n\nThong's study of Naga portraits shows the colonial pairing at work. Civilized colonizers needed barbaric colonized counterparts [3]. Portraits, captions and classifications produced both identities together. Neither side was simply observed. Each was composed against the other. Textbook spreads compose identity in the same relational way. The endpoint society looks advanced because the first rung looks lacking. Removing one portrait while keeping the scale changes little [3].\n\nBrazilian scholarship locates the ladder inside school history. Fernandes traces contents taught through legislation and textbooks over long durations [6]. Early manuals began with Portuguese navigation and heroic conquest. Indigenous peoples appeared as supporting figures or obstacles. Later reforms added indigenous and Afro-Brazilian history by law. Addition alone does not guarantee a new narrative architecture. A new chapter can still sit on an old staircase [6].\n\nCohn clarifies the conceptual stakes for Brazilian readers. Culture and civilization emerged in Europe with unequal meanings [7]. Evolutionist anthropology subordinated cultural difference to stages to be overcome. Indigenous notions of tradition and continuity challenge that frame. Change need not mean loss of identity. Continuity need not mean standing still. A branched timeline can represent both truths at once. A ladder can represent neither without distortion [7].\n\nKok extends the analysis from books to museums. Latin American museums fabricated Amerindian otherness through objects and display [8]. Nineteenth-century cases presented peoples as extinct or degenerating. Contemporary indigenous creators now contest those arrangements. Sequence inside a gallery teaches like sequence inside a chapter. What comes first looks originary and finished. What comes last looks like the outcome. Editors should therefore audit order as carefully as text [8].\n\nBarton connects these designs to student reasoning. Elementary students simplify historical narratives into progress stories [9]. They assign motives, rank actors and close gaps prematurely. A single-arrow page rewards exactly those simplifications. It tells learners that history has one direction. It also tells them who stands at the front. Exercise verbs can either interrupt or confirm that lesson. Compare the evidence is a different instruction from order the stages [9].\n\nFour distinctions follow for the audit. Chronology orders events by date without ranking peoples. Evolution describes change in a specified trait or institution. Development requires a stated criterion and a beneficiary. Ranking assigns worth or advancement across whole societies. Textbooks often slide from the first term to the fourth. The slide happens through arrows, order, tense and verbs. Naming the slide is the theoretical contribution here [2][4].\n\nThe BNCC requires critical analysis of evolutionary typologies and dichotomies. Skill EM13CHS105 asks students to question such classifications directly [12]. That mandate cannot be met by labels alone. Students must inspect how a page builds its classification. They need tools for arrows, captions, maps and exercises. The audit below translates the curricular requirement into operations. Each operation can be performed on a photocopied spread. No specialist software or archive access is required [12].\n\nStage theories also borrowed authority from natural history. Evolution in biology described descent with modification. Social evolutionism borrowed the prestige without the mechanism. Societies do not reproduce like organisms. Traits spread through teaching, trade, coercion and imitation. Carneiro shows evolutionists debated these processes unevenly [2]. The textbook arrow hides the borrowing. It presents a metaphor as a measurement. Students deserve to see the metaphor named [2][10].\n\nDevelopment language often smuggles the ladder back in. A society called developing is placed behind another. The destination is assumed rather than argued. Criteria such as income, schooling or urbanization go unstated. Beneficiaries of the chosen path also go unnamed. Cohn shows civilization already carried this directional charge [7]. The audit therefore asks who defines the endpoint. It also asks who pays for reaching it [7][11]."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a document audit applied to a composite. The composite is invented for teaching and checking. It is not a sample of published textbooks. It proves nothing about any publisher's catalogue. Its purpose is to make coding rules explicit. Readers can rerun the arithmetic by hand. They can then apply the same rules to real pages. Transparency replaces representativeness in this theoretical article [6][9].\n\nEach unit is one textbook page spread. A spread includes headline, body text, image, caption and exercise. Maps and timelines count as part of the spread. Chapter position is recorded from the surrounding sequence. The coder asks which ladder device dominates the spread. Dominance means the device a student meets first. It also means the device the exercise finally rewards. Ties are resolved toward the exercise verb [9].\n\nFive principal traps define the first table. A one-direction arrow runs from savagery to civilization. Chapter order presents ascent as the only sequence. A rank-the-stages exercise verb rewards ordering societies. A past-tense caption places living peoples in finished time. A map makes civilization the endpoint of every route. The sixth category records no trap, with branched presentation. Categories are mutually exclusive by principal device [4][5].\n\nCounts were fixed before percentages were calculated. The invented inputs are 96, 80, 72, 56, 48 and 48. Their sum is exactly 400 spreads. Any ladder trap therefore equals 400 minus 48. That subtraction gives 352 spreads. Dividing by 400 gives 88 percent. Every other share uses the same denominator. No rounding is needed anywhere in the first table [2].\n\nThe second comparison isolates page architecture. Two hundred spreads use a single-arrow ladder page. Another 200 use a branched timeline page. Content, dates and peoples are held constant in the construction. Only arrow, order, tense and exercise verb change. Four outcomes are coded for each group. Living peoples may be placed in an earlier time. They may instead be named as contemporaries [4][11].\n\nThe remaining outcomes concern student work. An exercise may ask learners to compare evidence. It may instead ask them to rank the stages. These outcomes are coded independently of each other. A spread can therefore show both patterns across sub-questions. Percentages use 200 as the denominator within each group. Differences are reported in percentage points, not percent. That distinction prevents exaggerated claims about change [9].\n\nCoding rules for tense are deliberately strict. Present-tense naming requires a named contemporary people. It also requires a present-day action, claim or institution. A generic phrase about tradition does not qualify. Past-tense placement includes captions about how they lived. It also includes images without date, place or name. Anonymous timelessness counts as denial of coevalness. Fabian's criterion governs this decision [4].\n\nCoding rules for arrows are equally explicit. A ladder arrow has one head and one endpoint. Intermediate labels cannot branch, merge or reverse. A branched timeline shows at least two continuing lines. It marks contact between lines where evidence supports it. It allows a line to change without approaching the endpoint. Reversal, collapse and revival can appear without shame. Direction no longer equals worth [5][11].\n\nExercise verbs receive special weight in the audit. Rank, order, classify and place on the scale reward hierarchy. Compare, explain, question and source reward historical thinking. The verb in the final sub-question decides dominance. That rule reflects how assessment signals what counts. Students remember what the exercise asked them to do. Barton shows narrative simplification is reinforced by task design [9]. Teachers can change verbs faster than chapters.\n\nThree checks protect the arithmetic from silent error. Row counts must sum to the stated total. Percentages must recompute from numerators and denominators. Differences must subtract rates in the stated direction. Equations below display each check in plain form. Any reader with pencil and paper can repeat them. Failure of a check would invalidate the table. No statistical inference is claimed from invented inputs [12].\n\nLimits are stated before results are discussed. The composite cannot estimate prevalence in real textbooks. It cannot measure learning gains among students. It cannot reveal editorial intention behind a page. It can only demonstrate a coding instrument. Real application requires a defined corpus and double coding. Disagreements should be reported, not averaged away. Those requirements follow from the method itself [6][9].\n\nEthical limits also govern the vocabulary used here. Savagery and barbarism appear only as historical labels under audit. They are never applied to any people in this article. Civilization is treated as a claim, not a compliment. Indigenous peoples are named as contemporaries and historical actors. That usage follows Cohn and Kok on representation [7][8]. The audit criticizes ranking without reproducing its voice.\n\nThe procedure follows five explicit steps in sequence. Step one selects the spread as the unit of analysis. Step two applies inclusion and exclusion criteria to devices. Step three records the principal trap from the source page. Step four compares ladder and branched groups by protocol. Step five reviews every count against the data table. Selection, sample, search and method are thus documented. Another coder can repeat the procedure exactly [9][12].\n\nA worked coding example clarifies borderline decisions. Suppose a spread branches its timeline but ranks in exercises. The exercise verb decides principal trap under our criteria. Suppose captions name contemporaries but the arrow ascends. The arrow decides, because students meet it first. Suppose a map converges routes without stage labels. It still counts as endpoint mapping. These rules favour visible student experience over intention. Disagreements in real corpora should be logged [4][9]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is the dominance of the arrow. Ninety-six of 400 spreads carry a one-direction arrow as principal trap. That count equals 24 percent of the composite. The arrow is the single largest category. It teaches ascent before any sentence is read. Students see savagery at the tail and civilization at the head. Barbarism becomes a corridor between them. No branch offers another future [1][2].\n\nChapter order follows closely behind the arrow. Eighty spreads make ascent the only sequence, or 20 percent. Early chapters treat peoples without states as beginnings. Later chapters introduce writing, cities and empire as achievements. Contemporary indigenous life, if present, becomes an epilogue. Sequence thus assigns each society a position. Position quietly becomes rank. Fernandes shows how textbook contents long followed such ordering [6].\n\nExercise verbs form the third largest trap. Seventy-two spreads ask students to rank or order stages. That is 18 percent of the composite. The verb converts reading into rehearsal. Learners must reproduce the ladder to earn marks. Doubt about the ladder receives no credit. Assessment therefore protects the design from criticism. Barton warns that tasks consolidate simplified progress narratives [9].\n\nPast-tense captions account for 56 spreads, or 14 percent. Living peoples are described as they lived, hunted or believed. Photographs lack dates, places and personal names. The present tense is reserved for the endpoint society. Coevalness is denied by grammar rather than argument. Fabian's analysis predicts exactly this effect [4]. A caption can exile contemporaries more efficiently than a chapter.\n\nMaps with civilization as endpoint contribute 48 spreads. That category equals 12 percent of the total. Routes converge on one capital, port or continent. Other regions supply labour, goods or obstacles. Movement toward the centre looks like progress itself. Movement away looks like decline or exile. Wolf shows such maps hide the relations that produced inequality [11]. Geography becomes another staircase.\n\nOnly 48 spreads show no principal ladder trap. They also equal 12 percent of the composite. These spreads branch the timeline and name contemporaries. Their exercises ask for evidence comparison. They prove the alternative is printable on one spread. Nothing in the format forces a single arrow. The ladder is an editorial choice, not a page constraint. That finding matters for practical reform [7][8].\n\nAdding the five trap categories gives the headline figure. The sum is 96 plus 80 plus 72 plus 56 plus 48. That total is 352 spreads with a ladder trap. Dividing 352 by 400 gives 88 percent. The complement is 48 spreads, or 12 percent. Both figures recompute exactly from the table. The composite is deliberately stark for teaching purposes. Real corpora would need empirical counting [6].\n\nThe second table compares architectures directly. On ladder pages, 164 of 200 spreads place living peoples earlier. That rate is 82 percent. On branched pages, only 52 of 200 do so. That rate is 26 percent. The difference is 56 percentage points. Holding content constant isolates the design effect. Arrow and order, not information, produce the exile [4][5].\n\nNamed contemporaries show the mirror image. Ladder pages name contemporaries in 36 of 200 spreads. That rate is 18 percent. Branched pages do so in 148 of 200 spreads. That rate is 74 percent. The gain is again 56 percentage points. Present-tense naming is therefore a design outcome. It rises when lines continue into the present [7][8].\n\nExercise outcomes change with the same redesign. Evidence comparison appears in 44 ladder spreads, or 22 percent. It appears in 138 branched spreads, or 69 percent. The gain is 47 percentage points. Ranking verbs move in the opposite direction. They fall from 156 spreads to 62 spreads. In rates, that is 78 percent down to 31 percent. The drop is also 47 percentage points [9].\n\nThese paired differences deserve careful interpretation. They do not measure student learning. They measure what the page asks and shows. A branched page still requires good teaching. Students can rank branches if the teacher invites ranking. Conversely, a skilled teacher can subvert a ladder page. Design biases the lesson without determining it. That modesty keeps the claim defensible [9][12].\n\nThe arrow result connects directly to Morgan's legacy. His subtitle promised progress from savagery to civilization [1]. The textbook arrow preserves the subtitle without citing it. Students inherit the conclusion without meeting the argument. They cannot evaluate evidence they never see. Carneiro shows evolutionism always contained contestable reconstructions [2]. Hiding reconstruction behind design removes the contest. Visibility is therefore a scholarly requirement.\n\nKuper's mirror explains why the endpoint needs the tail. Civilization looks coherent against an invented primitive opposite [5]. Remove the tail and the endpoint must describe itself. It must name its violence, exclusions and dependencies. That self-description is harder than ranking others. Textbook ladders spare the endpoint that labour. Branched timelines return the labour to every line. Each society gains a history instead of a position [5][11].\n\nThong's colonial portraits clarify the caption result. Civilized and barbaric identities were composed as a pair [3]. Past-tense captions compose the barbaric side today. Named contemporaries break the pair. A named person with a present claim cannot serve as scenery. She becomes an interlocutor in shared time. Fabian calls that recognition coevalness [4]. Grammar is thus an ethical instrument.\n\nFernandes helps explain why chapter order persists. Textbook contents carry long institutional memory [6]. Legislation can mandate new topics without redesigning sequence. Publishers can insert chapters into inherited architecture. Teachers trained on the old sequence may not notice it. The audit gives all three actors a shared checklist. Arrow, order, tense and verb can be inspected in minutes. Reform becomes a production task, not a slogan [6].\n\nCohn and Kok show the alternative already exists in Brazilian scholarship. Indigenous continuity and transformation can be narrated together [7]. Museums can surrender single-line display to indigenous creators [8]. Textbooks can likewise branch without losing chronology. Dates still order events along each line. Contact points still connect the lines. What disappears is only the ranking of whole peoples. Chronology survives the ladder's removal [7][8].\n\nBoas supplies the methodological rule for branched pages. Each history requires its own evidence and connections [10]. Resemblance does not prove a shared stage. Difference does not prove delay. A branched timeline visualizes that discipline. Lines meet where evidence shows contact. They separate where histories diverge. Empty space between lines marks ignorance honestly. The ladder fills ignorance with rank [10].\n\nWolf supplies the relational rule for the same pages. Lines must show trade, conquest, labour and disease [11]. Isolation on the page falsely suggests isolation in history. A society impoverished by extraction is not primitive. It is connected under unequal terms. Branched timelines can draw those terms explicitly. Arrows then show flows, not ascent. Direction regains a factual meaning [11].\n\nEditors can apply four repairs without rewriting a book. Replace the single arrow with branching lines. Move contemporary indigenous life into the main sequence. Rewrite captions with names, dates and present tense. Change rank-the-stages verbs into compare-the-evidence verbs. Each repair targets one coded trap. Together they address 352 of 400 composite spreads. The arithmetic shows where effort concentrates [12].\n\nTeachers can apply the audit before any reprint arrives. Students photocopy one spread and mark its devices. They count arrows, check chapter position and underline verbs. They rewrite one caption in the present tense. They redraw the timeline with two continuing lines. The exercise teaches EM13CHS105 through inspection, not memorization [12]. Critique becomes a manual skill with visible products.\n\nAssessment must change with the page. Questions should reward sourcing and comparison. They should ask whose criterion defines development. They should ask what the arrow hides. They should ask which contemporaries are unnamed. Ranking answers should receive no marks. Barton shows task design shapes narrative simplification [9]. New verbs therefore protect new pages. Old verbs would rebuild the ladder in the exam.\n\nObjections deserve direct answers here. Some readers will call branching confusing for beginners. Confusion is preferable to false certainty. Beginners can follow two lines with clear labels. Others will defend civilization as a neutral term. The audit treats it as a claim requiring criteria. Still others will cite real differences in technology. Difference is not denied anywhere in this article. Only its conversion into human rank is refused [2][5].\n\nA further objection concerns chronological coherence. Branched timelines allegedly dissolve periodization. They do not, if each line keeps its dates. Periods become regional and relational instead of universal. That is a gain in accuracy, not a loss. Morgan's universal periods were the problem [1]. Local periodization respects Boas and Wolf together [10][11]. Students learn that time is shared but histories differ.\n\nThe composite limits return at the end of discussion. Its percentages demonstrate coding, not prevalence. No publisher should be accused from these numbers. No learning gain should be promised from redesign alone. The next step is a real corpus with double coding. Textbook spreads should be sampled across publishers and years. Disagreement rates should be published with results. Only then can prevalence be claimed [6][9].\n\nEven with those limits, the instrument is ready. Four questions fit on an editor's checklist. They fit on a teacher's whiteboard. They fit inside a student's notebook margin. Arrow, order, tense and verb are observable. Each can be repaired without new research. The ladder survives by being unnoticed. Naming its devices is the first removal [4][12].\n\nThe distribution also warns against single-cause reform. Removing arrows alone leaves chapter order and verbs intact. Those two traps total 152 of 400 spreads. Their combined share is 38 percent. Rewriting verbs alone leaves arrows and captions untouched. Reform must therefore work as a package. Editors should checklist all four devices together. Partial repair invites the ladder to migrate [6][9].\n\nMigration is the ladder's survival strategy. Ban the word savagery and the arrow remains. Remove the arrow and chapter order remains. Reorder chapters and ranking verbs remain. Change verbs and past-tense captions remain. Each device can carry the hierarchy alone. The composite makes that redundancy countable. Redundancy explains why vocabulary reform disappoints. Architecture must change with vocabulary [3][4].\n\nStudent redrawings offer a practical classroom test. Learners convert one ladder spread into branched lines. They must name contemporaries on every continuing line. They must mark contact where evidence supports it. They must write one compare-the-evidence question. The redrawn page reveals what the original hid. Gaps become questions instead of ranks. That product can be assessed fairly [9][12]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The conclusion follows from the coded composite. Ladder traps dominate 352 of 400 invented spreads. That share is 88 percent. Arrows, chapter order and ranking verbs lead the count. Past-tense captions and endpoint maps complete the architecture. Only 48 spreads branch the timeline and name contemporaries. Design, not vocabulary alone, carries the ranking [1][4].\n\nRedesign changes what the page shows and asks. Living peoples placed earlier fall from 82 to 26 percent. Named contemporaries rise from 18 to 74 percent. Evidence comparison rises from 22 to 69 percent. Ranking verbs fall from 78 to 31 percent. Each difference recomputes from the stated counts. Architecture is therefore an intervention point [9].\n\nThe novel contribution is the four-question audit. Does the arrow branch or only ascend? Does order permit parallel histories? Are contemporaries named in the present tense? Does the verb demand ranking or evidence? These questions translate historiography into inspection. They honour Morgan's critics without quoting them endlessly [2][5]. They give EM13CHS105 a classroom procedure [12].\n\nLimits remain explicit and binding. The composite is invented and proves no prevalence. Learning effects require separate empirical study. Editorial intention cannot be read from design alone. Real corpora, double coding and disagreement reports come next. Those steps would strengthen, not replace, the instrument. Modesty protects the claim from overreach [6][9].\n\nA textbook page is a small theory of history. Its arrow tells students where humanity is going. Its order tells them who came first and who matters last. Its captions decide who still exists. Its verbs decide what thinking earns marks. Branch the arrow, and contemporaries return. That return is the point [4][7].\n\nFor editors, the checklist is short enough to use. Branch every timeline that ranks whole peoples. Move contemporary life into the main sequence. Date and name every photograph of living people. Replace ranking verbs with evidence verbs. Check maps for a single civilizational endpoint. Five repairs answer five coded traps. None requires abandoning chronology or rigour [6][8].\n\nFor teachers, the audit turns criticism into craft. Students inspect, count, rewrite and redraw. They learn that pages make arguments silently. They also learn that arguments can be remade. That double lesson serves historical thinking directly. Barton shows simplification thrives without such interruption [9]. Interruption is a teachable routine, not a talent. Every class can practise it on one spread [9][12].\n\nFor students descended from peoples placed on lower rungs, stakes are personal. A ladder page tells them their ancestors were beginnings. It tells them their present is an epilogue. A branched page tells a different truth. Their peoples have histories, contemporaries and futures. Coevalness is therefore recognition, not decoration [4][7]. Textbooks owe that recognition in design as well as prose.\n\nThe final word belongs to the arrow itself. An arrow is never only decoration on a history page. It claims direction, destination and relative worth. Branched lines claim something humbler and truer. Peoples share time without sharing one path. They meet, diverge, endure and change. Their futures are not copies of somebody else's past. A textbook that draws that truth teaches history. A textbook that draws a ladder teaches rank. Choosing between those drawings is the editorial act. This audit exists to make the choice visible. Visibility, repeated spread by spread, is how ladders fall. Editors, teachers and students each hold one end of that work. Together they can retire the staircase from the history page. What remains is chronology with contemporaries, evidence and futures for every people named [4][11]."
+    }
+  ],
+  "slug": "textbook-three-stage-ladder-arrow-chapter-order-exercise-verb-audit-history",
+  "tables": [
+    {
+      "caption": "Invented teaching composite of 400 textbook page spreads by principal ladder trap.",
+      "rows": [
+        [
+          "Principal trap",
+          "Spreads",
+          "Share of 400"
+        ],
+        [
+          "One-direction arrow savagery to civilization",
+          "96",
+          "24 percent"
+        ],
+        [
+          "Chapter order as ascent only",
+          "80",
+          "20 percent"
+        ],
+        [
+          "Rank-the-stages exercise verb",
+          "72",
+          "18 percent"
+        ],
+        [
+          "Past-tense caption for living peoples",
+          "56",
+          "14 percent"
+        ],
+        [
+          "Map with civilization as endpoint",
+          "48",
+          "12 percent"
+        ],
+        [
+          "No trap, branched timeline",
+          "48",
+          "12 percent"
+        ],
+        [
+          "Any ladder trap",
+          "352",
+          "88 percent"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; no real textbook, editor, teacher or student is described."
+    },
+    {
+      "caption": "Invented teaching composite by single-arrow ladder page against branched timeline page.",
+      "rows": [
+        [
+          "Group",
+          "Spreads",
+          "Rate"
+        ],
+        [
+          "Ladder page living peoples placed earlier",
+          "164 of 200",
+          "82 percent"
+        ],
+        [
+          "Branched page living peoples placed earlier",
+          "52 of 200",
+          "26 percent"
+        ],
+        [
+          "Ladder page contemporaries named",
+          "36 of 200",
+          "18 percent"
+        ],
+        [
+          "Branched page contemporaries named",
+          "148 of 200",
+          "74 percent"
+        ],
+        [
+          "Ladder page evidence comparison exercise",
+          "44 of 200",
+          "22 percent"
+        ],
+        [
+          "Branched page evidence comparison exercise",
+          "138 of 200",
+          "69 percent"
+        ],
+        [
+          "Ladder page rank-the-stages exercise",
+          "156 of 200",
+          "78 percent"
+        ],
+        [
+          "Branched page rank-the-stages exercise",
+          "62 of 200",
+          "31 percent"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; counts are inputs for hand checking, not textbook survey data."
+    }
+  ],
+  "title": "The Arrow That Ranked Peoples: A Textbook Three-Stage Ladder of Savagery, Barbarism and Civilization"
+}
