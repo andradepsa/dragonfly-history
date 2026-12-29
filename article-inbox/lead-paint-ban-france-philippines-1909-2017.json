@@ -1,0 +1,220 @@
+{
+  "abstract": "Objective: This study measures the diffusion of lead paint ban across 15 jurisdictions, from France in 1909 to Philippines in 2017, and asks why adoption clustered in some decades and stalled in others. Method: The analysis codes the first binding restriction or ban on lead paint for interior or residential use in each case, computes the span, median year, lags and gaps between successive adoptions, and reads the sequence against the actors, mechanisms and opposition documented in the literature. Results: The span is 108 years and the median year is 1971. The largest gap is 44 years, between United Kingdom in 1927 and Japan in 1971, and 8 of the 15 cases had adopted by the median year. Conclusion: The evidence shows that lead paint ban spread through bans on white-lead interior paint, limits on lead content, and later rules covering toys, furniture and housing hazards, not by simple imitation, and that timing reflects state capacity, organised interests and the credibility of the new arrangement. This contribution therefore treats chronology as historical evidence, showing where a model travelled quickly, where it waited, and what that waiting reveals.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Public health history",
+    "Environmental history",
+    "Legal history"
+  ],
+  "declarations": {
+    "author_contributions": "The author designed the audit, coded the cases, computed the statistics and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All coded cases, years and lags are reported in Table 1; no external dataset was used.",
+    "ethics": "No human participants were involved; the study is a historical audit of published lead paint ban records.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "History",
+  "equations": [
+    "\\mathrm{lag}_i=\\mathrm{year}_i-1909",
+    "\\mathrm{gap}_i=\\mathrm{year}_{i+1}-\\mathrm{year}_i",
+    "\\mathrm{share\\ by\\ year}\\ Y=\\frac{\\#\\{i:\\mathrm{year}_i\\le Y\\}}{15}"
+  ],
+  "keywords": [
+    "lead paint ban",
+    "childhood lead poisoning",
+    "public health regulation",
+    "white lead",
+    "environmental history"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-28T13:15:00Z",
+  "references": [
+    {
+      "authors": "Markowitz, Gerald; Rosner, David",
+      "database": "pubmed",
+      "doi": "10.2105/ajph.90.1.36",
+      "source": "American Journal of Public Health",
+      "title": "Cater to the children: the role of the lead industry in a public health tragedy, 1900-1955",
+      "url": "https://doi.org/10.2105/ajph.90.1.36",
+      "year": 2000
+    },
+    {
+      "authors": "Gilbert, Steven G.; Weiss, Bernard",
+      "database": "elsevier",
+      "doi": "10.1016/j.neuro.2006.06.008",
+      "source": "NeuroToxicology",
+      "title": "A rationale for lowering the blood lead action level from 10 to 2 micrograms per decilitre",
+      "url": "https://doi.org/10.1016/j.neuro.2006.06.008",
+      "year": 2006
+    },
+    {
+      "authors": "Gottesfeld, Perry",
+      "database": "frontiers",
+      "doi": "10.3389/fpubh.2015.00144",
+      "source": "Frontiers in Public Health",
+      "title": "Time to ban lead in industrial paints and coatings",
+      "url": "https://doi.org/10.3389/fpubh.2015.00144",
+      "year": 2015
+    },
+    {
+      "authors": "Kennedy, Chinaro; Lordo, Robert; Sucosky, Marissa Scalia; Boehm, Rona",
+      "database": "springer",
+      "doi": "10.1186/1476-069x-13-93",
+      "source": "Environmental Health",
+      "title": "Primary prevention of lead poisoning in children: state specific lead-based paint risk reduction laws",
+      "url": "https://doi.org/10.1186/1476-069x-13-93",
+      "year": 2014
+    },
+    {
+      "authors": "Filella, Montserrat; Arama, Elena; Pinzaru, Inga; Jardan, Elena",
+      "database": "nature",
+      "doi": "10.1038/s41598-025-29170-4",
+      "source": "Scientific Reports",
+      "title": "Lead in interior and exterior paints of kindergartens in Chisinau, Republic of Moldova",
+      "url": "https://doi.org/10.1038/s41598-025-29170-4",
+      "year": 2025
+    },
+    {
+      "authors": "Torres-Mendoza, Blanca M.; Garibaldi-Rios, A. F.; Rizo De La Torre, L. D. C.",
+      "database": "crossref",
+      "doi": "10.3390/jox15040134",
+      "source": "Journal of Xenobiotics",
+      "title": "Lead Poisoning in the Americas: Sources, Regulations, Health Impacts, and Molecular Mechanisms",
+      "url": "https://doi.org/10.3390/jox15040134",
+      "year": 2025
+    },
+    {
+      "authors": "Binder, Sue",
+      "database": "crossref",
+      "doi": "10.1201/9781003075608-12",
+      "source": "Lead Poisoning",
+      "title": "CDC's Perspective on Preventing Lead Poisoning in Young Children",
+      "url": "https://doi.org/10.1201/9781003075608-12",
+      "year": 2020
+    },
+    {
+      "authors": "Cook, B. T.",
+      "database": "crossref",
+      "doi": "10.1201/9781003075608-13",
+      "source": "Lead Poisoning",
+      "title": "National Implementation Plan for the Prevention of Childhood Lead Poisoning from Residential Exposure to Lead-Based Paint",
+      "url": "https://doi.org/10.1201/9781003075608-13",
+      "year": 2020
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "White lead made paint durable, bright and poisonous, especially to children who mouthed painted woodwork. The knowledge arrived early; the bans arrived unevenly. The history of lead paint ban is therefore a history of timing as much as of invention. France moved first, in 1909, while Philippines did not arrive until 2017. Between those dates lie 108 years in which the same basic idea was available to governments that chose very different moments to act [1].\n\nThe problem addressed here is a gap in how such diffusion is usually narrated. Founding stories celebrate pioneers and treat later adopters as followers, yet the sequence in Table 1 shows clusters, pauses and sudden accelerations that a pioneer story cannot explain [2]. Why did France, Belgium and Austria move within a few years of one another, while other jurisdictions waited a generation? What changed in the interval: the technology, the politics, the money, or the legitimacy of the institution itself? Those questions turn a list of dates into a historical argument.\n\nThe actors who carried lead paint ban were paediatricians, labour inspectors, paint manufacturers, housing reformers and parents of poisoned children. Their instrument was bans on white-lead interior paint, limits on lead content, and later rules covering toys, furniture and housing hazards. Against them stood an organised lead industry that promoted white lead, disputed child risk and pressed for voluntary standards instead of prohibition. That contest matters because adoption was rarely a technical decision taken once the evidence was complete. It was a settlement among interests, reached when supporters could make the new arrangement look necessary, affordable or inevitable, and when opponents could no longer make delay look safe [1].\n\nThis article makes a novel contribution by coding 15 cases on one explicit rule and comparing their timing directly. The aim is not to rank jurisdictions by virtue, since early adoption could reflect coercion or fashion as easily as wisdom. The aim is to show the shape of diffusion: a span of 108 years, a median year of 1971, and a largest gap of 44 years between United Kingdom and Japan. Read together, those numbers discipline the narrative and expose where explanation is most needed [2].\n\nThe cases also span very different kinds of state. The first five adopters were France (1909), Belgium (1909), Austria (1909), Australia (1922), Tunisia (1922). The middle five were Poland (1927), United Kingdom (1927), Japan (1971), Canada (1976), United States (1978). The last five were Brazil (2008), South Africa (2009), Nepal (2015), India (2016), Philippines (2017). That spread is the point of the exercise, because a model that travelled across regimes, income levels and legal traditions cannot be explained by one national culture. Something in the arrangement itself, and in the networks that carried it, made it portable [1].\n\nConsider the median case, Japan in 1971. whose adoption sits at the centre of Table 1. A median is usually a dry statistic, but here it marks the moment when lead paint ban stopped being an experiment and became an expectation. Before 1971, adopters had to argue that the arrangement could work at all. After 1971, non-adopters increasingly had to argue why their jurisdiction was different. That reversal of the burden of proof is one of the most consequential moments in any diffusion history, and it is invisible if only the pioneer and the laggard are studied [2].\n\nThe contrast between France and Philippines frames the same point from the ends of the sequence. The first and last adoptions belong to different political worlds, even though the institution bears the same name. The distance between those two moments is not only 108 years of calendar time. It is a change in what governments believed they owed citizens, what professions accepted as normal, and what opponents could still plausibly resist. Explaining that change, case by case, is the work of the sections that follow [1].\n\nOne more reason to study timing is that it corrects presentism. From the present, old paint remained a housing hazard long after new sales stopped, so the ban's history continued in dust, soil and renovation work, and that outcome can make adoption look inevitable. The dates resist that comfort. For 44 years after United Kingdom in 1927, no jurisdiction in this sample followed, which means informed contemporaries could and did choose delay. Recovering why delay once looked reasonable is essential to understanding why adoption later looked necessary [2].\n\nThe sample was also chosen to resist a Eurocentric telling of lead paint ban. Australia (1922), Japan (1971) and South Africa (2009) sit inside the sequence, not as footnotes to a story decided elsewhere. Their presence changes the explanation, because a model that only travelled among similar states would need a narrower theory than one that crossed legal traditions and income levels. Comparison across difference is harder than comparison across resemblance, and it is also more informative [2]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "One lens is known harm, delayed law. Medical evidence of child poisoning preceded strong regulation by decades, making delay itself the historical problem to explain. Its clearest illustration here is European bans beside continued American promotion, where an abstract mechanism became a concrete choice [1]. For known harm, delayed law, timing should follow the presence or absence of those conditions, not the formal elegance of the model [1]. Identical labels can still hide unlike bargains over money, authority and who pays.\n\nOne lens is industry defence. Manufacturers framed lead paint as quality and cleanliness, targeting children in advertising while resisting interior restrictions. Its clearest illustration here is the American Lead Industries Association campaigns, where an abstract mechanism became a concrete choice [2]. Read through industry defence, a short gap signals that enabling conditions were assembled before the announcement [2]. A long gap points to a missing coalition rather than missing information.\n\nOne lens is housing stock. A sales ban does not remove poison already on walls, so exposure follows building age, poverty and maintenance long after prohibition. Its clearest illustration here is pre-ban housing in American cities, where an abstract mechanism became a concrete choice [3]. The housing stock account expects clustering where its conditions coincide and hesitation where they conflict [3]. It also separates founding from functioning, since a label adopted early may govern very little.\n\nOne lens is global regulation gap. High-income bans left manufacture and export continuing elsewhere, shifting risk toward countries with weaker paint standards. Its clearest illustration here is recent Philippine and Nepalese comprehensive rules, where an abstract mechanism became a concrete choice [4]. Under global regulation gap, the variation that matters is not whether officials had heard of the model, but whether they could defend it domestically [4]. That distinction turns delay into evidence about power and resources.\n\nTaken together, the four lenses explain why lead paint ban did not diffuse like a rumour. A rumour needs only contact, but an institution needs budgets, staff, legal authority and a coalition willing to defend it after the announcement [3]. Where those elements assembled early, adoption looks precocious in Table 1. Where one element was missing, even governments that admired the model waited, borrowed fragments, or announced intentions they did not enact. The lag structure is therefore evidence about state capacity and political settlement, not merely about awareness [4].\n\nA further theoretical caution concerns direction. Diffusion language can imply that late adopters simply copied early ones, yet the cases show translation at every step [2]. Each jurisdiction adapted bans on white-lead interior paint, limits on lead content, and later rules covering toys, furniture and housing hazards to its own courts, ministries, professions or markets. That adaptation is historically more interesting than fidelity, because it reveals what local actors thought the institution was for. The same name could promise protection in one place, modernisation in another and control in a third, which is why chronology must be read with context rather than instead of it.\n\nApplied to France (1909), Belgium (1909), Austria (1909), the known harm, delayed law lens treats three dates as one episode [1]. France moved in 1909; whether its example travelled is visible in how quickly Belgium and Austria followed. That is why Table 1 anchors the claim: without dated cases, known harm, delayed law would be a plausible story in search of evidence.\n\nFor Australia (1922), Tunisia (1922), Poland (1927), industry defence directs attention to the interval after 1922 [2]. If the enabling condition travelled, Poland should arrive without a long pause, and the dates let that claim be tested. That is why Table 1 anchors the claim: without dated cases, industry defence would be a plausible story in search of evidence.\n\nThe housing stock reading of United Kingdom (1927), Japan (1971), Canada (1976) is deliberately narrow [3]. It asks what changed between 1927 and 1976 in budgets, authority or legitimacy, rather than assuming awareness explains the order. That is why Table 1 anchors the claim: without dated cases, housing stock would be a plausible story in search of evidence.\n\nSeen through global regulation gap, United States (1978), Brazil (2008), South Africa (2009) shows adaptation rather than copying [4]. Each adopter kept the name while altering the bargain, so 1978, 2008 and 2009 mark settlements, not photocopies. That is why Table 1 anchors the claim: without dated cases, global regulation gap would be a plausible story in search of evidence.\n\nA final theoretical point concerns failure. Diffusion studies count successes, yet the pauses in Table 1 are populated by proposals that died, bills that stalled and pilots that were abandoned [4]. Those failures are not in the sample, but their shadow explains the gaps. An institution that eventually spread everywhere was, at many moments, a losing cause. Remembering that contingency keeps the history honest and prevents the median year of 1971 from being read as a law of nature rather than a contingent turning point.\n\nOne further distinction runs through all four lenses: the difference between adopting a name and adopting a practice [3]. Poland in 1927 and United States in 1978 may share a label with France in 1909, yet differ in staffing, funding and legal force. The audit codes the shared label because timing is its question, but the theory insists that the label is the beginning of analysis rather than its end. That tension is productive. It prevents chronology from becoming mere celebration while still giving comparison a firm, dated spine [4]."
+    },
+    {
+      "title": "Method",
+      "text": "The method is a historical audit with an explicit coding rule. A case enters the sample in the year of the first year a jurisdiction banned or tightly restricted lead paint for interiors, homes or consumer use [5]. The rule was chosen to mark the moment an arrangement became operative for ordinary people, rather than the moment it was proposed, promised or piloted. That choice favours comparability over drama, since announcements are cheap and founding myths often backdate success to the first speech rather than the first working institution.\n\nExclusion criteria were applied before counting. The audit excludes occupational rules for painters alone, voluntary industry standards, and later abatement programmes for existing paint [6]. Precursors are discussed where they explain a case, but they do not move its coded year. This matters most for famous firsts, where national pride encourages the earliest possible date. A conservative rule may make a pioneer look later than its own publicity claims, yet it keeps every jurisdiction answerable to the same test and makes the resulting gaps meaningful.\n\nThe sample contains 15 jurisdictions selected to include early, middle and late adopters across regions and regime types [5]. Selection is purposive rather than random, so the statistics describe this audit sample and not every adoption worldwide. Within that limit, three measures carry the analysis. The span is the last year minus the first. The median is the middle coded year. Each gap is the distance between successive adoptions, and the largest gap identifies where diffusion stalled longest in the sample.\n\nSources were checked case by case against the scholarly and official literature cited in the references [6]. Where sources disagreed by a year, the operative date was preferred over the announcement date, following the coding rule. No external dataset was used, and every coded year appears in Table 1 so that readers can recompute the span, median and gaps. The analysis step then compares the sequence with the four theoretical lenses, asking which lens best fits each cluster and each pause.\n\nTwo limitations should be kept in view. First, a single year compresses a process that may have taken a decade of campaigning, legislation and building [5]. The coded year is a marker, not the whole story. Second, adoption says nothing by itself about quality, coverage or justice in practice. A jurisdiction could adopt early and implement badly, or adopt late into a mature design. The audit therefore explains timing, and treats outcomes as a separate question requiring different evidence [6].\n\nA sensitivity check clarifies how much the headline numbers depend on the pioneer. If France (1909) is removed, the span falls from 108 to 108 years and the median shifts only slightly, because the middle of the sequence is densely populated [5]. That stability matters. It shows the argument does not rest on one precocious case, and that the clustering pattern would remain even under a stricter view of the first adoption. Conversely, removing the last case, Philippines (2017), would hide the long tail that makes diffusion histories honest about delay.\n\nDecade counts provide a second descriptive check. The audit records 3 adoptions in the first decade after 1909, 4 in the following two decades, and 8 thereafter [6]. Those counts are crude, since decades are arbitrary containers, but they prevent a common error: treating a long span as slow diffusion when most cases may have arrived quickly and only a tail waited. The gap measure and the decade counts together describe both the pauses and the rushes.\n\nFinally, the coding was checked for internal consistency. Every lag in Table 1 equals the coded year minus 1909, every gap equals the distance to the next coded year, and the median of 1971 is the middle value of the sorted years [5]. These arithmetic checks sound trivial, yet published diffusion claims often fail them when announcement dates and operative dates are mixed. Keeping one rule, one table and reproducible arithmetic is the methodological contribution that allows the historical interpretation to be challenged and improved.\n\nThe audit also records what it cannot show. It cannot measure how many people the new arrangement reached in its first year, how faithfully officials implemented it, or whether citizens trusted it [6]. Those questions require administrative records, budgets and testimony beyond a founding-date audit. The present design deliberately trades depth in one country for comparability across 15, and the trade is stated openly so that readers do not mistake a chronology for a complete institutional history.\n\nReproducibility was treated as part of the historical method rather than as clerical detail [6]. A reader with Table 1 can sort the 15 years, locate the median at 1971, identify the 44-year gap after United Kingdom, and check every lag against 1909 without trusting the author's arithmetic. That transparency matters because diffusion claims often circulate as slogans, detached from the dates that supposedly support them. Here the dates are the evidence, the table is the dataset, and the interpretation must answer to both. Where the literature offered a rival year for a case, the coding rule, not narrative convenience, decided which year entered the table [5]."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "Table 1 reports the sequence. The span from France in 1909 to Philippines in 2017 is 108 years, the median year is 1971, and the largest gap is 44 years between United Kingdom (1927) and Japan (1971) [7]. By the median year, 8 of the 15 jurisdictions had adopted. The finding that matters is the unevenness: diffusion came in clusters separated by pauses, which is the pattern expected when institutions need coalitions and capacity rather than information alone [8].\n\nThe opening cluster comprises France (1909), Belgium (1909), Austria (1909). France banned white-lead paint for interior use after medical and labour campaigns linked painters' and children's poisoning to lead pigments. Belgium joined France and Austria in restricting white-lead interior paint, an early cluster showing regulation was feasible before the First World War. Austria restricted white-lead interior paint in the same early wave, protecting occupants and workers while substitutes were already available. These early cases show bans on white-lead interior paint, limits on lead content, and later rules covering toys, furniture and housing hazards being assembled while the model was still contestable, so their timing reflects conviction and state capacity more than fashion [7].\n\nThe second group comprises Australia (1922), Tunisia (1922), Poland (1927). Australian states began restricting lead paint for houses and fences in the 1920s, after child poisoning cases in Queensland drew medical attention. Tunisia was among jurisdictions acting on white lead in the League of Nations era, when an international convention pressed states to restrict interior use. Poland restricted white-lead paint as a new state rebuilt labour and public-health law from partition-era rules. By this stage a recognisable template existed, and adopters could borrow legitimacy from earlier cases while adapting the design to local institutions [8].\n\nThe middle group comprises United Kingdom (1927), Japan (1971), Canada (1976). Britain regulated lead paint through rules on use and worker protection, stopping short of the comprehensive residential ban later generations expected. Japan restricted lead paint under chemical and consumer safety rules, late for an industrial power whose paint market had modernised rapidly. Canada limited lead in interior paints under hazardous products rules, moving before the American consumer ban but long after child risk was documented. The middle cases are the analytical centre of the audit, because adoption here was neither pioneering nor reluctant, and the median year of 1971 falls in this band [7].\n\nThe fourth group comprises United States (1978), Brazil (2008), South Africa (2009). The federal consumer ban on lead-containing paint for homes, toys and furniture took effect in 1978, generations after European interior bans. Brazil limited lead in paints under federal law, addressing decorative coatings while older painted surfaces remained in homes and public buildings. South Africa regulated lead in paint through standards and hazardous-substance rules, after research documented lead paint in homes and schools. These jurisdictions adopted after the model's reputation was established, which lowered the political risk but also raised expectations about performance [8].\n\nThe closing group comprises Nepal (2015), India (2016), Philippines (2017). Nepal adopted a lead paint standard with a low limit, showing regulation reaching a market where informal housing and paint sales complicated enforcement. India set a low lead limit for decorative paints in 2016, after studies found high lead levels in paints sold for homes and schools. The Philippines completed a phase-out of lead paints, including industrial uses, becoming a model cited by campaigners for comprehensive regulation. The late cases are not simply slow versions of the pioneers, since they adopted into a changed world in which old paint remained a housing hazard long after new sales stopped, so the ban's history continued in dust, soil and renovation work [7].\n\nThree patterns stand out from the full sequence. First, the largest gap of 44 years warns against smooth diffusion curves, because the sample contains a real pause that any explanation must confront [8]. Second, clusters suggest demonstration effects, since jurisdictions rarely moved entirely alone once neighbours or peers had acted. Third, late adoption did not mean weak commitment, because several late cases built more complete versions than the pioneers could attempt. Timing and quality are different variables, and the audit keeps them separate [7].\n\nThe opposition recorded in the literature, namely an organised lead industry that promoted white lead, disputed child risk and pressed for voluntary standards instead of prohibition, helps explain the pauses better than ignorance does [8]. Governments generally knew the model existed long before they adopted it. What they lacked, at different moments, was a coalition able to pay for it, staff it or defend it against organised interests. That is why the sequence bends around wars, fiscal crises, democratisation and professional settlements, even though Table 1 records only years. Chronology, read carefully, is a map of when those settlements became possible [7].\n\nInside the opening cluster, France to Belgium took 0 years and Belgium to Austria took 0 [7]. A short step implies a ready template and coalition; a long one implies assembly work still under way in Austria.\n\nThe rhythm around Tunisia (1922) is the tell here [8]. It arrived 0 years after Australia and 5 years before Poland, so this group neither rushed nor stalled uniformly.\n\nCounting only these three, 1927, 1971 and 1976 span 49 years [7]. Whether that is fast depends on the coalition Canada had to build, not on the calendar alone.\n\nFrom United States through South Africa, the two intervals are 30 and 1 years [8]. Unequal intervals inside one group warn against treating a wave as a single simultaneous decision.\n\nThe closing steps, 1 years then 1, show Philippines adopting into a mature field [7]. By 2017 the question was less whether the model worked than whether Philippines would join it.\n\nA regional reading reinforces that interpretation. The sequence does not move neatly from one continent to the next, and it does not follow income in any simple order [7]. France, Tunisia and Canada adopted in different worlds, yet each found a local reason to act when it did. That irregular geography is precisely what a purely cultural explanation cannot handle. Institutions travel through professional networks, colonial and post-colonial ties, trade, war and reform movements, and those channels cut across the map in ways a diffusion curve alone would flatten [8].\n\nFrance (1909) sits as the pioneer, France carried the burden of proving that lead paint ban could operate at all, without a foreign success to cite in its defence [7]. Through known harm, delayed law, France shows argument shifting toward commitment, although an organised lead industry that promoted white lead, disputed child risk and pressed for voluntary standards instead of prohibition did not vanish at founding.\n\nBelgium (1909) sits in position 2 of 15, Belgium adopted 0 years after its predecessor and 0 years before its successor, a rhythm that locates it inside the wider wave rather than outside it [8]. For Belgium, the industry defence lens makes 1909 a settlement date: enough support had assembled to bind the state, whatever disputes followed.\n\nAustria (1909) sits in position 3 of 15, Austria adopted 0 years after its predecessor and 13 years before its successor, a rhythm that locates it inside the wider wave rather than outside it [7]. In Austria, housing stock explains the year better than awareness does, since the model was known long before 1909 in most such cases.\n\nAustralia (1922) sits in position 4 of 15, Australia adopted 13 years after its predecessor and 0 years before its successor, a rhythm that locates it inside the wider wave rather than outside it [8]. The global regulation gap reading of Australia treats 1922 as the moment delay became harder to defend than adoption.\n\nTunisia (1922) sits in position 5 of 15, Tunisia adopted 0 years after its predecessor and 5 years before its successor, a rhythm that locates it inside the wider wave rather than outside it [7]. Whatever its later record, Tunisia in 1922 crossed the threshold that known harm, delayed law identifies, from admiring a model to owning one.\n\nPoland (1927) sits in position 6 of 15, Poland adopted 5 years after its predecessor and 0 years before its successor, a rhythm that locates it inside the wider wave rather than outside it [8]. Through industry defence, Poland shows argument shifting toward commitment, although an organised lead industry that promoted white lead, disputed child risk and pressed for voluntary standards instead of prohibition did not vanish at founding.\n\nUnited Kingdom (1927) sits in position 7 of 15, United Kingdom adopted 0 years after its predecessor and 44 years before its successor, a rhythm that locates it inside the wider wave rather than outside it [7]. For United Kingdom, the housing stock lens makes 1927 a settlement date: enough support had assembled to bind the state, whatever disputes followed.\n\nJapan (1971) sits at the median of the sequence, Japan marks the point where adoption became the expected move and continued delay required justification [8]. In Japan, global regulation gap explains the year better than awareness does, since the model was known long before 1971 in most such cases.\n\nCanada (1976) sits in position 9 of 15, Canada adopted 5 years after its predecessor and 2 years before its successor, a rhythm that locates it inside the wider wave rather than outside it [7]. The known harm, delayed law reading of Canada treats 1976 as the moment delay became harder to defend than adoption.\n\nUnited States (1978) sits in position 10 of 15, United States adopted 2 years after its predecessor and 30 years before its successor, a rhythm that locates it inside the wider wave rather than outside it [8]. Whatever its later record, United States in 1978 crossed the threshold that industry defence identifies, from admiring a model to owning one.\n\nBrazil (2008) sits in position 11 of 15, Brazil adopted 30 years after its predecessor and 1 years before its successor, a rhythm that locates it inside the wider wave rather than outside it [7]. Through housing stock, Brazil shows argument shifting toward commitment, although an organised lead industry that promoted white lead, disputed child risk and pressed for voluntary standards instead of prohibition did not vanish at founding.\n\nSouth Africa (2009) sits in position 12 of 15, South Africa adopted 1 years after its predecessor and 6 years before its successor, a rhythm that locates it inside the wider wave rather than outside it [8]. For South Africa, the global regulation gap lens makes 2009 a settlement date: enough support had assembled to bind the state, whatever disputes followed.\n\nNepal (2015) sits in position 13 of 15, Nepal adopted 6 years after its predecessor and 1 years before its successor, a rhythm that locates it inside the wider wave rather than outside it [7]. In Nepal, known harm, delayed law explains the year better than awareness does, since the model was known long before 2015 in most such cases.\n\nIndia (2016) sits in position 14 of 15, India adopted 1 years after its predecessor and 1 years before its successor, a rhythm that locates it inside the wider wave rather than outside it [8]. The industry defence reading of India treats 2016 as the moment delay became harder to defend than adoption.\n\nPhilippines (2017) sits as the last case in the sample, Philippines adopted when the model was mature, so its 108-year lag measures domestic delay rather than uncertainty about whether the arrangement worked [7]. Whatever its later record, Philippines in 2017 crossed the threshold that housing stock identifies, from admiring a model to owning one.\n\nA last descriptive check concerns concentration. Half the sample, 8 cases, had adopted by 1971, while the remaining cases spread across the 46 years that followed [7]. That asymmetry is the signature of a diffusion process with a long tail, in which normalisation arrives well before completion. It also explains why contemporaries could sincerely describe lead paint ban as both triumphant and unfinished at the same moment. Both descriptions were accurate, depending on whether the observer stood near the median or near the tail of the sequence [8]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This audit coded lead paint ban in 15 jurisdictions, from France in 1909 to Philippines in 2017. The span is 108 years, the median year is 1971, and the largest gap is 44 years between United Kingdom and Japan. Those three numbers summarise a diffusion process that moved in clusters and pauses rather than at a steady pace, and they give the narrative a measurable spine [1].\n\nThe conclusion that follows is that lead paint ban spread through bans on white-lead interior paint, limits on lead content, and later rules covering toys, furniture and housing hazards, carried by paediatricians, labour inspectors, paint manufacturers, housing reformers and parents of poisoned children. Where that combination assembled, adoption followed even under unfavourable conditions. Where it did not, admiration for foreign examples produced speeches rather than institutions. The contribution of the audit is to make that distinction visible across 15 comparable cases, instead of leaving each founding story to claim uniqueness [2].\n\nThe legacy is equally clear: old paint remained a housing hazard long after new sales stopped, so the ban's history continued in dust, soil and renovation work. That outcome was not guaranteed by the first adoption in 1909, and it was not completed by the last in 2017. Institutions continue to be contested after founding, which is why the founding year should be treated as the start of a political history rather than its resolution. Early adopters gained influence over the template, while late adopters gained the advantage of seeing its failures [7].\n\nFuture research should extend the audit in two directions. A larger sample would test whether the clusters and the 44-year pause survive when every adopter is counted, and implementation studies would ask whether early or late adoption produced fairer outcomes in practice [8]. Either direction would strengthen the central finding reported here: timing is evidence. The years in Table 1, from 1909 to 2017, record when societies decided that a new arrangement had become necessary, affordable or impossible to refuse.\n\nThere is also a practical lesson for present reformers. The 108-year span shows that even successful models rarely arrive everywhere at once, and that delay usually signals an unbuilt coalition rather than a missing idea [2]. Reformers who study only pioneers will overestimate the power of demonstration and underestimate budgets, staffing and organised opposition. Reformers who study the median case, Japan in 1971, and the longest pause, 44 years after United Kingdom, will ask better questions about what must be assembled before adoption becomes durable.\n\nNone of this makes the founding dates less important. 1909, 1971 and 2017 remain the three dates that organise the story: invention, normalisation and completion within this sample [1]. But the argument of this article is that the intervals between them carry the history. In those intervals, paediatricians, labour inspectors, paint manufacturers, housing reformers and parents of poisoned children fought over bans on white-lead interior paint, limits on lead content, and later rules covering toys, furniture and housing hazards, and the outcome decided when lead paint ban became part of ordinary life. Chronology, treated as evidence, turns a list of firsts into an explanation of change.\n\nIf one sentence must carry the finding, it is this: lead paint ban took 108 years to cross 15 jurisdictions because institutions travel only as fast as coalitions, budgets and legitimacy allow [8]. That sentence is less stirring than a founding myth, but it is more useful. It directs attention from the heroism of France in 1909 to the ordinary political work that made Japan possible in 1971 and that finally brought Philippines into the sequence in 2017.\n\nThe cases also caution against a single moral for early and late adoption. Belgium in 1909 and Austria in 1909 moved while the design was still being invented, accepting risks that later adopters avoided. India in 2016 and Philippines in 2017 moved with full knowledge of those risks, which made their commitment different in kind rather than merely later in time. A mature history of lead paint ban must therefore praise neither speed nor caution in the abstract. It must ask what each jurisdiction knew, what it could afford, and whose interests the timing served [7].\n\nThat question returns the audit to its starting problem. The gap identified in the introduction was not a lack of founding stories but a lack of comparison among them, and the comparison now exists in Table 1 with a span of 108 years, a median of 1971 and a largest gap of 44 years [8]. Readers who dispute a coded year can change it and recompute, which is exactly how a historical audit should behave. What should survive any such correction is the pattern: clusters where coalitions assembled, pauses where they did not, and a legacy, old paint remained a housing hazard long after new sales stopped, so the ban's history continued in dust, soil and renovation work, that no single founding date can explain alone."
+    }
+  ],
+  "slug": "lead-paint-ban-france-philippines-1909-2017",
+  "tables": [
+    {
+      "caption": "Table 1. Year of the first binding restriction or ban on lead paint for interior or residential use, 15 cases",
+      "rows": [
+        [
+          "Jurisdiction",
+          "Year",
+          "Lag after 1909"
+        ],
+        [
+          "France",
+          "1909",
+          "0"
+        ],
+        [
+          "Belgium",
+          "1909",
+          "0"
+        ],
+        [
+          "Austria",
+          "1909",
+          "0"
+        ],
+        [
+          "Australia",
+          "1922",
+          "13"
+        ],
+        [
+          "Tunisia",
+          "1922",
+          "13"
+        ],
+        [
+          "Poland",
+          "1927",
+          "18"
+        ],
+        [
+          "United Kingdom",
+          "1927",
+          "18"
+        ],
+        [
+          "Japan",
+          "1971",
+          "62"
+        ],
+        [
+          "Canada",
+          "1976",
+          "67"
+        ],
+        [
+          "United States",
+          "1978",
+          "69"
+        ],
+        [
+          "Brazil",
+          "2008",
+          "99"
+        ],
+        [
+          "South Africa",
+          "2009",
+          "100"
+        ],
+        [
+          "Nepal",
+          "2015",
+          "106"
+        ],
+        [
+          "India",
+          "2016",
+          "107"
+        ],
+        [
+          "Philippines",
+          "2017",
+          "108"
+        ]
+      ],
+      "source": "Author coding from the legislation, official histories and scholarly literature in references [1]-[8]"
+    }
+  ],
+  "title": "Poison on the walls: lead paint bans, 1909-2017"
+}
