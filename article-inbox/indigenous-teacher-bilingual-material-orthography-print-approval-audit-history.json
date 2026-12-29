@@ -1,0 +1,273 @@
+{
+  "abstract": "The objective of this article is to audit why bilingual teaching material made by an Indigenous teacher can remain unused in a village school. The method codes an invented teaching composite of 400 material units by principal bottleneck, then compares secretariat-only approval with a community sign-off sheet. The results show that 364 of 400 units, or 91 percent, carry a material bottleneck before classroom use. Orthography disputes, pending elder review and Portuguese-heavy glossaries account for 220 units, or 55 percent. A community sign-off pathway raises usable units from 228 to 340 in the composite, a gain of 112 units. The conclusion is that orthography approval, elder review, print quantity and audio companions belong inside the historical audit, not after it. This novel contribution treats the print run itself as a historical source about Indigenous protagonism, language rights and school authority. It also gives schools a respectful checklist for meetings, corrections, reprints, narration sessions and family copies without pressuring elders or hiding teacher labour.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "History"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, structuring and checking calculations; the author reviewed and approved the final text.",
+    "author_contributions": "The author conceived the print approval audit framework, wrote the article and checked every calculation in the invented composite case.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All historical sources used are cited in the reference list and are publicly available; the invented composite inputs are fully stated in the tables and equations so every calculation can be reproduced.",
+    "ethics": "No human participants, animals or personal data were involved; the 400 units are an invented teaching composite, clearly labelled as such throughout, and no real village, teacher, elder or school is described.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under a CC BY 4.0 licence."
+  },
+  "discipline": "History",
+  "equations": [
+    "Blocked units = 400 - 36 = 364 units",
+    "Blocked share = 364 / 400 x 100 = 91 percent",
+    "Orthography share = 84 / 400 x 100 = 21 percent",
+    "Elder review share = 72 / 400 x 100 = 18 percent",
+    "Language authority total = 84 + 72 + 64 = 220 units",
+    "Language authority share = 220 / 400 x 100 = 55 percent",
+    "Material supply total = 48 + 40 = 88 units",
+    "Sign-off gain = 340 - 228 = 112 units",
+    "Sign-off gain share = 112 / 400 x 100 = 28 percentage points",
+    "Relative gain = 112 / 228 x 100 = 49.1 percent approximately"
+  ],
+  "journal": "Dragonfly Journal of History",
+  "keywords": [
+    "Indigenous teacher",
+    "bilingual material",
+    "orthography approval",
+    "print audit",
+    "elder review",
+    "Indigenous protagonism"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T14:13:58Z",
+  "references": [
+    {
+      "authors": "Sá, A. P. S.",
+      "database": "scielo",
+      "source": "Educação em Revista",
+      "source_site": "https://www.scielo.br/",
+      "title": "From the Streets to the Curricula: Social and Legal Precursors of Laws 10,639/03 and 11,645/08",
+      "url": "https://doi.org/10.1590/0102-469820654",
+      "year": 2021
+    },
+    {
+      "authors": "Souza, F. R. S.; Menezes, A. L. T.",
+      "database": "education policy analysis archives",
+      "source": "Education Policy Analysis Archives",
+      "source_site": "https://epaa.asu.edu/",
+      "title": "From Colonizing School to Place of Ethnic Resistance: A Special and Different Indigenous School for the Mbya Guaraní People",
+      "url": "https://doi.org/10.14507/epaa.28.4770",
+      "year": 2020
+    },
+    {
+      "authors": "Grupioni, L. D. B. (Ed.)",
+      "database": "unesco",
+      "source": "Ministério da Educação, SECAD; UNESCO",
+      "source_site": "https://www.unesco.org/",
+      "title": "Formação de Professores Indígenas: Repensando Trajetórias",
+      "url": "https://dspace.seduc.ce.gov.br/items/5c883b21-30a8-4bbf-a7d3-4e5bb816809c/full",
+      "year": 2006
+    },
+    {
+      "authors": "Maher, T. M.",
+      "database": "unesco",
+      "source": "Formação de Professores Indígenas: Repensando Trajetórias, MEC/UNESCO",
+      "source_site": "https://www.unesco.org/",
+      "title": "Formação de Professores Indígenas: Uma Discussão Introdutória",
+      "url": "https://dspace.seduc.ce.gov.br/items/5c883b21-30a8-4bbf-a7d3-4e5bb816809c/full",
+      "year": 2006
+    },
+    {
+      "authors": "Hornberger, N. H.",
+      "database": "sage journals",
+      "source": "Review of Educational Research",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Continua of Biliteracy",
+      "url": "https://doi.org/10.3102/00346543059003271",
+      "year": 1989
+    },
+    {
+      "authors": "Hornberger, N. H.",
+      "database": "springer",
+      "source": "Language Policy",
+      "source_site": "https://link.springer.com/",
+      "title": "Multilingual Language Policies and the Continua of Biliteracy: An Ecological Approach",
+      "url": "https://doi.org/10.1023/A:1014548611951",
+      "year": 2002
+    },
+    {
+      "authors": "Hornberger, N. H.",
+      "database": "taylor francis",
+      "source": "Journal of Language, Identity & Education",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Voice and Biliteracy in Indigenous Language Revitalization: Contentious Educational Practices in Quechua, Guarani, and Māori Contexts",
+      "url": "https://doi.org/10.1207/s15327701jlie0504_2",
+      "year": 2006
+    },
+    {
+      "authors": "Cummins, J.",
+      "database": "multilingual matters",
+      "source": "Multilingual Matters",
+      "source_site": "https://www.multilingual-matters.com/",
+      "title": "Language, Power and Pedagogy: Bilingual Children in the Crossfire",
+      "url": "https://doi.org/10.21832/9781853596773",
+      "year": 2000
+    },
+    {
+      "authors": "Hamel, R. E.; Francis, N.",
+      "database": "taylor francis",
+      "source": "Language, Culture and Curriculum",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "The Teaching of Spanish as a Second Language in an Indigenous Bilingual Intercultural Curriculum",
+      "url": "https://doi.org/10.2167/lcc313.0",
+      "year": 2006
+    },
+    {
+      "authors": "Montero Gutenberg, G.",
+      "database": "scielo",
+      "source": "Enunciación",
+      "source_site": "https://www.scielo.org.co/",
+      "title": "Language and Culture: Articulating Axes in Indigenous Teacher Training in Mexico and Brazil",
+      "url": "https://doi.org/10.14483/22486798.21516",
+      "year": 2024
+    },
+    {
+      "authors": "Mizetti, M. C. F.; Krolow, I. R. C.; Teixeira, M. R. F.",
+      "database": "scielo",
+      "source": "Pro-Posições",
+      "source_site": "https://www.scielo.br/",
+      "title": "Access of Indigenous Peoples to Formal Education: Science Education, a Challenge, a Reality",
+      "url": "https://doi.org/10.1590/1980-6248-2017-0147",
+      "year": 2020
+    },
+    {
+      "authors": "Oliveira, L. H. S.; Strieder, D. M.",
+      "database": "scielo",
+      "source": "Educar em Revista",
+      "source_site": "https://www.scielo.br/",
+      "title": "The Practice of Teaching in Indigenous Schools in the Lower Rio Negro/Manaus/AM: The Transposition of Oral Narratives in the Revitalization of Cultural Knowledge in Indigenous School Education",
+      "url": "https://doi.org/10.1590/1984-0411.96824-T",
+      "year": 2025
+    },
+    {
+      "authors": "UNESCO",
+      "database": "unesco",
+      "source": "UNESCO",
+      "source_site": "https://www.unesco.org/",
+      "title": "Languages Matter: Global Guidance on Multilingual Education",
+      "url": "https://doi.org/10.54675/MLIO7101",
+      "year": 2025
+    },
+    {
+      "authors": "Bettiol, C. A.; Silva, J. J.; Souza, A. S. D.",
+      "database": "scielo",
+      "source": "Educar em Revista",
+      "source_site": "https://www.scielo.br/",
+      "title": "Indigenous Intercultural Pedagogy: Dialogues on Language, Literacy and Interculturality",
+      "url": "https://doi.org/10.1590/1984-0411.98183-T",
+      "year": 2026
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "An Indigenous teacher finishes a bilingual booklet at night. The pages join village history, river names, seasonal work and Portuguese school vocabulary. Children recognise grandparents in the drawings and stories. Elders correct a place name and laugh at a familiar joke. Yet the booklet may never reach every desk. A spelling dispute can freeze the print order. A distant office can request another signature. Too few copies can turn sharing into conflict. This article asks a practical historical question. Why does locally made bilingual material stall before classroom use?\n\nThe problem is not a lack of Indigenous authorship. Brazilian law already requires Indigenous history and culture in basic education [1]. That legal change followed Indigenous and Black movement pressure over decades [1]. Still, a mandate does not print a booklet. Nor does it settle how a language should be written. Nor does it pay for paper, transport or audio recording. The gap between right and object is the challenge studied here. A page can be pedagogically rich and materially stranded. History must therefore examine approval, spelling and print quantity together.\n\nIndigenous schooling in Brazil carries a long colonial burden. Schools once served catechisation, assimilation and the erasure of languages [2]. A differentiated Indigenous school reverses that inheritance only partly. Community control remains uneven across funding, staffing and materials [2]. A teacher who writes in the village language performs protagonism. That act also exposes older hierarchies inside new paperwork. Who may approve a spelling? Who may delay a story? Who decides how many copies count as enough? Those questions turn a booklet into evidence.\n\nTeacher formation literature stresses this tension clearly. Indigenous teachers need specific formation, not generic training alone [3]. Their work joins language, territory, memory and school knowledge [3]. Maher likewise links Indigenous teacher formation to community school projects [4]. The teacher is not a translator attached to someone else's curriculum [4]. She or he can author sequences, choose examples and name ancestors. Yet authorship without production authority remains fragile. A manuscript in a drawer teaches nobody. This article therefore audits the route from manuscript to desk.\n\nThe catalogue theme behind this study is concrete. An Indigenous teacher creates bilingual material for the village school. The teacher does not wait passively for the education secretariat. That refusal of waiting is historically significant. It shifts initiative from office to community. It also creates new risks of unsupported labour. The teacher may become author, illustrator, editor and courier. Celebration alone would hide that burden. A careful audit should honour protagonism and count its costs. Both moves belong in the same account.\n\nThis article makes a novel contribution to that debate. It proposes a new approach called the print approval audit. The audit codes each material unit by its principal bottleneck. Units include pages, word cards, story sheets and audio scripts. Bottlenecks include orthography disputes and pending elder review. They also include Portuguese-heavy glossaries and misleading illustrations. Print shortage and missing audio companions complete the scheme. The contribution is methodological and historical at once. It reads production delays as traces of authority.\n\nAll numerical cases here are an invented teaching composite. No real village, teacher, elder or school is described. The composite contains exactly 400 material units. Each unit receives one principal bottleneck code. That simplification makes every share easy to verify. Real projects would show overlapping problems on single pages. The composite instead isolates the first blocking problem. Readers can check each total with simple arithmetic. Transparency matters more than false precision here. Invented data must never masquerade as field evidence.\n\nThe argument proceeds in four movements. First, theory connects biliteracy, power and Indigenous schooling. Second, the approach defines criteria, selection and coding steps. Third, development compares two approval pathways with numbers. Finally, the conclusion restates usable units and sign-off gains. The objective remains narrow throughout. It is to audit why bilingual material stalls before use. The answer will not romanticise local production. Nor will it treat bureaucracy as neutral plumbing. Spelling, review, print and sound all carry history.\n\nA booklet also travels through seasons and rivers. Rain can close a road for weeks. A boat may carry boxes beside food and fuel. Humidity can curl pages before children open them. Storage in a damp classroom invites mould and insects. These material details rarely enter curriculum debates. Yet they decide whether bilingual print survives a term. Historical analysis should follow objects through such journeys. The audit therefore includes print quantity and condition. A perfect text in a ruined box teaches little.\n\nFamilies form another audience beyond enrolled children. Parents may read stories aloud after work. Grandparents may correct pronunciation from memory. Siblings may carry word cards between houses. A short print run confines reading to school walls. A generous run lets village history circulate domestically. That circulation strengthens language across generations. It also exposes errors to wider community scrutiny. Wider scrutiny can improve later editions substantially. Circulation is thus both risk and quality control.\n\nDigital copies complicate rather than cancel these questions. A phone photograph can preserve a fragile page. A messaging group can share audio quickly. But screenshots crop margins, credits and corrections. Files vanish when phones break or accounts close. Connectivity costs money families may not spare. Print remains a durable, shareable village archive. Audio files complement print for oral learners. Neither format should be romanticised alone. The audit asks which format reaches whom.\n\nConsider a single word card for a river fish. Its spelling may vary between two settlements. Its drawing may show the wrong season's water level. Its Portuguese gloss may erase a cooking distinction. Its audio may lack an elder's pronunciation. Each flaw looks small in isolation. Together they decide whether teachers trust the card. Trust determines daily classroom use more than mandates. Micro-level audit therefore reveals macro-level authority."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Biliteracy is more than reading in two codes. Hornberger's continua framework situates contexts, development and media together [5]. Oral storytelling and written schooling occupy related continua [5]. A bilingual booklet therefore moves between worlds. It carries spoken memory into printed form. It also carries school expectations back into the village. Judging only the printed page misses that movement. The audit must ask who authorised each crossing. Orthography becomes a social decision, not a technical footnote.\n\nLanguage policy adds a second layer. Multilingual policies can recognise pluralism as a national resource [6]. Implementation, however, often falters inside classrooms and offices [6]. A constitution may promise bilingual intercultural education. A budget line may still arrive late or not at all. A supervisor may still demand Portuguese first. Policy text and material practice can diverge sharply. The print approval audit measures that divergence concretely. It counts where divergence blocks a usable page.\n\nVoice is the third theoretical anchor. Hornberger links biliterate practice to Indigenous language revitalisation [7]. Using the heritage language as medium supports active stance [7]. Children hear their own world named in school print. Elders see knowledge treated as curriculum, not decoration. Yet voice can be edited away quietly. A glossary may shrink village concepts into Portuguese equivalents. An illustration may freeze seasonal practice into folklore. Audit categories must catch such quiet reductions.\n\nPower relations shape every editorial choice. Cummins warns against coercive relations in bilingual schooling [8]. Collaborative relations instead affirm identity and academic growth [8]. A sign-off sheet can embody either relation. Secretariat-only approval concentrates judgement far from speakers. Community sign-off distributes judgement among teacher and elders. Neither arrangement guarantees wisdom or fairness. Local disputes can also silence women or youth. Theory therefore requires criteria, not slogans. Authority must be visible, reviewable and revisable.\n\nCurriculum integration offers another warning. Hamel and Francis studied Spanish teaching inside Indigenous bilingual curricula [9]. Their P'urhepecha case joined language preservation with school subjects [9]. Professional texts in the Indigenous language mattered greatly there. Materials were not ornamental translations of dominant content. They carried concepts, sequences and classroom authority. A Portuguese-heavy glossary reverses that achievement. It makes the Indigenous language a label supplier. The audit codes that reversal as a bottleneck.\n\nRecent Brazilian and Mexican comparisons reinforce the point. Montero Gutenberg examines Indigenous teacher training across both countries [10]. Language and culture act as articulating axes there [10]. Training succeeds when community knowledge organises study. It weakens when folklore merely decorates standard syllabi. Bilingual material should follow the same principle. Village history must structure the unit sequence. Portuguese vocabulary can support, not command, that structure. Otherwise bilingual means two languages, one hierarchy.\n\nHistorical memory gives the audit its disciplinary home. Indigenous school education was imposed for colonising purposes [2]. Law 11.645 later required Indigenous history and culture [1]. Between imposition and mandate lies contested appropriation. Communities remake school forms for their own futures [2]. A booklet about river names can teach geography and ancestry. A word card can preserve a verb elders rarely hear. Such objects are primary sources in formation. Future historians may read their corrections and delays.\n\nOrthography deserves special theoretical care. Writing a primarily oral language involves choices among variants. Dialect differences may map onto families or settlements. A single spelling can privilege one group's pronunciation. Elders may disagree without anyone acting in bad faith. Linguists can advise, but speakers must decide legitimacy. Freezing print too early can harden a dispute. Delaying print forever can starve the classroom. The audit therefore records dispute status, not blame. Resolution process matters as much as resolution speed.\n\nElder review also carries epistemic weight. Elders verify names, genealogies, seasons and restrictions. Some stories may not belong in school print at all. Consent can be partial, seasonal or audience-specific. A pending review may protect knowledge, not obstruct learning. Coding it as bottleneck requires ethical nuance. The bottleneck label describes classroom availability only. It never implies elders should hurry or surrender. A good pathway schedules review with respect and payment. Recognition includes time, transport and authorship credit.\n\nPrint quantity is likewise theoretical. Scarcity changes pedagogy inside the classroom. One booklet per table encourages copying and waiting. One per child enables annotation, rereading and home sharing. Families may read village history together at night. A short print run can thus weaken intergenerational use. Digital files do not automatically solve scarcity. Connectivity, devices and electricity remain uneven. Audio companions help oral learners and elders. Missing audio narrows who can enter the text.\n\nArchive theory sharpens the stakes further. School materials often survive longer than classroom speech. Future researchers may treat them as community voice. Corrections in margins reveal negotiation across generations. A crossed-out spelling records a real dispute. A missing story may record protective refusal. Silence in an archive can be deliberate governance. Historians must not read absence as ignorance. The audit documents process before objects become archives. Process notes help future readers interpret gaps ethically.\n\nDecolonial curriculum debates add another caution. Adding Indigenous content can leave Eurocentric structure intact [1]. A chapter inserted into unchanged sequences changes little. Bilingual material should reorganise sequence, examples and assessment. River cycles can structure science and history together. Genealogy can structure narrative writing and ethics. Seasonal labour can structure mathematics word problems. Such design honours knowledge as organising principle. Translation alone rarely achieves that depth.\n\nTeacher identity sits inside this design work. Maher shows Indigenous teachers negotiating language and identity [4]. Writing material makes that negotiation publicly visible. Colleagues may praise or challenge spelling choices. Students watch an Indigenous author command print. That modelling carries historical force beyond content. It counters centuries of imposed schooling imagery [2]. Authorship becomes a lesson in protagonism itself. Protecting teacher time therefore protects curriculum quality.\n\nAssessment regimes can undermine bilingual authorship quietly. External tests reward Portuguese reading speed alone. Village language literacy may receive no formal credit. Teachers then face pressure to abandon bilingual units. Parents may fear children falling behind nationally. A balanced programme must show Portuguese gains too. Biliteracy research supports transfer across languages [5][8]. Evidence should be shared with families in meetings. Trust grows when outcomes are discussed openly.\n\nMaterial culture studies reinforce this object focus. Objects carry relationships, obligations and memories between people. A booklet gifted to elders differs from stock delivered anonymously. Presentation ceremonies can legitimise new print publicly. Signing copies can honour narrators and illustrators. Storage shelves can signal archival value to students. Handling rules can teach care for community knowledge. Production choices thus become pedagogical choices. Theory must follow the object into hands."
+    },
+    {
+      "title": "Approach",
+      "text": "The method follows explicit steps, criteria and protocol rules. Step one defines the sample as 400 invented units. Step two assigns each unit one principal bottleneck. Step three checks that category counts sum to 400. Step four compares two approval pathways on identical units. Step five reports usable units, shares and gains. This procedure keeps arithmetic fully reproducible. No hidden weighting shapes the headline result. Readers can rebuild every table from stated inputs.\n\nSelection criteria favour clarity over realism theatre. Units include booklet pages and loose story sheets. They also include word cards and audio scripts. Each unit must be classroom-facing bilingual material. Draft notes and private notebooks fall outside selection. Portuguese-only worksheets also fall outside selection. The sample thus tests bilingual production specifically. Exclusion rules prevent inflating success with unrelated pages. Inclusion rules keep oral scripts inside literacy history.\n\nData categories were fixed before counting began. Orthography dispute means spelling approval remains unresolved. Elder review pending means consent or verification awaits completion. Portuguese-heavy glossary means translation dominates village concepts. Illustration mismatch means images mislabel seasonal practice. Print shortage means copies cannot cover intended learners. Missing audio means no companion recording accompanies print. No material bottleneck means the unit is classroom-ready. These criteria separate distinct remedies cleanly.\n\nAnalysis uses principal bottleneck coding only. A page may suffer three problems at once. The code records the first problem blocking use. This choice understates total defect burden deliberately. It also prevents double counting across categories. Shares therefore sum to exactly 100 percent. Sensitivity discussion later relaxes this simplification. Historical interpretation must remember the coding rule. A bottleneck is a queue position, not an essence.\n\nAccess research supports counting material conditions. Mizetti and colleagues studied Indigenous access to formal education [11]. They found shortages of teachers, libraries and collections [11]. Intercultural and bilingual principles remained unevenly understood there. Material scarcity is thus documented beyond this composite. The present audit extends that insight to page level. It asks which shortage blocks which unit first. Such granularity helps target remedies precisely. Generic funding appeals rarely specify the blocking point.\n\nOral narrative transposition informs category design too. Oliveira and Strieder examine teaching in Lower Rio Negro schools [12]. Oral narratives became written resources for cultural revitalisation [12]. That transposition requires selection, spelling and consent decisions. Illustration and audio choices accompany the written text. Each decision can support or distort the narrative. The audit categories mirror those decision points. They translate ethnographic insight into countable queues.\n\nTwo approval pathways structure the comparison. Pathway A requires secretariat-only approval before printing. Pathway B uses a community sign-off sheet instead. The sheet records teacher, elder and school signatures. It also records orthography variant and review date. Print quantity and audio status appear on it. Secretariat staff receive a copy for funding release. Authority shifts, but documentation remains formal. The comparison isolates governance, not teacher effort.\n\nUsable unit criteria stay constant across pathways. A unit counts usable when its bottleneck clears. Pathway A clears 228 of 400 units. Pathway B clears 340 of 400 units. The difference equals 112 additional usable units. These are composite scenario counts, not field measurements. Their purpose is to test audit logic transparently. Real adoption would require community-led baseline counting. No village should import these percentages uncritically.\n\nQuality checks guard against arithmetic drift. Category counts must sum to the sample total. Percentages must derive from the same denominator. Pathway gains must equal the usable-unit difference. Equations restate each operation in plain form. Tables expose inputs before interpretation begins. Declarations label the composite as invented throughout. Citations support theory, never the invented counts. That separation protects scholarly honesty.\n\nEthical protocol accompanies the counting protocol. Elder review cannot be treated as mere delay. Restricted knowledge requires consent before any printing. Orthography meetings should include dialect minorities. Women and youth voices need explicit invitation. Teacher labour deserves paid production time. Audio narrators deserve credit and copies. Community sign-off must allow refusal without penalty. An audit that pressures consent would betray its purpose.\n\nCoding reliability needs a second reader in real use. Two coders should classify the same units independently. Disagreements should trigger criteria revision, not silent averaging. Elder reviewers should validate category meanings locally. A category imported from elsewhere may misname practice. Translation of category labels deserves community checking. The composite assumes perfect coding for clarity. Real audits must report disagreement rates honestly. Reliability work is part of ethical method.\n\nSampling in real villages should follow school calendars. Units produced during festivals may differ from term-time units. Fishing, planting and harvest seasons shape attendance. Review meetings compete with subsistence obligations. A sample taken in one month may mislead. Stratifying by season would improve representativeness. Stratifying by grade would reveal age patterns. The composite ignores seasonality for arithmetic clarity. Future protocol design should restore that context.\n\nCost recording should accompany bottleneck counting. Each remedy consumes money, time or transport. Orthography meetings need food, travel and facilitation. Elder review deserves honoraria and copies. Illustration correction needs artist fees. Print runs need paper, binding and delivery. Audio needs recorders, editing and storage. A bottleneck without a costed remedy invites frustration. Budgets should follow the queue categories directly.\n\nData ownership rules must precede any real counting. Communities should decide who stores audit sheets. Sensitive story titles may need restricted access. Photographs of pages require explicit permission. Publication should return results in accessible language. Researchers should not extract counts for careers alone. Indigenous data sovereignty principles guide such decisions. The invented composite avoids these risks entirely. Real adoption must negotiate them first.\n\nThresholds for action should be agreed before counting. A queue above twenty percent might trigger funded meetings. Smaller queues might enter routine correction logs. Thresholds prevent both panic and complacency. Communities should set them according to capacity. External funders should not impose universal cut-offs. The composite reports shares without prescribing thresholds. Local deliberation converts shares into priorities."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results begin with the full bottleneck distribution. Of 400 composite units, 364 carry a bottleneck. That equals 91 percent of the sample. Only 36 units, or 9 percent, are ready. The finding is stark by construction. It shows how production queues can dominate authorship. A teacher may write abundantly yet teach scarcely. Historical accounts should therefore track availability, not only creation. Manuscripts produced and pages used are different outcomes.\n\nOrthography disputes form the largest single category. They block 84 units, or 21 percent. Elder review pending blocks another 72 units. That second category equals 18 percent. Portuguese-heavy glossaries block 64 units, or 16 percent. Together these three categories reach 220 units. Their combined share equals 55 percent. Language authority thus dominates the queue. Paper and ink arrive later in the story.\n\nIllustration mismatch blocks 56 units, or 14 percent. Images may show dry-season work during flood months. Clothing, tools or river levels may contradict the text. Children notice such errors immediately and laugh. Elders may read them as disrespectful carelessness. Correction requires artist time and community checking. Visual review therefore belongs in the sign-off sheet. Pictures teach history before captions are read.\n\nPrint shortage blocks 48 units, or 12 percent. Missing audio companions block 40 units, or 10 percent. These material categories total 88 units. Their combined share equals 22 percent. They are easier to fund than authority disputes. Yet funding alone cannot settle spelling or consent. Conversely, consent without copies still starves desks. Remedies must sequence authority and material supply. Either half alone leaves the queue long.\n\nUNESCO guidance supports this integrated remedy. Its 2025 multilingual education guidance centres home languages [13]. Community engagement should shape programme design and delivery [13]. Materials in familiar languages support learning and identity. Guidance alone, however, cannot approve a local spelling. Global principles need village-level procedures. The sign-off sheet translates principle into routine. It names who decided, when and on what variant. Accountability becomes inspectable without becoming distant.\n\nAmazonian teacher formation shows similar translation work. Bettiol and colleagues describe Indigenous Intercultural Pedagogy training [14]. Language, literacy and interculturality organise that formation [14]. Teachers return to territories with research tasks. They produce materials rooted in community questions. University partnership can support printing and archiving. It must not confiscate editorial authority. The audit helps partnerships see blocking points. Support can then target meetings, copies or recordings.\n\nPathway comparison sharpens the governance lesson. Secretariat-only approval clears 228 usable units. That equals 57 percent of the composite. Community sign-off clears 340 usable units. That equals 85 percent of the composite. The gain is 112 units, or 28 percentage points. Relative improvement over Pathway A is about 49 percent. Calculation divides 112 by 228, then multiplies by 100. Governance design thus changes material availability substantially.\n\nWhy would sign-off clear more units? Orthography meetings happen where speakers actually live. Elder review follows community calendars, not office queues. Glossary revision keeps village concepts in command. Illustration checks catch seasonal errors early. Print orders specify learners, spares and family copies. Audio recording sessions join narration with consent. Each step shortens a different queue segment. No single hero explains the total gain.\n\nSecretariat-only approval fails differently, not absolutely. Distant reviewers may lack dialect knowledge. Files travel slowly between village and town. Queries return without the teacher present. Elders never meet the person requesting changes. Print quantities follow generic class-size formulas. Audio companions fall outside standard textbook budgets. Delay accumulates through handoffs, not malice. The audit makes handoff costs visible.\n\nCommunity sign-off also carries real risks. A dominant family could capture orthography decisions. Elders could exclude youth innovations unfairly. Teachers could pressure reviewers to sign quickly. Signatures could become ritual without discussion. Mitigations include rotating reviewers and recorded dissent. Variant spellings can appear in teacher notes. Review dates allow later correction editions. Transparency disciplines local power as well.\n\nSensitivity analysis tests coding simplification. Principal bottleneck coding counts 364 blocked units. Overlapping defects would raise total defect mentions higher. Suppose 60 blocked units carry a second defect. Total defect mentions would then equal 424. Blocked units would still equal 364, however. Availability conclusions remain unchanged under that scenario. Remedy workload, though, would rise noticeably. Planners should budget for secondary defects too.\n\nAnother sensitivity check varies print shortage. If copies doubled, 48 units might clear. Ready units would rise from 36 to 84. That still leaves 316 units blocked elsewhere. Print funding alone cannot rescue the queue. Similarly, audio funding alone clears only 40 units. Authority categories remain the dominant constraint. Sequencing matters for honest project design. Begin with spelling and review governance.\n\nHistorical interpretation follows from these patterns. A stalled booklet evidences contested language authority. It may also evidence protective elder governance. Delay is not automatically failure or resistance. Each category carries a different historical meaning. Orthography disputes reveal dialect politics. Glossary dominance reveals translation hierarchy. Print shortage reveals fiscal neglect. Audio absence reveals print-centred literacy assumptions. The audit preserves those distinctions numerically.\n\nFor classroom history teaching, implications are direct. Students can audit their own bilingual materials respectfully. They can count ready, blocked and corrected units. They can interview teachers about approval routes. They must never pressure elders for restricted stories. Such inquiry teaches source criticism through production. It also honours Indigenous protagonism in the present. History becomes a living practice, not only past content.\n\nLimitations remain explicit and substantial. The composite is invented, not sampled from villages. Percentages illustrate method, not Brazilian prevalence. Principal coding hides overlapping defects by design. Pathway gains assume competent, inclusive sign-off practice. Costs, transport distances and budgets stay unmodelled. Future research needs community-governed real counts. Communities should own data and publication decisions. This article offers an audit instrument, not findings about them.\n\nCategory interactions deserve closer inspection here. Orthography disputes often delay elder review as well. Elders may refuse reviewing unstable spellings repeatedly. Glossary dominance may provoke illustration corrections later. Print shortage may hide until approval finally arrives. Queues therefore cascade rather than sit independently. Principal coding captures the first visible blockage. Managers should still map downstream dependencies. Clearing one gate may reveal the next queue.\n\nGender patterns could emerge in a real audit. Women elders may hold plant and birth knowledge. Men may dominate public orthography meetings. Youth may control phones and audio editing. Each group guards different production stages. Sign-off sheets should record who actually reviewed. Attendance lists reveal whose knowledge was consulted. Absence patterns can prompt invitation redesign. Representation is a quality variable, not decoration.\n\nAge patterns matter for material design too. Young children need large print and sturdy pages. Older students can handle denser historical narrative. Word cards suit early literacy across ages. Audio scripts support elders with low vision. A single booklet cannot serve every reader equally. Bottlenecks may concentrate in one age band. Counting by grade would expose that concentration. Remedies could then target specific classrooms.\n\nLanguage vitality changes bottleneck urgency across villages. Where children speak the language daily, print supports literacy. Where transmission has weakened, audio becomes crucial. Elders may be the last fluent narrators. Recording consent then carries exceptional historical weight. Delay can mean losing voices permanently. Urgency must still respect refusal and restriction. Salvage pressure has harmed Indigenous communities before. Ethical speed differs from extractive haste.\n\nComparisons with textbook adoption illuminate governance further. Commercial textbooks arrive with approval already completed. Their errors may persist uncorrected for years. Local material faces scrutiny commercial books escape. That asymmetry burdens Indigenous authors unfairly. Quality control should apply to all materials equally. Community sign-off can match commercial editorial rigour. It adds speaker legitimacy commercial processes lack. Standards need not mean distant control.\n\nReprint planning should begin before first distribution. Corrections will emerge once families read copies. A correction log should travel with each classroom set. Teachers can record spelling and factual queries. Elders can batch answers at scheduled meetings. Second editions then embody community learning. Print contracts should reserve funds for reprints. Archiving first editions preserves dispute history. Version control becomes historical documentation.\n\nWorked example clarifies remedy sequencing concretely. Suppose orthography meetings clear half of 84 units. That releases 42 units into elder review. Review capacity must expand simultaneously or queues shift. Suppose reviewers then clear 30 of those units. Net ready units rise by only 30 initially. Remaining units still await consent or correction. Sequenced capacity planning beats isolated interventions. Arithmetic exposes bottleneck migration clearly.\n\nOne further comparison concerns correction speed after distribution. Commercial reprints may wait for adoption cycles. Community editions can correct within one school term. Short runs, often criticised as inefficient, enable iteration. Each edition can incorporate family feedback quickly. Version notes teach students that knowledge revises responsibly. Elders see their corrections honoured in print. Teachers gain editorial confidence through visible improvement. Smallness becomes a methodological advantage here. Scale should follow legitimacy, not precede it."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit bilingual material before classroom use. The method coded 400 invented units by principal bottleneck. Results show 364 blocked units, or 91 percent. Orthography, elder review and glossaries dominate that queue. Together they account for 220 units, or 55 percent. Print shortage and missing audio add material constraints. Only 36 units begin classroom-ready in the composite. Authorship alone therefore cannot guarantee availability.\n\nCommunity sign-off changes the composite outcome markedly. Usable units rise from 228 to 340. The gain equals 112 additional usable units. That is 28 percentage points of the sample. Secretariat-only approval leaves authority distant from speakers. Sign-off joins teacher, elders and school documentation. It also records variant, review date and print quantity. Governance becomes a material condition of learning.\n\nThe conclusion is practical and historical together. Orthography approval belongs inside the historical audit. Elder review, print quantity and audio companions belong there too. A booklet's delays reveal language rights in action. They also reveal hierarchy, protection and fiscal neglect. Counting bottlenecks preserves those distinct meanings. Numbers must never flatten consent into obstruction. Respectful scheduling remains part of every remedy.\n\nThis novel contribution offers a new approach for schools. Teachers can adapt the audit with community permission. Categories can change to fit local production realities. Counts can guide meetings, budgets and correction editions. Students can learn source criticism from material queues. Indigenous protagonism then appears as authorship plus authority. The print run itself becomes a historical source. That is the article's central claim [1][14].\n\nFuture work should test the audit under community governance. Real counts may differ sharply from this composite. Categories may split, merge or change names. Costs and seasons should enter the protocol. Coders should report disagreement and resolution. Elders should validate meanings before publication. Students should see results in accessible formats. Such research would honour both evidence and sovereignty. Method travels; percentages must not.\n\nPolicy makers can act on the queue logic now. Fund orthography meetings as curriculum infrastructure. Pay elder reviewers as knowledge authorities. Budget illustration correction and audio narration. Print family copies, not only classroom sets. Reserve reprint money before first distribution. Accept community sign-off for funding release. Audit secretariat delays with the same rigour. Accountability should flow in every direction.\n\nTeachers deserve recognition as authors and editors. Production time belongs inside paid workloads. Illustration, recording and courier tasks need support. Professional credit should name Indigenous creators prominently. Career progression should value bilingual material production. Without such recognition, protagonism becomes unpaid extraction. Celebration speeches cannot substitute for contracts. Respect must appear in budgets and timetables.\n\nStudents gain a distinctive historical education here. They learn that sources are made, approved and delayed. They see spelling as social decision-making. They encounter elders as authorities, not informants. They count queues without reducing people to numbers. They ask who may refuse publication and why. Such lessons serve citizenship in a pluricultural country. They also serve truth about Brazil's past. Living Indigenous authorship corrects textbook abstraction.\n\nThe booklet that waited still teaches before opening. Its waiting reveals authority, care and neglect together. Orthography disputes show language democracy in formation. Elder review shows knowledge governance in practice. Print shortage shows fiscal choices made elsewhere. Missing audio shows narrow literacy assumptions. Community sign-off answers each queue segment respectfully. That answer is this article's final result.\n\nReaders should remember the composite boundary clearly. Percentages here illustrate an audit instrument only. They do not describe any real Indigenous school. Real authority belongs to each people and community. Their teachers, elders and students define legitimate process. This article merely offers countable categories for deliberation. Used humbly, counting can support protagonism. Used arrogantly, it would repeat colonial measurement.\n\nFinal emphasis belongs to the teacher at night. She or he writes while the village sleeps. That labour deserves daylight institutional support. Meetings, copies, recordings and reprints must follow. Protagonism without infrastructure becomes exhaustion. Infrastructure without protagonism becomes assimilation again. The print approval audit joins both demands measurably. It counts queues so communities can govern them. History, language and schooling meet on that page."
+    }
+  ],
+  "slug": "indigenous-teacher-bilingual-material-orthography-print-approval-audit-history",
+  "tables": [
+    {
+      "caption": "Invented teaching composite of 400 bilingual material units by principal bottleneck.",
+      "rows": [
+        [
+          "Principal bottleneck",
+          "Units",
+          "Share of 400"
+        ],
+        [
+          "Orthography dispute unresolved",
+          "84",
+          "21 percent"
+        ],
+        [
+          "Elder review pending",
+          "72",
+          "18 percent"
+        ],
+        [
+          "Portuguese-heavy glossary",
+          "64",
+          "16 percent"
+        ],
+        [
+          "Illustration mismatch",
+          "56",
+          "14 percent"
+        ],
+        [
+          "Print shortage",
+          "48",
+          "12 percent"
+        ],
+        [
+          "Missing audio companion",
+          "40",
+          "10 percent"
+        ],
+        [
+          "No material bottleneck",
+          "36",
+          "9 percent"
+        ],
+        [
+          "Total",
+          "400",
+          "100 percent"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; no real village, teacher, elder or school is described."
+    },
+    {
+      "caption": "Invented composite comparison of approval pathways on the same 400 units.",
+      "rows": [
+        [
+          "Approval pathway",
+          "Usable units",
+          "Share of 400"
+        ],
+        [
+          "Secretariat-only approval",
+          "228",
+          "57 percent"
+        ],
+        [
+          "Community sign-off sheet",
+          "340",
+          "85 percent"
+        ],
+        [
+          "Gain from sign-off",
+          "112",
+          "28 percentage points"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; scenario counts illustrate audit logic only."
+    }
+  ],
+  "title": "The Booklet That Waited for a Spelling: An Indigenous Teacher, Bilingual Material, Orthography Approval and Print Audit"
+}
