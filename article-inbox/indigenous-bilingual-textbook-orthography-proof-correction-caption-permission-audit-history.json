@@ -1,0 +1,303 @@
+{
+  "abstract": "The objective of this article is to audit who decides spelling, captions and corrections when an Indigenous teacher prepares a bilingual textbook for a village school. The method codes an invented teaching composite of 400 proof-page records by principal authority trap, then compares 200 proofs handled without a decision log against 200 proofs carrying an orthography decision log and a caption permission strip. The results show 364 of 400 records, or 91 percent, carrying a material trap, while the log raises correct identification of spelling authority from 31 percent to 84 percent. The conclusion is that a bilingual page is a historical document before it is a printed product, because every normalized letter and named photograph records a decision about whose knowledge governs. The contribution of this study is an orthography proof audit that separates spelling choice, gloss approximation, caption permission and correction timing into four checkable lines. This new approach treats the proof page, rather than the finished book, as the place where intercultural education either keeps or loses community authority.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "History"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, structuring and checking calculations; the author reviewed and approved the final text.",
+    "author_contributions": "The author conceived the orthography proof audit framework, wrote the article and checked every calculation in the invented composite case.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All historical sources used are cited in the reference list and are publicly available; the invented composite inputs are fully stated in the tables and equations so every calculation can be reproduced.",
+    "ethics": "No human participants, animals or personal data were involved; the proof-page records are an invented teaching composite, clearly labelled as such throughout, and no real village, school, teacher, elder or printer is described.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under a CC BY 4.0 licence."
+  },
+  "discipline": "History",
+  "equations": [
+    "Any material trap records = 400 - 36 = 364 records",
+    "Any material trap share = 364 / 400 x 100 = 91 percent",
+    "Silent normalization share = 84 / 400 x 100 = 21 percent",
+    "Caption permission gap share = 72 / 400 x 100 = 18 percent",
+    "Unflagged gloss share = 64 / 400 x 100 = 16 percent",
+    "Late correction share = 56 / 400 x 100 = 14 percent",
+    "Mislabelled illustration share = 48 / 400 x 100 = 12 percent",
+    "Diacritic loss share = 40 / 400 x 100 = 10 percent",
+    "Principal trap total = 84 + 72 + 64 + 56 + 48 + 40 + 36 = 400 records",
+    "Spelling authority gain = 84 - 31 = 53 percentage points",
+    "Caption permission gain = 88 - 37 = 51 percentage points",
+    "Gloss flagging gain = 82 - 29 = 53 percentage points",
+    "Timely correction gain = 86 - 33 = 53 percentage points",
+    "Constitution to RCNEI interval = 1998 - 1988 = 10 years",
+    "Education law to RCNEI interval = 1998 - 1996 = 2 years"
+  ],
+  "journal": "Dragonfly Journal of History",
+  "keywords": [
+    "indigenous bilingual textbook",
+    "orthography decision",
+    "caption permission",
+    "proof correction",
+    "intercultural education Brazil",
+    "language revitalization"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T12:39:37Z",
+  "references": [
+    {
+      "authors": "Nazareno, E.; Nascimento, P. E.; Laing, A. F.; Araujo, O. C. G.",
+      "database": "taylor francis",
+      "source": "Intercultural Education",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Systematic review on the perceptions of Indigenous intercultural education in Brazil since 2010",
+      "url": "https://doi.org/10.1080/14675986.2026.2639805",
+      "year": 2026
+    },
+    {
+      "authors": "Cunha, R. B.",
+      "database": "scielo",
+      "source": "Educar em Revista",
+      "source_site": "https://www.scielo.br/",
+      "title": "Politicas de linguas e educacao escolar indigena no Brasil",
+      "url": "https://doi.org/10.1590/S0104-40602008000200011",
+      "year": 2008
+    },
+    {
+      "authors": "Faustino, R. C.; Gehrke, M.; Novak, M. S. J.",
+      "database": "tellus",
+      "source": "Tellus",
+      "source_site": "https://tellus.ucdb.br/",
+      "title": "A politica de alfabetizacao bilingue: historico, acoes para a formacao de professores indigenas e a producao didatica",
+      "url": "https://doi.org/10.20435/tellus.vi43.735",
+      "year": 2020
+    },
+    {
+      "authors": "Hornberger, N. H.",
+      "database": "sage journals",
+      "source": "Review of Educational Research",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Continua of Biliteracy",
+      "url": "https://doi.org/10.3102/00346543059003271",
+      "year": 1989
+    },
+    {
+      "authors": "Seifart, F.",
+      "database": "de gruyter mouton",
+      "source": "Essentials of Language Documentation",
+      "source_site": "https://www.degruyter.com/",
+      "title": "Orthography development",
+      "url": "https://doi.org/10.1515/9783110197730.275",
+      "year": 2006
+    },
+    {
+      "authors": "Rodrigues, W.; Albuquerque, F. E.; Miller, M.",
+      "database": "scielo",
+      "source": "Educacao e Realidade",
+      "source_site": "https://www.scielo.br/",
+      "title": "Decolonizing English Language Teaching for Brazilian Indigenous Peoples",
+      "url": "https://doi.org/10.1590/2175-623681725",
+      "year": 2019
+    },
+    {
+      "authors": "UNESCO",
+      "database": "unesco",
+      "source": "UNESCO",
+      "source_site": "https://www.unesco.org/",
+      "title": "Languages matter: global guidance on multilingual education",
+      "url": "https://doi.org/10.54675/MLIO7101",
+      "year": 2025
+    },
+    {
+      "authors": "Amaral, L.",
+      "database": "tellus",
+      "source": "Tellus",
+      "source_site": "https://tellus.ucdb.br/",
+      "title": "A framework for designing pedagogical materials in Indigenous languages: examples from Brazil and Mexico",
+      "url": "https://doi.org/10.20435/tellus.vi43.702",
+      "year": 2020
+    },
+    {
+      "authors": "Costa, L. S.; Barboza, T. M.; Tavares, Q. S.",
+      "database": "dominios de linguagem",
+      "source": "Dominios de Linguagem",
+      "source_site": "https://seer.ufu.br/",
+      "title": "Planificacao e manutencao linguistica: a construcao do sistema de escrita da lingua Xikrin do Catete",
+      "url": "https://doi.org/10.14393/DL37-v13n1a2019-13",
+      "year": 2019
+    },
+    {
+      "authors": "Picanco, G.",
+      "database": "scielo",
+      "source": "Revista Brasileira de Linguistica Aplicada",
+      "source_site": "https://www.scielo.br/",
+      "title": "Language planning for Munduruku do Amazonas",
+      "url": "https://doi.org/10.1590/S1984-63982012000200009",
+      "year": 2012
+    },
+    {
+      "authors": "Shulist, S.",
+      "database": "springer",
+      "source": "Language Policy",
+      "source_site": "https://link.springer.com/",
+      "title": "Signs of status: language policy, revitalization, and visibility in urban Amazonia",
+      "url": "https://doi.org/10.1007/s10993-017-9453-3",
+      "year": 2018
+    },
+    {
+      "authors": "Chagas, A.; Taffarel, K.; Txicao, M.",
+      "database": "cadernos de linguistica",
+      "source": "Cadernos de Linguistica",
+      "source_site": "https://cadernos.abralin.org/",
+      "title": "Contributions of the Linguistic Documentation to the Strengthening of the Ikpeng Language at School",
+      "url": "https://doi.org/10.25189/2675-4916.2024.V5.N1.ID703",
+      "year": 2024
+    },
+    {
+      "authors": "Gehrke, M.",
+      "database": "periodicos ufsc",
+      "source": "Perspectiva",
+      "source_site": "https://periodicos.ufsc.br/",
+      "title": "Manuais escolares bilingues: desafios e compromissos das politicas educacionais, da formacao de professores e da escola indigena",
+      "url": "https://doi.org/10.5007/2175-795X.2026.e111247",
+      "year": 2026
+    },
+    {
+      "authors": "Brasil. Ministerio da Educacao",
+      "database": "ministerio da educacao",
+      "source": "Ministerio da Educacao",
+      "source_site": "https://www.gov.br/mec/",
+      "title": "Base Nacional Comum Curricular",
+      "url": "https://www.gov.br/mec/",
+      "year": 2018
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A proof page arrives back from town with one letter changed. The Indigenous teacher had written a word with a mark above a vowel. The printed proof shows the same word without that mark. No note explains the change. No name signs the correction. The teacher must decide before the printer closes the file. Accepting the change keeps the delivery date. Refusing it may delay books for a whole term. That small mark is the subject of this article.\n\nThe scene is invented, and every count in this article is an invented teaching composite. No real village, school, teacher, elder or printer is described. The invention is deliberate and declared, because the audit needs numbers that any reader can check by hand. The historical problem behind the scene is not invented. Indigenous schooling in Brazil passed through missionary assimilation, transitional bilingualism and, after 1988, a constitutional promise of intercultural and bilingual education [1]. Each phase left a different answer to one question. Who may decide how an Indigenous language appears on a school page?\n\nFor centuries the answer rarely sat inside the village. Catechesis and Portuguese instruction treated Indigenous languages as obstacles or temporary bridges [1]. Even when Indigenous words entered school materials, outside editors, missionaries or officials usually controlled spelling and selection. Language policy research shows that bilingual schooling in Brazil advanced unevenly after the 1988 Constitution and the 1996 education law [2]. The law required public programmes for bilingual and intercultural education, historical memory, ethnic identity and Indigenous languages [2]. A legal right, however, does not proofread a page. Somebody still chooses between two spellings on a Tuesday afternoon.\n\nThat choice carries history because writing fixes what speech keeps flexible. Two families may pronounce a word with small differences. Two elders may remember different forms for a plant, a fish or a place. A teacher writing for children must still print one form first. Printing one form does not make the other form wrong. Trouble begins when the printed form arrives without a record of who chose it and why. The book then looks like a neutral object. Its authority appears to come from print itself, not from a community decision that can be revisited.\n\nThe same problem hides under photographs and drawings. A caption may name a river bend, a garden, a ceremony or a child. Naming can teach geography and memory with precision. Naming can also expose restricted knowledge, misidentify a practice or publish a face without clear permission. A caption is therefore not decoration below an image. It is a claim about place, person and consent. When the caption travels from village notebook to town printer, each hand can shorten it. The shortened version may keep the name and lose the permission note that made the name safe to print.\n\nCorrections create a third quiet transfer of authority. An elder reviews a story and marks a correction in pencil. The correction must travel back before a deadline set elsewhere. If the marked page returns late, the earlier version may be printed anyway. Readers later meet the uncorrected text as the community voice. Nobody intended deception. The calendar simply defeated the review. An audit that counts only spelling errors would miss that defeat. Timing is part of authorship when a deadline decides which version becomes public.\n\nBrazilian policy history makes these details more than office routine. The bilingual literacy policy developed through teacher training and didactic production, including actions that put Indigenous teachers at the centre of material making [3]. That movement changed who writes. It did not automatically change who normalizes, captions, schedules and approves the final proof. A teacher can author a manuscript and still lose control at the proof stage. The loss is hard to see because each individual change looks technical. A missing diacritic looks like a font problem. A shortened caption looks like layout. A late correction looks like logistics.\n\nThis article therefore asks a narrower question than whether bilingual materials are desirable. It asks where authority leaks between manuscript and printed book. The leak points studied here are spelling normalization, gloss substitution, caption permission, illustration labelling, diacritic loss and correction timing. Each leak point is coded as a principal trap in the invented composite. The coding does not measure any real school. It gives teachers and historians a shared vocabulary for inspecting a proof before print.\n\nThe contribution of this study is an orthography proof audit built for that inspection. The audit separates four lines that are often merged into a vague promise of community participation. The first line asks who decided each contested spelling. The second asks whether a Portuguese gloss is marked as an approximation. The third asks whether every caption carries a permission state. The fourth asks whether corrections returned in time, with dates that prove it. This new approach turns participation from a preface word into evidence attached to pages.\n\nThree claims organize the argument. First, spelling is a historical decision, not only a linguistic technique. Second, captions and illustrations need the same consent discipline as quoted speech. Third, a correction without a date is weak protection against a printing deadline. The sections that follow ground those claims in biliteracy theory, orthography research and Brazilian Indigenous education history. They then define the audit, apply it to the invented composite and discuss what the counts can and cannot prove.\n\nThe stakes are practical for a history classroom. Students reading a bilingual textbook also read a theory of authority. They learn whether their language appears as a living system governed by speakers. They also learn whether Portuguese explanations frame that system from outside. A proof audit cannot settle every dispute about a word. It can stop a dispute from being silently settled by a printer, a font or a deadline. That modest protection is the point."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Biliteracy theory warns against treating two languages on one page as automatically equal. Hornberger described biliteracy through continua of context, media, content and development [4]. A page can place Indigenous language and Portuguese side by side while still giving Portuguese the explanatory power. The Indigenous text may carry a story, while Portuguese headings, glossaries and captions tell readers what the story means. Layout then teaches hierarchy even when vocabulary looks balanced. An audit must therefore inspect framing devices, not only word counts.\n\nThe continua also help explain why a spelling dispute matters beyond correctness. Oral and literate practices sit along a continuum, not on opposite sides of a wall [4]. Elders who do not write may still govern pronunciation, narrative order and proper use. A proof process that only consults literate reviewers can exclude that authority. The teacher in the invented scene is thus not a lone author. The teacher mediates between speakers, children, officials and printers. Each mediation needs a trace if later readers are to know whose judgement prevailed.\n\nOrthography research gives that trace a technical vocabulary. Seifart argued that orthography development must weigh linguistic structure, learnability, user acceptance and sociopolitical meaning together [5]. A spelling close to pronunciation may help beginning readers. A spelling that preserves a morpheme shape may help experienced readers recognize related words. Borrowing Portuguese conventions may ease transfer between languages. Distinct conventions may strengthen visible identity while demanding new habits. None of these options is neutral, and none wins in every community.\n\nThat trade-off is exactly why silent normalization is a historical problem. When an outside editor regularizes a variant, the editor may be applying a defensible rule. The defence still belongs in the open. Speakers may accept the rule, reject it or reserve it for school use only. Without a decision log, later teachers cannot distinguish community choice from editorial habit. The printed book becomes false evidence about consensus. Historians face the same danger in archives, where a copied document can hide the hand that altered it.\n\nDecolonial approaches to Indigenous education sharpen the point. Rodrigues, Albuquerque and Miller argued that curriculum design in Indigenous contexts must confront colonial assumptions about whose knowledge counts [6]. Their discussion concerned English teaching, yet the warning travels well to bilingual materials. Adding Indigenous words to a Portuguese frame does not by itself decolonize the frame. The frame includes captions, exercises, glossaries, image choices and the order of languages on the page. Authority can remain outside while content looks local.\n\nRecent global guidance reaches a similar conclusion from policy rather than classroom critique. UNESCO presents multilingual education as a matter of learning quality, rights and meaningful community engagement [7]. Engagement is meaningful only when community participants can affect decisions that survive into print. A consultation meeting followed by silent proof changes fails that test. The proof stage is where engagement either becomes binding or evaporates. Counting meeting attendance cannot substitute for checking final pages.\n\nBrazilian history supplies the institutional background for this test. The 1988 Constitution recognized Indigenous use of mother tongues and their own learning processes [1]. Later policy promised specific, differentiated, intercultural and bilingual schooling. Cunha showed that implementation remained uneven across local realities [2]. Uneven implementation often appears first in materials. A school may have a bilingual timetable and still receive books designed elsewhere. A teacher may be Indigenous and still lack time, fonts, printing access or final approval rights.\n\nTeacher-led production was meant to close that gap. Faustino, Gehrke and Novak traced bilingual literacy policy through Indigenous teacher training and didactic production [3]. Their history matters here because production is a chain, not a moment of writing. Training, research, drafting, illustration, proofing, printing and distribution each hold power. Celebrating the drafting stage while ignoring proofing repeats an old pattern in new language. The community supplies content, and an outside system supplies the final form.\n\nMaterial design research adds a practical caution. Amaral proposed assessing local needs and justifying design choices for books, dictionaries, grammars and multimedia in revitalization programmes [8]. A design choice that cannot be justified to users is a weak choice. The justification should name the intended readers, the language variety, the orthographic rule and the review path. Captions belong in that justification because images teach as surely as paragraphs. A generic illustration labelled as a local practice can mislead children about their own territory.\n\nTwo Brazilian cases show why local justification cannot be copied from a template. Work on the Xikrín do Cateté writing system linked graphic choices to community reflection on phonemes and literacy materials [9]. Mundurukú language planning in Amazonas faced a different situation, with language shift, revitalization goals and competing orthographic habits [10]. The contrast is instructive. One community may need a new writing system for school literacy. Another may need to reconcile existing spellings while rebuilding speakers. A single national proof checklist must therefore ask questions without prescribing answers.\n\nThe theoretical position of this article follows from those sources. A bilingual textbook is a governed object, and governance should be visible at page level. Spelling decisions need named authority and reasons. Glosses need approximation flags where Portuguese cannot carry the full meaning. Captions need permission states, especially when people, places or restricted practices are named. Corrections need dates, because an undated correction cannot defeat a deadline. These requirements do not romanticize consensus. Communities disagree, and disagreement recorded honestly is better than unanimity manufactured by print.\n\nA final distinction protects the argument from exaggeration. The audit proposed here does not judge whether a chosen spelling is linguistically best. It judges whether the choice can be traced to a legitimate decision process. That distinction keeps outside experts in a supporting role. Linguists can explain consequences of options. Teachers and speakers decide which consequences their school will live with. The proof page becomes a small archive of that decision, ready for the next teacher who asks why a word looks as it does."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit applied to an invented teaching composite. The composite contains 400 proof-page records. Each record represents one page at the moment before printing. A record can contain several problems, but coding assigns one principal trap. Principal trap means the problem most likely to transfer authority away from the community if the page were printed unchanged. The rule forces a choice and makes the total checkable. It also understates total problems, because secondary traps remain uncounted.\n\nSix material trap categories and one clean category organize the coding. The first category is a spelling variant silently normalized by an outside editor. The second is a caption naming people or places without a permission note. The third is a Portuguese gloss replacing an Indigenous term without an approximation flag. The fourth is an elder correction returned after the print deadline or without a turnaround log. The fifth is a generic illustration mislabelling a local practice. The sixth is a diacritic dropped during font conversion or proof export. The seventh category records nothing material.\n\nThese categories came from the literature rather than from convenience. Orthography research identifies spelling, learnability and identity as linked decisions [5]. Material design research requires choices to be justified for local users and purposes [8]. Brazilian cases show that writing systems and school books develop through community reflection, not only technical transcription [9][10]. Caption permission extends the same logic to images. A photograph can identify a person more directly than a quoted sentence. Consent discipline should therefore be at least as strict for captions as for text.\n\nThe invented counts are round by design. Silent normalization receives 84 records. Caption permission gaps receive 72 records. Unflagged gloss substitution receives 64 records. Late or undated elder corrections receive 56 records. Generic illustration mislabelling receives 48 records. Diacritic loss receives 40 records. Nothing material receives 36 records. The sum is 400 records, and the material total is 364 records. Percentages use 400 as the denominator throughout the first table.\n\nA second comparison tests the proposed remedy inside the same invented world. Two hundred proof records are handled without a decision log. Another 200 records carry an orthography decision log and a caption permission strip. The log records the contested form, the chosen form, the deciding person or group, the reason and the date. The strip records whether each caption may name people, places and practices, and who granted that permission. The comparison is not field evidence. It is a worked example showing which outcomes the audit makes visible.\n\nFour outcomes are scored in the comparison. The first outcome is correct identification of spelling authority. The second is caption permission checked before print. The third is a gloss flagged as an approximation where meaning is partial. The fourth is an elder correction traced as returned before the deadline. Each outcome uses 200 as its denominator within each group. Gains are reported in percentage points, not percent change. That choice prevents a large relative increase from hiding a low starting rate.\n\nCoding rules protect the audit from vague participation claims. A spelling decision counts as traced only when a named authority and a reason appear. A note saying community approved is not enough. A caption counts as checked only when its permission state is explicit. Silence beside a photograph counts as unchecked, even when the image looks harmless. A gloss counts as flagged only when readers can see that Portuguese offers an approximation. A correction counts as timely only when return date and print deadline can be compared.\n\nThe audit also separates error from disagreement. A variant spelling is not automatically an error. It becomes a trap when somebody changes it without authority or record. A Portuguese gloss is not automatically a betrayal. It becomes a trap when it silently replaces a concept that Portuguese cannot carry. An illustration is not automatically false because an outside artist drew it. It becomes a trap when a generic scene is labelled as a specific local practice. This separation matters for Indigenous teachers, who must make practical compromises under scarcity.\n\nScarcity is part of the method rather than an excuse outside it. Fonts may lack a glyph. Printers may impose deadlines. Teachers may travel long distances to review proofs. Elders may have limited time and many obligations. The audit does not demand perfection under those conditions. It demands that compromises be named before they harden into print. A named compromise can be revisited in a second edition. An unnamed compromise teaches children that the printed form was always the only form.\n\nHistorical reading guides the coding at one further level. A proof page is treated as a primary source about governance. The question is not only what the page says. The question is who could change the page, who did change it and who could stop it. That reading follows the history of Indigenous schooling, where control over language and curriculum shifted slowly and unevenly [1][2]. It also follows teacher-led production history, where authorship expanded before final approval necessarily did [3].\n\nThree limits are declared before results are discussed. First, invented counts cannot estimate prevalence in real schools. Second, principal trap coding hides overlapping problems on the same page. Third, the comparison assumes the log is completed honestly and read before printing. A log filled after printing would be decoration. These limits do not weaken the teaching purpose. They define it. The composite shows how to count authority leaks once a real community decides to inspect its own proofs.\n\nReproducibility is deliberately simple. Every input count appears in the tables. Every percentage can be checked with division by 400 or 200. Every gain is a subtraction of two rates. No statistical model is needed, and none is claimed. The simplicity is a feature for a village school meeting, where a teacher may need to defend a delay to an official. A hand-checkable table travels better than a black box. It also lets students audit a classroom book as a history exercise, page by page."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is the size of the authority problem inside the invented composite. Of 400 proof-page records, 364 carry a material trap. That is 91 percent of the composite. Only 36 records, or 9 percent, show nothing material. The figure must not be read as a claim about real Brazilian schools. Its function is different. It shows how a proof stage can look routine while nearly every page contains one decision that deserves a name, a reason or a date.\n\nSilent spelling normalization is the largest category, with 84 records or 21 percent. The ranking is plausible as a teaching scenario because spelling changes are easy to disguise as technical cleanup. An editor sees two variants and chooses one for consistency. Consistency is a real value in a school book. Children benefit when a word keeps a stable shape across lessons. The trap is not consistency itself. The trap is consistency imposed without recording who had the right to impose it.\n\nOrthography research explains why that record matters. A chosen spelling balances pronunciation, morphology, transfer from Portuguese and visible identity [5]. Different balances serve different readers. Beginning readers may need transparent sound letter relations. Fluent readers may prefer stable word shapes. A community rebuilding speakers may accept Portuguese-like conventions to lower the entry cost. Another community may reject those conventions precisely because school once punished its language. The proof log preserves the reasoning so a later teacher does not mistake a compromise for a law of nature.\n\nCaption permission gaps form the second category, with 72 records or 18 percent. This category deserves more attention than it usually receives in textbook production. Captions often pass through layout after text review has ended. A designer shortens a caption to fit a box. The shortened caption may keep a personal name and drop the phrase that limited its use. A place name may remain while a seasonal restriction disappears. The page still looks informative. Its consent boundary has quietly moved.\n\nThe historical reason for strict caption discipline is not abstract privacy alone. Indigenous knowledge has often been extracted through photographs, maps and descriptions that later circulated without control. A school book produced for village children can travel far beyond the village. Copies reach officials, researchers, tourists and social media. Permission given for classroom use may not cover that wider circulation. The caption strip forces the distinction before print, when changing a name is still cheap.\n\nUnflagged gloss substitution accounts for 64 records, or 16 percent. Portuguese glosses help bilingual readers move between languages. They also risk teaching that every Indigenous concept has a Portuguese equivalent waiting beside it. Some terms name relations, obligations, seasons or beings that Portuguese can only approximate. An approximation flag protects both languages. It tells students that Portuguese is offering a bridge, not a replacement. It also invites the teacher to explain what the bridge cannot carry.\n\nBiliteracy theory predicts this risk. When Portuguese supplies headings, definitions and answers, it can dominate even a page filled with Indigenous words [4]. The gloss is a small framing device with large authority. Flagging approximation returns interpretive power to speakers of the Indigenous language. The flag can be brief. A symbol, a note or a phrase meaning close to can do the work. Brevity is not the enemy. Silence about approximation is the enemy.\n\nLate or undated elder corrections account for 56 records, or 14 percent. This category joins respect to calendar management. Inviting elder review means little if the review returns after files close. The failure may belong to transport, funding, printer scheduling or official deadlines. It rarely belongs to the elder. An audit that dates each correction can show where time was lost. That evidence helps a teacher negotiate a realistic schedule for the next book.\n\nThe point also protects elders from a subtle blame shift. When an uncorrected story is printed, readers may assume elders approved it. A dated log shows whether approval was given, refused or never reached. The distinction matters for trust inside the community. It also matters for historians who later use the book as evidence. A printed story without review dates is weaker evidence about community memory than its confident layout suggests.\n\nGeneric illustration mislabelling accounts for 48 records, or 12 percent. Images teach children what their world is supposed to look like. A generic forest, house, basket or fishing scene can contradict local practice while appearing attractive. The problem grows when a caption names the generic scene as a specific village activity. Children then meet a false mirror. They may learn to see their own practice as a deviation from the book.\n\nMaterial design guidance supports treating illustration as content, not filler [8]. Local users should be able to justify why an image belongs, who made it and what it claims. An outside illustration can still serve when local art is unavailable. The caption should then say that the image is illustrative rather than documentary. That single distinction prevents decoration from impersonating evidence. It also creates a future task list for local artists and photographers.\n\nDiacritic loss accounts for 40 records, or 10 percent. A missing mark may look minor to a reader trained in Portuguese. In the Indigenous language, that mark may distinguish words, vowel length, nasalization or tone related contrasts. Font conversion can strip the mark without any human decision. The proof then differs from the manuscript while appearing clean. Checking diacritics is therefore a technical task with linguistic and historical weight.\n\nThe Xikrín and Mundurukú cases show why such marks cannot be treated as ornament. Writing system construction involved reflection on sounds and graphic representation for literacy [9]. Language planning for Mundurukú confronted existing orthographic problems and revitalization needs [10]. In both settings, graphic choices carried consequences for learning and identity. A proof audit that counts diacritic loss beside spelling normalization respects that work. It refuses to let software defaults overrule community decisions.\n\nThe clean category contains 36 records, or 9 percent. Those records matter because they show the audit is not designed to fail every page. A clean page has traceable spelling, checked captions, honest glosses and dated corrections. Such pages can serve as models during teacher training. They also give printers a concrete standard. Instead of debating participation in general, a team can point to a page where participation survived into proof form.\n\nThe second table compares proof handling without and with the decision log. Correct identification of spelling authority rises from 62 of 200, or 31 percent, to 168 of 200, or 84 percent. The gain is 53 percentage points. Inside the invented scenario, the log works because it forces a name and a reason at the moment of choice. Later readers no longer need to guess whether a variant was community decision, teacher preference or editor cleanup.\n\nCaption permission checking rises from 74 of 200, or 37 percent, to 176 of 200, or 88 percent. The gain is 51 percentage points. The permission strip succeeds by making silence visible. A blank strip beside a named photograph is an obvious unfinished task. Without the strip, the same silence hides inside a finished looking layout. Visibility is the mechanism. The audit does not create consent. It prevents unexamined publication from masquerading as consent.\n\nGloss approximation flagging rises from 58 of 200, or 29 percent, to 164 of 200, or 82 percent. The gain is 53 percentage points. This improvement protects conceptual honesty. Students learn that translation can be partial without being useless. Teachers gain a prompt for oral explanation, where elders and fluent speakers can expand what print compresses. Portuguese remains present as a partner language. It stops acting as the final dictionary of Indigenous meaning.\n\nTimely traced elder correction rises from 66 of 200, or 33 percent, to 172 of 200, or 86 percent. The gain is 53 percentage points. Dates change behaviour because they expose impossible schedules early. If elder review needs three weeks and printing closes in one, the conflict appears before promises are made. A team can then delay printing, reduce pages, print a first part or record that review is pending. Each option is better than silently printing the unreviewed version as approved.\n\nThese gains are invented, and the article does not disguise that fact. Their value lies in showing what a real audit should measure. A community adopting the method would replace the composite counts with its own proof records. The categories could be renamed in the local language. The permission strip could follow local protocols for names, images and restricted knowledge. The log could be paper, spreadsheet or notebook margin. Form matters less than timing. The record must exist before print, not after complaint.\n\nComparative language policy research warns that visibility can also create new pressures. Shulist showed how official status and public signage for Indigenous languages in an Amazonian city involved contested ideologies and uneven implementation [11]. A bilingual book entering public circulation faces similar contests. Visibility can valorize a language. It can also freeze one variety as the public standard. The decision log helps by showing that the standard was chosen for a purpose and can be revisited.\n\nDocumentation projects offer a related lesson. Ikpeng language documentation contributed lexical resources, grammar work, narrative publication and teacher training for school use [12]. Such products strengthen a language when they return to community institutions. Their value depends on access, training and control, not only on scholarly quality. A proof audit extends that lesson to the last metre of production. Even a well documented language can lose authority in a badly governed proof.\n\nScarcity of bilingual manuals makes the audit more urgent, not less. Recent research on Guarani and Kaingang school contexts found absence of specific bilingual manuals and weak financing for production and distribution [13]. When books are rare, each book carries unusual weight. Errors and silent decisions remain in classrooms for years. A small community cannot easily replace a flawed print run. Prevention at proof stage is cheaper than correction after distribution.\n\nHistory teaching can use the audit directly. Students can inspect a bilingual page and ask four questions. Who decided this spelling? Does the Portuguese gloss claim too much? May this caption name these people and this place? When did correction return, and who approved the final form? Those questions teach source criticism with a source students can touch. They also teach that Indigenous history is not only past events. It includes present decisions about language, memory and authority.\n\nThe argument should not be mistaken for suspicion of every editor, printer or official. Many outside collaborators work carefully and respectfully. The audit protects them as well. A signed decision log shows where their technical advice ended and community choice began. A permission strip shows that a caption was checked rather than assumed. Dates show whether a delay came from review, transport or funding. Clear records reduce blame and make collaboration easier to renew.\n\nNor should the audit become a bureaucratic burden that stops books from existing. A perfect log attached to an unpublished manuscript helps no child. The standard proposed here is minimal. Record contested spellings, caption permission, gloss approximation and correction dates. Leave uncontested pages alone. Use short codes where writing time is scarce. The aim is a proof that can be defended, not a archive that consumes the school term.\n\nThe deepest result is conceptual. Participation is often measured at the beginning of a project, through meetings, workshops and author lists. The proof audit measures participation at the end, where print becomes durable. That shift matters for Indigenous education history. Colonial schooling also invited Indigenous presence while retaining outside control. A bilingual book can repeat that pattern with better intentions. Checking the proof is how intention becomes governance."
+    },
+    {
+      "title": "Conclusion",
+      "text": "A changed letter on a proof page can carry a long history. It can recall missionary classrooms, assimilation policy and books designed far from the village. It can also record a community decision made for clear reasons. The difference lies in evidence. Without a decision log, readers cannot tell imposition from choice. With a log, spelling becomes accountable history.\n\nThe invented composite coded 400 proof-page records and found 364 with a material trap. Silent normalization led the categories, followed by caption permission gaps and unflagged gloss substitution. Those counts are teaching numbers, not field measurements. Their purpose is to make authority leaks countable before a real community counts its own. The comparison showed large invented gains when a decision log and caption strip accompanied the proof. Real gains would need local records, local categories and honest timing.\n\nThe contribution of this study is the orthography proof audit itself. It separates spelling authority, gloss approximation, caption permission and correction timing into four checkable lines. This new approach treats the proof page as a primary source about governance. It asks who could change the page, who did change it and who could stop it. Those questions belong in history education as much as in publishing.\n\nFor classroom use, the audit aligns with studying Indigenous peoples, cultural rights and citizenship through sources close to students [14]. A bilingual textbook becomes both reading material and historical evidence. Students learn to respect the language on the page and to interrogate the process that placed it there. Respect and interrogation are partners. Neither requires treating print as sacred.\n\nThe final recommendation is modest and firm. No contested spelling should change silently. No caption should name people or places without a permission state. No Portuguese gloss should replace an Indigenous concept without an approximation flag. No elder correction should be called incorporated unless dates prove it returned before print. A village school that keeps those four rules protects more than a book. It protects the right of speakers to govern how their language enters history.\nThree practical consequences follow for the next proof that reaches a village school. First, the teacher should mark contested forms before the file leaves the community. A short list of disputed words, with the chosen form beside each one, prevents later cleanup from reopening settled questions. Second, captions should be reviewed with the same people who review stories. Image permission is not a design task to finish after approval. Third, the print deadline should be negotiated around elder review, not announced after it. A deadline that makes review impossible is a governance decision, and it should be named as one.\n\nA second edition should begin from the decision log rather than from memory. Teachers change, elders pass away and printers replace staff. The log preserves why a spelling was chosen, which captions were restricted and which glosses were only approximations. New speakers can then revise decisions knowingly instead of inheriting them as anonymous rules. That continuity is historical method applied to a living language. It treats community judgement as a source worth citing, dating and preserving.\n\nThe audit also leaves room for disagreement to remain visible. Two spellings may both appear, each marked for a different village, family or register. A caption may withhold a name while still teaching the geography around it. A gloss may admit partial meaning and invite oral expansion in class. Such visible limits are not defects in a bilingual book. They are signs that the book knows where its authority ends. Children who see those limits learn intellectual honesty in two languages at once. That honesty also gives future historians a cleaner record. They will see not only what a community taught its children, but how the community decided what could be printed, named, translated and corrected. The proof page, kept with its log, becomes evidence of self government in the ordinary work of making a school book for the next generation of readers and speakers."
+    }
+  ],
+  "slug": "indigenous-bilingual-textbook-orthography-proof-correction-caption-permission-audit-history",
+  "tables": [
+    {
+      "caption": "Invented teaching composite of 400 proof-page records by principal authority trap.",
+      "rows": [
+        [
+          "Principal trap",
+          "Records",
+          "Share of 400"
+        ],
+        [
+          "Spelling variant silently normalized",
+          "84",
+          "21 percent"
+        ],
+        [
+          "Caption naming without permission note",
+          "72",
+          "18 percent"
+        ],
+        [
+          "Portuguese gloss without approximation flag",
+          "64",
+          "16 percent"
+        ],
+        [
+          "Elder correction late or undated",
+          "56",
+          "14 percent"
+        ],
+        [
+          "Generic illustration mislabelled as local practice",
+          "48",
+          "12 percent"
+        ],
+        [
+          "Diacritic dropped in font or proof export",
+          "40",
+          "10 percent"
+        ],
+        [
+          "Nothing material",
+          "36",
+          "9 percent"
+        ],
+        [
+          "Any material trap",
+          "364",
+          "91 percent"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; no real village, school, teacher, elder or printer is described."
+    },
+    {
+      "caption": "Invented teaching composite by proof handling without a decision log against proof handling with a log and caption strip.",
+      "rows": [
+        [
+          "Group",
+          "Cases",
+          "Rate"
+        ],
+        [
+          "No log spelling authority identified",
+          "62 of 200",
+          "31 percent"
+        ],
+        [
+          "Log spelling authority identified",
+          "168 of 200",
+          "84 percent"
+        ],
+        [
+          "No log caption permission checked",
+          "74 of 200",
+          "37 percent"
+        ],
+        [
+          "Log caption permission checked",
+          "176 of 200",
+          "88 percent"
+        ],
+        [
+          "No log gloss approximation flagged",
+          "58 of 200",
+          "29 percent"
+        ],
+        [
+          "Log gloss approximation flagged",
+          "164 of 200",
+          "82 percent"
+        ],
+        [
+          "No log elder correction traced timely",
+          "66 of 200",
+          "33 percent"
+        ],
+        [
+          "Log elder correction traced timely",
+          "172 of 200",
+          "86 percent"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; counts are inputs for hand checking, not field data."
+    }
+  ],
+  "title": "Who Decides the Spelling? An Indigenous Bilingual Textbook, Orthography Proofs, Captions and Permission in the Village School"
+}
