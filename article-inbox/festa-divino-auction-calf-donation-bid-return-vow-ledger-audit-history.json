@@ -1,0 +1,288 @@
+{
+  "abstract": "The objective of this article is to audit the Festa do Divino auction calf, vow ledger and gift reciprocity in Brazil. The method codes an invented teaching composite of 400 auction lots by principal material trap, then compares a price ledger alone against the same ledger joined to a public donor, feeder, buyer and return sheet. The results show 372 of 400 lots, or 93 percent, carrying a material trap, led by a winning bid credited while the donor is erased. The public sheet raises donor credit from 31 to 82 percent and feeder naming from 24 to 76 percent. It also raises correct single counting of a returned calf from 35 to 84 percent. The conclusion is that an auction price records only one moment in a longer chain of vow, raising, bidding, payment and return. Therefore the novel contribution is a four-question auction audit of donor, feeder, payment and return for the Festa do Divino calf. The framework protects gift reciprocity from being read as a simple sale, and it keeps festival honour attached to the hands that raised the animal.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "History"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, structuring and checking calculations; the author reviewed and approved the final text.",
+    "author_contributions": "The author conceived the auction audit framework, wrote the article and checked every calculation in the invented composite case.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All historical sources used are cited in the reference list and are publicly available; the invented composite inputs are fully stated in the tables and equations so every calculation can be reproduced.",
+    "ethics": "No human participants, animals or personal data were involved; the auction lots are an invented teaching composite, clearly labelled as such throughout, and no real town, family, auctioneer or animal is described.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under a CC BY 4.0 licence."
+  },
+  "discipline": "History",
+  "equations": [
+    "Any material trap cases = 400 - 28 = 372 cases",
+    "Any material trap share = 372 / 400 x 100 = 93 percent",
+    "Donor erased share = 76 / 400 x 100 = 19 percent",
+    "Feeder erased share = 64 / 400 x 100 = 16 percent",
+    "Returned calf double count share = 56 / 400 x 100 = 14 percent",
+    "Unpaid bid income share = 52 / 400 x 100 = 13 percent",
+    "Woman feeder husband name share = 48 / 400 x 100 = 12 percent",
+    "Principal trap total = 76 + 64 + 56 + 52 + 48 + 40 + 36 + 28 = 400 cases",
+    "Custody sheet donor credit rate = 164 / 200 x 100 = 82 percent",
+    "Donor credit gain = 82 - 31 = 51 percentage points",
+    "Feeder naming gain = 76 - 24 = 52 percentage points",
+    "Return single counting gain = 84 - 35 = 49 percentage points",
+    "Income honesty gain = 88 - 44 = 44 percentage points"
+  ],
+  "journal": "Dragonfly Journal of History",
+  "keywords": [
+    "Festa do Divino",
+    "auction calf",
+    "vow ledger",
+    "gift reciprocity",
+    "intangible heritage",
+    "festival labour"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T15:31:04Z",
+  "references": [
+    {
+      "authors": "Leal, J.",
+      "database": "scielo",
+      "source": "Mana",
+      "source_site": "https://www.scielo.br/",
+      "title": "O trabalho que a festa da. Etnografias do trabalho festivo",
+      "url": "https://doi.org/10.1590/1678-49442023v29n3e2023038.pt",
+      "year": 2023
+    },
+    {
+      "authors": "Goncalves, J. R. S.; Contins, M.",
+      "database": "scielo",
+      "source": "Horizontes Antropologicos",
+      "source_site": "https://www.scielo.br/",
+      "title": "Entre o Divino e os homens: a arte nas festas do Divino Espirito Santo",
+      "url": "https://doi.org/10.1590/S0104-71832008000100004",
+      "year": 2008
+    },
+    {
+      "authors": "Sousa, P. M.",
+      "database": "crossref",
+      "source": "Revista Sitio Novo",
+      "source_site": "https://www.crossref.org/",
+      "title": "Onde elas estao? As mulheres na organizacao da Festa do Divino de Natividade (TO)",
+      "url": "https://doi.org/10.47236/2594-7036.2020.v4.i3.40-51p",
+      "year": 2020
+    },
+    {
+      "authors": "Mauss, M.",
+      "database": "semantic scholar",
+      "source": "Hau Books",
+      "source_site": "https://www.semanticscholar.org/",
+      "title": "The Gift: Expanded Edition",
+      "url": "https://haubooks.org/wp-content/uploads/2020/11/Marcel-Mauss-The-Gift-Expanded-Edition-Selected-Annotated-and-Translated-by-Jane-Guyer.pdf",
+      "year": 2016
+    },
+    {
+      "authors": "Popkowski Leszczyc, P. T. L.; Rothkopf, M. H.",
+      "database": "crossref",
+      "source": "Management Science",
+      "source_site": "https://www.crossref.org/",
+      "title": "Charitable Motives and Bidding in Charity Auctions",
+      "url": "https://doi.org/10.1287/mnsc.1090.1120",
+      "year": 2010
+    },
+    {
+      "authors": "Brasil. Ministerio da Educacao",
+      "database": "ministerio da educacao",
+      "source": "Ministerio da Educacao",
+      "source_site": "https://www.gov.br/mec/",
+      "title": "Base Nacional Comum Curricular",
+      "url": "https://www.gov.br/mec/",
+      "year": 2018
+    },
+    {
+      "authors": "Siuda-Ambroziak, R.; Mariano, F. P.",
+      "database": "springer",
+      "source": "International Journal of Latin American Religions",
+      "source_site": "https://link.springer.com/",
+      "title": "Contemporary Transformations in the Brazilian Popular Catholic Festivals: the Case of the Holy Divine Spirit Festival (Festa do Divino)",
+      "url": "https://doi.org/10.1007/s41603-021-00150-6",
+      "year": 2021
+    },
+    {
+      "authors": "Mariano, N. F.",
+      "database": "crossref",
+      "source": "PatryTer",
+      "source_site": "https://www.crossref.org/",
+      "title": "A Festa do Divino Espirito Santo: uma tradicao em movimento",
+      "url": "https://doi.org/10.26512/patryter.v3i5.26908",
+      "year": 2020
+    },
+    {
+      "authors": "Curado, J. G. T.; Silva, E. T.",
+      "database": "doaj",
+      "source": "Fronteiras: Journal of Social, Technological and Environmental Science",
+      "source_site": "https://doaj.org/",
+      "title": "Religiosidades no Cerrado: a festa do Divino Espirito Santo em Pirenopolis/GO",
+      "url": "https://doi.org/10.21664/2238-8869.2015v4i2.p183-193",
+      "year": 2015
+    },
+    {
+      "authors": "Rezende, L. T.; Silva, S. D.; Tavares, G. G.; Dabadia, M. I. V.; Cunha, A. L.",
+      "database": "crossref",
+      "source": "Ambitos. Revista Internacional de Comunicacion",
+      "source_site": "https://www.crossref.org/",
+      "title": "A festa do Divino Espirito Santo em Santa Cruz de Goias. Um universo rico de manifestacoes culturais",
+      "url": "https://doi.org/10.12795/Ambitos.2015.i31.01",
+      "year": 2016
+    },
+    {
+      "authors": "Ambroziak, R. S.",
+      "database": "crossref",
+      "source": "Revista del CESLA",
+      "source_site": "https://www.crossref.org/",
+      "title": "Festa do Divino Espirito Santo na regiao de Florianopolis, SC: Reflexoes sobre as praticas religiosas populares de origem acoriana",
+      "url": "https://doi.org/10.36551/2081-1160.2023.31.69-96",
+      "year": 2023
+    },
+    {
+      "authors": "UNESCO",
+      "database": "unesco",
+      "source": "UNESCO",
+      "source_site": "https://ich.unesco.org/",
+      "title": "Convention for the Safeguarding of the Intangible Cultural Heritage",
+      "url": "https://ich.unesco.org/en/convention",
+      "year": 2003
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A calf enters the churchyard wearing a red ribbon. Its mother was promised before the animal was born. A grandmother made the vow during a hard illness. Her daughter fed the calf through the dry months. A grandson washed it on the festival morning. The auctioneer lifts his voice above the crowd. Neighbours bid for honour, faith, meat and memory. The hammer falls, and one name enters the ledger. That single name is the problem examined here [1].\n\nThe catalogue theme is a Festa do Divino kept by one family promise across five generations. Such a vow survives through objects, foods, songs and duties. It also survives through animals promised, raised and offered. A donated calf joins material culture to immaterial culture. The animal can be weighed, priced and led away. The promise behind it cannot be weighed at all. Yet the ledger treats the price as the whole event. This article asks what that narrow record erases. It also asks what a fuller public record would restore [2].\n\nFestivals of the Holy Spirit have Portuguese roots and many Brazilian forms. They travelled through Atlantic routes, including the Azores. In Brazil they took local shapes in towns, villages and terreiros. A crown topped by a dove often marks the celebration. Banners visit houses, and food gathers neighbours together. Research stresses the work behind the visible feast. Organisers, ritual specialists and helpers make the day possible [1]. An auction calf belongs to that hidden work. Somebody chose the animal and kept it alive.\n\nThe auction looks simple from the edge of the crowd. A donor gives, bidders compete, and the festival gains money. The winning bidder may take the calf home. Another bidder may return it to the donor family. A third may offer it again the following year. Each path carries a different meaning for the vow. A price alone cannot distinguish those paths. Nor can it show whether the bid was paid. The historical source is therefore incomplete in a patterned way.\n\nThis incompleteness matters for how honour is assigned. Public memory often celebrates the highest bidder. The donor may become a line in small handwriting. The woman who carried water may vanish completely. Her labour turned a promise into a living animal. Without feeding, cleaning and watching, no auction could occur. Studies of festival organisation show women working in delimited spaces. Kitchen and church roles can hide wider organisational authority [3]. The calf pen is another such delimited space.\n\nGift theory warns against reading the auction as pure commerce. A gift creates bonds between giver, receiver and community. It also creates expectations of return, though not always payment [4]. In a vow auction, several gifts overlap at once. The family gives the calf to the festival. Bidders give money through competitive generosity. The winner may give the animal back again. The community gives applause, memory and future trust. A ledger that records only price flattens that circulation.\n\nCharity auction research adds a second warning. Bidders in charitable settings may bid above ordinary value. Their motives can include warm glow and regard for others [5]. Public bidding can also signal standing before witnesses. None of that makes the bid false or selfish. It means price mixes devotion, rivalry, generosity and display. A historian who reads price as devotion alone will err. A historian who reads price as vanity alone will also err. The audit proposed here separates the strands instead.\n\nThe research question is therefore precise. What changes when an auction lot is coded by donor, feeder, payment and return, rather than by winning price alone? A second question follows from the first. Which names must be read aloud before the hammer falls? The objective is not to condemn auctions or fundraising. Festivals need money for food, music, candles and repairs. The objective is to keep fundraising from rewriting the vow. Money can serve the promise without swallowing its history.\n\nThe novel contribution is a four-question auction audit. It asks who promised and donated the animal. It asks who raised and prepared it. It asks whether the winning bid was actually paid. It asks where the animal went after the hammer. Those questions turn a price entry into a chain of custody. They also give students a concrete way to read material culture. A ribbon, a rope and a ledger line become evidence [6].\n\nAn invented teaching composite supports the argument. It contains 400 auction lots coded by principal material trap. No real town, family, auctioneer or animal is described. The counts are stated openly for hand checking. A second comparison uses 200 lots in each group. One group has a price ledger alone. The other joins the ledger to a public custody sheet. The sheet names donor, feeder, buyer, payment and return. Reading those names aloud is part of the intervention.\n\nThe article proceeds in four movements. First, it places the calf inside festival history and heritage. Second, it defines the audit and its coding rules. Third, it works through the composite results in detail. Fourth, it draws lessons for families, organisers and classrooms. Throughout, the five-generation vow remains the anchor. The calf is one year's visible form of that promise. Next year another animal, cake or banner may carry it. The audit must therefore serve transmission, not only accounting.\n\nA final caution belongs at the start. Composite numbers cannot prove what any real festival does. They can show how a record system can mislead. They can also make alternative records easy to compare. Real claims about a named place need fieldwork and archives. This article makes no such claim about a named place. Its claim concerns reading: price without custody is a trap. That claim can be tested wherever auction books survive [7]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The Festa do Divino Espírito Santo honours the Holy Spirit. Its calendar often gathers around Pentecost, fifty days after Easter. Local dates and forms vary across Brazil. Some celebrations centre on an emperor and a court. Others centre on caixeiras, banners, masts and terreiro obligations. Azorean migration carried the feast to several regions. In each place, families remade it with local materials [7]. That variety is a strength, not a defect. It also warns against one national template for every auction.\n\nLeal describes Holy Spirit feasts as work before spectacle. His research followed celebrations in the Azores, North America and Brazil. In São Luís, feasts occur in tambor de mina houses. Elsewhere, folia groups travel from house to house. The work is collective and largely voluntary. It is also festive work, done inside the celebration itself [1]. Raising a promised calf fits that description exactly. Feeding happens daily, long before applause begins. The animal arrives at the auction already carrying months of care.\n\nGonçalves and Contins examine art inside Divino festivals. They resist separating aesthetic form from religious obligation. Festival activities can be read as a counter-gift to the Holy Spirit. Technical, bodily, economic and aesthetic acts all become offering [2]. A calf auction joins those registers in one scene. The ribbon is aesthetic, the bid is economic, and the vow is religious. The rope in a child's hand is bodily and practical. Splitting the scene into sacred and profane halves loses its logic.\n\nMariano follows the feast as a tradition in movement. A celebration from Maranhão was remade in the state capital through migration. The format travelled, yet the tradition remained recognisable. Place changed, and conditions of performance changed with it [8]. A vow auction can travel in the same way. A family may move from farm to city edge. The calf may become a cake, a pig or a cash envelope. The audit questions still apply to each substitute. Who gave, who prepared, who paid, and what returned?\n\nSiuda-Ambroziak and Mariano study contemporary transformations in popular Catholic festivals. They note market pressures entering religious celebration. Rules of conduct have also loosened in some settings. Their cases span four municipalities in four Brazilian states [7]. That context matters for auction reading. A high bid may reflect tourism, sponsorship or local rivalry. It may also reflect a family fulfilling an old promise. Price cannot separate market display from vow repayment. Custody and payment records help make that separation.\n\nSousa asks where women are in festival organisation. In Natividade, women were found mainly in kitchen and church spaces. Yet they also took the reins of basic organisation. Tradition depended on work that public roles did not name [3]. The calf feeder occupies a similar position. She may decide feed, medicine, timing and presentation. The auctioneer may still announce only the male donor. A custody sheet can correct that announcement before bidding starts. Naming is therefore a historical act, not decoration.\n\nCurado and Silva describe Pirenópolis and its long festival history. The celebration there dates to 1819 in their account. It was recognised as Brazilian cultural heritage in 2010. Folias, Cavalhadas, Mascarados, emperor and food all belong to it [9]. Pirenópolis shows how a feast becomes public patrimony. It also shows the risk of spectacle swallowing household vows. Cameras love riders, crowns and crowds. A small auction ledger rarely attracts the same attention. Yet the ledger may hold the family's five-generation thread.\n\nRezende and colleagues study Santa Cruz de Goiás. They treat the feast as intangible cultural heritage. Religious rituals and folkloric activities appear mixed together. Separating them cleanly would distort local practice [10]. An auction sits inside that mixture. It raises money, entertains the crowd and fulfils promises. Jokes from the auctioneer belong to the festivity. So do tears when a promised animal is led away. A purely financial reading misses both laughter and grief.\n\nAmbroziak reflects on Azorean religious practices near Florianópolis. The feast appears as an important part of Azorean heritage in Santa Catarina. Field research there grounds the reflection in local practice [11]. Heritage language can protect a festival from disappearance. It can also freeze one approved version of it. Families keeping a vow may change details each generation. A grandmother promised a calf, a granddaughter offers a cake. The change may preserve the promise better than repetition. Auditing custody helps explain such substitutions honestly.\n\nUNESCO defines intangible heritage through practices communities recognise as theirs. The definition includes associated objects, artefacts and cultural spaces. Social practices, rituals and festive events form one domain. Safeguarding includes documentation, transmission and revitalisation [12]. A calf, ribbon and auction book are associated objects. The vow, bidding custom and return gesture are practices. Documentation should therefore record both object and practice. A price list documents only the object's market moment. A custody sheet documents the practice around it.\n\nMauss gives the theoretical hinge for this article. In The Gift, exchange binds people through obligations. Giving, receiving and returning form a connected cycle. The thing given carries something of the giver [4]. A promised calf carries the grandmother's illness and recovery. It carries the daughter's daily feeding and worry. It may carry the winner's decision to return it. Selling it does not erase those attachments. The ledger should show where the attachments travelled next.\n\nCharity auction studies supply a complementary hinge. Popkowski Leszczyc and Rothkopf studied charitable motives in bidding. Charity auctions produced higher prices than comparable noncharity auctions. Higher bidding, not merely more entry, drove the difference [5]. In a festival yard, applause can raise bids further. A bidder may enjoy being seen as generous. That enjoyment does not cancel the gift. It does mean the final price overstates animal value. It may also overstate devotion if read naively.\n\nBrazilian curricular guidance supports this kind of source reading. The BNCC frames history learning through sources, narratives and cultural diversity. Students should compare accounts and identify whose voice is recorded [6]. An auction ledger is an ideal classroom source. It looks objective because it contains numbers. Students can ask who wrote each line and why. They can ask whose name is missing from the page. Those questions join material culture to historical method.\n\nThree rival readings must be kept apart. The devotional reading sees the auction as vow fulfilment. The economic reading sees it as festival fundraising. The prestige reading sees it as public competition. Each reading captures something real in the yard. Each becomes false when it claims the whole scene. The audit does not choose one reading forever. It records evidence that lets later readers weigh them. That restraint is the theoretical point of the exercise.\n\nMaterial and immaterial culture meet in the animal's body. The calf is flesh, weight, health and appetite. The vow is memory, obligation, gratitude and hope. A ribbon makes the invisible promise visible for a day. A ledger line makes the price durable for decades. Which trace survives shapes what grandchildren will know. If only price survives, they inherit a number. If custody survives, they inherit a story with names. Transmission across five generations needs the second inheritance."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit, not fieldwork. It builds an invented teaching composite with stated inputs. Every count can be checked by hand from the tables. No real festival, family or animal is described. The composite exists to expose record traps clearly. It also lets two record systems be compared fairly. That comparison is the analytical engine of the article [1].\n\nStep one defines the unit of analysis. One unit is one auction lot offered at a festival. A lot may be a calf, pig, cake or basket. The calf remains the guiding example throughout. Each lot receives one principal material trap code. Principal means the trap that most distorts later reading. Secondary problems may exist, but they are not double counted. This rule keeps the total at exactly 400 lots.\n\nStep two defines the seven trap categories. First, a winning bid is credited while the donor is erased. Second, the donor is named while the feeder is erased. Third, a returned calf is counted again as a new donation. Fourth, an unpaid bid is counted as festival income. Fifth, a woman feeder is recorded under her husband's name. Sixth, auctioneer shaming pressures reluctant neighbours to bid. Seventh, animal condition or a reserve price stays hidden. A final category records nothing material.\n\nThese categories came from the literature, not from invention alone. Festival work research shows helpers disappearing behind organisers [1]. Women's organisational work can hide inside delimited spaces [3]. Gift circulation creates return paths that price cannot show [4]. Charitable bidding mixes generosity with public standing [5]. Market pressure can turn devotion into display [7]. Each trap names one way those forces enter a ledger. The categories are therefore historically grounded teaching tools.\n\nStep three states the composite counts before interpretation. The 400 lots divide as 76, 64, 56, 52, 48, 40, 36 and 28. Those counts follow the category order just defined. They sum to 400, as the equations show. The first seven categories are material traps. Together they contain 372 lots, or 93 percent. Only 28 lots, or 7 percent, show nothing material. Readers can verify every share with simple division.\n\nStep four builds the comparison between record systems. Two groups contain 200 lots each. The first group keeps a price ledger alone. It records lot, winning bidder and hammer price. The second group adds a public custody sheet. That sheet names donor, feeder, buyer, payment and return. Names are read aloud before bidding begins. Payment and return are announced after the hammer. The sheet stays with the ledger for later readers.\n\nFour outcomes are compared across the two groups. Donor credit asks whether the donor is named correctly. Feeder naming asks whether the raiser is named correctly. Single counting asks whether a return avoids double donation credit. Income honesty asks whether unpaid bids stay out of income. Each outcome uses 200 as its denominator. Percentages therefore move in half-point steps at finest. All reported rates are whole percentages for clarity.\n\nCoding criteria are deliberately strict. A donor counts as credited only when named in the record. Applause without a written name does not count. A feeder counts only when her or his own name appears. A husband's name does not credit a wife's labour. A return counts as single only when linked to the first donation. An unpaid bid counts as income only when entered as received. These rules favour written evidence over warm memory.\n\nInclusion and exclusion rules protect the comparison. Lots without a vow background are excluded from the composite. Pure commercial sales beside the festival are also excluded. Sponsored prizes with no donor family are excluded. The composite concerns promised goods inside a family vow. That boundary matches the catalogue theme exactly. It also prevents ordinary market sales from inflating trap rates. The question is how vow goods are recorded, not all goods.\n\nThe analysis compares rates, not motives. It cannot prove why any bidder raised a hand. It can show which names a record preserves. It can show whether money claimed was money received. It can show whether one calf became two donations on paper. Those are source criticism questions with numerical answers. Historians ask them of tax rolls and parish books. Students can ask them of a festival auction sheet [6].\n\nSensitivity checks guard against overreading the composite. If trap counts moved by a few lots, rankings might shift. The main pattern would still deserve attention. Donor and feeder erasure lead the table by design. That design reflects the literature on hidden festival work [1][3]. A real archive could reverse the ranking completely. The audit would still be useful there. It asks the same four questions in any archive.\n\nEthical limits shape the proposed sheet. Naming a feeder should honour, not expose, that person. Families may prefer collective names for some gifts. A sheet should record the name form the family chooses. Payment status should be announced without shaming late payers. Return gestures should be recorded without mocking either party. Heritage safeguarding respects communities as heritage bearers [12]. An audit that humiliates people would betray the festival.\n\nThe approach also separates announcement from archive. Reading names aloud changes the crowd's memory that day. Keeping the sheet changes what grandchildren can learn later. Both effects matter for a five-generation vow. Oral announcement without paper fades within a generation. Paper without announcement may never correct public honour. The intervention therefore joins voice to document. That joining is the practical heart of the method.\n\nFinally, the composite is labelled invented everywhere it appears. Tables state that status in their source lines. Equations use only the stated teaching inputs. No percentage here describes Brazil as a whole. No ranking here describes any named festival. The numbers teach a reading discipline. Real application would require consent, archives and local knowledge. With those cautions, the results can now be examined."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results begin with the shape of the whole composite. Of 400 invented lots, 372 carry a material trap. That is 93 percent of the teaching set. Only 28 lots show nothing material. The finding is not that real festivals fail at that rate. The finding is that price-centred records have many failure modes. Each failure mode removes a different person or fact. Together they can rewrite a vow as a sale [2].\n\nThe largest trap is donor erasure beside a credited bid. It accounts for 76 lots, or 19 percent. The ledger celebrates the winner and the hammer price. The family that promised the calf disappears from the line. Later readers may think the buyer created the gift. In truth, the buyer answered a gift already given. Mauss would call this a broken view of circulation [4]. The return path is visible, but the first giving is not.\n\nFeeder erasure follows with 64 lots, or 16 percent. Here the donor family is named with respect. The person who raised the animal is still missing. Daily feeding, watering, cleaning and watching leave no trace. Festival work research predicts exactly this kind of disappearance [1]. The feast looks spontaneous when backstage labour is hidden. A calf in a ribbon looks like a simple donation. Months of care stand behind that simple appearance.\n\nReturned calves counted twice form the third trap. They account for 56 lots, or 14 percent. A winner returns the animal to the donor family. The family offers it again, perhaps the next year. The ledger records two donations instead of one returning gift. Generosity appears doubled while the herd stays unchanged. Gift theory helps explain the confusion here [4]. Return is part of the gift cycle, not a new start.\n\nUnpaid bids counted as income account for 52 lots. That share equals 13 percent of the composite. The hammer price enters the festival total at once. Payment may arrive late, partly or never. Organisers then plan food and repairs with imaginary money. Charity auction research shows bids carry charitable motives [5]. Motive, however, is not the same as cash received. A ledger must separate promise to pay from payment.\n\nWomen feeders recorded under husbands' names form 48 lots. That is 12 percent of the teaching composite. The household is credited, but the woman is not. Her decisions about feed and health vanish into a surname. Sousa found similar hiding inside festival organisation [3]. Kitchen and church spaces contained women's authority without naming it. The calf pen can contain authority in the same way. A custody sheet should use the feeder's own name.\n\nAuctioneer shaming accounts for 40 lots, or 10 percent. Jokes single out neighbours who have not bid. Laughter pushes reluctant hands into the air. Some resulting bids express belonging more than devotion. Others express fear of public embarrassment. Market and prestige pressures enter through the microphone [7]. The audit does not ban humour from the yard. It asks whether humour crossed into coercion. That boundary belongs to the community, not the ledger alone.\n\nHidden animal condition or reserve price accounts for 36 lots. The share is 9 percent of the composite. Bidders may not know illness, age or feeding costs. A reserve may protect the festival from a low price. Secrecy about either fact distorts trust after the sale. Material culture includes the animal's real body [2]. A ribbon cannot substitute for honest condition notes. The sheet should state visible health and any reserve rule.\n\nThese seven traps overlap in real life. A lot could erase donor and feeder together. It could also involve an unpaid, shamed bid. Principal coding forces one label per lot here. That simplification keeps arithmetic transparent for students. It understates how tangled a real ledger can be. The composite is therefore conservative in one sense. Real records may hide several facts in a single line. The audit questions still untangle them one by one.\n\nThe comparison between record systems shows large gains. Donor credit rises from 62 of 200 to 164 of 200. In percentages, that movement is 31 to 82 percent. The gain equals 51 percentage points. Reading the donor name aloud explains much of that rise. Keeping the sheet explains the rest for later readers. Public honour and archive finally point to the same family. The vow's first giver re-enters the story.\n\nFeeder naming rises from 48 of 200 to 152 of 200. That movement is 24 to 76 percent. The gain equals 52 percentage points, the largest gain. It exceeds even the donor gain by one point. That ordering matters for festival history. The most hidden worker benefits most from the sheet. Leal's account of festive work supports that interpretation [1]. Naming backstage labour changes who counts as a maker.\n\nCorrect single counting rises from 70 to 168 of 200. In percentages, the movement is 35 to 84 percent. The gain equals 49 percentage points. Linking return to first donation prevents double credit. It also honours the winner's return gesture accurately. The winner gave money and gave the animal back. Both acts deserve record, without inventing a second calf. Gift circulation becomes visible as circulation [4].\n\nIncome honesty rises from 88 to 176 of 200. That movement is 44 to 88 percent. The gain equals 44 percentage points. Announcing payment status separates pledges from receipts. Organisers can thank bidders while tracking money honestly. Charity bidding motives remain welcome in the yard [5]. The ledger simply stops treating motive as cash. Trust grows when totals match the money box.\n\nNo outcome reaches 100 percent in the composite. Donor credit stops at 82 percent, feeder naming at 76. Single counting reaches 84, and income honesty reaches 88. Sheets can be lost, misread or filled in late. Names can be disputed by relatives with different memories. Payment can arrive after the sheet is closed. The audit improves records without making them perfect. That imperfection is historically realistic and pedagogically useful.\n\nThe remaining gaps point to practical refinements. A duplicate sheet could stay with the donor family. A photograph of the sheet could guard against loss. Late payments could receive a dated correction line. Disputed names could carry both forms with a note. Animal condition could be checked before the ribbon is tied. Each refinement is cheap and local. None requires turning the festival into a bureaucracy.\n\nHeritage safeguarding gives these refinements a wider frame. UNESCO treats documentation and transmission as safeguarding measures [12]. A custody sheet documents practice, not only objects. It transmits names and duties to the next generation. Pirenópolis shows the public power of recognised heritage [9]. Santa Cruz de Goiás shows ritual and folklore intertwined [10]. A household sheet works at a smaller scale. It protects the family thread inside the public feast.\n\nMigration cases sharpen the same lesson. Mariano shows tradition surviving movement between places [8]. Ambroziak shows Azorean heritage living in Santa Catarina [11]. A family that moves may lose its pasture and pen. It may keep the vow through cakes, money or service. The custody sheet can record that substitution honestly. Grandchildren then see adaptation, not failure. The promise continues because its chain remains narratable.\n\nClassroom use follows naturally from the tables. Students can recompute every percentage by hand. They can debate which trap matters most and why. They can rewrite one ledger line using the four questions. They can compare devotional, economic and prestige readings. BNCC history learning values source comparison and diverse voices [6]. The calf auction gives those abstractions a rope and ribbon. Numbers become evidence only after names are restored.\n\nThree objections deserve direct answers. First, naming everyone may embarrass shy givers. The sheet can use the name form each family chooses. Collective credit remains possible when freely chosen. Second, payment announcements may shame poor bidders. Status can be recorded privately and totalled publicly. Honesty about income need not mean public humiliation. Third, paperwork may cool festive spontaneity. One sheet per lot is a light burden. It replaces later disputes, which cool spontaneity far more.\n\nA deeper objection concerns sacredness. Some may fear that auditing a vow profanes it. The evidence here suggests the opposite risk. Price alone profanes by reducing promise to market value. Custody restores gratitude, labour and return to view. Gonçalves and Contins join economic acts to offering [2]. The sheet keeps that joining visible. Accounting, done gently, can serve devotion.\n\nThe five-generation frame gives the results their meaning. Generation one makes the promise in illness or danger. Generation two keeps it through ordinary years. Generation three adapts it to new work and housing. Generation four teaches children the names and reasons. Generation five decides whether the vow still speaks. A price ledger gives generation five a number. A custody sheet gives it a lineage of care. That lineage is the real inheritance being audited.\n\nEvidence, then, supports a modest but firm claim. Record design shapes festival memory in measurable ways. In the composite, gains range from 44 to 52 points. Those gains come from naming, linking and separating. No new money is created by the sheet itself. No devotion is manufactured by better handwriting. What changes is who remains visible afterwards. Visibility is a historical outcome with moral weight.\n\nThe auctioneer still lifts his voice above the crowd. The calf still wears its red ribbon in the yard. Bidders still compete, laugh and sometimes overpay gladly. The difference is that the crowd hears the chain first. Donor, feeder, buyer, payment and return are spoken. The hammer then falls inside a fuller story. Price becomes one fact among several, not the whole truth.\n\nA worked example shows how one line changes. The old ledger might read only a surname and a price. The custody sheet reads the promise before the bidding. It names the grandmother who made the vow. It names the daughter who raised the calf. It states the animal's age and visible health. After the hammer, it records payment and destination. One line becomes a short family history. Nothing in that history requires expensive technology. A notebook, a pen and a clear voice suffice.\n\nGenerational change also becomes easier to discuss. A grandson may work in a distant city. He may send money instead of raising an animal. The sheet can record that substitution without apology. A granddaughter may promise cakes from her bakery. Her labour deserves the same naming as calf feeding. Urban work does not make a vow less sincere. Rural form does not make a vow more pure. Custody, not costume, carries continuity across change [8].\n\nDisagreement, when it comes, also gains a fairer record. Relatives may dispute who promised what and when. A dated sheet cannot settle every family memory. It can show what was announced publicly that year. Later corrections can be added without erasing the first entry. That layered record resembles good archival practice. Historians prefer visible corrections to silent rewriting. Families may come to prefer them too. Trust survives better when changes leave footprints.\n\nThe auction yard, finally, is a school of citizenship. Children watch adults give, compete, laugh and return. They learn whether honour follows money alone. They also learn whether quiet care gets named. A custody sheet teaches the second lesson aloud. It tells children that feeding counts as giving. It tells them that returning counts as generosity. It tells them that unpaid pledges are not income. Those lessons outlast any single festival afternoon [6]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this article was to audit the Festa do Divino auction calf, vow ledger and gift reciprocity. The method coded an invented teaching composite of 400 auction lots. It compared a price ledger alone against a public donor, feeder, buyer and return sheet. The results showed 372 of 400 lots carrying a material trap. Donor credit rose from 31 to 82 percent with the sheet. Feeder naming rose from 24 to 76 percent. Correct single counting of a returned calf rose from 35 to 84 percent.\n\nThe conclusion is that price records one moment in a longer chain. Vow, raising, bidding, payment and return each need their own trace. A winning bid should not erase the donor family. A household surname should not erase the woman feeder. A return gesture should not become a second donation. An unpaid pledge should not become festival income. These are small record rules with large memory effects [1][3].\n\nTherefore the novel contribution is the four-question auction audit. Who promised and donated the animal? Who raised and prepared it? Was the winning bid actually paid? Where did the animal go after the hammer? Those questions protect gift reciprocity from a simple sale reading [4]. They also keep festival honour attached to raising hands. Charity bidding can remain joyful, competitive and generous [5]. The ledger simply tells the truth about each strand.\n\nFor families, the sheet guards a five-generation promise. Grandchildren inherit names, duties and reasons, not only numbers. For organisers, it separates pledges from money received. For heritage workers, it documents practice beside objects [12]. For classrooms, it turns source criticism into hand-checkable arithmetic [6]. None of these uses requires condemning the auction. Fundraising can serve the vow when custody stays visible.\n\nThe composite cannot describe any real festival. Real application needs consent, archives and local knowledge. Rankings could differ sharply in a named place. The audit questions would still travel well. They fit calves, cakes, baskets, envelopes and substituted gifts. They fit migration, adaptation and changing family fortunes [8][11]. A tradition in movement needs records that move with it.\n\nSold, returned and sold again, the calf carries more than price. It carries illness remembered, care given and gratitude returned. The ribbon fades, and the rope wears thin. Names read aloud can outlast both. A vow kept for five generations deserves that durability. Keep the donor, feeder, payment and return on the page. Then the hammer falls, and the story remains whole.\n\nOne sheet, read aloud and kept with care, changes the inheritance. It joins the grandmother's promise to the feeder's daily work. It joins the bidder's generosity to honest payment records. It joins the return gesture to the first gift. Five generations can then see themselves in one chain. That chain, not the hammer price, is the vow's true ledger.\n\nThe sheet also changes what children learn in the yard. They hear the donor named before the bidding starts. They hear the feeder thanked for months of care. They see a return honoured without double counting. They learn that a pledge is not yet payment. Those lessons join faith, fairness and arithmetic in public. A festival that teaches them renews more than a vow. It renews the community that will keep the vow next.\n\nFuture work could test the audit in a real archive. Researchers would need family consent and local partnership. They could compare old ledgers with oral memories carefully. They could ask which names each generation still recalls. Such work might confirm, refine or overturn the composite ranking. Any of those outcomes would strengthen the method. The four questions would remain the starting point either way.\n\nKeep the sheet with the banner, crown and recipe book. Together they tell the whole festival story across generations. Objects, foods, names and duties belong in one inheritance. The calf auction, read this way, finally tells the truth."
+    }
+  ],
+  "slug": "festa-divino-auction-calf-donation-bid-return-vow-ledger-audit-history",
+  "tables": [
+    {
+      "caption": "Invented teaching composite of 400 Festa do Divino auction lots by principal material trap.",
+      "rows": [
+        [
+          "Principal trap",
+          "Records",
+          "Share of 400"
+        ],
+        [
+          "Winning bid credited, donor erased",
+          "76",
+          "19 percent"
+        ],
+        [
+          "Donor named, feeder erased",
+          "64",
+          "16 percent"
+        ],
+        [
+          "Returned calf counted as new donation",
+          "56",
+          "14 percent"
+        ],
+        [
+          "Unpaid bid counted as festival income",
+          "52",
+          "13 percent"
+        ],
+        [
+          "Woman feeder recorded under husband name",
+          "48",
+          "12 percent"
+        ],
+        [
+          "Auctioneer shaming pressures reluctant bidders",
+          "40",
+          "10 percent"
+        ],
+        [
+          "Animal condition or reserve price hidden",
+          "36",
+          "9 percent"
+        ],
+        [
+          "Nothing material",
+          "28",
+          "7 percent"
+        ],
+        [
+          "Any material trap",
+          "372",
+          "93 percent"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; no real town, family, auctioneer or animal is described."
+    },
+    {
+      "caption": "Invented teaching composite by price ledger alone against ledger plus public custody sheet.",
+      "rows": [
+        [
+          "Group",
+          "Cases",
+          "Rate"
+        ],
+        [
+          "Ledger alone donor credited",
+          "62 of 200",
+          "31 percent"
+        ],
+        [
+          "Custody sheet donor credited",
+          "164 of 200",
+          "82 percent"
+        ],
+        [
+          "Ledger alone feeder named",
+          "48 of 200",
+          "24 percent"
+        ],
+        [
+          "Custody sheet feeder named",
+          "152 of 200",
+          "76 percent"
+        ],
+        [
+          "Ledger alone return single counted",
+          "70 of 200",
+          "35 percent"
+        ],
+        [
+          "Custody sheet return single counted",
+          "168 of 200",
+          "84 percent"
+        ],
+        [
+          "Ledger alone unpaid bid excluded",
+          "88 of 200",
+          "44 percent"
+        ],
+        [
+          "Custody sheet unpaid bid excluded",
+          "176 of 200",
+          "88 percent"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; counts are inputs for hand checking, not field data."
+    }
+  ],
+  "title": "Sold, Returned, Sold Again: The Festa do Divino Auction Calf, Vow Ledger and Gift Reciprocity in Brazil"
+}

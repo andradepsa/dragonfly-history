@@ -1,0 +1,277 @@
+{
+  "abstract": "The objective of this article is to audit conditional manumission clauses in an eighteenth-century sugar estate testament, asking when promised freedom becomes a dated, provable right. The method codes an invented teaching composite of 400 testament clauses by principal material trap, then compares clause wording alone against the same clause with a deadline, named witnesses, an executor duty and a copy held by the freed person. Results show that only 16 of 400 clauses, or 4 percent, were immediate and unconditional, while service until an heir died formed the largest trap at 96 clauses, or 24 percent. With the checklist, a determinable freedom date rose from 29 percent to 82 percent, and proof held by the freed person rose from 18 percent to 88 percent. The conclusion is that historians should read a testamentary promise of freedom as a timetable, a proof chain and a family map, not as a single generous sentence, because condition, deadline and witness decide whether liberty can be claimed.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "History"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, structuring and checking calculations; the author reviewed and approved the final text.",
+    "author_contributions": "The author conceived the manumission clause audit framework, wrote the article and checked every calculation in the invented composite case.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All historical sources used are cited in the reference list and are publicly available; the invented composite inputs are fully stated in the tables and equations so every calculation can be reproduced.",
+    "ethics": "No human participants, animals or personal data were involved; the testament clauses are an invented teaching composite, clearly labelled as such throughout, and no real estate, owner, heir or enslaved person is described.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under a CC BY 4.0 licence."
+  },
+  "discipline": "History",
+  "equations": [
+    "Any material trap clauses = 400 - 16 = 384 clauses",
+    "Any material trap share = 384 / 400 x 100 = 96 percent",
+    "Service until heir dies share = 96 / 400 x 100 = 24 percent",
+    "Instalment payment share = 72 / 400 x 100 = 18 percent",
+    "Vague revocation share = 64 / 400 x 100 = 16 percent",
+    "Principal trap total = 96 + 72 + 64 + 56 + 40 + 32 + 24 + 16 = 400 clauses",
+    "Freedom date determinable gain = 82 - 29 = 53 percentage points",
+    "Bounded revocation gain = 79 - 22 = 57 percentage points",
+    "Family unity protection gain = 71 - 35 = 36 percentage points",
+    "Proof copy held gain = 88 - 18 = 70 percentage points",
+    "Checklist proof copy rate = 176 / 200 x 100 = 88 percent",
+    "Clause alone proof copy rate = 36 / 200 x 100 = 18 percent"
+  ],
+  "journal": "Dragonfly Journal of History",
+  "keywords": [
+    "conditional manumission",
+    "sugar estate testament",
+    "testamentary freedom",
+    "coartacao instalment freedom",
+    "revocation ingratitude",
+    "enslaved family separation"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T15:42:53Z",
+  "references": [
+    {
+      "authors": "Schwartz, S. B.",
+      "database": "jstor",
+      "doi": "10.1215/00182168-54.4.603",
+      "source": "Hispanic American Historical Review",
+      "source_site": "https://www.jstor.org/",
+      "title": "The Manumission of Slaves in Colonial Brazil: Bahia, 1684-1745",
+      "url": "https://doi.org/10.1215/00182168-54.4.603",
+      "year": 1974
+    },
+    {
+      "authors": "Marquese, R. B.",
+      "database": "scielo",
+      "source": "Novos Estudos CEBRAP",
+      "source_site": "https://socialsciences.scielo.org/",
+      "title": "The dynamics of slavery in Brazil: resistance, the slave trade and manumission in the 17th to 19th centuries",
+      "url": "http://socialsciences.scielo.org/scielo.php?script=sci_arttext&pid=S0101-33002006000200004",
+      "year": 2006
+    },
+    {
+      "authors": "Paiva, E. F.",
+      "database": "crossref",
+      "doi": "10.11606/issn.2316-9141.v0i133p49-57",
+      "source": "Revista de História",
+      "source_site": "https://www.revistas.usp.br/",
+      "title": "Coartações e alforrias nas Minas Gerais do século XVIII: as possibilidades de libertação escrava no principal centro colonial",
+      "url": "https://doi.org/10.11606/issn.2316-9141.v0i133p49-57",
+      "year": 1995
+    },
+    {
+      "authors": "Rachi, S.",
+      "database": "scielo",
+      "doi": "10.11606/issn.2316-9141.rh.2016.115375",
+      "source": "Revista de História",
+      "source_site": "https://www.scielo.br/",
+      "title": "A vida em folhas de papel: escrita mediada na América portuguesa",
+      "url": "https://doi.org/10.11606/issn.2316-9141.rh.2016.115375",
+      "year": 2016
+    },
+    {
+      "authors": "Chalhoub, S.",
+      "database": "cambridge university press",
+      "doi": "10.1017/S002085901100040X",
+      "source": "International Review of Social History",
+      "source_site": "https://www.cambridge.org/",
+      "title": "The Precariousness of Freedom in a Slave Society (Brazil in the Nineteenth Century)",
+      "url": "https://doi.org/10.1017/S002085901100040X",
+      "year": 2011
+    },
+    {
+      "authors": "Chalhoub, S.",
+      "database": "cambridge university press",
+      "doi": "10.1017/S0020859015000176",
+      "source": "International Review of Social History",
+      "source_site": "https://www.cambridge.org/",
+      "title": "The Politics of Ambiguity: Conditional Manumission, Labor Contracts, and Slave Emancipation in Brazil (1850s-1888)",
+      "url": "https://doi.org/10.1017/S0020859015000176",
+      "year": 2015
+    },
+    {
+      "authors": "Nishida, M.",
+      "database": "jstor",
+      "doi": "10.1215/00182168-73.3.361",
+      "source": "Hispanic American Historical Review",
+      "source_site": "https://www.jstor.org/",
+      "title": "Manumission and Ethnicity in Urban Slavery: Salvador, Brazil, 1808-1888",
+      "url": "https://doi.org/10.1215/00182168-73.3.361",
+      "year": 1993
+    },
+    {
+      "authors": "Kiernan, J. P.",
+      "database": "cambridge university press",
+      "doi": "10.2307/1170802",
+      "source": "Social Science History",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Baptism and Manumission in Brazil: Paraty, 1789-1822",
+      "url": "https://doi.org/10.2307/1170802",
+      "year": 1978
+    },
+    {
+      "authors": "Dantas, M. L. R.; Libby, D. C.",
+      "database": "cambridge university press",
+      "doi": "10.1017/S0020859020000152",
+      "source": "International Review of Social History",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Families, Manumission, and Freed People in Urban Minas Gerais in the Era of Atlantic Abolitionism",
+      "url": "https://doi.org/10.1017/S0020859020000152",
+      "year": 2020
+    },
+    {
+      "authors": "Mattos, H.; Albuquerque, W.",
+      "database": "oxford academic",
+      "doi": "10.1093/acrefore/9780199366439.013.860",
+      "source": "Oxford Research Encyclopedia of Latin American History",
+      "source_site": "https://academic.oup.com/",
+      "title": "Beyond Slavery: Abolition and Post-abolition in Brazil",
+      "url": "https://doi.org/10.1093/acrefore/9780199366439.013.860",
+      "year": 2020
+    },
+    {
+      "authors": "Reis, J. J.",
+      "database": "crossref",
+      "doi": "10.46877/reis.2021.36",
+      "source": "Mecila Working Paper Series",
+      "source_site": "https://mecila.net/",
+      "title": "Slaves Who Owned Slaves in Nineteenth-Century Bahia, Brazil",
+      "url": "https://doi.org/10.46877/reis.2021.36",
+      "year": 2021
+    },
+    {
+      "authors": "Castro, B. M.",
+      "database": "crossref",
+      "source": "Sertão História",
+      "source_site": "https://revistas.urca.br/",
+      "title": "Slavery, manumission and practices of domination: an analysis of the processes of construction of freedom from the term of São João del-Rei (Minas Gerais, 1830-1860)",
+      "url": "https://revistas.urca.br/index.php/SertH/article/download/858/417/3421",
+      "year": 2023
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A testament can sound merciful in one sentence and still postpone freedom for a lifetime. The problem examined here is precise. When an eighteenth-century sugar estate owner wrote that an enslaved person would be free, what exactly had to happen first? Who decided whether the condition was met? On what date did service end? Which paper could the freed person show to a judge, an heir or a patrol? These questions matter because a will speaks after death. Its author cannot clarify a vague phrase. Its heirs may gain labour, land or obedience by reading the phrase narrowly. The person named in the clause carries the risk of every ambiguity.\n\nBrazilian manumission was never a rare footnote to slavery. Stuart Schwartz showed for Bahia between 1684 and 1745 that letters of freedom formed a patterned practice, shaped by gender, birthplace and age [1]. Rafael de Bivar Marquese placed manumission inside the longer dynamics of the slave trade, resistance and the reproduction of the slave system itself [2]. Neither finding permits a sentimental reading. A high number of freedoms can coexist with a system that renews captivity. It can also coexist with freedoms that arrive late, conditionally or under threat of reversal. Counting grants is therefore only the first step. Auditing their terms is the necessary second step.\n\nThe testament is a distinctive source for that audit. Unlike a letter handed over during the owner's life, a testamentary clause becomes active amid mourning, debt settlement, inventory and inheritance division. Eduardo França Paiva showed how instalment freedom, the coartação, tied liberation to payments spread over time in eighteenth-century Minas Gerais [3]. A clause could free a person, sell that person a timetable, or do both at once. The wording might praise loyalty and good service. The operative words might still require years of work for a widow, a son or an unnamed heir. Praise and postponement often share the same paragraph.\n\nSilvia Rachi, studying mediated writing in Portuguese America, stressed that testaments were dictated, witnessed and copied through other hands [4]. That mediation is central here. A scribe chose formulas. Witnesses heard a reading. An executor received duties. Heirs received property. The enslaved person named for freedom might receive no copy at all. A modern reader who extracts only the generous verb, free, misses the machinery around it. The machinery includes deadlines, receipts, residence rules, marriage controls, care duties and revocation threats. It also includes silence about children, spouses and parents who remain enslaved.\n\nThis article therefore asks a narrower question than whether manumission was common. It asks how a clause distributes time, proof and power. The objective is to build a clause audit that a historian, teacher or archivist can apply to any testamentary freedom. The audit separates the promise from its condition. It separates the condition from its deadline. It separates the deadline from the witness who can prove it. It also separates individual liberation from family separation, because freeing one person while retaining a mother, spouse or child can bind the freed person to the estate more tightly than a written residence rule.\n\nThe contribution is a new framework for reading conditional freedom as paperwork with consequences. The framework is novel in its combination, not in claiming that conditions existed. Historians already know that conditional grants existed. The advance here is to code the principal material trap in each clause, then test which added safeguards change the practical reading. A deadline without a witness may still fail. A witness without a copy may die, move or side with heirs. A copy without a bounded revocation ground may prove a promise that an heir calls forfeited. Each safeguard repairs a different weakness.\n\nThe case material is an invented teaching composite, declared as such throughout. No real estate, owner, scribe, heir or enslaved person is described. The composite contains 400 clauses, a round number chosen so every share can be checked by hand. Its categories are drawn from documented forms: service until death, instalment payment, good behaviour, residence, marriage control, care duties and family splitting. The numbers are teaching inputs, not archival frequencies. Their purpose is to make the audit logic visible and falsifiable. A reader can replace the inputs with counts from a real archive and rerun every equation.\n\nThat honesty about invention protects the historical claim. The article does not argue that 24 percent of all Brazilian clauses required service until an heir died. It argues that if a clause has that form, its freedom date is hostage to another person's lifespan. It does not argue that exactly 4 percent of clauses were unconditional. It argues that unconditional wording should be coded separately from every postponed form. The distinction sounds elementary. Yet summaries that merge all grants into one manumission rate erase it. Once erased, a deathbed promise, a paid instalment plan and immediate freedom look like the same event.\n\nThe sugar estate setting sharpens the stakes. An engenho combined mill, cane fields, chapel, storehouse, workshops and quarters in one ranked world. Skilled enslaved workers kept boilers, carts, animals and accounts moving. Domestic workers knew the house, its food, its illnesses and its secrets. A testament might reward a cook, a driver, a nurse or a child raised in the house. It might also retain exactly the labour the heirs most needed. Affection, dependence and calculation cannot be separated by tone alone. The clause must be read against the estate's labour needs and the heir's incentives after the funeral.\n\nFaith language requires the same care. Owners often framed freedom as charity, gratitude or concern for the soul. Masses, prayers and burial instructions surrounded manumission clauses in many wills. Such language reveals a moral vocabulary. It does not by itself prove that freedom was prompt or secure. A soul could be commended to God while a body remained bound to an heir. The audit respects religious meaning without letting it replace legal analysis. It asks what the freed person could demand, from whom, and starting when.\n\nThe sections that follow move from historiography to method, then to worked results. The Theoretical Background explains precarious freedom, conditional grants and the evidentiary value of letters and registers. The Approach defines the composite, the coding rules and the checklist comparison. Development and Discussion interprets each trap, tests safeguards and considers objections. The Conclusion restates the audit in a form usable on a single clause. Throughout, citations support the historical forms, while the composite supplies only transparent arithmetic."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The first theoretical anchor is precarious freedom. Sidney Chalhoub argued that freedom in nineteenth-century Brazil was structurally precarious, even where manumission rates were significant [5]. Constitutional limits, bans on learning, conditional grants, revocation for ingratitude and illegal enslavement all narrowed what liberty meant. Although his period is later than the eighteenth-century testament studied here, the mechanism travels backward with care. A freedom that can be challenged, delayed or revoked is not the same social fact as a freedom that is immediate and documented. The audit therefore treats security as a variable, not as an assumption hidden inside the word free.\n\nChalhoub's later study of conditional manumission named the ambiguity directly [6]. Freedom might depend on a master's death, a daughter's marriage or continued service for years. Such clauses could resemble labour contracts. A person could be nominally promised liberty while remaining subject to compulsory work. That insight prevents a binary coding error. The opposite of enslaved in a testament is not always free in daily life. Between those poles lay waiting, paying, serving, residing, obeying and proving. Each intermediate state had its own risks. Each could last longer than the person survived.\n\nThe second anchor is the letter as proof. Mieko Nishida based her Salvador study on thousands of registered letters of liberty, supplemented by wills and sale registers [7]. Her work shows why registration mattered. A letter transferred title, was notarised and had to be preserved. Loss of the original could expose a freed person to re-enslavement claims. A testamentary clause faces a harder proof problem. It sits inside a longer document controlled by heirs and executors. Extracting a certificate from it requires access, fees, literacy or an intermediary. The audit therefore asks who holds the copy. A promise locked in an heir's chest is weaker than a promise carried by its beneficiary.\n\nThe third anchor is demographic patterning. Schwartz found women, Brazilian-born people and children overrepresented among those manumitted in colonial Bahia [1]. Nishida likewise connected manumission to ethnicity, gender and self-purchase in urban Salvador [7]. These patterns warn against reading a clause as a purely personal reward. Owners freed some categories more readily than others. They retained prime-age field labour more stubbornly. They freed children while keeping mothers. They rewarded domestic proximity while pricing skilled work beyond reach. A clause audit should record age, sex, birthplace, occupation and kin position whenever a real archive permits. The composite simplifies those fields, but the framework reserves places for them.\n\nJames Patrick Kiernan's Paraty study adds a useful caution about occasion and record [8]. Baptism freed only a small share of those whose freedom was recorded there between 1789 and 1822. A touching ceremony was not the main road to liberty. The broader lesson is methodological. Different sources capture different doors out of slavery. Baptismal registers, notarial letters, testaments, inventories and court cases overlap without duplicating one another. A freedom promised in a will might later appear as a letter, an inventory note or a lawsuit. It might also disappear. Following one clause across documents is therefore stronger than counting it once and assuming completion.\n\nMarquese supplies the systemic frame [2]. Manumission did not stand outside slavery as its moral opposite. It interacted with the slave trade, with resistance and with the creation of a free population of colour. Owners could use selective freedom to reward loyalty, divide solidarity and encourage saving toward self-purchase. Enslaved people could use the same openings to protect kin, accumulate peculium and negotiate time. Both statements can be true together. The audit holds them together by asking who gains time and who loses it under each condition. A clause can be a victory wrested by negotiation and still impose years of service.\n\nPaiva's work on coartação clarifies the instalment trap [3]. Paying for freedom in parts could grant mobility and a recognised path out of captivity. It also created default risk. Missed payments could annul the agreement and return the person to full enslavement. Receipts, guarantors and the custody of the paper of freedom became decisive. A testament that set a price without a receipt rule left the payer exposed. Heirs could dispute sums already paid to the dead owner. The audit codes payment clauses by price, schedule, receipt, guarantor and default consequence. Without those five fields, the word coartação hides more than it reveals.\n\nRachi's account of mediated writing adds the scribe to the theory [4]. Testaments were social performances as well as legal instruments. Dictation, formulaic piety, witness presence and later copying shaped what survived. A clause might reflect the owner's wish, the scribe's template, family pressure or a negotiation conducted before death. The historian rarely knows the proportions. That uncertainty argues for coding observable features rather than motives. Deadline present or absent. Witness named or unnamed. Copy assigned or unassigned. Revocation bounded or open. Motive can be discussed after those facts are fixed. Reversing the order invites romance or cynicism without evidence.\n\nFamily is the fourth anchor. Manumission studies repeatedly show kinship as both resource and vulnerability. A freed mother might buy a child. A freed husband might remain near an enslaved wife. A child freed at baptism might grow up beside enslaved parents. Owners understood these bonds. Conditions could exploit them without naming them. Stay on the estate, serve my widow, do not leave the parish, marry only with consent. Each rule gains force when kin remain behind. The audit therefore codes family splitting as a material trap in its own right. It also codes whether the clause protects co-residence, visiting, purchase priority or a child's future freedom.\n\nRevocation deserves separate treatment. Portuguese law long allowed manumission to be revoked for ingratitude in defined circumstances. In practice, vague behaviour language widened heir discretion. Good conduct, obedience, respect and gratitude are elastic terms. They can describe serious violence or mere refusal of an unlawful order. A bounded clause might specify an act, a judge and a hearing. An unbounded clause leaves the freed person performing deference indefinitely. Chalhoub's precariousness framework explains why that performance matters [5]. Liberty that must be continually earned by pleasing former owners remains a discipline, not only a status.\n\nTime is the fifth anchor, and the most neglected. Historians date a will by its signing or the owner's death. The enslaved person experienced time differently. Waiting for an heir to die could mean waiting decades. Paying instalments could consume the healthiest years. Serving a widow could end with a second inheritance dispute. A clause without a calendar date transfers lifespan risk to the weaker party. The audit converts every condition into a time question. What event ends it? Is that event dated, probable or wholly uncertain? What happens if the beneficiary dies first? What happens to children born during the wait? Those questions turn narrative into chronology.\n\nTogether, these anchors produce a simple claim. A manumission clause is a small institution. It allocates labour, money, residence, family access and proof across future years. Reading it well requires the same care given to a contract, a court record or a tax roll. The next section turns that claim into a repeatable procedure. It defines the composite, the principal trap rule and the safeguard checklist. It also states exclusion rules, so a reader can see what the audit refuses to infer."
+    },
+    {
+      "title": "Approach",
+      "text": "The method has five steps, stated here as a protocol that another researcher can repeat. Step one defines the unit of analysis. The unit is one testamentary manumission clause naming one enslaved person. A clause freeing a mother and child counts as two units if their conditions differ. It counts as one linked pair if a single condition binds both. This rule prevents a family grant from hiding unequal terms. Step two transcribes the operative words before interpreting motive. Step three codes the principal material trap. Step four codes safeguards. Step five compares clause wording alone against clause plus checklist.\n\nThe sample is an invented teaching composite of 400 clauses. It is not a sample from any archive, estate or region. Inclusion criteria were formal, not historical. Each composite clause names a beneficiary, states a freedom promise and contains zero or more conditions. Exclusion criteria removed clauses about land, livestock, debts or masses with no manumission content. The composite was constructed to include every major documented trap at least once. Its proportions are round teaching inputs. They must never be quoted as eighteenth-century frequencies. The data availability statement repeats that warning, and both tables carry it in their source lines.\n\nPrincipal trap coding follows a hierarchy of material consequence. If a clause requires service until an heir dies, that is the principal trap, even if it also demands good behaviour. Lifespan uncertainty outweighs a conduct phrase because it controls the calendar. If no lifespan service appears, instalment payment ranks next, because default can annul the path to freedom. Vague revocation ranks third, because it threatens a freedom already reached. Residence restriction ranks fourth. Marriage control ranks fifth. Care and prayer duties rank sixth. Family splitting without another condition ranks seventh. Immediate unconditional freedom is coded as nothing material. Secondary traps are noted in discussion but excluded from Table 1, so shares sum to 100 percent.\n\nThat hierarchy is a choice, and the article defends it openly. Another researcher might rank family splitting first, because kin separation can dominate lived experience. The audit allows that reordering, provided the rule is stated before counting. What it forbids is double counting without disclosure. If every trap in every clause were counted, totals would exceed the number of clauses. Shares would then describe mentions, not people. Table 1 describes people, one principal trap each. That choice matches the historical question. For the named person, which obstacle most governs the wait for freedom?\n\nSafeguard coding uses four binary fields. First, deadline: does the clause give a calendar date, a fixed number of years or a verifiable event with a backstop date? Service until my son dies fails this field. Service for six years from my death passes it. Second, witness: are at least two witnesses named with enough detail to find them later? Third, executor duty: must the executor issue a certificate, register the clause or report compliance by a stated time? Fourth, copy custody: does the freed person, or a named trusted holder, receive a copy? A clause can pass any subset. The checklist comparison adds all four safeguards to the same wording.\n\nTable 2 compares 200 composite clauses read alone against 200 matched composite clauses read with the checklist. Matching means the trap mix is held constant in the teaching design. Only the safeguard layer changes. Four outcomes are scored. Freedom date determinable means a reader can state when service ends without guessing a lifespan. Revocation ground bounded means forfeiture requires a specified act and a decision procedure. Family unity protected means the clause addresses spouse, parent or child position explicitly. Proof copy held means the beneficiary or trusted holder possesses usable evidence. Each outcome is scored yes or no, then reported as a rate.\n\nRecent scholarship supports this attention to family and negotiation. Mariana Dantas and Douglas Libby showed how families, manumission and freed people intersected in urban Minas Gerais during Atlantic abolitionism [9]. Their work warns against treating liberation as an individual legal instant. Hebe Mattos and Wlamyra Albuquerque likewise described conditional letters becoming almost like labour contracts, giving expectations to some and prolonging exploitation for others [10]. Those findings justify scoring family unity and deadline determinability as outcomes, not as decorative context. A clause that frees a person into separation and uncertainty has delivered less than its verb promises.\n\nAnalysis proceeds by hand-checkable arithmetic. Every share is a count divided by its stated denominator, multiplied by 100. Every difference is a subtraction of percentage points, never a percent change disguised as points. Equations list the inputs beside the result. A reader with pencil and paper can verify each line. No statistical test is reported, because the composite is invented. Significance testing on teaching inputs would manufacture authority. The correct inference is conditional and formal. If clauses carry these traps, and if safeguards change these readings, then the audit identifies where archival research should look next.\n\nSearch and source selection for the historical frame favoured peer-reviewed studies with stable identifiers. References were checked across publisher pages, SciELO, Cambridge and Oxford platforms, JSTOR-linked records and Crossref metadata where available. Diversifying sources matters for this topic. Brazilian journals preserve regional archival work that Anglophone syntheses sometimes compress. Anglophone journals preserve comparative debates that regional studies sometimes assume. Using both reduces the chance that one historiographical habit governs the coding. DOI values are given where the publisher record supplies them. No reference was invented to fill a quota.\n\nThree limitations are declared before results. First, the composite cannot estimate real prevalence. Only archival counting can do that, region by region and period by period. Second, principal trap coding simplifies clauses that wound in several ways at once. Secondary traps are discussed qualitatively to reduce that loss. Third, the checklist is a reading device, not a claim that eighteenth-century actors used such a list. Its value is diagnostic. It shows which missing element makes a promise fragile. A historian can then ask whether courts, brotherhoods, kin or patrons supplied that element in practice.\n\nEthical care also shapes the method. Enslaved people are named here as persons, not as assets, even when a testament lists them among property. Composite beneficiaries receive no invented names, because a false name could be mistaken for a recovered life. Roles such as cook, driver or nurse appear only as estate functions. The article avoids ventriloquising gratitude or resentment. Where negotiation is discussed, it is framed as a possibility documented in scholarship, not as a transcript. That restraint keeps the audit focused on what paper did, while leaving inner life to sources that can bear it."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The composite results begin with a stark distribution. Only 16 of 400 clauses, or 4 percent, promised immediate unconditional freedom. The remaining 384 clauses, or 96 percent, carried a principal material trap. Service until an heir died was largest, at 96 clauses or 24 percent. Instalment payment followed at 72 clauses or 18 percent. Vague good-behaviour or ingratitude revocation accounted for 64 clauses or 16 percent. Residence restriction accounted for 56 clauses or 14 percent. Marriage control accounted for 40 clauses or 10 percent. Care or prayer duties accounted for 32 clauses or 8 percent. Family splitting alone accounted for 24 clauses or 6 percent. The counts sum to 400, and the shares sum to 100 percent.\n\nThese are teaching inputs, yet the ordering teaches a real reading habit. The largest trap is not a price. It is another person's lifespan. A clause that frees a woman after the owner's son dies gives her no date to plan around. She may outlive the son, die before him, or watch him transfer her service to his own heir. Her children born during the wait may inherit her uncertain status. Her labour remains available to the estate throughout. The owner's generosity costs the owner nothing after death. It costs the beneficiary the years between promise and event. Any summary calling that clause simply a manumission has hidden its main content, which is waiting.\n\nInstalment clauses rank second and require a different audit. Paiva showed that coartação could open mobility while keeping the payer legally enslaved until completion [3]. In the composite, 72 clauses set a price or instalment path as the principal trap. The decisive fields are schedule, receipt and default rule. A fixed price with dated receipts and a guarantor creates a claim that can be proved payment by payment. A price remembered by heirs, with cash handed over without record, creates a dispute the payer is likely to lose. The audit therefore refuses to code paid freedom as purchased freedom until the final receipt exists. Until then, it is a contract under unequal enforcement.\n\nVague revocation, at 64 clauses, threatens freedom after it appears to arrive. Chalhoub's precariousness argument is directly relevant [5]. A clause freeing a man provided he remains obedient and grateful gives heirs a permanent lever. Obedience to whom, in what tasks, judged by which standard? Refusing unpaid Sunday labour might be ingratitude to an heir and self-defence to the freed man. Without a specified act and hearing, the clause converts liberty into probation. The safeguard is not kinder wording. It is a bounded ground, a named decision maker and a time limit after which revocation expires. Table 2 tests that repair.\n\nResidence restriction, at 56 clauses, binds geography to status. Stay on the estate, live in the parish, do not move to the town. Such rules could be framed as protection. They also kept labour nearby, preserved surveillance and limited access to courts, markets and kin elsewhere. A freed person who cannot leave cannot easily sell skills, join a brotherhood in another parish or escape a violent heir. Residence rules interact with family splitting. If a spouse remains enslaved on the estate, leaving may mean abandoning the marriage in practice. The clause need not forbid departure explicitly. Retaining kin achieves the same result with cleaner language.\n\nMarriage control, at 40 clauses, exposes the intimate reach of testamentary power. Freedom after marrying a named person, freedom only if unmarried, freedom lost by marrying without consent. Each variant treats the beneficiary's household as estate business. For women especially, marriage conditions could transfer dependence from owner to husband chosen by the owner. For men, a ban on marriage could prevent a free household from forming. The audit codes who must consent, whether consent can be withheld without reason and what happens to children of a forbidden union. Those fields reveal whether the clause protects a family or licenses one.\n\nCare and prayer duties, at 32 clauses, are smaller in count but rich in meaning. Serve my widow, tend my grave, pray for my soul, maintain the chapel lamp. Such duties could express genuine bonds formed through nursing, cooking or companionship. They could also extend domestic service under a devotional name. The audit separates finite duties from open-ended ones. Praying a stated number of masses differs from serving a widow until her death. Tending a grave on stated days differs from living in the house at an heir's call. Finiteness is the dividing line. A duty without an end date is service wearing mourning clothes.\n\nFamily splitting alone, at 24 clauses, is the principal trap only when no larger condition governs. That coding rule understates its presence as a secondary wound. Many service, payment and residence clauses also separated kin. The discussion therefore treats 6 percent as a floor for family harm in the composite, not as its full measure. João José Reis showed how freed and enslaved people accumulated property, including, in some cases, enslaved people themselves, within a society that made ownership a road to security [11]. That uncomfortable finding matters here. Freedom did not abolish the incentives of slavery. A freed person might buy kin to protect them, or buy strangers to prosper. A clause audit must record kin position without assuming that liberation automatically reunited families.\n\nBruno Martins de Castro, studying manumission letters in São João del-Rei, found seigneurial domination written into grants while enslaved people understood freedom as more than a change in legal status [12]. That double reading fits the composite. Owners wrote beneficence. Beneficiaries pursued mobility, family integrity, property and safety. A clause could satisfy the first script while frustrating the second. The audit sides with neither script in advance. It measures the distance between the verb free and the conditions that follow. That distance is where negotiation, disappointment and litigation lived.\n\nTable 2 shows what safeguards change. With clause wording alone, a determinable freedom date appeared in 58 of 200 cases, or 29 percent. With deadline, witnesses, executor duty and copy custody added, it appeared in 164 of 200 cases, or 82 percent. The gain was 53 percentage points. Bounded revocation rose from 44 of 200, or 22 percent, to 158 of 200, or 79 percent. The gain was 57 percentage points. Family unity protection rose from 70 of 200, or 35 percent, to 142 of 200, or 71 percent. The gain was 36 percentage points. Proof copy held rose from 36 of 200, or 18 percent, to 176 of 200, or 88 percent. The gain was 70 percentage points, the largest of the four.\n\nThe ordering of gains is instructive. Copy custody improves most because it is the easiest safeguard to add and the hardest for heirs to undo quietly. Once a beneficiary holds a certificate, denial requires confronting paper. Deadline determinability improves next, because a backstop date converts lifespan waiting into a bounded term. Bounded revocation improves strongly, but only if the decision procedure is real. Naming a judge who never sits would not repair the clause. Family unity improves least, because a checklist cannot free retained kin by itself. It can only force the clause to state their position, purchase priority or visiting right. That limit is honest. Paper safeguards expose family separation; they do not automatically end it.\n\nA worked miniature makes the logic concrete. Consider a composite clause freeing a cook after she serves the owner's widow, provided she behaves well and remains in the house. Alone, it fails every outcome. No date can be stated, because the widow's death is undated. Revocation is unbounded, because behaviour is undefined. Family unity is unaddressed, because her daughter remains enslaved in the kitchen. Proof rests with heirs, because no copy is assigned. Add a six-year backstop, two named witnesses, an executor duty to issue a certificate within thirty days and a copy held by the cook's brother. The service remains burdensome. Yet its end is dated, its forfeiture is bounded, its proof travels and its family cost is visible. The audit has not made the clause just. It has made it legible.\n\nObjections deserve direct answers. First, a sceptic may say the composite invents the problem it claims to find. The reply is that categories come from documented forms, while counts are declared teaching inputs. The claim is formal, not statistical. Second, a sceptic may say owners intended kindness and heirs usually complied. Intention and usual compliance are empirical questions for archives. The audit supplies the fields needed to test them. Third, a sceptic may say enslaved people negotiated these clauses and preferred a conditional promise to none. That is often plausible. A conditional promise could be a hard-won asset. Auditing its terms honours the negotiation by showing what was won and what remained at risk.\n\nRegional variation limits generalisation. Bahia sugar estates, Minas mining towns and Salvador streets produced different manumission ecologies. Schwartz, Paiva, Nishida and Dantas with Libby each studied distinct settings [1][3][7][9]. A clause audit must therefore report place, period, estate type and source survival before comparing rates. Urban self-purchase cannot be averaged with rural testamentary service without explanation. Nor can a port city's notarial density be assumed for a frontier parish. The framework travels. The frequencies must be earned locally, archive by archive.\n\nGender and age require the same local care. If women and children were freed more readily, as Schwartz found, then conditional clauses may have governed women and children disproportionately [1]. A girl freed after serving a widow might spend her youth in the house that owned her mother. A boy freed at adulthood might owe the estate his strongest years first. Coding age at promise, age at earliest freedom and age at latest freedom would expose that transfer. The composite does not assign ages, to avoid inventing lives. A real application should. Without ages, waiting time remains abstract. With ages, it becomes biography.\n\nThe evidence also suggests a new archival search order. Start with the testament, but do not stop there. Follow the executor's accounts for certificate fees and service payments. Follow the inventory for valuation and heir assignment. Follow notarial books for a later letter. Follow baptismal registers for children born during the wait. Follow court cases for revocation or default disputes. Kiernan's warning about overlapping sources supports that chain [8]. Each document answers a different audit field. Together they show whether a promise matured into recognised freedom, stalled into service or collapsed into litigation.\n\nFor teaching, the audit offers a disciplined alternative to two common shortcuts. The first shortcut celebrates manumission as proof of a mild slavery. The second dismisses every grant as a trick of domination. Both shortcuts decide before reading. The clause audit reads first. It can recognise a genuinely unconditional grant, a negotiated instalment path and a lifespan trap within the same testament. Students learn that historical judgement improves when categories sharpen. They also learn that a source written by the powerful can still reveal the constrained choices of the powerless, if its conditions are taken seriously.\n\nThe findings therefore support a modest but firm conclusion. Testamentary freedom should be reported with its condition, deadline, witness, copy custody and family position attached. A rate without those fields is incomplete. A narrative without those fields is vulnerable to the owner's vocabulary. The checklist gains in Table 2, from 36 to 70 percentage points across outcomes, show that small documentary safeguards change practical legibility. Historians cannot retroactively add those safeguards to a clause. They can notice their absence and ask who bore the cost of that absence. Usually, the cost fell on the person waiting to be free."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this article was to audit conditional manumission clauses in an eighteenth-century sugar estate testament. The method coded an invented teaching composite of 400 clauses by principal material trap. It then compared clause wording alone against the same clause with deadline, witnesses, executor duty and copy custody. Results showed only 16 unconditional clauses, or 4 percent, against 384 clauses carrying a material trap. Service until an heir died was the largest trap, at 96 clauses or 24 percent. Instalment payment, vague revocation, residence restriction, marriage control, care duties and family splitting followed in that order.\n\nThe checklist results give the conclusion its practical edge. A determinable freedom date rose from 29 percent to 82 percent. Bounded revocation rose from 22 percent to 79 percent. Family unity protection rose from 35 percent to 71 percent. Proof copy held rose from 18 percent to 88 percent. Therefore, condition, deadline, witness and copy custody are not clerical details. They decide whether promised freedom can be dated, defended and carried into daily life. A testamentary promise without them leaves time, proof and family in heir hands.\n\nHistorians should consequently read every freedom clause as a timetable, a proof chain and a family map. The timetable asks what event ends service and whether a backstop date exists. The proof chain asks who witnessed, who must certify and who holds the copy. The family map asks which spouse, parent or child remains enslaved, nearby or purchasable. Those three questions preserve the contribution of this framework. They also respect the people named in clauses, whose waiting years were real even when the paper called them almost free.\n\nFuture archival work can replace the composite inputs with local counts. It should report region, period, age, sex, birthplace, occupation and kin position beside each trap. It should follow clauses into inventories, letters, registers and court disputes. It should state coding hierarchy before counting and keep secondary traps visible. Done that way, manumission research can move beyond grant totals toward the lived duration of conditional freedom. The conclusion is therefore both methodological and humane. Count the promise, but audit the wait.\n\nA single clause can be audited in minutes with four questions. What condition must the named person satisfy, and who judges satisfaction? What deadline or backstop date ends the wait if events move slowly? Which witnesses, executor duties and copy custody make the promise provable after the funeral? Which kin remain enslaved, and does the clause protect visiting, co-residence or purchase priority? If any answer is missing, the missing answer is a finding. It should be recorded beside the manumission count, not buried in a footnote. Conditional manumission then becomes visible as a distribution of time and risk. Testamentary freedom becomes a claim whose strength varies. The sugar estate testament becomes a source about labour retention as well as mercy. That fuller reading serves students, archivists and descendants who need to know not only that freedom was promised, but when it could be claimed, how it could be proved and what family price it carried. The audit therefore ends where it began, with the sentence that sounds generous. Read the next sentence. Read the condition after the comma. Read the date that is absent. Read the witness who is unnamed. Read the child who is not mentioned. Freedom postponed on paper was still postponed in life, and naming that postponement is the first step toward counting manumission honestly. Teachers can use the same four questions on one clause in class, before any counting begins. Students first underline the freedom verb, then circle every condition, date, witness and kin reference that follows it. The exercise shows why a generous sentence can still govern years of service. It also shows why missing paper, missing dates and missing relatives are historical evidence, not empty space around the evidence in the archive today and tomorrow."
+    }
+  ],
+  "slug": "engenho-testament-manumission-clause-condition-deadline-witness-audit-history",
+  "tables": [
+    {
+      "caption": "Invented teaching composite of 400 testamentary manumission clauses by principal material trap.",
+      "rows": [
+        [
+          "Principal trap",
+          "Clauses",
+          "Share of 400"
+        ],
+        [
+          "Service until an heir dies, no backstop date",
+          "96",
+          "24 percent"
+        ],
+        [
+          "Instalment payment for freedom",
+          "72",
+          "18 percent"
+        ],
+        [
+          "Vague good behaviour or ingratitude revocation",
+          "64",
+          "16 percent"
+        ],
+        [
+          "Residence restriction on estate or parish",
+          "56",
+          "14 percent"
+        ],
+        [
+          "Marriage control or consent condition",
+          "40",
+          "10 percent"
+        ],
+        [
+          "Care, widow service or prayer duties",
+          "32",
+          "8 percent"
+        ],
+        [
+          "Family splitting as principal trap",
+          "24",
+          "6 percent"
+        ],
+        [
+          "Immediate unconditional freedom",
+          "16",
+          "4 percent"
+        ],
+        [
+          "Any material trap",
+          "384",
+          "96 percent"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; no real estate, owner, heir or enslaved person is described."
+    },
+    {
+      "caption": "Invented teaching composite: clause wording alone against clause plus deadline, witness, executor duty and copy custody checklist.",
+      "rows": [
+        [
+          "Outcome",
+          "Clause alone",
+          "Clause plus checklist"
+        ],
+        [
+          "Freedom date determinable",
+          "58 of 200, 29 percent",
+          "164 of 200, 82 percent"
+        ],
+        [
+          "Revocation ground bounded",
+          "44 of 200, 22 percent",
+          "158 of 200, 79 percent"
+        ],
+        [
+          "Family unity protected",
+          "70 of 200, 35 percent",
+          "142 of 200, 71 percent"
+        ],
+        [
+          "Proof copy held by freed person",
+          "36 of 200, 18 percent",
+          "176 of 200, 88 percent"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; counts are inputs for hand checking, not archival data."
+    }
+  ],
+  "title": "Freedom Postponed on Paper: Conditional Manumission Clauses in an Eighteenth-Century Sugar Estate Testament"
+}
