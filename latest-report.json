@@ -1,58 +1,85 @@
 {
-  "approved": [],
+  "approved": [
+    {
+      "slug": "basket-weavers-taquara-splints-brazilian-markets-1850-1970",
+      "title": "Basket Weavers and Taquara Splints in Brazilian Markets, 1850-1970",
+      "discipline": "History",
+      "bncc": "",
+      "article_type": "case-study",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T16:45:00Z",
+      "published_long": "22 December 2026, 16:45 UTC (GMT)",
+      "abstract": "The objective of this article is to examine basket weavers and taquara splints in brazilian markets, focusing on cutting the cane and raising the walls. In practice, it asks how the basket weaver and the cane cutter negotiated cutting too young and weakening regrowth while farmers, cooks, traders and household buyers judged the basket taking its final silhouette. The method is a structured review of scholarship and practice episodes, coded for recognition, timing, tools, influence and follow-through, as the river mist crept inland. Selection criteria favoured peer-reviewed sources and credible traces directly tied to softening splints in water and dye. Results show that beginnings, invited questions, demonstration and named follow-up decided whether understanding survived the encounter at the shaded stall next to sacks of manioc flour. Evidence also reveals compliance without comprehension wherever sharp ends pricking buyer fingers began as repairable confusion around baskets for carrying, storing and displaying food. Meanwhile, material objects such as taquara cane and the splitting knife, spacing of advice and permission to speak repeatedly separated safer practice from rushed routine. The conclusion is that dignity functions as a mechanism of effectiveness in taquara basket weaving, not as decoration upon it, while grandmothers supervised from stools. This contribution offers a novel model linking relationship, timing, objects and consent for training, audit and future research on splitting cane into even ribbons by grip and eye.",
+      "keywords": [
+        "basket weavers",
+        "taquara",
+        "basketry",
+        "markets",
+        "craft labour"
+      ],
+      "code": "dzzq34zDL14N"
+    },
+    {
+      "slug": "historical-thinking-sourcing-corroboration",
+      "title": "Teaching Historical Thinking: Sourcing, Corroboration and Contextualisation",
+      "discipline": "History",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T12:00:00Z",
+      "published_long": "21 December 2026, 12:00 UTC (GMT)",
+      "abstract": "Focusing on teaching Historical Thinking, the study traces assessment alongside historical thinking across Classrooms worldwide in the twenty-first century. Its aim is to assess how students learn to material, corroborate and contextualise documents instead of memorising textbook narratives with material drawn from examination halls and classrooms. Methodologically, the analysis reads assessment tasks closely and compares places, social positions and the watershed of 2013. Analysis of assessment tasks, material traces and following remembrance tests inherited narratives against documented custom. The findings show assessment researchers translating substantial forces into decisions about rents, law and obligation. The results reveal a patchwork of rapid transformation, compromise and refusal across Classrooms worldwide. It also demonstrates how corroboration tied daily decisions in examination halls to distant centres of influence. The article contributes a model joining law, writing and material without flattening regional specificity. It therefore concludes that decisions under constraint, not inevitability, drove the result. Consequently it advances discussion of historical thinking and sets out tests for future research. Attention to periodisation and biography clarifies why parallel pressures produced divergent settlements across Classrooms worldwide.",
+      "keywords": [
+        "historical thinking",
+        "sourcing",
+        "corroboration",
+        "history education"
+      ],
+      "code": "6Pecn366mFxF",
+      "republished": true
+    },
+    {
+      "slug": "horse-carters-carroceiros-urban-freight-brazil-1800-1950",
+      "title": "Between Horse and Load: Carters, Carroceiros and Urban Freight in Brazil, 1800-1950",
+      "discipline": "History",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-23T09:39:25Z",
+      "published_long": "23 December 2026, 09:39 UTC (GMT)",
+      "abstract": "The objective of this review is to explain how carters, known as carroceiros, sustained urban freight carriage in Brazilian cities between 1800 and 1950. The approach follows the horse cart from stable to warehouse, market and building site, comparing owner-drivers, hired carters, helpers and the animals whose strength they managed. The main result is that carters joined horse handling, load judgement and street knowledge into reliable carriage, while facing crushing loads, kicks, traffic fines and competition from trams and lorries. Evidence shows that merchants and householders judged a carter by punctuality, care of goods and treatment of his horse, a reputation built over years of repeated trips. The conclusion is that Brazilian urban growth depended on this animal-powered labour long after steam and electricity arrived, and that recognition of carters as skilled workers is central to the social history of transport. The contribution is a new framework linking animal strength, trust and the daily movement of goods. method.",
+      "keywords": [
+        "carters",
+        "carroceiros",
+        "urban freight",
+        "horse transport",
+        "Brazilian cities"
+      ],
+      "code": "klDX9oiUC616",
+      "republished": true
+    }
+  ],
   "rejected": [
     {
-      "file": "dentistry-professionalisation-malacca-1850-1914.json",
+      "file": "secondhand-bookshops-sebistas-books-moving-brazil-1900-1980.json",
       "reasons": [
-        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: dentistry-professionalisation-malacca-1850-1914 | discipline: History | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "firework-makers-june-festival-nights-brazilian-towns-1880-1970.json",
-      "reasons": [
-        "already published as Dragonfly-ZqTdY8OuW8lQ; redundant inbox copy removed"
+        "already published as Dragonfly-VDyGpDGHKK70; redundant inbox copy removed"
       ]
-    },
-    {
-      "file": "herodotus-inquiry-historie-methods-method-evidence-and-explanatory-claims.json",
-      "reasons": [
-        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text; broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)",
-        "abstract too similar to published 'somali-piracy-maritime-security-history-kingdoms-trade-and-material-culture' (abstract similarity 0.66, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: herodotus-inquiry-historie-methods-method-evidence-and-explanatory-claims | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text; broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)\n2. abstract too similar to published 'somali-piracy-maritime-security-history-kingdoms-trade-and-material-culture' (abstract similarity 0.66, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "korean-goryeo-celadon-kilns-bureaucracy-examinations-and-legitimacy.json",
-      "reasons": [
-        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text; broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)",
-        "theme already published or too similar to published 'korean-celadon-kilns-and-inlaid-crane-designs-at-gangjin-kiln-sites' title 'Korean celadon kilns and inlaid crane designs at Gangjin kiln sites' (title word overlap 43%/23%, must be under 40%; shared words: ['celadon', 'kilns', 'korean']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
-        "theme already published or too similar to published 'goryeo-celadon-kilns-court-taste-korea-1000-1300' title 'Goryeo Celadon Kilns: Court Taste, Inlay and Korean Ceramics' (title word overlap 57%/36%, must be under 40%; shared words: ['celadon', 'goryeo', 'kilns', 'korean']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
-        "abstract too similar to published 'somali-piracy-maritime-security-history-kingdoms-trade-and-material-culture' (abstract similarity 0.61, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: korean-goryeo-celadon-kilns-bureaucracy-examinations-and-legitimacy | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text; broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)\n2. theme already published or too similar to published 'korean-celadon-kilns-and-inlaid-crane-designs-at-gangjin-kiln-sites' title 'Korean celadon kilns and inlaid crane designs at Gangjin kiln sites' (title word overlap 43%/23%, must be under 40%; shared words: ['celadon', 'kilns', 'korean']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n3. theme already published or too similar to published 'goryeo-celadon-kilns-court-taste-korea-1000-1300' title 'Goryeo Celadon Kilns: Court Taste, Inlay and Korean Ceramics' (title word overlap 57%/36%, must be under 40%; shared words: ['celadon', 'goryeo', 'kilns', 'korean']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n4. abstract too similar to published 'somali-piracy-maritime-security-history-kingdoms-trade-and-material-culture' (abstract similarity 0.61, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "organ-grinders-barrel-organs-brazilian-streets-1870-1950.json",
-      "reasons": [
-        "theme already published or too similar to published 'organ-grinders-barrel-organs-and-the-street-music-licences-of-the-parish' title 'Organ grinders barrel organs and the street music licences of the parish' (title word overlap 50%/33%, must be under 40%; shared words: ['barrel', 'grinders', 'organ', 'organs']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: organ-grinders-barrel-organs-brazilian-streets-1870-1950 | discipline: History | article_type: case-study\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'organ-grinders-barrel-organs-and-the-street-music-licences-of-the-parish' title 'Organ grinders barrel organs and the street music licences of the parish' (title word overlap 50%/33%, must be under 40%; shared words: ['barrel', 'grinders', 'organ', 'organs']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "street-lighting-provision-derby-1780-1880.json",
-      "reasons": [
-        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: street-lighting-provision-derby-1780-1880 | discipline: History | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 289733,
+  "batch_inbox_bytes": 185753,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-dzzq34zDL14N",
+    "Dragonfly-6Pecn366mFxF",
+    "Dragonfly-klDX9oiUC616"
+  ]
 }
