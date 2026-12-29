@@ -1,29 +1,137 @@
 {
-  "approved": [],
-  "rejected": [
+  "approved": [
     {
-      "file": "folia-de-reis-house-visits-song-blessing-brazil-1900-1970.json",
-      "reasons": [
-        "already published as Dragonfly-bkoh1qlzYccJ; redundant inbox copy removed"
-      ]
+      "slug": "asbestos-ban-iceland-canada-1983-2018",
+      "title": "The long goodbye to a miracle fibre: asbestos bans, 1983-2018",
+      "discipline": "History",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-29T00:45:00Z",
+      "published_long": "29 December 2026, 00:45 UTC (GMT)",
+      "abstract": "Objective: This study measures how comprehensive asbestos bans spread from Iceland in 1983 to Canada in 2018, and asks why a fibre known to kill waited decades for prohibition. Method: The analysis codes the year of comprehensive ban on asbestos use in 19 states, computes lags, gaps and the median year, and reads the sequence against mesothelioma evidence, industry lobbying and the distinction between amphibole and chrysotile fibres. Results: The span is 35 years and the median year is 1998. Eleven states acted by 1999, mostly in Europe, while Australia, Japan, South Africa, South Korea, New Zealand, Brazil and Canada followed between 2003 and 2018. The largest gap is seven years, between South Korea in 2009 and New Zealand in 2016. Conclusion: The evidence shows science was necessary but not sufficient. Bans arrived when substitutes existed, victims organised and the controlled-use defence collapsed. This original timing audit contributes a chronology showing prohibition as a political achievement built on epidemiology.",
+      "keywords": [
+        "asbestos ban",
+        "mesothelioma",
+        "occupational health",
+        "environmental policy",
+        "chrysotile"
+      ],
+      "code": "dZ1377mAeHW7"
     },
     {
-      "file": "quadrilha-dance-june-bonfires-school-festivals-brazil-1930-1980.json",
-      "reasons": [
-        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 4/12 references count on this theme (theme 4, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[6]', '[7]', '[9]', '[10]'] with references about the exact theme and cite each in the text)",
-        "duplicate slug 'quadrilha-dance-june-bonfires-school-festivals-brazil-1930-1980' (already published or in this batch as 'Quadrilha Dance Floors and June Bonfires: School Festivals and Rural Memory in Brazil, 1930-1980'); use a different slug/topic or controlled republish with republish=true and the same code",
-        "theme already published or too similar to published 'quadrilha-dance-june-bonfires-school-festivals-brazil-1930-1980' title 'Quadrilha Dance Floors and June Bonfires: School Festivals and Rural Memory in Brazil, 1930-1980' (title word overlap 100%/100%, must be under 40%; shared words: ['1930', '1980', 'bonfires', 'brazil', 'dance', 'festivals', 'floors', 'june', 'memory', 'quadrilha', 'rural', 'school']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
-        "abstract too similar to published 'quadrilha-dance-june-bonfires-school-festivals-brazil-1930-1980' (abstract similarity 1.00, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      "slug": "central-bank-founding-sweden-brazil-1668-1964",
+      "title": "Banks of banks: central bank founding from Sweden to Brazil, 1668-1964",
+      "discipline": "History",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-29T01:01:00Z",
+      "published_long": "29 December 2026, 01:01 UTC (GMT)",
+      "abstract": "Objective: This study measures how central banks were founded from Sweden in 1668 to Brazil in 1964, and asks why states created a bank of banks at such different moments. Method: The analysis codes the founding year of the central bank in 20 countries, computes lags, gaps and the median, and reads the sequence against war finance, note issue, gold standard adoption, depression and development. Results: The span is 296 years and the median falls between 1882 and 1893. Sweden and England acted in the seventeenth century, France, the Netherlands, Norway and Denmark by 1818, then Belgium, Spain, Germany, Japan, Italy and Switzerland by 1907. The United States followed in 1913, South Africa, Mexico, Turkey, Canada, India and Argentina by 1935, and Brazil in 1964. Conclusion: The evidence shows central banks arrived when states needed credible money and crisis management. This original timing audit contributes a chronology of monetary statecraft.",
+      "keywords": [
+        "central bank",
+        "monetary history",
+        "Bank of England",
+        "financial institutions",
+        "state formation"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: quadrilha-dance-june-bonfires-school-festivals-brazil-1930-1980 | discipline: History | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 4/12 references count on this theme (theme 4, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[6]', '[7]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n2. duplicate slug 'quadrilha-dance-june-bonfires-school-festivals-brazil-1930-1980' (already published or in this batch as 'Quadrilha Dance Floors and June Bonfires: School Festivals and Rural Memory in Brazil, 1930-1980'); use a different slug/topic or controlled republish with republish=true and the same code\n3. theme already published or too similar to published 'quadrilha-dance-june-bonfires-school-festivals-brazil-1930-1980' title 'Quadrilha Dance Floors and June Bonfires: School Festivals and Rural Memory in Brazil, 1930-1980' (title word overlap 100%/100%, must be under 40%; shared words: ['1930', '1980', 'bonfires', 'brazil', 'dance', 'festivals', 'floors', 'june', 'memory', 'quadrilha', 'rural', 'school']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n4. abstract too similar to published 'quadrilha-dance-june-bonfires-school-festivals-brazil-1930-1980' (abstract similarity 1.00, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "code": "ahAVt0ZYw266"
+    },
+    {
+      "slug": "colour-television-broadcasts-united-states-india-1954-1982",
+      "title": "Colour arrives: television broadcasts from the United States to India, 1954-1982",
+      "discipline": "History",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-29T00:57:00Z",
+      "published_long": "29 December 2026, 00:57 UTC (GMT)",
+      "abstract": "Objective: This study measures how regular colour television broadcasts spread from the United States in 1954 to India in 1982, and asks why a technology demonstrated early took three decades to become ordinary. Method: The analysis codes the year regular colour broadcasts began in 20 states, computes lags, gaps and the median, and reads the sequence against the NTSC, PAL and SECAM standards contest, receiver costs and state broadcasting policy. Results: The span is 28 years and the median year is 1969. The United States acted in 1954 and Japan in 1960, then Canada and much of Europe followed between 1966 and 1970. Brazil, Norway, Australia, Italy, Greece, South Korea, Portugal and India followed by 1982. Conclusion: The evidence shows standards politics and industrial policy, not technical readiness, governed timing. This original timing audit contributes a chronology of colour as techno-politics. The chronology separates pioneers, standards blocs and late adopters across three television systems.",
+      "keywords": [
+        "colour television",
+        "PAL",
+        "SECAM",
+        "NTSC",
+        "broadcasting history"
+      ],
+      "code": "d1YBmus5vcUD"
+    },
+    {
+      "slug": "conscription-abolition-europe-britain-serbia-1960-2011",
+      "title": "Citizen-soldiers no more: the end of conscription in Europe, 1960-2011",
+      "discipline": "History",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-29T00:49:00Z",
+      "published_long": "29 December 2026, 00:49 UTC (GMT)",
+      "abstract": "Objective: This study measures how peacetime conscription ended across Europe from Britain in 1960 to Serbia in 2011, and asks why an institution central to citizenship for two centuries collapsed within a generation. Method: The analysis codes the year compulsory military service ended or was suspended in 19 European states, computes lags, gaps and the median year, and reads the sequence against the Cold War's end, professionalisation and expeditionary warfare. Results: Britain acted alone in 1960, followed by a thirty-five-year gap. Belgium and the Netherlands moved in the 1990s, France and Spain in 2001, and fourteen states followed by 2011, giving a median year of 2006. Sweden and Lithuania later reintroduced forms of conscription. Conclusion: The evidence shows mass armies became unaffordable, unpopular and militarily unnecessary after 1989. This original timing audit contributes a chronology of professionalisation and its partial reversal under renewed threat. The chronology separates Britain's exception from the post-Cold War professionalisation wave.",
+      "keywords": [
+        "conscription",
+        "professional army",
+        "military reform",
+        "citizen-soldier",
+        "Europe"
+      ],
+      "code": "UCuHhgm7WzOY"
+    },
+    {
+      "slug": "freedom-information-laws-sweden-spain-1766-2013",
+      "title": "The right to know: freedom of information laws from Sweden to Spain, 1766-2013",
+      "discipline": "History",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-29T00:53:00Z",
+      "published_long": "29 December 2026, 00:53 UTC (GMT)",
+      "abstract": "Objective: This study measures how freedom of information laws spread from Sweden in 1766 to Spain in 2013, and asks why a right proclaimed in the Enlightenment took two centuries to become ordinary legislation. Method: The analysis codes the year of the first general access-to-information law in 18 states, computes lags, gaps and the median year, and reads the sequence against press freedom, administrative secrecy and democratisation. Results: Sweden acted alone in 1766, Finland followed in 1951 and the United States in 1966. Denmark and Norway acted in 1970, France and the Netherlands in 1978, and Australia, New Zealand and Canada in 1982, giving a median year of 1982. Ireland, Japan, Britain, Mexico, India, Germany, Brazil and Spain followed by 2013. Conclusion: The evidence shows transparency law followed distrust of executive secrecy and the professionalisation of journalism. This original timing audit contributes a chronology from Enlightenment print to open government.",
+      "keywords": [
+        "freedom of information",
+        "right to know",
+        "transparency",
+        "open government",
+        "access to documents"
+      ],
+      "code": "m8M5SCC1MIso"
+    }
+  ],
+  "rejected": [
+    {
+      "file": "bohemian-hussite-wagon-forts-revolution-reform-and-counter-revolution.json",
+      "reasons": [
+        "theme already published or too similar to published 'napoleonic-code-legal-export-revolution-reform-and-counter-revolution' title 'Napoleonic code legal export: revolution reform and counter-revolution' (title word overlap 43%/27%, must be under 40%; shared words: ['counter', 'reform', 'revolution']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "abstract too similar to published 'napoleonic-code-legal-export-revolution-reform-and-counter-revolution' (abstract similarity 0.71, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: bohemian-hussite-wagon-forts-revolution-reform-and-counter-revolution | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'napoleonic-code-legal-export-revolution-reform-and-counter-revolution' title 'Napoleonic code legal export: revolution reform and counter-revolution' (title word overlap 43%/27%, must be under 40%; shared words: ['counter', 'reform', 'revolution']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n2. abstract too similar to published 'napoleonic-code-legal-export-revolution-reform-and-counter-revolution' (abstract similarity 0.71, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "bulgarian-revival-church-schools-revolution-reform-and-counter-revolution.json",
+      "reasons": [
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)",
+        "theme already published or too similar to published 'napoleonic-code-legal-export-revolution-reform-and-counter-revolution' title 'Napoleonic code legal export: revolution reform and counter-revolution' (title word overlap 43%/27%, must be under 40%; shared words: ['counter', 'reform', 'revolution']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "abstract too similar to published 'napoleonic-code-legal-export-revolution-reform-and-counter-revolution' (abstract similarity 0.71, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: bulgarian-revival-church-schools-revolution-reform-and-counter-revolution | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)\n2. theme already published or too similar to published 'napoleonic-code-legal-export-revolution-reform-and-counter-revolution' title 'Napoleonic code legal export: revolution reform and counter-revolution' (title word overlap 43%/27%, must be under 40%; shared words: ['counter', 'reform', 'revolution']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n3. abstract too similar to published 'napoleonic-code-legal-export-revolution-reform-and-counter-revolution' (abstract similarity 0.71, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 100814,
+  "batch_inbox_bytes": 318048,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-dZ1377mAeHW7",
+    "Dragonfly-ahAVt0ZYw266",
+    "Dragonfly-d1YBmus5vcUD",
+    "Dragonfly-UCuHhgm7WzOY",
+    "Dragonfly-m8M5SCC1MIso"
+  ]
 }
