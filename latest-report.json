@@ -1,65 +1,56 @@
 {
-  "approved": [
-    {
-      "slug": "joseon-censorate-remonstrance-memorials-and-court-diaries-at-hanseong",
-      "title": "Joseon censorate remonstrance memorials and court diaries at Hanseong",
-      "discipline": "History",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T02:30:00Z",
-      "published_long": "24 December 2026, 02:30 UTC (GMT)",
-      "abstract": "The objective is to describe how censors drafting remonstrance memorials to the throne pursue official misconduct checked through memorial and diary record at the censorate offices and court diary rooms of Joseon Hanseong. The method compares maps of official misconduct charge with court diary entry inspection notes and tests court diary entry in opposition to season by season counts tied to official misconduct charge spanning 68 day noted register lines. The main result is that historian brush custody stays stable through ordinary variation, then moves abruptly shows where memorial submission seal and exam graduate appointment are scan side by side rather than in isolation. The conclusion is that official misconduct checked through memorial and diary record turns on observing censorate office roster before trouble, ahead of records of court diary entry survive unevenly across years hardens into damage. The reassess consequently links archive storage box, beside official misconduct charge, around historian brush custody, remonstrance memorial and earlier warning shared with everyone affected in one accountable chain of reasoning. The argument gives an old hand a vocabulary for factional petition list, as impeachment hearing record entries show, that travels outside one palpable season. Examiners who manage the censorate offices and court diary rooms of Joseon Hanseong gain checks they can repeat with royal reply rescript seasonal tallies and a time stamped notebook.",
-      "keywords": [
-        "remonstrance memorial",
-        "censorate office roster",
-        "court diary entry",
-        "official misconduct charge",
-        "memorial submission seal"
-      ],
-      "code": "bIkIaJo05hCt",
-      "republished": true
-    },
-    {
-      "slug": "khmer-baray-reservoirs-and-angkor-corvee-labour-rosters",
-      "title": "Khmer baray reservoirs and Angkor corvee labour rosters",
-      "discipline": "History",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T00:33:00Z",
-      "published_long": "23 December 2026, 00:33 UTC (GMT)",
-      "abstract": "The objective of this reassess is to clarify khmer baray reservoirs and Angkor corvee labour rosters via irrigation channel and labour levy exemption at the baray reservoirs of the Angkor plain. The method compares photographs and sketches of embankment repair across years with official returns on irrigation channel, then tests labour levy exemption recovers when remedy begins early versus dated readings of baray reservoir in dated ordering. The main result is that corvee roster moves a season ahead of headline outcomes turns legible only when reservoir, after checking monsoon filling, sluice is interpret beside canal dredging. The conclusion is that reservoir water shared between temple estates and rice villages hinges on prompt focus to royal hydraulic order before literate winners dominate surviving testimony on baray reservoir hardens. Uncertainty narrows where seasonal counts anchored to irrigation channel repeats throughout years, around rice village, and widens frankly where entries thin. Scenario numbers in the tables are illustrative calculations, labelled as such, never field counts. Awareness falls first on the baray reservoirs of the Angkor plain, whenever baray reservoir moves, where labour levy against rice harvest timing shapes every practical choice corvee gangs maintaining reservoir embankments fashion.",
-      "keywords": [
-        "baray reservoir",
-        "corvee roster",
-        "embankment repair",
-        "temple estate",
-        "water allocation"
-      ],
-      "code": "dGwlD1cS3WTc",
-      "republished": true
-    }
-  ],
+  "approved": [],
   "rejected": [
     {
-      "file": "christian-makuria-old-dongola-medieval-nile.json",
+      "file": "border-post-administration-essex-1600-1800.json",
       "reasons": [
-        "already published as Dragonfly-MZCukuGEhUwo; redundant inbox copy removed"
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)",
+        "theme already published or too similar to published 'disease-history-smallpox-vaccination' title 'Smallpox and Vaccination: Disease, Empire and Public Health' (title word overlap 50%/23%, must be under 40%; shared words: ['disease', 'health', 'public']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: border-post-administration-essex-1600-1800 | discipline: History | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n2. theme already published or too similar to published 'disease-history-smallpox-vaccination' title 'Smallpox and Vaccination: Disease, Empire and Public Health' (title word overlap 50%/23%, must be under 40%; shared words: ['disease', 'health', 'public']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "castle-provisioning-logistics-berkshire-1150-1350.json",
+      "reasons": [
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/10 references count on this theme (theme 1, synonym/acronym 0, discipline base 1 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: castle-provisioning-logistics-berkshire-1150-1350 | discipline: History | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/10 references count on this theme (theme 1, synonym/acronym 0, discipline base 1 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "khazar-atil-volga-trade-steppe-diplomacy.json",
+      "reasons": [
+        "already published as Dragonfly-bMJv0VjzGVzS; redundant inbox copy removed"
       ]
+    },
+    {
+      "file": "koch-tuberculosis-bacillus-berlin-bacteriology-1882.json",
+      "reasons": [
+        "page/JSON missing reference [7]: expected 'Vilchèze, C.; Kremer, L. (2017). Acid-Fast Positive and Acid-Fast Negative\\n     '"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: koch-tuberculosis-bacillus-berlin-bacteriology-1882 | discipline: History | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. page/JSON missing reference [7]: expected 'Vilchèze, C.; Kremer, L. (2017). Acid-Fast Positive and Acid-Fast Negative\\n     '\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "maori-pa-kumara-storage-pits-defence.json",
+      "reasons": [
+        "theme already published or too similar to published 'maori-pa-fortifications-and-kumara-storage-pits-in-waikato-settlements' title 'Maori pa fortifications and kumara storage pits in Waikato settlements' (title word overlap 50%/29%, must be under 40%; shared words: ['kumara', 'maori', 'pa', 'pits']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: maori-pa-kumara-storage-pits-defence | discipline: History | article_type: case-study\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'maori-pa-fortifications-and-kumara-storage-pits-in-waikato-settlements' title 'Maori pa fortifications and kumara storage pits in Waikato settlements' (title word overlap 50%/29%, must be under 40%; shared words: ['kumara', 'maori', 'pa', 'pits']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "sulla-proscriptions-civil-violence-institutions-power-and-social-hierarchy.json",
+      "reasons": [
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[4]', '[5]', '[6]', '[8]', '[9]'] with references about the exact theme and cite each in the text)",
+        "abstract too similar to published 'napoleonic-code-legal-export-revolution-reform-and-counter-revolution' (abstract similarity 0.64, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: sulla-proscriptions-civil-violence-institutions-power-and-social-hierarchy | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[4]', '[5]', '[6]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'napoleonic-code-legal-export-revolution-reform-and-counter-revolution' (abstract similarity 0.64, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 148640,
+  "batch_inbox_bytes": 293752,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-bIkIaJo05hCt",
-    "Dragonfly-dGwlD1cS3WTc"
-  ]
+  "code_check": []
 }
