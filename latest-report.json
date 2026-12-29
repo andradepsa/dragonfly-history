@@ -1,94 +1,12 @@
 {
-  "approved": [
-    {
-      "slug": "ferry-rope-crossings-and-the-tolls-charged-by-river-families",
-      "title": "Ferry rope crossings and the tolls charged by river families",
-      "discipline": "History",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T12:00:00Z",
-      "published_long": "22 December 2026, 12:00 UTC (GMT)",
-      "abstract": "The objective of this analysis is to account for rope ferry tolls in a river rope ferry landing through rope ferries, toll rights and the recurring decisions of the ferry keeper. The review examines ferry rope crossings tolls charged river families as a connected problem rather than isolated facts. The objective is to separate mechanism from slogan by tracing how crossing rights enrich families as rivers divide markets and parishes. The strategy joined a structured review of guidance with worked checks, denominators, thresholds and sensitivity tests for rope ferry tolls. The procedure selected sources that defined rope ferries precisely, reported samples openly and stated limitations for a river rope ferry landing. Results indicate that recording rope ferries before action stabilised rope ferry tolls, while treating ferries as public caused the most avoidable loss. Observations reveal thresholds, lags and diminishing returns that hurried observation of rope ferry tolls in a river rope ferry landing usually hides. Analysis demonstrates that distribution matters, because averages for rope ferry tolls hid uneven burden across people in a river rope ferry landing. The verdict is that a small auditable checklist for rope ferry tolls, reviewed weekly by the ferry keeper, beats complex unsustained schemes. Therefore this study provides a novel ordering of rope ferries and toll rights that teachers, practitioners and families can adjust.",
-      "keywords": [
-        "rope ferries",
-        "tolls",
-        "river crossings",
-        "family rights"
-      ],
-      "code": "iupUN2Ifmldh",
-      "republished": true
-    },
-    {
-      "slug": "stadium-work-card-thumbprint-signature-line-employer-stamp-date-audit-history",
-      "title": "The Thumbprint Beside the Stamp: Stadium Work-Card Ceremonies, Paternalism and the Paper Trail of Consent",
-      "discipline": "History",
-      "bncc": "",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-29T15:16:07Z",
-      "published_long": "29 December 2026, 15:16 UTC (GMT)",
-      "abstract": "The objective of this article is to audit how a stadium work-card ceremony can turn a legal right into a personal gift. The method codes an invented teaching composite of 400 ceremony records by principal paper trap, then compares ceremony paperwork alone against a worker-held duplicate receipt. The result shows thumbprints without a named witness, employer stamps dated before ceremony day and retained card custody dominating the composite, with 372 of 400 records carrying a material trap. Adding the duplicate receipt raises detected date discrepancies from 22 percent to 71 percent and documented consent conditions from 31 percent to 74 percent. The conclusion is that paternalism lives in witness lines, stamp dates, custody and correction access, not only in speeches or popularity. Therefore the novel contribution is a five-question paper audit for stadium work-card ceremonies, thumbprint consent and employer stamp dates. The framework separates celebration of labour rights from proof of informed agreement, protects worker agency from romantic or dismissive readings, and gives teachers and archivists a hand-checkable coding exercise grounded in Brazilian historiography of regulated citizenship, trabalhismo, labour law and clientelism.",
-      "keywords": [
-        "stadium work card",
-        "thumbprint signature",
-        "employer stamp date",
-        "carteira de trabalho",
-        "paternalism trabalhismo",
-        "worker duplicate receipt"
-      ],
-      "code": "tDEOcTdpHLgy"
-    },
-    {
-      "slug": "suspended-election-interim-mayor-appointment-chain-council-minutes-gap-audit-history",
-      "title": "Order Without a Ballot: A Suspended Municipal Election, the Interim Mayor Appointment Chain and the Council Minutes Gap",
-      "discipline": "History",
-      "bncc": "",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-29T15:24:07Z",
-      "published_long": "29 December 2026, 15:24 UTC (GMT)",
-      "abstract": "The objective of this article is to audit how suspending municipal elections changes who can sign, spend and answer for a town. The method codes an invented teaching composite of 400 municipal transition records by principal paperwork trap. It then compares a decree-only file against a file that also keeps a public copy of council minutes. The results show a material trap in 372 of 400 records, or 93 percent. The commonest trap is an appointment decree dated before the last council minutes close, in 88 records or 22 percent. A public minutes copy raises a traceable appointment chain from 29 percent to 73 percent. It also raises a named resident appeal route from 18 percent to 62 percent. The conclusion is that order without a ballot is not only a missing election day. It is a broken chain between decree, oath, minutes, budget signature and appeal. Keeping that chain public does not restore voting by itself. It does make each appointed act answerable to a named person, a date and a document.",
-      "keywords": [
-        "suspended municipal election",
-        "interim mayor appointment",
-        "council minutes gap",
-        "interventor patronage",
-        "authoritarianism paternalism",
-        "appeal route audit"
-      ],
-      "code": "TgabQX2OwkN8"
-    }
-  ],
-  "rejected": [
-    {
-      "file": "black-youth-bar-map-curly-hair-entry-refusal-evidence-chain-audit-history.json",
-      "reasons": [
-        "theme already published or too similar to published 'black-youth-collective-mapping-bars-curly-hair-exclusion-history-review' title 'Young Black People Mapping Bars That Bar Clients Because of Curly Hair' (title word overlap 45%/26%, must be under 40%; shared words: ['bar', 'black', 'hair', 'mapping', 'that']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: black-youth-bar-map-curly-hair-entry-refusal-evidence-chain-audit-history | discipline: History | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'black-youth-collective-mapping-bars-curly-hair-exclusion-history-review' title 'Young Black People Mapping Bars That Bar Clients Because of Curly Hair' (title word overlap 45%/26%, must be under 40%; shared words: ['bar', 'black', 'hair', 'mapping', 'that']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "estado-novo-censorship-propaganda-dasp.json",
-      "reasons": [
-        "page/JSON missing reference [2]: expected 'Capelato, M. (2021). The\\n                    <i>Estado Novo</i>\\n                '"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: estado-novo-censorship-propaganda-dasp | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. page/JSON missing reference [2]: expected 'Capelato, M. (2021). The\\n                    <i>Estado Novo</i>\\n                '\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "approved": [],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 230940,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-iupUN2Ifmldh",
-    "Dragonfly-tDEOcTdpHLgy",
-    "Dragonfly-TgabQX2OwkN8"
-  ]
+  "code_check": []
 }
