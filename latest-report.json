@@ -1,56 +1,12 @@
 {
-  "approved": [
-    {
-      "slug": "street-lighting-electric-arc-paris-campos-1878-1883",
-      "title": "Arc light over the avenue: electric street lighting, 1878-1883",
-      "discipline": "History",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-28T12:00:00Z",
-      "published_long": "28 December 2026, 12:00 UTC (GMT)",
-      "abstract": "Objective: This study measures how electric street lighting spread from Paris in 1878 to Campos in 1883, and asks why arc lamps lit famous avenues within five years across three continents, yet most streets stayed with gas for decades. Method: The analysis codes 15 dated cases, computes lags, gaps and the median year, and reads the sequence against gas contracts, municipal finance, lamp technology and the politics of safety, spectacle and night-time order. Results: The span is 5 years and the median year is 1880. The longest interval between successive cases is 1 years, between Wabash and Godalming, so diffusion arrived in waves rather than as a smooth tide. Evidence from the cases shows that the first electric streets were showcases chosen for prestige and crowds, not the districts where darkness was most dangerous. Conclusion: The chronology therefore contributes a dated map of electric street lighting, in which illumination arrived as theatre before it became a universal service. The contribution is original because it separates invention, legal permission, routine use and public acceptance, four moments that celebratory histories often compress into one heroic date. That separation makes comparison possible across borders, regimes, cities and technologies without pretending that every case meant the same thing on the ground.",
-      "keywords": [
-        "street lighting",
-        "arc lamp",
-        "urban history",
-        "electricity history",
-        "night history"
-      ],
-      "code": "FZB3sLY7QqWQ"
-    },
-    {
-      "slug": "telegraph-electric-lines-britain-china-1839-1881",
-      "title": "Wires before voices: first electric telegraph lines, 1839-1881",
-      "discipline": "History",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-28T12:00:00Z",
-      "published_long": "28 December 2026, 12:00 UTC (GMT)",
-      "abstract": "Objective: This study measures how the electric telegraph spread from Britain in 1839 to China in 1881, and asks why messages outran horses within a decade in Europe and America, while some empires waited a generation to trust the wire. Method: The analysis codes 15 dated cases, computes lags, gaps and the median year, and reads the sequence against state monopolies, railway finance, military secrecy and the training of operators who turned clicks into language. Results: The span is 42 years and the median year is 1847. The longest interval between successive cases is 14 years, between Spain and Japan, so diffusion arrived in waves rather than as a smooth tide. Evidence from the cases shows that railways and governments built the first lines for control, and public messaging followed the needs of command. Conclusion: The chronology therefore contributes a dated map of the electric telegraph, in which speed arrived first as an instrument of administration. The contribution is original because it separates invention, legal permission, routine use and public acceptance, four moments that celebratory histories often compress into one heroic date. That separation makes comparison possible across borders, regimes, cities and technologies without pretending that every case meant the same thing on the ground.",
-      "keywords": [
-        "electric telegraph",
-        "telecommunications history",
-        "Morse code",
-        "railway signalling",
-        "information history"
-      ],
-      "code": "fYck3Pqnv22H"
-    }
-  ],
+  "approved": [],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 85778,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-FZB3sLY7QqWQ",
-    "Dragonfly-fYck3Pqnv22H"
-  ]
+  "code_check": []
 }
