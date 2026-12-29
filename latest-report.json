@@ -1,71 +1,58 @@
 {
   "approved": [
     {
-      "slug": "cellular-prisons-workshop-labour-houses-correction-brazil-1830-1950",
-      "title": "Cellular Prisons and Workshop Labour in Brazilian Houses of Correction, 1830-1950",
+      "slug": "embrapa-agricultural-research-cerrado-farming-brazil-1973-2000",
+      "title": "Embrapa Agricultural Research and Cerrado Farming in Brazil, 1973-2000",
       "discipline": "History",
       "bncc": "",
-      "article_type": "review",
+      "article_type": "case-study",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T22:29:06Z",
-      "published_long": "23 December 2026, 22:29 UTC (GMT)",
-      "abstract": "This article examines cellular prisons and workshop labour in Brazilian houses of correction between 1830 and 1950, when reformers promised to replace corporal punishment with confinement, work and moral instruction. The objective is to explain how cell architecture, workshop discipline, budgets and racial inequality shaped punishment in practice. The method is a historical review and analysis of penal codes, prison reports, workshop accounts and scholarship on punishment, slavery and state formation. The results show that cellular isolation was rarely complete, because overcrowding, disease and staff shortages forced collective routines. A further finding is that workshop labour funded institutions and trained some prisoners, while also supplying cheap goods and coercive discipline. The conclusion is that houses of correction modernised Brazilian punishment by bureaucratising confinement without abolishing violence or racial hierarchy. This original contribution advances penal history by joining architecture to labour and finance. It therefore offers historians a framework for judging reform by daily routines, not by codes and facade drawings alone.",
+      "published_at": "2026-12-22T17:20:00Z",
+      "published_long": "22 December 2026, 17:20 UTC (GMT)",
+      "abstract": "The objective of this article is to examine embrapa agricultural research and cerrado farming in brazil as a problem of institutions, economy and environment in Brazil. It asks how soil chemists correcting aluminium toxicity, plant breeders selecting soybean varieties and extension agents visiting new farms used lime and fertiliser recommendations and soybean cultivars adapted to low latitudes amid food and export production against cerrado biodiversity. The method is a structured review of scholarship, chronology and evidence from field trial yields for soybean and pasture and land cover series for cerrado conversion. Selection criteria favoured peer reviewed research, official series and credible traces of implementation in cerrado plateaus with deep acidic soils. Results show that liming transforming acidic soils into productive fields and breeding shifting soybean flowering for tropical day length changed bargaining power before aggregate indicators moved. Evidence also reveals soybean production established across tropical latitudes, alongside cerrado land values transformed by research and credit and persistent disputes over public research benefits against private land appreciation. Findings indicate that visibility, credible consequences and organised beneficiaries separated durable change from formal reform. The conclusion is that green revolution should be understood through routines, records and feedback rather than decrees alone. This contribution offers a new framework linking Embrapa, cerrado, agricultural research, implementation and distributive conflict for historians of modern Brazil.",
       "keywords": [
-        "houses of correction",
-        "cellular prisons",
-        "workshop labour",
-        "penal reform",
-        "brazil"
+        "Embrapa",
+        "cerrado",
+        "agricultural research",
+        "soybean",
+        "Brazil"
       ],
-      "code": "LSMbsEHY9Xy5",
-      "republished": true
-    },
-    {
-      "slug": "cheque-clearing-house-banco-do-brasil-1921-1970",
-      "title": "Cheque Clearing House: Banco do Brasil, Paper Payments and Urban Commerce, 1921-1970",
-      "discipline": "History",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T20:54:38Z",
-      "published_long": "23 December 2026, 20:54 UTC (GMT)",
-      "abstract": "This article examines the cheque clearing house in bank counters, messenger routes and commercial districts of Brazilian cities, with attention to cheque clearing, banco do brasil, paper payments. The objective is to explain how paper promises converted into settled balances without moving sacks of cash was pursued, and why fraud, insufficient funds and delays that turned cheques into credit instruments accompanied it. The method reviews clearing rules, settlement sheets, cheque forms and protest registers, comparing claims, records and outcomes across time. Results show that design choices about cheque, netting and multilateral shaped who benefited and who paid. Evidence also reveals bank clerks, messengers, merchants, accountants and central bankers negotiating rules that formal accounts often present as settled. The central tension was that trusting handwritten orders to pay in cities built on personal reputation. This contribution is original in joining technical detail, institutional incentives and lived experience in one account. It advances debate by treating maintenance, communication and accountability as core evidence, not background. The conclusion is that benefits were real but unevenly distributed, and burdens were chosen rather than inevitable. Therefore evaluation of the cheque clearing house should follow money, work and risk long after public announcements fade.",
-      "keywords": [
-        "cheque clearing",
-        "banco do brasil",
-        "paper payments",
-        "urban commerce",
-        "brazil"
-      ],
-      "code": "aVpAcxycSza6",
-      "republished": true
+      "code": "ZedPeqy8xqQ0"
     }
   ],
   "rejected": [
     {
-      "file": "bolsa-familia-cash-transfers-municipal-administration-brazil-2003-2014.json",
+      "file": "embraer-state-aircraft-enterprise-privatisation-brazil-1969-1994.json",
       "reasons": [
-        "already published as Dragonfly-x1Kv3ExqBJZE; redundant inbox copy removed"
+        "already published as Dragonfly-7Ae62emMnHW7; redundant inbox copy removed"
       ]
     },
     {
-      "file": "inflation-targeting-central-bank-credibility-brazil-1999-2010.json",
+      "file": "trinidad-indentured-labour-estates-development-dependency-and-memory-politics.json",
       "reasons": [
-        "already published as Dragonfly-TW4x8m6Ss2ga; redundant inbox copy removed"
-      ]
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text; broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)",
+        "abstract too similar to published 'french-fifth-republic-de-gaulle-constitution-welfare-integration-and-contested-memory' (abstract similarity 0.60, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: trinidad-indentured-labour-estates-development-dependency-and-memory-politics | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text; broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)\n2. abstract too similar to published 'french-fifth-republic-de-gaulle-constitution-welfare-integration-and-contested-memory' (abstract similarity 0.60, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "tswana-chiefdom-kgotla-assemblies-colonial-conquest-labour-and-resistance.json",
+      "reasons": [
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)",
+        "abstract too similar to published 'napoleonic-code-legal-export-revolution-reform-and-counter-revolution' (abstract similarity 0.64, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: tswana-chiefdom-kgotla-assemblies-colonial-conquest-labour-and-resistance | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)\n2. abstract too similar to published 'napoleonic-code-legal-export-revolution-reform-and-counter-revolution' (abstract similarity 0.64, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 207644,
+  "batch_inbox_bytes": 209670,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-LSMbsEHY9Xy5",
-    "Dragonfly-aVpAcxycSza6"
+    "Dragonfly-ZedPeqy8xqQ0"
   ]
 }
