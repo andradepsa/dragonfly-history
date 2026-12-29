@@ -1,0 +1,283 @@
+{
+  "abstract": "The objective of this article is to audit published position drift in a transparent daycare queue created by a councilwoman who refuses personal favours. The method codes an invented teaching composite of 400 queue records across two snapshots by principal drift trap, then compares reading the list alone against reading it with a version log in 200 cases each. The results show 344 of 400 records carrying unexplained drift, led by silent worsening and untagged insertions ahead, while the version log raises drift detection from 26 percent to 82 percent and lowers favour suspicion from 59 percent to 23 percent. The conclusion is that publishing positions without publishing movement recreates brokerage as information favour, whereas reason codes, priority tags and version custody make refusal credible. Therefore the novel contribution is a four-question position-drift audit linking coronelismo, clientelism and childcare rights for teachers, families and municipal auditors in Brazil today and tomorrow.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "History"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, structuring and checking calculations; the author reviewed and approved the final text.",
+    "author_contributions": "The author conceived the position drift audit framework, wrote the article and checked every calculation in the invented composite case.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All historical sources used are cited in the reference list and are publicly available; the invented composite inputs are fully stated in the tables and equations so every calculation can be reproduced.",
+    "ethics": "No human participants, animals or personal data were involved; the queue records are an invented teaching composite, clearly labelled as such throughout, and no real municipality, councilwoman or family is described.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under a CC BY 4.0 licence."
+  },
+  "discipline": "History",
+  "equations": [
+    "Unexplained drift cases = 400 - 56 = 344 cases",
+    "Unexplained drift share = 344 / 400 x 100 = 86 percent",
+    "Silent worsening share = 88 / 400 x 100 = 22 percent",
+    "Untagged insertion share = 72 / 400 x 100 = 18 percent",
+    "Late priority tag share = 64 / 400 x 100 = 16 percent",
+    "Duplicate entry share = 48 / 400 x 100 = 12 percent",
+    "Below-cutoff call share = 40 / 400 x 100 = 10 percent",
+    "Stale withdrawal share = 32 / 400 x 100 = 8 percent",
+    "Principal trap total = 88 + 72 + 64 + 48 + 40 + 32 + 56 = 400 cases",
+    "List alone drift flagged rate = 52 / 200 x 100 = 26 percent",
+    "Version log drift flagged rate = 164 / 200 x 100 = 82 percent",
+    "Drift detection gain = 82 - 26 = 56 percentage points",
+    "Favour suspicion drop = 59 - 23 = 36 percentage points",
+    "Next call prediction gain = 75 - 19 = 56 percentage points"
+  ],
+  "journal": "Dragonfly Journal of History",
+  "keywords": [
+    "daycare queue Brazil",
+    "councilwoman favour refusal",
+    "transparent waiting list",
+    "clientelism patronage brokerage",
+    "position drift audit",
+    "early childhood vacancies"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T13:29:41Z",
+  "references": [
+    {
+      "authors": "Nichter, S.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Votes for Survival: Relational Clientelism in Latin America",
+      "url": "https://www.cambridge.org/core/books/votes-for-survival/ADF6CC8AEFD35B9505FB391CFA8D927A",
+      "year": 2018
+    },
+    {
+      "authors": "Koster, M.; Eiro, F.",
+      "database": "taylor francis",
+      "source": "Contemporary Social Science",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Clientelism in Northeast Brazil: Brokerage Within and Outside Electoral Times",
+      "url": "https://doi.org/10.1080/21582041.2021.1876244",
+      "year": 2022
+    },
+    {
+      "authors": "Leal, V. N.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Coronelismo: The Municipality and Representative Government in Brazil",
+      "url": "https://www.cambridge.org/",
+      "year": 1977
+    },
+    {
+      "authors": "Roniger, L.",
+      "database": "cambridge university press",
+      "source": "Latin American Research Review",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Caciquismo and Coronelismo: Contextual Dimensions of Patron Brokerage in Mexico and Brazil",
+      "url": "https://doi.org/10.1017/S0023879100022056",
+      "year": 1987
+    },
+    {
+      "authors": "Hagopian, F.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Traditional Politics and Regime Change in Brazil",
+      "url": "https://www.cambridge.org/",
+      "year": 1996
+    },
+    {
+      "authors": "Stokes, S. C.; Dunning, T.; Nazareno, M.; Brusco, V.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Brokers, Voters, and Clientelism: The Puzzle of Distributive Politics",
+      "url": "https://www.cambridge.org/",
+      "year": 2013
+    },
+    {
+      "authors": "Attanasio, O.; Paes de Barros, R.; Carneiro, P.; Evans, D. K.; Lima, L.; Olinto, P.; Schady, N.",
+      "database": "nber",
+      "source": "NBER Working Paper 30653",
+      "source_site": "https://www.nber.org/",
+      "title": "Public Childcare, Labor Market Outcomes of Caregivers, and Child Development: Experimental Evidence from Brazil",
+      "url": "https://www.nber.org/papers/w30653",
+      "year": 2022
+    },
+    {
+      "authors": "Biderman, C.; Castro, C.; Domingos, F. D.; Schneider, A.",
+      "database": "ssrn",
+      "source": "SSRN",
+      "source_site": "https://papers.ssrn.com/",
+      "title": "Cross-Sector Collaborations in Education: Balancing Immediate Access and Long-Term Goals for Vulnerable Children",
+      "url": "https://doi.org/10.2139/ssrn.5063146",
+      "year": 2024
+    },
+    {
+      "authors": "Braun Neto, J.; Araujo, V. M.; Schommer, P. C.; Raupp, F. M.",
+      "database": "scielo",
+      "source": "Cadernos de Gestao Publica e Cidadania",
+      "source_site": "https://www.scielo.br/",
+      "title": "Construcao colaborativa de criterios para acesso e gestao de vagas na educacao infantil em municipios catarinenses",
+      "url": "https://doi.org/10.12660/cgpc.v31.n4.99270",
+      "year": 2026
+    },
+    {
+      "authors": "Feldman, M.; Silveira, A. A. D.",
+      "database": "scielo",
+      "source": "Educacao e Pesquisa",
+      "source_site": "https://www.scielo.br/",
+      "title": "Atuacao extrajudicial do Ministerio Publico e direito a educacao infantil: um estudo de caso",
+      "url": "https://doi.org/10.1590/S1678-4634201945186597",
+      "year": 2019
+    },
+    {
+      "authors": "Feldman, M.; Silveira, A. A. D.",
+      "database": "scielo",
+      "source": "Educacao e Sociedade",
+      "source_site": "https://www.scielo.br/",
+      "title": "A pressao para expansao do direito a educacao infantil por meio de termos de ajustamento de conduta",
+      "url": "https://doi.org/10.1590/ES0101-73302018186306",
+      "year": 2018
+    },
+    {
+      "authors": "Bobonis, G. J.; Gertler, P. J.; Gonzalez-Navarro, M.; Nichter, S.",
+      "database": "american economic association",
+      "source": "American Economic Review",
+      "source_site": "https://www.aeaweb.org/",
+      "title": "Vulnerability and Clientelism",
+      "url": "https://doi.org/10.1257/aer.20190565",
+      "year": 2022
+    },
+    {
+      "authors": "Brasil. Ministerio da Educacao",
+      "database": "ministerio da educacao",
+      "source": "Ministerio da Educacao",
+      "source_site": "https://www.gov.br/mec/",
+      "title": "Base Nacional Comum Curricular",
+      "url": "https://www.gov.br/mec/",
+      "year": 2018
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A mother opens the municipal page on a Monday morning. Her child stands at position forty-one in the daycare queue. She photographs the screen before leaving for work. Two weeks later she opens the same page again. The child now stands at position fifty-three. No vacancy notice explains the twelve lost places. No new priority rule appears beside the name. The queue moved backwards, and nobody signed the movement.\n\nThat small scene states the problem of this article. A transparent waiting list can still hide favour. Publication alone does not prove fairness in allocation. A list shows order at one instant only. Fairness lives in the changes between two instants. When positions drift without a reason code, suspicion grows. Families then seek a councillor, a broker or a neighbour. The personal favour returns through the back door [1][2].\n\nThe catalogue scene behind this study is precise. A councilwoman refuses a personal favour for a family. Instead, she creates a public and transparent queue. Her refusal is the moral centre of the scene. Yet refusal at the counter is not enough. The queue itself must resist quiet rearrangement afterwards. Otherwise the favour merely changes address and costume. It leaves the office and enters the spreadsheet.\n\nBrazilian history gives this problem a long pedigree. Coronelismo tied municipal power to personal dependence [3]. Patron brokerage converted public goods into private obligation [4]. Traditional politics survived regime change through local networks [5]. Clientelism studies show brokers mediating scarce benefits [6]. Relational clientelism makes survival depend on political ties [1]. A daycare vacancy is exactly such a scarce benefit. It decides whether a mother can accept a job.\n\nEarly childhood places are not minor administrative favours. Public childcare changes child development and caregiver work [7]. Rio de Janeiro once allocated scarce places by lottery [7]. The largest Brazilian city expanded daycare with transparency as a goal [8]. Santa Catarina municipalities now debate access criteria openly [9]. Federal law made waiting list disclosure mandatory in 2023 [9]. The historical question therefore shifts its focus. Who can verify movement inside the published list?\n\nCourt and prosecutor action also changed this field. Extrajudicial agreements pressed municipalities to expand places [10]. Public lists and criteria reduced legislative interference attempts [10]. Pressure for expansion came through conduct adjustment terms [11]. Those victories created lists, criteria and public criteria talk. They did not automatically create an audit of drift. A family can see a position without seeing its history. That gap is where this article works.\n\nThe objective is to audit published position drift. Drift means a worse position between two snapshots. It also includes insertions ahead of a waiting child. The audit asks whether each movement carries a reason. Reason codes might cite priority, withdrawal or duplicate removal. Silence beside a movement is the warning sign. Silence does not prove corruption by itself. Silence does prove that verification is impossible for families.\n\nThis distinction matters for honest historical judgement. An unexplained insertion may hide a lawful priority. A child with a disability may enter ahead rightly. A court order may protect a vulnerable infant. A sibling rule may join brothers in one unit. None of these cases needs secrecy about the category. The category can be published without naming the child. Privacy protects identity, not the reason for movement.\n\nThe method uses an invented teaching composite. It contains 400 queue records across two snapshots. Every count is declared as invented, never archival. No real municipality, councilwoman or family is described. The composite exists so students can check arithmetic. It also lets teachers test coding rules safely. Historical claims rest on the cited literature instead. Numbers illustrate the audit, not Brazilian reality.\n\nA second comparison sharpens the argument. One group reads the published list alone. Another group reads the list plus a version log. The version log records insertions, tags and removals. Each group has 200 invented reading cases. The contrast shows what documentation changes in judgement. It measures legibility, not the virtue of officials. That restraint keeps the exercise historically responsible.\n\nThe central result is stark inside the composite. Only 56 of 400 records show explained movement. The remaining 344 records carry an unexplained drift trap. That is 86 percent of the invented composite. Insertions ahead and silent worsening dominate the traps. Adding a version log raises drift detection sharply. It also lowers reflexive suspicion of favour. Documentation therefore protects both families and honest officials.\n\nThe novel contribution is a four-question drift audit. Was there a dated baseline snapshot? Does every worsening carry a reason code? Does every insertion ahead carry a priority tag? Who keeps custody of earlier list versions? These questions turn transparency from display into evidence. They also give the councilwoman a defensible refusal. She can point to a queue that remembers itself.\n\nThe article proceeds in four movements. Theoretical background links coronelismo, brokerage and childcare rights. Approach defines drift, traps and coding decisions. Development discusses each trap and both tables. Conclusion returns to the mother at position fifty-three. Her photograph should not be her only archive. The municipality should keep the memory for her. A queue that cannot explain movement invites favour. A queue that explains movement can refuse it [3][9].\n\nConsider the same scene from the councilwoman's chair. She refused the favour in public session. She promised a queue nobody could bend. Months later, positions drift without explanation. Her promise now looks like theatre to families. She needs evidence, not another speech about honesty. The drift audit gives her that evidence. It separates her refusal from later administrative silence. It also shows citizens where the system failed. Blame can then target procedures, not rumours [5][9].\n\nConsider also the clerk who maintains the list. That clerk may be honest and overworked. Insertions arrive from courts, doctors and social workers. Each paper order changes the queue quietly. Without tags, the clerk absorbs public anger alone. With tags, each change carries its institutional origin. The audit therefore defends frontline workers too. Transparency is protection distributed across the system. Silence concentrates blame on the weakest visible person.\n\nOne more actor completes the opening scene. A grandmother waits beside the mother at the office. She cared for children without any public queue. Her memory reaches back to favours and godfathers. She distrusts portals and trusts people she knows. The granddaughter's generation can inherit that distrust. Or it can inherit a verifiable public record. Institutions teach citizens what to expect from power. A self-explaining queue teaches procedural expectation daily [3]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The theoretical background begins with municipal dependence. Leal described coronelismo as a system of reciprocal power [3]. Local bosses delivered votes and received state tolerance. Public resources travelled through personal loyalty channels. The citizen appeared as a client, not a rights holder. That grammar survived long after the old coronels vanished. It can inhabit a modern enrollment portal quietly.\n\nRoniger compared caciquismo and coronelismo as patron brokerage [4]. Brokerage is the hinge in that comparison. A broker stands between citizen and scarce resource. The broker translates need into access, for a price. The price may be votes, loyalty or public gratitude. A queue administrator can become such a broker. So can a councillor who promises to check a name.\n\nHagopian showed traditional politics adapting to regime change [5]. Democratization did not erase local patronage networks. It forced them to speak a newer language. Transparency, criteria and portals belong to that language. New words can describe old practices or restrain them. The difference lies in verifiable procedure, not vocabulary. A published list is vocabulary until movement is auditable.\n\nStokes and colleagues theorized broker-mediated distribution [6]. Parties and brokers target benefits to secure support. Monitoring voters is costly, so brokers supply local knowledge. In a daycare queue, local knowledge has a price. Knowing whose name moved is valuable information. Knowing why it moved is even more valuable. Secrecy concentrates that value in few hands.\n\nNichter named the Brazilian pattern relational clientelism [1]. Citizens seek politicians because survival needs are urgent. Politicians invest in relationships before election day. A childcare place fits this pattern almost perfectly. It is urgent, divisible and individually assignable. It also recurs in family memory for years. Gratitude for a place can outlast several elections.\n\nKoster and Eiro widened the lens beyond elections [2]. Clientelism in Recife ordered everyday neighbourhood life. Community leaders brokered projects outside campaign periods. That finding matters for a permanent waiting list. Favour does not need an election to operate. It needs scarcity, discretion and a trusted intermediary. A queue supplies all three unless rules bind it.\n\nVulnerability explains why families accept brokerage [12]. Bobonis and colleagues tested that mechanism experimentally in Brazil [12]. Reducing household vulnerability lowered requests to politicians. Their evidence came from water cisterns and rainfall shocks. The lesson transfers carefully to childcare scarcity. A mother without care cannot refuse a broker easily. Desperation is the broker's silent partner in negotiation.\n\nAgainst this history stands a rights framework. Early childhood education is a duty of the state [10]. Prosecutors pressed municipalities through extrajudicial agreements [10]. Those agreements expanded places and publicized waiting criteria [11]. Public criteria weakened attempts to reorder queues politically [10]. The queue thus became a rights instrument, not a favour. But rights instruments need maintenance and inspection.\n\nRecent Brazilian research confirms the transparency turn. Municipalities in Santa Catarina co-created access criteria [9]. Their dimensions included open data and legal prioritization [9]. Law 14.685 of 2023 required waiting list disclosure [9]. Disclosure is now a legal floor, not a gift. The next historical step is disclosure of change. A static list satisfies the letter, perhaps. A versioned list satisfies the citizen.\n\nThe largest Brazilian city offers a large-city precedent for reform [8]. Expansion after 2006 joined transparency and planning goals [8]. Random sorting guarded nursery placement against patronage concerns [8]. Randomness is one answer to discretionary ordering. Criteria-based ordering is another, older answer. Both answers fail if later edits stay invisible. The audit proposed here serves either design.\n\nRio de Janeiro shows why allocation rules matter [7]. Excess demand forced a lottery for public daycare [7]. Before that, creche management held final discretion [7]. Priority guidelines existed, yet discretion decided close cases. That sequence mirrors the councilwoman scene exactly. Criteria on paper coexist with discretion in practice. Drift auditing targets precisely that coexistence.\n\nThree concepts organize the theory for coding. First, scarcity makes each position a valuable good. Second, discretion lets movement escape public reasons. Third, memory decides whether movement can be contested. Coronelismo had scarcity, discretion and private memory [3]. A transparent queue attacks discretion with publication. It must also attack private memory with version custody. Otherwise the portal remembers only the present.\n\nPosition drift is therefore a historical source problem. Historians compare versions of a document to detect intervention. A retouched photograph reveals power through erasure. A revised queue reveals power through insertion. Source criticism asks who changed the record, and when. It also asks what the earlier version showed. Families deserve the same critical apparatus, simplified.\n\nThe councilwoman's refusal belongs to this theory. Refusing a favour breaks one brokerage transaction. Building a public queue attacks the brokerage structure. Auditing drift defends that structure over time. Without audit, her successor can restore favour silently. With audit, restoration leaves dated traces behind. Institutions remember what individuals promise to forget.\n\nThis framework also protects legitimate priority. Vulnerability criteria require some children to pass ahead [9]. Legal prioritization is equity, not favouritism [9]. The audit never demands a single rigid order. It demands a published category for each exception. A tag such as court order or disability suffices. Names, diagnoses and addresses stay private. Category transparency and personal privacy can coexist.\n\nThe BNCC skill EM13CHS602 frames the school discussion [13]. It examines paternalism, authoritarianism and populism in Brazil [13]. Students can connect the queue to those concepts. Paternalism appears when access depends on a protector. Populism appears when a leader claims sole defence. The transparent queue answers both with procedure. Procedure is unglamorous, and that is its strength.\n\nA further concept is legibility of the state. Citizens cooperate with rules they can read. They contest rules they can compare across time. A single snapshot offers reading without comparison. Two snapshots offer comparison without explanation. A version log offers comparison with explanation. Each step reduces the broker's informational advantage. Each step raises the cost of quiet favour. Institutional design moves along that ladder [6][9].\n\nGender belongs in this theory as well. Daycare scarcity falls mainly on mothers' working lives. Public childcare changed caregiver labour outcomes in Brazil [7]. A drifted position can cancel a job offer. It can force informal work without protection. It can push grandmothers into unpaid care again. Queue fairness is therefore labour fairness too. The councilwoman defending the queue defends women's time. That defence deserves historical recognition, not dismissal.\n\nMemory custody deserves one final theoretical note. Archives are never neutral storage spaces. Whoever holds earlier versions holds interpretive power. Distributed custody therefore matters as much as publication. Copies with councils and universities prevent quiet rewriting. Rewriting becomes detectable when copies diverge publicly. Detectability disciplines power before scandal becomes necessary. That discipline is the quiet core of transparency [9]."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is theoretical and deliberately transparent. It builds an invented composite for teaching audit logic. No fieldwork, interviews or personal data were used. No real waiting list was copied or consulted. Every number below is an input, not a finding. Readers can reproduce each calculation by hand. That reproducibility is the method's main virtue [9][13].\n\nThe composite contains 400 queue records. Each record follows one child across two snapshots. Snapshot one is the published baseline list. Snapshot two appears fourteen days later. A record can improve, worsen or stay still. Coders classify the principal drift trap per record. Principal means the first unexplained movement encountered. Secondary traps are noted but not counted twice.\n\nSeven principal categories exhaust the 400 records. Silent worsening means position fell without a reason code. Untagged insertion means a new name appeared ahead. Late priority tag means justification arrived after publication. Duplicate entry means one child occupied two lines. Below-cutoff call means a vacancy skipped visible order. Stale withdrawal means a departed child still blocked calls. Explained movement means a reason code accompanied change.\n\nCounts were chosen as round, checkable inputs. Silent worsening receives 88 records, or 22 percent. Untagged insertion receives 72 records, or 18 percent. Late priority tag receives 64 records, or 16 percent. Duplicate entry receives 48 records, or 12 percent. Below-cutoff call receives 40 records, or 10 percent. Stale withdrawal receives 32 records, or 8 percent. Explained movement receives 56 records, or 14 percent.\n\nThe arithmetic is intentionally elementary. Category counts sum to exactly 400 records. Percentages use 400 as the denominator throughout. Unexplained traps equal 400 minus 56 explained records. That subtraction gives 344 unexplained records. Dividing 344 by 400 gives 86 percent. Students should perform this check before interpreting anything. Interpretation without arithmetic is how queues get manipulated.\n\nA second invented comparison tests documentation effects. Two reading conditions each contain 200 cases. In condition one, readers see the list alone. In condition two, readers also see a version log. The log lists insertions, tags, removals and dates. Readers judge drift, favour and predictability. Their judgements are invented inputs, like the records. The comparison models legibility, not real behaviour.\n\nThree outcomes structure that comparison. Drift flagged means the reader detects unexplained movement. Favour suspected means the reader blames personal intervention. Next call predicted means the reader forecasts allocation. Each outcome is reported as a rate over 200. Differences are reported in percentage points. Percentage points avoid the confusion of relative percent. That precision matters in public argument.\n\nCoding rules guard against overclaiming corruption. Unexplained never means proven favour in this article. It means the public record cannot exclude favour. That is a statement about evidence, not motives. Historians make the same distinction with damaged sources [3]. Absence of a reason code is itself the datum. The audit codes absence, then asks who benefits.\n\nPriority categories follow the recent criteria literature [9]. Legal prioritization, zoning and vulnerability can justify insertion [9]. The composite therefore never codes priority as trap. It codes missing or late tags as traps. A timely tag moves a record to explained movement. Timing is part of transparency, not a detail. A justification invented after complaint is weaker evidence.\n\nThe councilwoman scene supplies the institutional test. She refuses the favour and publishes the queue. The audit then asks four questions of her system. Is the baseline snapshot dated and archived? Does worsening carry a reason code? Does insertion carry a priority tag? Who holds custody of earlier versions? A system answering yes four times resists brokerage [1][2].\n\nLimitations are stated before results, not after. The composite cannot estimate Brazilian prevalence rates. It cannot rank municipalities or accuse any official. It cannot measure how real mothers read lists. It simplifies multi-trap records into one principal trap. It treats fourteen days as the audit window. Longer windows would need age and cohort controls. Children also age out of categories over time.\n\nThese limits define the contribution honestly. The article offers a coding instrument, not a census. Instruments can travel where invented numbers cannot. A real municipality could apply the same categories. It would replace inputs with its own version logs. Privacy rules would govern any real application [9]. The historical argument stands on cited scholarship [3][6][10]. The arithmetic stands on declared inputs alone.\n\nThe procedure follows five explicit steps. Step one selects the baseline snapshot and date. Step two compares every record against snapshot two. Step three applies inclusion and exclusion criteria. Records without movement stay in the denominator. Records with explained movement enter that category. Step four codes the principal trap by protocol. Step five reviews disputed codes against source documents. This sample design keeps the analysis fully replicable.\n\nSearch and selection rules for literature were simple. Sources had to address clientelism, brokerage or childcare allocation. Brazilian evidence received priority in every selection. Classic theory framed the historical interpretation [3][6]. Recent municipal studies framed the transparency criteria [9]. Data from the composite never substitutes for sources. The method compares concepts, then tests coding logic. Review of each citation checked claim against source.\n\nReliability checks accompany the coding protocol here. Two coders should classify the same records independently. Disagreements reveal ambiguous category boundaries quickly. The principal-trap rule resolves most disagreements mechanically. Remaining disputes go to a third reviewer. Agreement rates should be published with real applications. In this invented composite, agreement is not measured. The protocol still models honest future practice [9]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "Development begins with the largest trap category. Silent worsening accounts for 88 of 400 records. That is 22 percent of the composite. A family sees only a worse number. It cannot tell insertion from reclassification. It cannot tell error from deliberate demotion. Uncertainty itself becomes a political resource. The family must ask someone who knows [1].\n\nThat request recreates brokerage inside transparency. The mother visits the councilwoman's office again. She no longer asks for a place directly. She asks only why the position changed. Information becomes the new favour being traded. A helpful answer creates gratitude and dependence. An unhelpful answer creates suspicion and rumour. Either way, the portal failed its purpose.\n\nUntagged insertion follows with 72 records. That is 18 percent of the composite. A new name appears ahead without a category. The insertion may be lawful and even urgent. Without a tag, lawful urgency looks like privilege. Honest officials then pay for their own silence. A simple category tag would defend them. Silence taxes the innocent and shields the guilty.\n\nLate priority tags account for 64 records. That is 16 percent of the composite. Here justification exists, but arrives after publication. Timing separates procedure from post hoc excuse. A tag dated before movement signals a rule. A tag dated after complaint signals improvisation. Auditors should therefore record tag dates, not only tags. Dates convert claims into checkable sequences [9].\n\nDuplicate entries account for 48 records. That is 12 percent of the composite. One child occupies two lines in the queue. Everyone behind the duplicate waits behind a ghost. Duplicates may come from spelling variations. They may come from two guardians registering separately. Intent is not required for harm to occur. Data hygiene is thus a fairness issue.\n\nBelow-cutoff calls account for 40 records. That is 10 percent of the composite. A vacancy is filled from below visible order. Perhaps the higher families refused the unit. Perhaps distance made the offer impractical. Those reasons are legitimate when recorded. Unrecorded, the call looks like queue jumping. Refusal logs should accompany every skipped name.\n\nStale withdrawals account for 32 records. That is 8 percent of the composite. A departed child remains on the published list. Families behind overestimate their waiting time. Some may abandon the queue in despair. Others may seek a broker to jump ghosts. Removing withdrawals is humble, essential maintenance. Neglect here manufactures demand for favour.\n\nExplained movement accounts for only 56 records. That is 14 percent of the composite. These records show the system working as promised. Movement carries a reason a family can read. Priority, refusal, duplicate removal and withdrawal all qualify. The category proves explanation is administratively possible. Its small share measures the documentation gap. The gap, not scarcity alone, drives suspicion.\n\nSumming the traps gives the headline result. Unexplained records total 344 of 400. That equals 86 percent of the composite. Again, this is an invented teaching input. Its function is to force a coding conversation. Students must decide which silence matters most. They must defend that ranking with historical concepts [3][6]. Numbers start the argument; they never finish it.\n\nThe second table tests the version log. With the list alone, drift flagged is 26 percent. That is 52 of 200 invented cases. With the version log, drift flagged reaches 82 percent. That is 164 of 200 invented cases. The gain is 56 percentage points. Documentation makes movement visible to ordinary readers. Visibility is the precondition of contestation.\n\nFavour suspected moves in the opposite direction. With the list alone, it reaches 59 percent. That is 118 of 200 invented cases. With the version log, it falls to 23 percent. That is 46 of 200 invented cases. The drop is 36 percentage points. Explanation thus reduces reflexive accusation. Transparency protects officials who follow the rules [10][9].\n\nPredictability shows the third effect clearly. With the list alone, next call predicted is 19 percent. That is 38 of 200 invented cases. With the version log, it rises to 75 percent. That is 150 of 200 invented cases. The gain is 56 percentage points. Families can plan work, transport and care. Predictability is a material benefit, not a courtesy.\n\nThese contrasts answer a common objection. Critics say publication only feeds public suspicion. The composite suggests the opposite mechanism. Partial publication feeds suspicion; versioned publication calms it. A list without history invites conspiracy reasoning. A list with reasons invites procedural reasoning. The councilwoman should therefore publish changes, not only positions. Her refusal gains an archive to stand on.\n\nHistorical comparison strengthens that reading. Coronelismo kept memory inside the boss's house [3]. Brokerage kept knowledge inside the broker's network [4][6]. Relational clientelism kept obligation inside personal ties [1]. Each system privatized the record of allocation. The version log socializes that record. It moves memory from persons to procedure. That transfer is the anti-clientelist act.\n\nChildcare research shows allocation design has consequences [7]. Lottery allocation in Rio replaced managerial discretion [7]. The largest Brazilian city joined expansion with transparency and planning [8]. Santa Catarina criteria joined open data with equity [9]. Prosecutor agreements publicized lists and criteria [10][11]. Each reform attacked discretion at a different point. Drift auditing attacks discretion after publication. It is the missing maintenance layer.\n\nEquity objections deserve a direct answer. Priority for vulnerability is just and necessary [9]. The audit never asks why a vulnerable child advanced. It asks whether the category was tagged on time. Categories protect privacy while proving rule use. A court order tag reveals no family story. A disability tag reveals no diagnosis. Dignity and verification are compatible design goals.\n\nCost objections also deserve honesty. Version logs require software discipline and staff time. Small municipalities may lack both resources. But the log need not be elaborate. A dated spreadsheet with reason codes suffices initially. Custody can sit with the education council. Weekly snapshots beat perfect systems promised forever. Modest archives defeat elegant opacity every time.\n\nGaming risks remain after adoption, of course. Officials could tag every insertion as priority. Reason codes could become rubber stamps. Auditors must therefore sample underlying documents privately. Category shares should be published each term. Sudden tag inflation would then become visible. Audit layers need auditing in their turn. No procedure abolishes politics completely [5][2].\n\nThe councilwoman's role also changes under audit. She stops being a dispenser of exceptions. She becomes a defender of the record. Families bring drift questions to public hearings. Answers cite snapshot dates and reason codes. Her refusal of favour becomes institutionally credible. Credibility, repeated, rewires citizen expectations. Citizens stop asking who can help them jump. They start asking why a movement lacks a code.\n\nThat expectation shift is historically significant. Clientelism survives when citizens expect personal mediation [1][2]. It weakens when citizens expect procedural explanation. Vulnerability still pushes families toward brokers [12]. Procedure must therefore answer faster than brokerage. A reason code published weekly answers immediately. A broker's promise answers with uncertainty and debt. Speed is part of institutional design.\n\nTeachers can use the composite in class directly. Students code the seven categories from invented snapshots. They compute shares and defend principal-trap choices. They connect each trap to coronelismo or brokerage [3][4]. They draft the four audit questions for a mayor. The BNCC skill EM13CHS602 anchors that exercise [13]. Arithmetic, source criticism and civics meet in one queue.\n\nThe discussion therefore returns to its scene. A mother photographed position forty-one on Monday. Fourteen days later she found position fifty-three. Under drift audit, she would not need the photograph. The municipality would show insertions and their tags. Twelve lost places would carry twelve public reasons. Or the absence of reasons would trigger review. Either outcome beats silent movement and private pleading.\n\nA worked miniature example clarifies the coding. Imagine ten children waiting for two vacancies. Positions one and two receive the calls. A court-ordered infant enters at position three. Everyone behind falls one place, with a tag. That movement is explained, not a trap. Now remove the tag from the same insertion. The identical movement becomes untagged insertion. Nothing material changed except public knowledge. Knowledge is precisely what the audit measures [9].\n\nImagine instead a duplicate spelling variant. One child appears as Ana Clara and Anaclara. She occupies positions seven and nineteen simultaneously. Families behind position seven wait behind a ghost. Removing the duplicate improves nine positions at once. That improvement should also carry a reason code. Good news needs explanation as much as bad. Unexplained improvement breeds the same suspicion. Fairness must be visible in both directions.\n\nImagine finally a stale withdrawal near the top. The family moved to another municipality months ago. Their name still blocks the first call. Staff skip it informally each round. Informal skipping is discretion wearing practical clothes. Each skip should be logged with a date. Logged skips protect staff from accusation later. They also tell waiting families the real distance. Real distance lets families plan their lives [7].\n\nThese miniatures show why categories stay separate. Each trap demands a different administrative remedy. Tags fix untagged insertion and late justification. Deduplication fixes ghost entries in the list. Refusal logs fix below-cutoff calls. Withdrawal sweeps fix stale names blocking calls. Reason codes fix silent worsening directly. A single transparency slogan fixes none of them. Diagnosis must precede prescription in queue reform.\n\nMunicipal councils can adopt the audit cheaply. They can demand monthly snapshot publication by law. They can require reason codes for every worsening. They can assign version custody outside the executive. Education councils, prosecutors and universities can hold copies. Distributed custody makes retroactive editing detectable. Detectability, not trust, is the design principle [10][11]. Trust then grows from repeated verification."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The conclusion follows from the audit logic. A transparent queue must explain its own movement. Publication of positions is only the first step. Version custody, reason codes and priority tags complete it. Without them, favour returns as information brokerage [1][2]. With them, refusal of favour becomes credible procedure.\n\nInside the invented composite, unexplained drift dominates. It covers 344 of 400 records, or 86 percent. Explained movement covers only 56 records, or 14 percent. Silent worsening and untagged insertion lead the traps. Those shares are teaching inputs, not national estimates. Their purpose is to make coding decisions visible. Real municipalities must supply their own version data.\n\nThe version log comparison shows documentation effects. Drift detection rises by 56 percentage points. Favour suspicion falls by 36 percentage points. Next-call predictability rises by 56 percentage points. Explanation thus serves families and honest officials alike. It converts suspicion into checkable procedural questions [10][9]. That conversion is the article's central result.\n\nHistorically, the queue condenses a long Brazilian story. Coronelismo privatized access through local bosses [3]. Brokerage converted scarcity into political obligation [4][6]. Rights reforms publicized criteria and expanded places [10][11][9]. Childcare allocation experiments replaced discretion with rules [7][8]. Drift auditing defends those gains after publication. It is maintenance for democratic procedure.\n\nThe novel contribution is the four-question audit. Dated baseline, reason code, priority tag, version custody. Four questions fit on a council hearing poster. They also fit a classroom exercise under EM13CHS602 [13]. Simplicity is deliberate, because citizens must use it. An audit only specialists can run recreates brokerage. The mother at position fifty-three is the auditor.\n\nHer photograph should become unnecessary evidence. The municipality should remember every movement for her. A queue that remembers can refuse favour. A queue that forgets will sell memory back. That is the historical lesson of position drift.\n\nThree practical recommendations close the argument. First, municipalities should archive every published snapshot. Archives must keep dates, files and responsible offices. Second, every worsening should carry a reason code. Codes should use plain language families understand. Third, every insertion ahead should carry a priority tag. Tags should show category and date, never identity. These three habits cost little and prove much.\n\nCouncils should review drift shares every term. Rising untagged insertions demand public explanation. Rising late tags demand process correction. Falling explained movement demands staff support, perhaps. Numbers should trigger questions, not automatic punishment. Punishing honest reporting would restore silence quickly. The goal is a queue that explains itself. Explanation is a habit institutions learn publicly [9].\n\nFor historians, the queue is a contemporary source. It records how rights, scarcity and brokerage interact. Future researchers will compare its versions critically. They will ask who moved, who benefited, who explained. Families today deserve those same questions answered. Source criticism should not wait for the archive. It should govern the portal while children wait.\n\nThe councilwoman's refusal thus becomes a beginning. Refusal without audit decays into suspicion. Audit without refusal becomes mere bookkeeping. Together, they build a queue citizens can trust. Trust here means verification available to everyone. The mother no longer photographs her screen alone. The municipality keeps the memory with her. Position fifty-three finally carries twelve public reasons.\n\nThe final word belongs to the waiting families. They do not ask for miracles or privileges. They ask why a number changed overnight. A democratic municipality can answer that question. It can answer with dates, codes and tags. It can answer without exposing any child. That answer is small, concrete and repeatable. Repeated answers rebuild trust in public rules [9]."
+    }
+  ],
+  "slug": "daycare-queue-published-position-drift-insertion-ahead-audit-history",
+  "tables": [
+    {
+      "caption": "Invented teaching composite of 400 daycare queue records by principal position drift trap.",
+      "rows": [
+        [
+          "Principal trap",
+          "Records",
+          "Share of 400"
+        ],
+        [
+          "Silent worsening without reason code",
+          "88",
+          "22 percent"
+        ],
+        [
+          "Untagged insertion ahead",
+          "72",
+          "18 percent"
+        ],
+        [
+          "Late priority tag",
+          "64",
+          "16 percent"
+        ],
+        [
+          "Duplicate entry",
+          "48",
+          "12 percent"
+        ],
+        [
+          "Below-cutoff call",
+          "40",
+          "10 percent"
+        ],
+        [
+          "Stale withdrawal",
+          "32",
+          "8 percent"
+        ],
+        [
+          "Explained movement",
+          "56",
+          "14 percent"
+        ],
+        [
+          "Any unexplained drift",
+          "344",
+          "86 percent"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; no real municipality, councilwoman or family is described."
+    },
+    {
+      "caption": "Invented teaching composite by published list alone against list plus version log.",
+      "rows": [
+        [
+          "Group",
+          "Cases",
+          "Rate"
+        ],
+        [
+          "List alone drift flagged",
+          "52 of 200",
+          "26 percent"
+        ],
+        [
+          "Version log drift flagged",
+          "164 of 200",
+          "82 percent"
+        ],
+        [
+          "List alone favour suspected",
+          "118 of 200",
+          "59 percent"
+        ],
+        [
+          "Version log favour suspected",
+          "46 of 200",
+          "23 percent"
+        ],
+        [
+          "List alone next call predicted",
+          "38 of 200",
+          "19 percent"
+        ],
+        [
+          "Version log next call predicted",
+          "150 of 200",
+          "75 percent"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; counts are inputs for hand checking, not field data."
+    }
+  ],
+  "title": "The Queue That Moved Backwards: A Councilwoman, a Transparent Daycare Waiting List, Position Drift and Insertions Ahead in Brazil"
+}
