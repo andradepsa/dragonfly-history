@@ -1,0 +1,256 @@
+{
+  "abstract": "Objective: This study measures how compulsory seat-belt wearing spread from Victoria in 1970 to Brazil's national code in 1998, and asks why a cheap, life-saving rule took a generation to become normal. Method: The analysis codes the year front-seat belt wearing became compulsory in 17 jurisdictions, computes lags, gaps and cumulative shares, and reads the chronology against medical evidence, liberty arguments and enforcement capacity. Results: The span is 28 years and the median year is 1978. Eight jurisdictions, 47 percent of the sample, had acted by 1976, yet the United Kingdom waited until 1983, New York until 1985, Italy until 1989 and Brazil until 1998. No gap exceeds five years, so the process was steady rather than stalled. Conclusion: Seat-belt compulsion diffused as evidence accumulated and as the liberty objection lost force, but federalism, referendum politics and enforcement weakness stretched adoption across a generation. This original audit contributes a replicable chronology separating fitting belts, wearing them and enforcing the duty.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Public health history",
+    "Transport history",
+    "Legal history"
+  ],
+  "declarations": {
+    "author_contributions": "The author designed the audit, coded the cases, computed the statistics and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All coded jurisdictions, years and lags are reported in Table 1; no external dataset was used.",
+    "ethics": "No human participants or animals were involved; the study is a historical audit of published dates and laws.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "History",
+  "equations": [
+    "\\mathrm{lag}_i=\\mathrm{compulsion\\ year}_i-1970",
+    "\\mathrm{gap}_i=\\mathrm{year}_{i+1}-\\mathrm{year}_i",
+    "\\mathrm{share\\ by\\ year}\\ Y=\\frac{\\#\\{i:\\mathrm{year}_i\\le Y\\}}{17}"
+  ],
+  "keywords": [
+    "seat belt law",
+    "compulsory wearing",
+    "road safety",
+    "diffusion",
+    "enforcement"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T00:25:00Z",
+  "references": [
+    {
+      "authors": "McDermott, F. T.; Hough, D. E.",
+      "database": "wiley",
+      "doi": "10.1002/bjs.1800660721",
+      "source": "British Journal of Surgery",
+      "title": "Reduction in Road Fatalities and Injuries after Legislation for Compulsory Wearing of Seat Belts: Experience in Victoria and the Rest of Australia",
+      "url": "https://doi.org/10.1002/bjs.1800660721",
+      "year": 1979
+    },
+    {
+      "authors": "Trinca, G. W.; Dooley, B. J.",
+      "database": "wiley",
+      "doi": "10.1111/j.1445-2197.1977.tb04257.x",
+      "source": "Australian and New Zealand Journal of Surgery",
+      "title": "The Effects of Seat Belt Legislation on Road Traffic Injuries",
+      "url": "https://doi.org/10.1111/j.1445-2197.1977.tb04257.x",
+      "year": 1977
+    },
+    {
+      "authors": "Peltzman, Sam",
+      "database": "crossref",
+      "doi": "10.1086/260352",
+      "source": "Journal of Political Economy",
+      "title": "The Effects of Automobile Safety Regulation",
+      "url": "https://doi.org/10.1086/260352",
+      "year": 1975
+    },
+    {
+      "authors": "Adams, John",
+      "source": "Transport Publishing Projects",
+      "title": "Risk and Freedom: The Record of Road Safety Regulation",
+      "url": "https://search.worldcat.org/search?q=Risk+and+Freedom+Adams+road+safety",
+      "year": 1985
+    },
+    {
+      "authors": "Anderson, D. Mark; Liang, Yang; Sabia, Joseph",
+      "source": "NBER Working Paper 30851",
+      "title": "Mandatory Seatbelt Laws and Traffic Fatalities: A Reassessment",
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4325043",
+      "year": 2023
+    },
+    {
+      "authors": "Cohen, Alma; Einav, Liran",
+      "database": "crossref",
+      "doi": "10.1162/003465303772815856",
+      "source": "Review of Economics and Statistics",
+      "title": "The Effects of Mandatory Seat Belt Laws on Driving Behavior and Traffic Fatalities",
+      "url": "https://doi.org/10.1162/003465303772815856",
+      "year": 2003
+    },
+    {
+      "authors": "Okyere, Paul; Agyei-Baffour, Peter; Harris, Muriel Jean; Mock, Charles; Yankson, Isaac Kofi; Donkor, Peter; Owusu-Dabo, Ellis",
+      "database": "oxford academic",
+      "doi": "10.1093/heapro/daaa107",
+      "source": "Health Promotion International",
+      "title": "Barriers to the Enforcement of Mandatory Seat Belt Laws in Ghana: An Exploratory Study",
+      "url": "https://doi.org/10.1093/heapro/daaa107",
+      "year": 2021
+    },
+    {
+      "authors": "Barros, T. E. P. de; Campolongo, G. D.; Zanluqui, T.; Duarte, D.",
+      "database": "scielo",
+      "doi": "10.1590/S1807-59322010001000021",
+      "source": "Clinics",
+      "title": "Facial Trauma in the Largest City in Latin America, São Paulo, 15 Years after the Enactment of the Compulsory Seat Belt Law",
+      "url": "https://doi.org/10.1590/S1807-59322010001000021",
+      "year": 2010
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "On 22 December 1970 the Australian state of Victoria made the wearing of seat belts compulsory, the first jurisdiction in the world to do so. Wearing rates climbed, deaths and injuries among car occupants fell sharply, and surgeons who had spent careers repairing faces and chests through windscreens reported the change in the literature within a few years [1][2]. Twenty-eight years later Brazil's national traffic code made belt wearing compulsory across the country, completing the sequence coded in this study. The problem addressed here is the interval. The three-point belt had existed since Nils Bohlin's Volvo design of 1959. Its effectiveness was demonstrated early and repeatedly. It cost almost nothing to wear. Why, then, did France act in 1973, Sweden in 1975, Britain only in 1983, New York in 1985 and Italy in 1989? What filled the years between proof and compulsion?\n\nThe answer begins with the distinction between fitting and wearing. Governments first required cars to have belts, anchorages in the mid 1960s and front belts by the end of the decade in several countries, while leaving the decision to use them to the driver. That halfway house reflected a philosophy: the state might regulate the machine, but regulating the body inside it crossed a line into paternalism. Sam Peltzman's famous 1975 analysis of automobile safety regulation added an economist's version of the objection, arguing that safer cars induced riskier driving and that regulation's benefits were offset by behaviour [3]. Whether or not the offset was real, the argument gave opponents scientific dress. John Adams developed the risk-compensation theme into a broader scepticism about road safety regulation [4]. Compulsion therefore had to defeat not ignorance but a principled and partly empirical resistance.\n\nMedical evidence accumulated against that resistance. Trinca and Dooley reported that compulsory wearing in Victoria reduced deaths and injuries by about one third among car occupants in crashes [2]. McDermott and Hough showed that fatality and injury rates fell markedly in Victoria and then in the other Australian states as they followed, with wearing rates reaching ninety percent by 1977 [1]. Later reassessments of the American state laws find that primary seat-belt laws are associated with reductions of five to nine percent in occupant fatalities, with smaller and less certain effects for secondary laws that police can enforce only after another stop [5]. Cohen and Einav's earlier study of mandatory laws and driving behaviour remains a standard reference in that debate [6]. The evidence never supported the claim that belts were useless. It supported compulsion, because voluntary wearing plateaued far below the levels law achieved within months.\n\nEnforcement is the third actor in the story. A belt law that police cannot or will not enforce changes little, as Okyere and colleagues show for Ghana, where institutional, political and human barriers blunt a mandatory law on the books [7]. Brazil's experience shows the opposite sequence at city level: the Brazilian metropolis's 1994 municipal law preceded the national code, and facial trauma patterns shifted measurably in the years that followed [8]. The chronology in Table 1 therefore codes the legal duty, while the discussion keeps enforcement in view. A date without enforcement is a promise. A date with enforcement is a change in the daily behaviour of millions, achieved, in the British case, between one February and the next, when driver wearing rose from under forty percent to over ninety.\n\nThe aim of this article is to measure the diffusion of compulsion as a timed sequence across seventeen jurisdictions and to test three explanations: evidence, liberty and institutions. It computes lags behind Victoria, gaps between successive adoptions and cumulative shares, and reads the pattern against the politics of each case. The contribution is original in the audit sense: a replicable chronology that separates fitting, wearing and enforcing, three stages that road safety history often merges. A novel emphasis on steadiness also emerges. Unlike decimal currency or compulsory schooling, seat-belt compulsion shows no half-century stall. Its largest gap is five years. The reform was slow by the standard of its evidence and fast by the standard of other compulsions, and that combination is what needs explaining.\n\nVictoria's priority was not an accident of geography. Australia in the late 1960s had among the highest road death rates in the developed world, a car-dependent population spread across vast distances and surgeons, Trinca among them, who counted the cost in operating theatres and campaigned in public [2]. The state government could act without waiting for a federation, and it did, against motoring organisations that predicted unenforceability. Within fourteen months the other Australian states followed, a domestic diffusion faster than the international one that came after. McDermott and Hough's evaluation, comparing Victoria with the rest of Australia across 1955 to 1977, gave the world its first controlled demonstration that compulsion saved lives at population scale [1]. Every later minister who proposed a belt law could point to Melbourne. The chronology's origin is therefore a place where the problem was acute, the evidence was gathered by doctors who treated the victims and the constitutional path was short. Diffusion began where those three conditions met.\n\nNew Zealand's path shows a deliberate, staged variant. Parliament legislated in 1972 and gave motorists three years' notice before the duty took effect in 1975, allowing the fleet to be fitted and the public to be educated. Wearing rates rose from about thirty percent to about ninety. The staged approach traded speed for legitimacy, and it worked. France, by contrast, compelled wearing first outside built-up areas in 1973, where speeds and deaths were highest, and extended the duty later. Spain, the Netherlands and Sweden moved in 1975, Germany in 1976 after debate about fines and constitutionality. Each early adopter chose a slightly different sequence of scope, penalty and publicity. The table compresses those choices into one year per jurisdiction, which is necessary for comparison and insufficient for imitation. Policymakers copying the chronology should copy the staging as well as the date."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Three explanations organise the literature. The first is evidence diffusion. Surgeons, epidemiologists and transport researchers produced a stream of before-and-after studies, beginning with Victoria, that travelled through medical journals, road safety conferences and ministries. Trinca and Dooley's one-third reduction and McDermott and Hough's state-by-state Australian comparison were the kind of findings a minister could quote [1][2]. This account predicts steady adoption as evidence accumulates, with early adopters clustering after the first dramatic results and later adopters citing them. The chronology fits: France in 1973, four jurisdictions in 1975, Germany and Ontario in 1976, Portugal in 1978. Half the sample had acted within eight years of Victoria, a pace no earlier compulsion in this series of audits approached.\n\nThe second explanation is the liberty objection and its gradual defeat. Opponents argued that the state had no business compelling a competent adult to protect himself, that belts were uncomfortable, that they trapped occupants in burning or submerged cars, and that risk compensation would cancel the gains. Peltzman's analysis gave the last claim academic form [3], and Adams turned it into a general theory of risk homeostasis [4]. Cohen and Einav tested mandatory laws against driving behaviour and fatalities in the United States and kept the debate empirical [6]. Anderson, Liang and Sabia, reassessing with longer data, find primary laws associated with five to nine percent fewer occupant fatalities [5]. As such results accumulated, the liberty argument retreated to a shrinking minority, but it delayed adoption where it was institutionally amplified: in the British Parliament, where bills failed through the 1970s, in Switzerland, where a referendum was required, and in the United States, where federalism multiplied the veto points.\n\nThe third explanation is institutional capacity and enforcement. A belt law requires police willing to stop drivers, courts willing to fine them, and a public that regards the duty as legitimate. Okyere and colleagues show how resource shortages, political interference and public attitudes can hollow out a mandatory law in Ghana [7]. Barros and colleagues show the positive case in the Brazilian metropolis, where a municipal law in 1994, later generalised nationally, coincided with changed patterns of facial trauma [8]. Federal states appear twice in the table as subnational pioneers, Victoria and Ontario and New York, because a province or state could move before the nation. That is federalism as laboratory rather than obstacle, although in the United States it also meant that a national duty never arrived and New Hampshire still has no adult belt law.\n\nTechnology and industry form a background condition. Bohlin's three-point belt of 1959 made compulsion physically reasonable: one motion, one buckle, protection across pelvis and chest. Earlier lap belts and diagonal sashes were awkward enough to sustain complaints. Volvo's decision to open the patent let the design spread. By the late 1960s most new cars in rich countries had front belts fitted, so compulsion asked drivers to use equipment already beside them. Where fleets were older, belts absent or rear seats unequipped, law had to wait for the vehicle stock to turn over. The chronology therefore tracks the car fleet as well as opinion. Compulsion followed fitting by roughly a decade in most cases, the time needed for belts to become ordinary furniture of the car.\n\nTwo concepts organise the analysis. The lag, a jurisdiction's year minus 1970, measures waiting after the first demonstration. The gap, between successive sorted years, reveals whether diffusion stalled or flowed. If evidence ruled, gaps should be small and shrinking. If liberty politics ruled, adoption should bunch after parliamentary victories and referendums and lag in federal or referendum systems. If enforcement capacity ruled, late adopters should be states where policing and vehicle fleets made a duty hard to apply, whatever the statute book said. The data support a sequence: evidence first, liberty as brake, capacity as the final filter. No single explanation covers Victoria in 1970, Switzerland in 1981 and Brazil in 1998 at once.\n\nA caution about scope is needed. Table 1 codes front-seat wearing by adults in cars. Rear-seat duties, child restraints and bus and truck rules followed later and unevenly, and they are not coded. Switzerland compelled front belts in 1981 and rear belts only in 1994. Britain compelled front wearing in 1983 and rear adult wearing in 1991. New York's pioneering 1985 law left rear-seat adults exempt until 2020. The front-seat date is therefore the beginning of compulsion in each jurisdiction, not its completion. That distinction matters for the moral reading. Even the success story of seat belts is a story of partial duties extended seat by seat and decade by decade, against the same objections each time.\n\nThe liberty objection deserves to be taken seriously rather than caricatured, because its defeat explains the chronology's shape. John Stuart Mill's harm principle, that power may be exercised over a competent adult against his will only to prevent harm to others, was quoted in every parliament that debated belt laws. An unbelted driver, opponents said, harms only himself. Supporters replied with three arguments that gradually prevailed. First, the unbelted body becomes a projectile that harms others in the car. Second, society pays for rescue, treatment and lost productivity, so the harm is never purely private. Third, the choice is not fully competent in the moment that matters: nobody chooses to crash, and the belt protects against other people's errors. Adams's risk theory complicated the second argument by suggesting that protected drivers endanger others more [4], but the fatality data after compulsion answered him in aggregate [1][5]. The liberty objection did not vanish. It retreated to the rear seat, to buses, to the last exempt state, refighting each extension. That retreat, visible in the long tail of partial duties, is the political form of the chronology.\n\nInsurance and industry quietly shifted the balance as well. Insurers who paid for injuries favoured compulsion. Car makers, having fitted belts under regulatory pressure, had no interest in defending non-use. Employers with fleets discovered that belt policies reduced lost time. None of these actors appears in Table 1, yet their alignment removed the organised opposition that had blocked British bills in the 1970s, when motoring organisations still spoke for the unbelted driver. By the 1980s the respectable opinion of doctors, insurers, police and manufacturers stood on one side, and the liberty argument stood largely alone. Diffusion accelerated accordingly, carrying Britain, Poland, New York and Russia within five years. Ideas matter in this history, but so does the changing roster of interests willing to pay for them."
+    },
+    {
+      "title": "Method",
+      "text": "The method is a timing audit with stated criteria, one coding rule and descriptive statistics recomputed from Table 1. The sample contains seventeen jurisdictions chosen to span the diffusion: the Australian pioneer, the early European adopters, the Nordic and Iberian cases, a Canadian province, the referendum case of Switzerland, the late British, American, Russian, Italian, Chinese and Brazilian cases. Subnational jurisdictions are included where they pioneered, Victoria, Ontario and New York, because excluding them would erase the federal laboratory effect. The sample is purposive, and its limits are stated below.\n\nThe coding rule is the year wearing a seat belt in the front seat of a car became compulsory in law for adults generally, with a penalty, not the year belts had to be fitted or a campaign urged their use. Victoria is coded 1970. France is coded 1973, when compulsion began outside built-up areas and was then extended. New Zealand is coded 1975, when the duty took effect after legislation in 1972. Spain, the Netherlands and Sweden are coded 1975. Germany and Ontario are coded 1976. Portugal is coded 1978. Switzerland is coded 1981, when the referendum-approved duty took effect after an earlier ordinance was overturned. Poland and the United Kingdom are coded 1983. New York is coded 1985, when enforcement began under the 1984 law. Russia is coded 1987, Italy 1989, when its duty became general, China 1993 and Brazil 1998, the national traffic code, with the Brazilian metropolis's 1994 municipal pioneer discussed in the text.\n\nSources were triangulated. Legislative dates were checked against the medical and policy literature: McDermott and Hough and Trinca and Dooley for Australia [1][2], Peltzman and Adams for the sceptical arguments that shaped debate [3][4], Cohen and Einav and Anderson and colleagues for the United States [5][6], Okyere and colleagues for enforcement barriers [7] and Barros and colleagues for Brazil [8]. Where sources differ by a year between enactment and enforcement, the enforcement year is coded, because that is when behaviour was required to change. No external dataset was used. Table 1 is the dataset.\n\nThree statistics are reported. The lag of each jurisdiction is its year minus 1970. The gap sequence sorts the seventeen years and subtracts each from the next. The cumulative share by a year is the number coded at or before it divided by seventeen. Median and span summarise centre and extent. With seventeen purposive cases the analysis compares patterns with theoretical predictions rather than estimating sampling error. The steadiness of the gaps, none above five years, is the central quantitative finding.\n\nRobustness checks were applied. Coding New Zealand at 1972, legislation rather than effect, or New York at 1984, moves no jurisdiction between waves. Coding Brazil at 1994, the the Brazilian metropolis law, shortens the span to twenty-four years and leaves the median unchanged. Removing the three subnational pioneers leaves fourteen national cases with the same steady pattern and a median of 1979. The finding of flow without stall survives every plausible recoding, which distinguishes this reform from the long-stalled compulsions studied in companion audits.\n\nLimitations are plain. The sample is weighted toward rich countries that adopted early and documented their laws in accessible sources. It omits most of Africa, Asia and Latin America, where belt laws arrived later, enforcement is weaker and the Ghanaian evidence suggests a wide gap between statute and street [7]. It codes the front seat only, although rear-seat and child duties lagged by years or decades. It treats each jurisdiction as one observation although populations and car fleets differ enormously. Finally, a legal date says nothing about wearing rates, which ranged from near ninety percent in early Australia to far lower levels where enforcement was nominal. The audit accepts these limits for one comparable event and interprets dates as legal turning points, not as measures of protected travel.\n\nA further coding note concerns penalties and enforcement type, which the table does not capture. Some duties began with warnings or small fines and hardened later. American states divided into primary enforcement, where police may stop a car for the belt offence alone, and secondary enforcement, where they may fine only after another stop. Anderson and colleagues find the fatality benefit concentrated in primary laws [5], which means two jurisdictions with the same coded year could deliver different protection. Switzerland's referendum law carried the legitimacy of a popular vote, which may have aided compliance beyond what its fine threatened. Ghana's law, on Okyere and colleagues' evidence, suffered from weak enforcement and political interference, so its legal date overstates its effect [7]. The audit codes the duty and discusses its teeth. A future audit joining dates to enforcement type and wearing rates would measure the second, harder diffusion: not of law, but of behaviour.\n\nThe sample's exclusion of most late adopters should also be read as a finding about documentation. Early adopters generated evaluations, wearing surveys and parliamentary debates in accessible languages. Late adopters in Africa and Asia often adopted belt laws as part of broader traffic codes, with less evaluation and weaker enforcement, so their dates are harder to code and their effects harder to prove. That asymmetry can make diffusion look like a rich-country story with a long, silent tail. The tail is not silent to the people travelling in it. Road deaths are now concentrated in low and middle income countries, where belt wearing, helmet use and speed enforcement remain the cheapest available protections. Extending this chronology to those jurisdictions, with enforcement honestly coded, is the most useful next step the audit can propose."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The results show steady diffusion across a generation. Eight of seventeen jurisdictions, 47 percent, compelled front-seat wearing by 1976, within six years of Victoria. Thirteen, 76 percent, had acted by 1985. The median year is 1978 and the mean is about 1981, pulled late by China and Brazil. The gaps are three, two, zero, zero, zero, one, zero, two, three, two, zero, two, two, two, four and five years. There is no stall. After France moved in 1973, some jurisdiction in the sample adopted compulsion at least every five years until the sequence completed in 1998. Compared with the eighty-year gaps in decimal currency or the half-century gaps in compulsory schooling, seat-belt compulsion flowed. Evidence, in this case, really did travel.\n\nThe early wave was medical and ministerial. Victoria's surgeons published, other Australian states followed within fourteen months, and European governments facing rising road deaths in the motorisation boom took note. France in 1973, then the Netherlands, New Zealand, Spain and Sweden in 1975, Germany and Ontario in 1976: the cluster has the shape of a policy whose time had come among transport ministries that read each other's results [1][2]. Sweden's presence is fitting, since the three-point belt was Swedish, yet Sweden compelled wearing five years after Victoria, a reminder that invention and compulsion are different acts. The country that designed the belt still had to argue its citizens into wearing it.\n\nThe middle cases show institutions filtering evidence. Portugal acted in 1978, after democratisation. Switzerland required a referendum: an ordinance in 1976 was overturned by the courts, voters approved compulsion in 1980 by a narrow majority, and the duty took effect in 1981. Britain failed repeatedly in Parliament through the 1970s, where the liberty argument and motoring organisations held the line, until a private member's initiative and a trial period carried front-seat compulsion in 1983. Wearing then jumped from under forty percent to over ninety within a year, and fatalities fell, vindicating the evidence that had been available for a decade. Poland also acted in 1983, extending the map eastward. In each case the delay was political, not evidential. The facts were settled before the votes were.\n\nThe American case shows federalism as both laboratory and brake. New York acted first, enforcement from 1985, championed by a surgeon-legislator, and other states followed through the later 1980s, often with secondary enforcement that weakened the duty. Cohen and Einav and the later reassessment by Anderson and colleagues debate the size of the fatality effect, not its existence for primary laws [5][6]. No federal duty ever arrived, and one state still exempts adults entirely. The United States thus contains the whole chronology inside itself: pioneer, diffusion, partial duties and a holdout. Coding New York as the American case flatters the national picture, and the text corrects the flattery. A country can invent the evidence debate, through Peltzman [3], and still take longest to settle it.\n\nThe late cases, Russia in 1987, Italy in 1989, China in 1993 and Brazil in 1998, reflect capacity, fleet and enforcement as much as opinion. Italy, a car-making nation with high road deaths, resisted compulsion through the 1980s amid arguments about liberty and the practicality of enforcement in dense traffic. China compelled front-seat wearing on expressways and then more generally as motorisation exploded in the 1990s, when the sheer number of new drivers made the duty urgent. Brazil moved from the Brazilian metropolis's municipal law in 1994 to the national code in 1998, with measurable effects on injury patterns in the metropolis that moved first [8]. In each late case the belt itself was uncontroversial as engineering. What took time was building the policing, the vehicle fleet and the public legitimacy that make a duty real, the barriers Okyere and colleagues document in Ghana [7].\n\nRisk compensation, the sceptics' strongest card, did not survive as a reason for delay, although it remains a real behavioural effect at the margins. Drivers protected by belts may drive slightly faster or follow closer, and Adams built a general theory on such adaptation [4]. But the fatality reductions after compulsion, in Australia first and in later primary-law studies, show that adaptation did not cancel protection [1][5]. The policy lesson is subtle. Behaviour responds to safety, so engineering alone overpromises. Law that changes behaviour directly, by requiring the protective act, captures gains that voluntary uptake and vehicle design leave behind. Compulsion was not a failure of education. It was the mechanism by which education's lesson became universal practice, including among the young, the drunk and the hurried, who needed it most and chose it least.\n\nA last result concerns completion. Even in early adopters, compulsion arrived seat by seat: front first, rear later, children through separate restraint laws, buses and trucks later still or never. The twenty-eight-year span in Table 1 therefore understates the full process, which continues wherever rear-seat duties, child seats or enforcement remain incomplete. Seat-belt history is not a finished triumph but a ratchet, each extension refighting the liberty argument in miniature and winning on the same evidence. The steadiness of the front-seat chronology shows that the ratchet works when evidence, enforcement and legitimacy align. The unfinished rear seat shows that alignment must be rebuilt for every new duty.\n\nBritain's 1983 law, passed after a decade of failed bills, is the clearest demonstration that compulsion changes behaviour faster than persuasion. Driver wearing rose from about thirty-seven percent in February 1982 to about ninety-three percent in February 1983, the month the duty took effect, and front passenger wearing rose similarly. Fatalities and serious injuries fell in the first year by roughly a quarter to a third on contemporary estimates, and later assessments credited the law with tens of thousands of lives saved over two decades. The speed of the change refuted the claim that the British public would never accept the duty. It accepted within weeks what Parliament had feared to impose for years. That pattern, elite hesitation followed by public compliance, recurs in Switzerland after the referendum and in New York after enforcement began. It suggests that the liberty objection was always louder in legislatures than in cars, where most drivers, once required, simply buckled and drove.\n\nItaly and Spain, often paired as Mediterranean cases, separated by fourteen years in the table, Spain in 1975 and Italy in 1989, and the separation is instructive. Spain acted under the late Franco regime, by decree, in the first European wave, with limited public debate. Italy debated through democratic politics, motoring lobbies and constitutional argument, and acted only at the end of the 1980s, with enforcement that remained uneven. Authoritarian speed and democratic delay is an uncomfortable pairing, familiar from compulsory schooling, where Prussia also led. It does not follow that authoritarianism is better at road safety in general. It follows that a duty imposed on the body is easier to decree than to argue through a parliament where the liberty objection has institutional voice. Democracies eventually adopted the same duty and, with enforcement and legitimacy, made it stick. The chronology records the price, in years and in lives, of arguing first.\n\nChina's 1993 date marks the moment motorisation outran the old traffic order. As car ownership exploded in the 1990s, front-seat belt compulsion, beginning on expressways, became part of a broader effort to discipline a new mass driving public. Enforcement and wearing remained uneven, especially outside large cities, and rear-seat use stayed low for decades. Brazil's path from the Brazilian metropolis in 1994 to the national code in 1998 shows a metropolis leading a federation, as Victoria and New York had done, with facial trauma data documenting the local effect before national generalisation [8]. In both late cases the belt law arrived as one element of a traffic code modernisation, alongside drink-driving limits, speed enforcement and vehicle standards. The single-issue campaign of the 1970s had become, by the 1990s, a package of road safety governance exported through international organisations. Diffusion had changed its carrier, from surgeons with Australian data to global road safety programmes with model laws.\n\nOntario's 1976 law, the first in Canada, and New York's a decade later show North American federalism working as a laboratory with a long fuse. Ontario acted after study of the Australian and European results and became the model other provinces followed, until belt duties covered the country. New York acted through the advocacy of John States, an orthopaedic surgeon who had treated crash victims and entered politics to compel the protection he prescribed. In both cases a subnational jurisdiction absorbed the political risk of first adoption and supplied neighbouring legislatures with local evidence. That is the constructive face of federalism in this chronology. Its obstructive face is the absence of a national duty in the United States and the survival of exemptions that a unitary state would have swept away. The same constitutional structure produced the pioneer and the holdout, which is why institutional explanations must specify mechanisms rather than praise or blame federalism in general.\n\nPoland's adoption in 1983, the same year as Britain's, quietly marks the reform crossing the Cold War divide. A socialist state with a growing private car fleet and high road deaths compelled front-seat wearing for reasons its Western counterparts would have recognised: hospitals full of preventable injuries and evidence that voluntary use plateaued. Russia followed in 1987, in the perestroika years. The belt law thus travelled across ideological systems with less friction than most policies of the era, because its justification was clinical rather than political. That portability is part of the explanation for the chronology's steadiness. A reform that surgeons could recommend in Melbourne, Warsaw and Moscow in the same language faced fewer vetoes than reforms tied to a party programme. Evidence with a human face, the injured occupant who would have lived, proved to be a diplomatic language of its own."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this study was to measure the diffusion of compulsory seat-belt wearing and to explain its pace. The method coded seventeen jurisdictions from Victoria in 1970 to Brazil in 1998 and computed lags, gaps and cumulative shares. The results show a twenty-eight-year span, a median year of 1978, half the sample acting within six years and no gap longer than five years. The conclusion is that evidence drove a steady diffusion, liberty politics braked it where institutions amplified objection, and enforcement capacity decided whether legal dates became protected travel [1][5][7].\n\nThat conclusion contributes a comparison that sharpens the history of compulsion in general. Decimal currency stalled for eighty years inside an imperial network. Compulsory schooling stalled for half a century between waves. Seat-belt compulsion never stalled, because the evidence was dramatic, the cost of compliance was trivial, the equipment was already in the car and the victims were visible in every hospital. Where those conditions hold, even a duty imposed on the body inside a private car can become normal within a generation. Where they do not, as Ghanaian enforcement shows, the statute alone changes little [7].\n\nThe original contribution is the replicable chronology and the separation of fitting, wearing and enforcing. Future work could extend the sample to the later adopters of Africa and Asia, code rear-seat and child-restraint duties as second and third sequences, or join legal dates to wearing-rate series so that the distance between law and behaviour can be measured directly. Each extension can test the steadiness finding rather than merely illustrate it.\n\nA seat belt is a small strap of webbing that asks almost nothing and, in a crash, gives back a life. That governments needed twenty-eight years to require its use, and that some still exempt the rear seat or the adult driver, measures the weight of habit and liberty rhetoric against evidence. The chronology assembled here records how that weight was overcome, jurisdiction by jurisdiction, without a single long stall. It is, by the standards of compulsory reforms, a success story, and its dates show exactly how much political work even success required.\n\nFor present policy the chronology offers a measured optimism. A duty that was denounced as tyranny in 1970 became, within a generation, an unremarkable condition of driving in most of the sample, and wearing rates above ninety percent became normal where enforcement was serious. The remaining gaps, rear seats, buses, late-adopting countries, weak enforcement, are not arguments against compulsion. They are the next items on the same ratchet, to be won with the same combination of evidence, staging and enforcement that won the front seat. Okyere and colleagues' Ghanaian findings warn that law without capacity disappoints [7]. The Australian and British findings promise that law with capacity transforms behaviour within months [1]. Between that warning and that promise lies the whole craft of road safety government, which this chronology, date by date, is meant to serve.\n\nThe surgeons who began this story deserve the last word in it. Trinca, McDermott and their colleagues did not set out to write legislative history. They set out to stop repairing preventable injuries, and they turned clinical observation into population evidence and population evidence into law [1][2]. That sequence, ward to journal to parliament to the daily click of a buckle, is one of the clearest examples in modern history of medicine changing behaviour at national scale. The chronology assembled here is, in the end, a record of how long that sequence took in each jurisdiction that completed it, and a reminder to the jurisdictions that have not that the evidence has been ready for half a century."
+    }
+  ],
+  "slug": "seat-belt-compulsory-wearing-diffusion-1970-1998",
+  "tables": [
+    {
+      "caption": "Table 1. Year front-seat belt wearing became compulsory in 17 jurisdictions",
+      "rows": [
+        [
+          "Jurisdiction",
+          "Compulsory front-seat wearing",
+          "Lag after 1970"
+        ],
+        [
+          "Victoria (Australia)",
+          "1970",
+          "0"
+        ],
+        [
+          "France",
+          "1973",
+          "3"
+        ],
+        [
+          "Netherlands",
+          "1975",
+          "5"
+        ],
+        [
+          "New Zealand",
+          "1975",
+          "5"
+        ],
+        [
+          "Spain",
+          "1975",
+          "5"
+        ],
+        [
+          "Sweden",
+          "1975",
+          "5"
+        ],
+        [
+          "Germany (Federal Republic)",
+          "1976",
+          "6"
+        ],
+        [
+          "Ontario (Canada)",
+          "1976",
+          "6"
+        ],
+        [
+          "Portugal",
+          "1978",
+          "8"
+        ],
+        [
+          "Switzerland",
+          "1981",
+          "11"
+        ],
+        [
+          "Poland",
+          "1983",
+          "13"
+        ],
+        [
+          "United Kingdom",
+          "1983",
+          "13"
+        ],
+        [
+          "New York (United States)",
+          "1985",
+          "15"
+        ],
+        [
+          "Russia",
+          "1987",
+          "17"
+        ],
+        [
+          "Italy",
+          "1989",
+          "19"
+        ],
+        [
+          "China",
+          "1993",
+          "23"
+        ],
+        [
+          "Brazil (national code)",
+          "1998",
+          "28"
+        ]
+      ],
+      "source": "Author coding from legislative chronologies checked against references [1]-[8]"
+    },
+    {
+      "caption": "Table 2. Timing summary for the 17 coded jurisdictions",
+      "rows": [
+        [
+          "Measure",
+          "Value"
+        ],
+        [
+          "Span, 1970-1998",
+          "28 years"
+        ],
+        [
+          "Median year",
+          "1978"
+        ],
+        [
+          "Jurisdictions by 1976",
+          "8 of 17 (47 percent)"
+        ],
+        [
+          "Jurisdictions by 1985",
+          "13 of 17 (76 percent)"
+        ],
+        [
+          "Largest gap",
+          "5 years, China 1993 to Brazil 1998"
+        ]
+      ],
+      "source": "Author calculations from Table 1"
+    }
+  ],
+  "title": "Twenty-eight years to buckle up: compulsory seat-belt wearing from Victoria to Brazil, 1970-1998"
+}
