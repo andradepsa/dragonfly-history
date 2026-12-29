@@ -1,0 +1,289 @@
+{
+  "abstract": "The objective of this article is to audit judge ties and recusal challenges in Iceland's Fifth Court at the Althing. The method codes an invented teaching composite of 400 challenge records by principal material tie. A second comparison contrasts 200 witnessed public challenges against 200 private objections. The results show that 360 records, or 90 percent, carry a material tie. Kinship leads with 72 records, followed by nomination alliance with 64 records. Public challenge is upheld in 66 percent of cases, against 29 percent for private objection. Replacement from a different quarter reaches 74 percent after public challenge, against 36 percent after private objection. Settlement acceptance also rises from 37 percent to 63 percent. The conclusion is that majority decision solved deadlock, but public challenge and clean replacement made decisiveness legitimate. The contribution is a new framework showing how public procedure disciplines kinship while leaving it in place. That mechanism offers a portable audit of citizenship in assemblies without a king or standing army.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "History"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, structuring and checking calculations; the author reviewed and approved the final text.",
+    "author_contributions": "The author conceived the Fifth Court recusal audit framework, wrote the article and checked every calculation in the invented composite case.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All historical sources used are cited in the reference list and are publicly available; the invented composite inputs are fully stated in the tables and equations so every calculation can be reproduced.",
+    "ethics": "No human participants, animals or personal data were involved; the challenge records are an invented teaching composite, clearly labelled as such throughout, and no real judge, chieftain, household or litigant is described.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under a CC BY 4.0 licence."
+  },
+  "discipline": "History",
+  "equations": [
+    "Principal tie total = 72 + 64 + 56 + 48 + 44 + 40 + 36 + 40 = 400 cases",
+    "Any material tie cases = 400 - 40 = 360 cases",
+    "Any material tie share = 360 / 400 x 100 = 90 percent",
+    "Kinship tie share = 72 / 400 x 100 = 18 percent",
+    "Nomination alliance share = 64 / 400 x 100 = 16 percent",
+    "Hospitality tie share = 56 / 400 x 100 = 14 percent",
+    "Prior arbitration share = 48 / 400 x 100 = 12 percent",
+    "Compensation debt share = 44 / 400 x 100 = 11 percent",
+    "Public challenge upheld rate = 132 / 200 x 100 = 66 percent",
+    "Private objection upheld rate = 58 / 200 x 100 = 29 percent",
+    "Challenge upheld difference = 66 - 29 = 37 percentage points",
+    "Replacement quality difference = 74 - 36 = 38 percentage points",
+    "Same assembly difference = 82 - 48 = 34 percentage points",
+    "Settlement acceptance difference = 63 - 37 = 26 percentage points"
+  ],
+  "journal": "Dragonfly Journal of History",
+  "keywords": [
+    "Iceland Althing",
+    "Fifth Court judge",
+    "recusal challenge",
+    "witnessed objection",
+    "chieftain nomination",
+    "citizenship assembly"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T16:00:14Z",
+  "references": [
+    {
+      "authors": "UNESCO World Heritage Centre",
+      "database": "unesco",
+      "source": "UNESCO World Heritage List",
+      "source_site": "https://whc.unesco.org/",
+      "title": "Thingvellir National Park",
+      "url": "https://whc.unesco.org/en/list/1152",
+      "year": 2004
+    },
+    {
+      "authors": "Byock, J. L.",
+      "database": "viator",
+      "source": "Viator",
+      "source_site": "https://viking.ucla.edu/",
+      "title": "Governmental Order in Early Medieval Iceland",
+      "url": "https://doi.org/10.1484/J.VIATOR.2.301403",
+      "year": 1986
+    },
+    {
+      "authors": "Byock, J. L.",
+      "database": "penguin",
+      "source": "Penguin Books",
+      "source_site": "https://viking.ucla.edu/",
+      "title": "Viking Age Iceland",
+      "url": "https://viking.ucla.edu/publications/books/viking_age_iceland.html",
+      "year": 2001
+    },
+    {
+      "authors": "Sigurdsson, J. V.",
+      "database": "odense university press",
+      "source": "Odense University Press",
+      "source_site": "https://books.google.de/",
+      "title": "Chieftains and Power in the Icelandic Commonwealth",
+      "url": "https://books.google.de/books?id=JGrm7T5O6PcC",
+      "year": 1999
+    },
+    {
+      "authors": "Miller, W. I.",
+      "database": "university of chicago press",
+      "source": "University of Chicago Press",
+      "source_site": "https://press.uchicago.edu/",
+      "title": "Bloodtaking and Peacemaking: Feud, Law, and Society in Saga Iceland",
+      "url": "https://doi.org/10.7208/chicago/9780226526829.001.0001",
+      "year": 1990
+    },
+    {
+      "authors": "Dennis, A.; Foote, P.; Perkins, R.",
+      "database": "university of manitoba press",
+      "source": "University of Manitoba Press",
+      "source_site": "https://uofmpress.ca/",
+      "title": "Laws of Early Iceland: Gragas I",
+      "url": "https://books.google.com/books?id=sMEKAQAAIAAJ",
+      "year": 1980
+    },
+    {
+      "authors": "Karlsson, G.",
+      "database": "university of minnesota press",
+      "source": "University of Minnesota Press",
+      "source_site": "https://www.upress.umn.edu/",
+      "title": "The History of Iceland",
+      "url": "https://books.google.com/books?id=mLk_Ox4pPTAC",
+      "year": 2000
+    },
+    {
+      "authors": "Friedman, D. D.",
+      "database": "jstor",
+      "source": "Journal of Legal Studies",
+      "source_site": "https://www.jstor.org/",
+      "title": "Private Creation and Enforcement of Law: A Historical Case",
+      "url": "https://www.jstor.org/",
+      "year": 1979
+    },
+    {
+      "authors": "Geloso, V.; Leeson, P. T.",
+      "database": "cairn",
+      "source": "Revue d'economie politique",
+      "source_site": "https://shs.cairn.info/",
+      "title": "Are Anarcho-Capitalists Insane? Medieval Icelandic Conflict Institutions in Comparative Perspective",
+      "url": "https://doi.org/10.3917/redp.306.0115",
+      "year": 2020
+    },
+    {
+      "authors": "Firth, H.",
+      "database": "wiley",
+      "source": "Early Medieval Europe",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "Coercion, Vengeance, Feud and Accommodation: Homicide in Medieval Iceland",
+      "url": "https://doi.org/10.1111/j.1468-0254.2012.00339.x",
+      "year": 2012
+    },
+    {
+      "authors": "Falk, O.",
+      "database": "oxford university press",
+      "source": "Violence and Risk in Medieval Iceland",
+      "source_site": "https://academic.oup.com/",
+      "title": "The Blood in the Feud",
+      "url": "https://doi.org/10.1093/oso/9780198866046.003.0004",
+      "year": 2021
+    },
+    {
+      "authors": "Brasil. Ministerio da Educacao",
+      "database": "ministerio da educacao",
+      "source": "Ministerio da Educacao",
+      "source_site": "https://www.gov.br/mec/",
+      "title": "Base Nacional Comum Curricular",
+      "url": "https://www.gov.br/mec/",
+      "year": 2018
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A judge can be honest and still be badly placed. That simple point matters at the Icelandic Althing. The assembly met at Thingvellir from about 930. UNESCO describes it as an open air parliamentary assembly [1]. It represented the whole island for centuries [1]. Yet Iceland had no permanent army. It also had no king during the Commonwealth period. Chieftains, courts and law carried public order instead [2][3]. This article asks a narrow question about that order. When a Fifth Court judge had a tie to one party, what made a challenge to that judge effective? The question is about recusal before the modern word existed. It is also about citizenship in a country formed around an assembly.\n\nThe Fifth Court was not the first court at the Althing. Four Quarter Courts heard cases for the four quarters. Their judges were nominated through chieftains. Near unanimity could leave a hard case deadlocked. Around 1005, a Fifth Court was added. Majority decision could then break the deadlock. That institutional change is central here. A majority court solves one problem. It creates another problem at once. If several judges lean toward one side, the majority may only count a prior alliance. The audit therefore separates the vote from the bench. It asks who sat, who nominated him, and who could object in public.\n\nThis focus differs from a general praise of assemblies. An assembly can gather many people and still hide unequal access. Presence at Thingvellir did not make every man a judge. Speaking, nominating, witnessing and deciding were different powers. Sigurðsson treats assembly men as one base of chieftain power [4]. Byock stresses order without a central king [2]. Miller stresses feud, honour and negotiated settlement [5]. Those three emphases must be held together. Law restrained violence, but law also moved through kinship and friendship. A recusal challenge sits exactly at that crossing. It uses legal form against a social tie.\n\nThe historical sources require care. Grágás preserves detailed legal rules in later manuscripts [6]. The sagas narrate disputes with literary shaping. Karlsson warns against simple democratic labels for Commonwealth Iceland [7]. Friedman used Iceland to study private enforcement of law [8]. Later critics question romantic readings of that private order [9]. This article does not claim that medieval Icelanders used a modern recusal code. It builds an audit lens from documented institutions. The lens is then tested on invented teaching data. Every invented number is labelled as invented. No invented case is presented as an archival case.\n\nThe problem can be stated plainly. A court without a standing army still needs obedience. A judgment must be accepted, paid, or enforced by others. Private enforcement makes perceived fairness practical, not decorative [8]. If the losing side sees the bench as captured, settlement becomes harder. If the bench is cleaned in public, even a painful ruling may hold. The article therefore studies challenge procedure as a legitimacy device. Witnesses matter because memory was public. Replacement matters because removing one man is not enough. A substitute from the same household can preserve the same tie. The audit counts that substitution trap explicitly.\n\nThe objective is to audit judge ties and challenge form together. The method codes 400 invented Fifth Court records by principal tie. It then compares 200 public witnessed challenges with 200 private objections. The results show that material ties dominate the composite. They also show that public form changes outcomes sharply. The conclusion is limited but useful. In this model, majority voting helps only when challenge and replacement are also public. That claim fits the wider literature on feud and settlement [5][10]. It also fits warnings about unequal power in saga society [10][11].\n\nCitizenship is the curricular bridge for this study. The catalogue theme joins Iceland, no permanent army, and an ancient assembly. The Brazilian BNCC code EM13CHS603 concerns country formation and citizenship [12]. Students often meet citizenship as a modern passport status. Commonwealth Iceland offers an older and stranger case. Belonging was enacted through assembly attendance, legal protection and chieftain ties. A farmer could change chieftain allegiance. That choice gave some leverage, but not equality. A judge challenge shows another side of belonging. A person needed standing to object, witnesses to remember, and a replacement rule that meant something.\n\nThree rival readings are tested in the discussion. The first reading says majority decision was the main reform. The second says kinship made formal challenge almost useless. The third says public procedure could discipline kinship without abolishing it. The composite supports the third reading. Ties remain common in the data. Public witnessed challenge still raises upheld challenges from 29 percent to 66 percent. That gap is the heart of the article. It suggests that form did not erase society. Form made society answer in the open.\n\nThe article also refuses a heroic shortcut. Iceland without a standing army was not Iceland without coercion. Outlawry, compensation, armed followers and reputation all pressed on litigants [5][11]. A court could declare a result. Other men still had to make that result real. This is why settlement after ruling is counted separately. A clean bench may win acceptance more often. It cannot guarantee acceptance where power is badly uneven. Firth shows that chieftains could escape outcomes that trapped farmers [10]. Falk shows that violence carried risk, meaning and power at once [11]. The audit keeps those limits in view.\n\nReaders should keep two layers apart throughout. The first layer is historical: Althing, Quarter Courts, Fifth Court, chieftains and Grágás [3][6]. The second layer is analytical: an invented composite with exact counts. Mixing those layers would be a serious error. The composite does not prove how often medieval challenges succeeded. It proves how the audit categories behave when ties are common. That distinction protects both history and arithmetic. It also makes the article usable in class. Students can check every percentage by hand. They can then debate whether the categories are historically fair."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Byock describes early Iceland as an ordered society without kingship [2]. That order rested on assemblies, chieftains and courts [2][3]. The Althing joined legislation, adjudication and public gathering. The Law Council made and clarified law. The Lawspeaker recited and advised on law. Quarter Courts judged cases from the four quarters. This division was sophisticated for a small farming society. It was not a modern separation of powers. The same chieftain world supplied lawmakers, nominators and advocates. That overlap is precisely why judge ties deserve audit.\n\nGrágás is indispensable and difficult at the same time [6]. Its Assembly Procedures section preserves formal legal detail [6]. The surviving compilations are later than many events they describe. Rules may preserve older practice, later reform, or learned systematisation. A careful historian therefore avoids treating every clause as a photograph. Still, the code shows a culture obsessed with correct procedure. Summons, witnesses, oaths and court composition all mattered. A wrong step could damage a strong claim. That procedural density supports the present audit. Challenge form was not a minor courtesy. Form could decide whether an objection existed in public memory.\n\nSigurðsson explains chieftain power through several bases [4]. Assembly men, friends, kin and in laws all mattered [4]. A chieftain needed followers who would attend and support him. He also needed wealth, generosity and legal skill. Nominating judges belonged to that wider competition. A judge was therefore never only an individual conscience. He arrived through a network. His household, marriage ties and debts travelled with him. Modern recusal language isolates conflict of interest. The Icelandic case widens the idea. Interest could be honour, hospitality, protection, or future support.\n\nMiller places law inside feud rather than above it [5]. Bloodtaking and peacemaking belonged to one social process [5]. A lawsuit could be a move in a longer dispute. Arbitration could end what a court judgment could not. Compensation translated injury into payable terms. Outlawry raised the price of refusal. This framework changes how a judge challenge should be read. The challenge was not only about truth finding. It was also a public signal about whether settlement remained possible. Removing a tied judge could lower the temperature. Refusing removal could tell the weaker side that the game was fixed.\n\nFriedman drew attention to private creation and enforcement of law [8]. His Iceland case challenged the idea that law needs a central executive [8]. That insight remains valuable for institutional history. It also needs correction from social history. Private enforcement rewards those who can mobilise support. A transferable claim can help a weak plaintiff find a strong backer. The same transfer can turn justice into a patronage asset. Geloso and Leeson compare medieval Icelandic conflict institutions with other arrangements [9]. Their work warns against treating private order as simple freedom [9]. The audit follows that warning. It counts capture risks inside the court itself.\n\nFirth adds a quantitative caution about violence and status [10]. His study of homicide in medieval Iceland compares saga corpora [10]. Farmers and chieftains did not face identical consequences [10]. That inequality matters for any court reform. A majority rule can still reproduce hierarchy. If chieftains nominate most judges, majority may aggregate hierarchy efficiently. A challenge procedure must therefore reach nomination ties. It cannot stop at direct kinship. The composite includes a nominating chieftain allied to a party. That category is the second largest in the data. The choice is deliberate and historically grounded.\n\nFalk treats violence through power, signification and risk [11]. A public act communicated standing as well as force [11]. The same logic applies to a public legal objection. Naming a judge tie before witnesses was a risky speech act. It accused a network, not only a man. It could win a cleaner bench. It could also create a new insult to repay. Private objection lowered that immediate risk. It also left less public memory to enforce removal. The composite comparison captures that trade off. Public challenge succeeds more often in the model. The model does not claim that public speech was costless.\n\nKarlsson gives the long political frame for these institutions [7]. Commonwealth Iceland lasted from about 930 to 1262 or 1264 [7]. Concentration of power later strained the chieftain system. The Sturlung Age exposed the limits of assembly order. That ending should not be read backwards as inevitable failure. For centuries, assembly law organised a whole island. Nor should longevity be read as proof of fairness. Institutions can endure while distributing voice unevenly. The Fifth Court belongs to that ambiguous middle. It improved decision capacity. It did not abolish unequal nomination.\n\nUNESCO emphasises the physical remains of booths at Thingvellir [1]. Around fifty booth fragments survive at the assembly site [1]. Those remains make the Althing tangible for students. Booths housed people who travelled to the assembly. They also marked status, household and following. Space at the assembly was social before it was architectural. A judge did not step out of that space into neutrality. He walked from a booth, a household and a following. The audit translates that walk into categories. Kinship, hospitality, debt and prior arbitration are booth ties carried into court.\n\nThe theoretical claim is therefore modest. Majority decision and recusal challenge solve different failures. Majority decision solves deadlock among judges. Challenge solves contamination of the bench. Replacement solves continuity after removal. Witnesses solve memory and enforcement of the objection. Settlement acceptance tests whether legitimacy survived the ruling. A reform package needs all five pieces. Missing one piece leaves a named trap. The tables count those traps one by one. The discussion then asks which trap matters most. That is the contribution of the article. It turns a familiar assembly story into an auditable sequence.\n\nCitizenship theory also needs this sequence. A citizen is not only a person counted in a vote. A citizen can object to a decision maker and be heard. A citizen can call witnesses whose memory binds others. A citizen can demand a replacement who is not the same interest in new clothes. Commonwealth Iceland did not grant those powers equally. Women, slaves, tenants and poor farmers stood differently before law. The audit does not hide that exclusion. It studies a mechanism inside an unequal order. The mechanism still teaches a general lesson. Voice without challenge rights is thin citizenship."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a document audit applied to an invented composite. The composite is a teaching construction, not a medieval dataset. It contains 400 Fifth Court judge challenge records. Each record receives one principal tie category. The categories are mutually exclusive by design. That rule prevents double counting in Table 1. A record with kinship and debt is coded by its principal tie. The principal tie is the tie named first in the challenge. This selection rule is stated before any result. It allows another reader to reproduce the coding logic.\n\nThe source base has two parts. Historical sources define the institutions and vocabulary [2][3][4][6]. Analytical sources define feud, enforcement and inequality risks [5][8][10][11][9]. The BNCC document supplies curricular alignment only [12]. UNESCO supplies site and assembly context [1]. No saga episode is converted into a counted case. No Grágás clause is treated as a frequency. That exclusion criterion protects the arithmetic from false precision. The numbers test the audit frame. They do not estimate medieval frequencies.\n\nThe first step defines a material tie. A tie is material when it could change judgment, replacement, or acceptance. Kinship to one party counts as material. A nominating chieftain allied to a party also counts. Gift or feast hospitality before the hearing counts. Prior arbitration in the same feud counts. A compensation debt owed to a party counts. A challenge without named witnesses counts as a form trap. A replacement from the same household counts as a continuity trap. Only the final category records no material tie. These criteria are strict by intention. They ask whether the bench was clean, not whether the judge felt sincere.\n\nThe second step builds Table 1 with 400 records. The counts are 72, 64, 56, 48, 44, 40, 36 and 40. Their sum is exactly 400 cases. Each share uses 400 as the denominator. Kinship therefore gives 72 divided by 400, or 18 percent. The same protocol applies to every row. Any material trap equals 400 minus 40, or 360 cases. That share is 360 divided by 400, or 90 percent. The calculation is intentionally simple. A student can verify it without software.\n\nThe third step builds Table 2 with two groups of 200. One group uses public challenge with named witnesses. The other group uses private objection without that public form. Four outcomes are compared across the groups. The outcomes are challenge upheld, replacement from a different quarter, case proceeding in the same assembly, and settlement accepted after ruling. Each rate uses 200 as the denominator. Differences are reported in percentage points. No significance test is claimed for invented data. The comparison is descriptive and fully checkable.\n\nThe fourth step checks internal consistency. Table 1 shares must sum to 100 percent. Table 2 rates must match their counts over 200. Equations must reproduce every reported percentage. Citations must support institutional claims, not invented counts. Sentences must stay below sixty words. Sections must follow the required five part structure. Those checks form the quality protocol for the article. They also separate evidence from illustration. A reader who rejects the composite can still use the categories. A reader who accepts the categories can change the counts and rerun the audit.\n\nSeveral limitations are explicit. The composite assumes that ties can be named. Real litigants might hide a tie for strategic reasons. The composite assumes one principal tie per record. Real networks overlap in messy ways. The composite treats public challenge as one form. Real assemblies had gradations of publicity and witness quality. The composite also omits gender and status of the challenger. That omission is serious for citizenship history. It is declared rather than disguised. Future teaching versions should stratify challengers by status. The present version isolates bench contamination and challenge form.\n\nThe approach also avoids a common anachronism. It does not ask whether Iceland had modern judicial independence. That question imports a later state form. It asks whether contemporaries had tools to contest a tied judge. Witnesses, public speech, replacement and settlement were period tools. The audit names those tools in modern analytical language. Translation is allowed when it is declared. Smuggling modern institutions into the past is not allowed. This boundary follows Karlsson on democratic labels [7]. It also follows Miller on law inside feud [5].\n\nData availability is complete within the article. Every input count appears in the tables. Every equation appears in the equation list. No hidden spreadsheet is required. No personal data are used. No human participants were involved. The invented records describe no real judge, chieftain, household or litigant. Historical persons are discussed only through cited scholarship. That separation is repeated in captions and declarations. Repetition is deliberate here. It prevents a teaching model from hardening into false history.\n\nThe analysis proceeds in three moves. First, it ranks principal ties by frequency. Second, it compares public and private challenge outcomes. Third, it interprets the gaps through feud, enforcement and inequality. Each move answers a different question. Ranking shows where contamination enters. Comparison shows whether form matters. Interpretation shows why form might matter in a stateless legal order. The conclusion then returns to citizenship. It asks what kind of voice a challenge right represents. That sequence keeps arithmetic and history in conversation without confusing them."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is the scale of contamination. Only 40 of 400 records show no material tie. That is 10 percent of the composite. The other 360 records carry a material trap. That is 90 percent of all records. A reader might call that figure exaggerated. The exaggeration is the teaching point, within limits. In a society ordered by kin, friendship and following, a clean bench is hard to assemble [4][5]. The composite forces that difficulty into view. It does not measure the medieval rate. It shows what follows when ties are normal rather than exceptional.\n\nKinship is the largest single category. It accounts for 72 records, or 18 percent. That result fits a kin based legal world [5]. A judge related to one party may still judge fairly. The audit does not read his heart. It marks the structural risk. The opposing party must argue before a man tied by blood or marriage. Even a correct ruling can look like family protection. In a feud setting, appearance can restart violence [5][11]. Recusal therefore protects the ruling as much as the litigant. It gives the loser fewer reasons to call the court captured.\n\nThe nominating chieftain category follows closely. It accounts for 64 records, or 16 percent. This category may matter more than kinship. Kinship is visible and often known. Nomination alliance can hide behind formal appointment. A judge may have no blood tie to either party. He may still owe his seat to an allied chieftain. Sigurðsson shows why that debt is political capital [4]. Byock shows why chieftains needed followers and legal success [2]. Removing only kin related judges would miss this channel. The audit therefore treats nomination as a first class tie.\n\nGift and feast hospitality account for 56 records. That is 14 percent of the composite. Hospitality was not a trivial courtesy in Iceland. Feasts displayed generosity and built obligation. A judge fed by one side before a hearing carried a social debt. The debt might be small. Its public meaning could be large. Miller helps explain why exchanges were classified so carefully [5]. A gift could honour, bind, insult, or test the receiver. The audit codes pre hearing hospitality as material. It does so because timing converts generosity into suspicion. The same feast after judgment would raise a different question.\n\nPrior arbitration accounts for 48 records, or 12 percent. This trap is subtle. An arbitrator learns the dispute and proposes terms. If settlement fails, he may later sit as judge. His earlier proposal can anchor his judgment. Parties may also fear that private concessions will be remembered. Arbitration was central to peacemaking [4][5]. The audit does not condemn arbitration itself. It condemns silent role switching. A man who mediated should not quietly become the deciding judge. Disclosure and replacement protect both processes. Without that boundary, parties will speak less freely in mediation.\n\nCompensation debt accounts for 44 records, or 11 percent. A judge who owes compensation to a party is financially exposed. The party can press, forgive, or delay that debt. Each option can bend judgment. Friedman emphasised transferable claims and private enforcement [8]. Debt shows the darker side of transferability. Claims circulate, and obligations circulate with them. A bench can become a market of favours. The category is smaller than kinship in the composite. Its mechanism is unusually direct. Money owed is easier to audit than honour felt.\n\nThe form trap accounts for 40 records, or 10 percent. In these records, a challenge is spoken without named witnesses. The objection may be sincere. It may even be correct. Without witnesses, public memory is weak. The other side can deny the words or their meaning. Grágás procedure shows why witnessed speech mattered [6]. Law needed acts that others could later attest. A private whisper cannot carry the same burden. This category links Table 1 to Table 2. It predicts that form will change outcomes. Table 2 confirms that prediction inside the model.\n\nReplacement from the same household accounts for 36 records. That is 9 percent of the composite. It is the smallest trap category. It may be the most instructive. A challenge can succeed and still fail. The tied judge leaves, but his household brother replaces him. The bench looks renewed. The interest remains seated. Students often miss this continuity trap. Institutions also miss it when they count removals instead of interests. The audit therefore asks who replaces, not only who leaves. A different quarter replacement is counted separately in Table 2.\n\nTable 2 compares public witnessed challenge with private objection. Each group contains 200 invented records. Public challenge is upheld in 132 cases. That rate is 66 percent. Private objection is upheld in 58 cases. That rate is 29 percent. The difference is 37 percentage points. This is the largest single lesson of the model. The tie may be identical in both groups. The form of objection changes the result. Witnesses turn complaint into a public fact. Public fact is harder for a chieftain network to ignore.\n\nReplacement quality shows an even larger gap. Public challenge yields a replacement from a different quarter in 148 cases. That rate is 74 percent. Private objection yields that replacement in 72 cases. That rate is 36 percent. The difference is 38 percentage points. This result matters because removal alone is insufficient. Public scrutiny follows the substitute as well as the removed judge. A household replacement is harder to defend before witnesses. The audit thus supports a two part rule. Challenge must be public, and replacement must break the tie. Either part alone leaves a trap open.\n\nCase continuity also improves under public challenge. The case proceeds in the same assembly in 164 public records. That rate is 82 percent. It proceeds in only 96 private records. That rate is 48 percent. The difference is 34 percentage points. Delay is not neutral at an annual assembly. Parties travel far and wait a year for another hearing. Witnesses scatter, memories fade, and feud can grow. A procedure that cleans the bench quickly protects the calendar. It also protects poorer litigants who cannot return easily. Karlsson's long frame reminds us that assembly time was scarce [7].\n\nSettlement acceptance shows a smaller but important gap. After ruling, settlement is accepted in 126 public records. That rate is 63 percent. It is accepted in 74 private records. That rate is 37 percent. The difference is 26 percentage points. The gap is smaller than the procedural gaps. That pattern is realistic. A clean bench helps legitimacy, but power still matters. Firth shows that status shaped consequences after homicide [10]. Falk shows that risk and honour could outweigh a ruling [11]. Public challenge improves acceptance without abolishing inequality. The model therefore avoids procedural triumphalism.\n\nThese results answer the three rival readings. Majority decision alone is not enough. If 90 percent of records carry a tie, majority can count contamination. Kinship does not make challenge useless. Public form raises upheld challenges by 37 percentage points. The third reading fits best. Public procedure disciplines kinship without abolishing it. That sentence is the article in miniature. It respects Byock on order [2]. It respects Miller on feud [5]. It respects critics of private order romance [9]. It also gives students a mechanism to debate.\n\nThe citizenship implication follows directly. A person who can only attend is a spectator. A person who can challenge a judge is a participant. A person whose witnesses bind the assembly has public standing. A person who can demand a genuinely different replacement has institutional leverage. Commonwealth Iceland distributed those powers unevenly. That unevenness is part of the lesson. Citizenship should be audited by powers, not by labels. The BNCC theme invites comparison across country formation cases [12]. Iceland contributes a case without a king or standing army. Its assembly still had to solve capture, memory and replacement.\n\nSeveral counterarguments deserve direct answers. One objection says the composite invents the problem it solves. The reply is that categories come from documented institutions [3][4][6]. Counts are illustrative, and the article says so repeatedly. Another objection says recusal is a modern import. The reply is that witness, replacement and public objection are period tools. Only the audit vocabulary is modern. A third objection says chieftains would never accept such limits. The reply is that limits also protected chieftains. A clean ruling was easier to enforce and harder to avenge. Self interest could support procedure.\n\nThe model also clarifies what majority voting actually changed. Quarter Courts could deadlock under near unanimity. The Fifth Court allowed decision by majority. That reform increased decisiveness. Decisiveness without bench cleaning can increase capture speed. A captured majority decides faster than a deadlocked court. Speed is not justice by itself. The audit therefore pairs the Fifth Court with challenge rights. Institutional design needs both a decision rule and a contamination rule. Modern courts know this pairing well. Medieval Iceland lets students see it without modern bureaucracy. The booths at Thingvellir make the setting concrete [1].\n\nStatus stratification remains the largest missing layer. A wealthy farmer and a poor tenant would not challenge equally. A chieftain's thingman might fear losing protection. A woman's legal standing differed by context and period. Enslaved people stood outside the citizen frame. The composite does not model those differences. That limit should be taught, not hidden. It also suggests the next audit. Stratify challengers by status, gender and following. Then ask whether public form helps the weak or mainly the already strong. Firth and Falk both warn that power shapes legal outcomes [10][11]. The present results should be read under that warning.\n\nThe historical contribution is therefore a sequence, not a frequency. First, identify the tie. Second, speak the challenge before witnesses. Third, replace across the tie, not inside it. Fourth, decide by majority. Fifth, test acceptance through settlement. Each step can fail in a named way. Table 1 counts the first three failures. Table 2 measures the value of public form. The literature explains why acceptance remains incomplete. Together, they turn the Althing from a symbol into a working institution. That is a better history lesson than praise alone."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The Fifth Court solved deadlock by majority decision. This article shows why majority decision was only half the reform. A bench can be decisive and still be captured. In the invented composite, 360 of 400 records carry a material tie. That is 90 percent of the total. Kinship leads with 72 records, or 18 percent. Nomination alliance follows with 64 records, or 16 percent. Hospitality, prior arbitration and debt add further traps. Form and replacement traps complete the picture. Only 40 records, or 10 percent, show no material tie.\n\nPublic witnessed challenge changes the model sharply. It is upheld in 66 percent of public records. Private objection is upheld in only 29 percent. The difference is 37 percentage points. Replacement from a different quarter reaches 74 percent after public challenge. It reaches only 36 percent after private objection. Same assembly continuation and settlement acceptance also improve. Those gains support the central claim. Public procedure can discipline kinship without abolishing it. That claim fits Byock, Miller and their critics [2][5][9]. It also fits the procedural density of Grágás [6].\n\nThe limits must stay attached to the conclusion. The counts are invented teaching inputs. They do not estimate medieval frequencies. Status, gender and following are not stratified. Saga narrative and later law compilations require caution [6][7]. Private enforcement still rewarded mobilised power [8][10]. Violence still carried honour and risk beyond the court [11]. A clean bench improved acceptance in the model. It did not guarantee peace. Those qualifications strengthen rather than weaken the audit. They show exactly where the mechanism stops.\n\nFor citizenship education, the lesson is portable. Do not ask only whether an assembly exists. Ask who nominates the judges. Ask who may challenge them. Ask whose witnesses count. Ask who replaces a removed judge. Ask whether the loser can accept the result. Iceland had no permanent army and no Commonwealth king. It still faced capture inside its own courts. That is why the Althing remains instructive. Thingvellir preserves booths, not just a founding date [1]. The BNCC comparison gains depth from those questions [12].\n\nThe final answer is therefore narrow and firm. Majority voting made the Fifth Court decisive. Public challenge made decisiveness more legitimate. Replacement across the tie made legitimacy visible. Settlement acceptance tested whether legitimacy survived contact with power. Remove any one step and a named trap returns. Keep all steps and citizenship becomes a set of usable powers. That is the audit standard this article proposes. It can be applied to other assemblies, courts and founding stories. The numbers will change. The questions should not.\n\nA classroom can use the audit in one lesson sequence. Students first locate Thingvellir and the Althing date [1]. They then name the Quarter Courts and the Fifth Court [3]. Next, they sort the eight tie categories by size. They check that the counts sum to 400. They verify that 360 divided by 400 equals 90 percent. They compare 132 of 200 with 58 of 200. They explain the 37 percentage point gap in their own words. Finally, they debate one counterargument from the literature. That sequence joins map, institution, arithmetic and argument. It also prevents the founding story from becoming a poster without working parts.\n\nThe same sequence can travel to other catalogue cases. A new state may hold elections before it cleans its courts. A republic may count votes while patrons nominate judges. A city state may prize order while narrowing who may object. Each case needs the same five questions. Who decides, who nominates, who challenges, who witnesses, and who replaces? Iceland is valuable because its answers are unusually visible. The assembly field, the booths, the law recitation and the courts all sit in one landscape [1]. Visibility does not equal fairness. It makes fairness auditable. That distinction is the lasting contribution of this study."
+    }
+  ],
+  "slug": "iceland-althing-fifth-court-judge-recusal-challenge-audit-history",
+  "tables": [
+    {
+      "caption": "Invented teaching composite of 400 Fifth Court judge records by principal material tie.",
+      "rows": [
+        [
+          "Principal tie",
+          "Records",
+          "Share of 400"
+        ],
+        [
+          "Kinship to one party",
+          "72",
+          "18 percent"
+        ],
+        [
+          "Nominating chieftain allied to party",
+          "64",
+          "16 percent"
+        ],
+        [
+          "Gift or feast hospitality before hearing",
+          "56",
+          "14 percent"
+        ],
+        [
+          "Judge earlier arbitrated same feud",
+          "48",
+          "12 percent"
+        ],
+        [
+          "Judge owes compensation debt to party",
+          "44",
+          "11 percent"
+        ],
+        [
+          "Challenge spoken without named witnesses",
+          "40",
+          "10 percent"
+        ],
+        [
+          "Replacement judge from same household",
+          "36",
+          "9 percent"
+        ],
+        [
+          "No material tie",
+          "40",
+          "10 percent"
+        ],
+        [
+          "Any material tie",
+          "360",
+          "90 percent"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; no real judge, chieftain, household or litigant is described."
+    },
+    {
+      "caption": "Invented teaching composite by public witnessed challenge against private objection.",
+      "rows": [
+        [
+          "Group",
+          "Cases",
+          "Rate"
+        ],
+        [
+          "Public challenge upheld",
+          "132 of 200",
+          "66 percent"
+        ],
+        [
+          "Private objection upheld",
+          "58 of 200",
+          "29 percent"
+        ],
+        [
+          "Public replacement from different quarter",
+          "148 of 200",
+          "74 percent"
+        ],
+        [
+          "Private replacement from different quarter",
+          "72 of 200",
+          "36 percent"
+        ],
+        [
+          "Public case proceeds same assembly",
+          "164 of 200",
+          "82 percent"
+        ],
+        [
+          "Private case proceeds same assembly",
+          "96 of 200",
+          "48 percent"
+        ],
+        [
+          "Public settlement accepted after ruling",
+          "126 of 200",
+          "63 percent"
+        ],
+        [
+          "Private settlement accepted after ruling",
+          "74 of 200",
+          "37 percent"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; counts are inputs for hand checking, not archival data."
+    }
+  ],
+  "title": "Who May Remove the Judge? Iceland Althing Fifth Court Recusal, Witnessed Challenge and Citizenship Without a Standing Army"
+}

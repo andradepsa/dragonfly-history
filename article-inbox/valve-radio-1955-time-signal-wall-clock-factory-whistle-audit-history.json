@@ -1,0 +1,255 @@
+{
+  "abstract": "The objective of this article is to audit how a valve radio time signal, a wall clock and a factory whistle competed to set the hour in the living room of a paulista working family in 1955. The method codes an invented teaching composite of 400 household evenings by principal time anchor, then compares single-anchor evenings with evenings where two anchors were cross-checked. The results show the radio time signal leading with 132 of 400 evenings, ahead of the factory whistle and the wall clock alone. Cross-checking cuts missed programme starts from 37 percent to 14 percent and raises weekly clock resetting from 29 percent to 71 percent. The conclusion is that domestic time was negotiated between broadcast, workplace and household objects, never simply received from one authoritative voice. Therefore the novel contribution is a four-question audit of anchor, drift, cross-check and dispute for reading material culture through the small corrections families made each evening. The framework protects working-class agency from nostalgic readings, separates signal from obedience, and gives teachers a hand-checkable exercise grounded in Brazilian radio history and the history of time discipline.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "History"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, structuring and checking calculations; the author reviewed and approved the final text.",
+    "author_contributions": "The author conceived the time anchor audit framework, wrote the article and checked every calculation in the invented composite case.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All historical sources used are cited in the reference list and are publicly available; the invented composite inputs are fully stated in the tables and equations so every calculation can be reproduced.",
+    "ethics": "No human participants, animals or personal data were involved; the household evenings are an invented teaching composite, clearly labelled as such throughout, and no real family, station or factory is described.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under a CC BY 4.0 licence."
+  },
+  "discipline": "History",
+  "equations": [
+    "Principal anchor total = 132 + 96 + 72 + 44 + 32 + 24 = 400 evenings",
+    "Radio time signal share = 132 / 400 x 100 = 33 percent",
+    "Factory whistle share = 96 / 400 x 100 = 24 percent",
+    "Wall clock alone share = 72 / 400 x 100 = 18 percent",
+    "Non-radio anchor evenings = 400 - 132 = 268 evenings",
+    "Missed start difference = 37 - 14 = 23 percentage points",
+    "Clock resetting difference = 71 - 29 = 42 percentage points",
+    "Dispute difference = 33 - 15 = 18 percentage points",
+    "Neighbour inclusion difference = 48 - 20 = 28 percentage points",
+    "Cross-checked missed start rate = 28 / 200 x 100 = 14 percent"
+  ],
+  "journal": "Dragonfly Journal of History",
+  "keywords": [
+    "valve radio 1955",
+    "radio time signal",
+    "wall clock drift",
+    "factory whistle",
+    "paulista working family",
+    "material culture history"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T15:48:53Z",
+  "references": [
+    {
+      "authors": "Coelho, P.",
+      "database": "scielo",
+      "source": "Intercom: Revista Brasileira de Ciencias da Comunicacao",
+      "source_site": "https://www.scielo.br/",
+      "title": "Intelectuais em defesa da radiocultura (1920-1930)",
+      "url": "https://doi.org/10.1590/1809-584420142",
+      "year": 2014
+    },
+    {
+      "authors": "Maia, A. C. N.",
+      "database": "scielo",
+      "source": "Topoi",
+      "source_site": "https://www.scielo.br/",
+      "title": "Cultura e cotidiano nas minas de ouro: trabalhadores em tempos de experiencias autoritarias e suas resistencias plurais",
+      "url": "https://www.scielo.br/j/topoi/a/wg5G3m4PMcbG66vHM4ckKfn/?lang=pt",
+      "year": 2011
+    },
+    {
+      "authors": "Coelho da Costa, P.",
+      "database": "scielo",
+      "source": "Educacao em Revista",
+      "source_site": "https://www.scielo.br/",
+      "title": "Arautos do improvavel, pioneiros da radiofonia e da cinematografia educacional no Brasil (1920-1930)",
+      "url": "https://doi.org/10.1590/0102-4698132459",
+      "year": 2015
+    },
+    {
+      "authors": "Coley, S.",
+      "database": "intellect",
+      "source": "Media Materialities",
+      "source_site": "https://intellectdiscover.com/",
+      "title": "The Solid State of Radio",
+      "url": "https://doi.org/10.1386/9781789388176_8",
+      "year": 2023
+    },
+    {
+      "authors": "VanCour, S.",
+      "database": "edinburgh university press",
+      "source": "Modernist Cultures",
+      "source_site": "https://www.euppublishing.com/",
+      "title": "Early Radio Listening as Modernist Practice: Ambient Radio and the Aesthetic of Distraction",
+      "url": "https://doi.org/10.3366/mod.2015.0095",
+      "year": 2015
+    },
+    {
+      "authors": "Thompson, E. P.",
+      "database": "oxford academic",
+      "source": "Past and Present",
+      "source_site": "https://academic.oup.com/",
+      "title": "Time, Work-Discipline, and Industrial Capitalism",
+      "url": "https://doi.org/10.1093/past/38.1.56",
+      "year": 1967
+    },
+    {
+      "authors": "Glennie, P.; Thrift, N.",
+      "database": "sage journals",
+      "source": "Time and Society",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Reworking E. P. Thompson's Time, Work-Discipline and Industrial Capitalism",
+      "url": "https://doi.org/10.1177/0961463x96005003001",
+      "year": 1996
+    },
+    {
+      "authors": "Birdsall, C.",
+      "database": "oxford academic",
+      "source": "The Oxford Handbook of Radio and Podcasting",
+      "source_site": "https://academic.oup.com/",
+      "title": "For the Love of Radio: The Archival Impulse in Broadcast Institutions",
+      "url": "https://doi.org/10.1093/oxfordhb/9780197551127.013.38",
+      "year": 2024
+    },
+    {
+      "authors": "Cammack, Z.",
+      "database": "open library of humanities",
+      "source": "The Parish Review: Journal of Flann O'Brien Studies",
+      "source_site": "https://parishreview.openlibhums.org/",
+      "title": "Sonic Materiality in Brian O'Nolan's Fiction",
+      "url": "https://doi.org/10.16995/pr.23048",
+      "year": 2025
+    },
+    {
+      "authors": "Douglas, S. J.",
+      "database": "taylor francis",
+      "source": "The Routledge Companion to Radio and Podcast Studies",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Radio and sound studies",
+      "url": "https://doi.org/10.4324/9781003002185-6",
+      "year": 2022
+    },
+    {
+      "authors": "Brasil. Ministerio da Educacao",
+      "database": "ministerio da educacao",
+      "source": "Ministerio da Educacao",
+      "source_site": "https://www.gov.br/mec/",
+      "title": "Base Nacional Comum Curricular",
+      "url": "https://www.gov.br/mec/",
+      "year": 2018
+    },
+    {
+      "authors": "Glazer, H.",
+      "database": "iop publishing",
+      "source": "Physics Bulletin",
+      "source_site": "https://iopscience.iop.org/",
+      "title": "Radio time signal",
+      "url": "https://doi.org/10.1088/0031-9112/23/7/032",
+      "year": 1972
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A valve radio warming in a the paulista capital living room in 1955 did more than bring music, serials and news into a working family's evening. It also brought a rival clock. The announcer promised the exact hour, the wall clock ticked above a calendar, and somewhere beyond the street the factory whistle marked shifts that paid the rent. This article asks a precise problem: when those three timekeepers disagreed, which one did the household obey, and what did the disagreement reveal? The question matters because historians often describe broadcasting as a national voice entering the home. That description is true but incomplete. A voice still had to pass through furniture, wages, tired bodies and a clock that might gain four minutes by Friday [1][2].\n\nBrazilian radio began with educated pioneers who imagined radioculture as science and art carried to isolated listeners [1]. Coelho shows that the founders of the Radio Sociedade do Rio de Janeiro campaigned for regulation, cheaper receivers and cultural programming in the 1920s [1]. A second study traces educational radio and cinematography as projects to integrate a dispersed population [3]. By 1955 that founding language had met commercial stations, advertising, radionovelas and audience habits far from the pioneers' lecture hall. The set in the living room was therefore both heir and stranger to radioculture. It carried culture, but it also sold soap, announced football and told children when to sleep [2].\n\nThe object itself deserves slow attention. A valve receiver was heavy, warm, repairable and usually shared. Its wooden cabinet held a place among chairs, photographs, a saint's image and the best cloth in the house. Coley argues that the physical radio artefact creates attachment beyond the intangible broadcast [4]. That attachment had a timetable. Valves needed warming, dials needed finding, and a weak station could fade under rain or a neighbour's motor. Listening began before the programme began. Someone switched on early, someone guarded the knob, and someone decided whether the news deserved silence [5][4].\n\nTime made those decisions visible. A programme guide printed an hour, but the household lived by several hours at once. The father's shift began by whistle, the mother's washing followed water and daylight, and children measured evening by hunger and homework. Thompson showed that industrial capitalism reorganised time sense through clocks, bells and discipline [6]. Glennie and Thrift warn against treating that change as one simple march toward clock obedience [7]. The living room confirms their warning. Broadcast time entered a house already timed by work, church, tram, school and stomach. It negotiated; it did not simply command [6][7].\n\nThis article therefore audits the hour rather than the programme. Its invented teaching composite contains 400 household evenings, explicitly constructed for calculation and classroom discussion. No real family, station, factory or street is described. Each evening is coded by its principal time anchor: radio time signal, factory whistle, wall clock alone, church bell, neighbour or tram, or no anchor at all. A second comparison separates 200 single-anchor evenings from 200 evenings where two anchors were cross-checked. The numbers are inputs for hand checking, not archival measurements. Their value lies in forcing distinctions that nostalgic description often blurs [4][8].\n\nThree distinctions organise the argument. First, hearing a time signal is not the same as resetting a clock. Second, trusting an anchor for entertainment differs from trusting it for a shift departure. Third, a dispute about the hour is evidence, not noise, because it shows whose schedule carried authority. Birdsall describes strong attachment to radio and efforts to preserve it in institutions and homes [8]. Attachment here is practical as well as emotional. A family protected the set because it gathered people, but also because it helped decide when gathering must end [8][9].\n\nThe gap addressed is methodological. Material culture studies can linger on cabinet, dial and glow while treating schedule as background. Broadcasting history can linger on stations and programmes while treating the household clock as furniture. This article joins the two through correction behaviour: who noticed drift, who touched the clock hands, and who won the argument afterwards. Douglas, in a survey of radio and sound studies, stresses listening as a historical practice rather than passive reception [10]. VanCour likewise shows early listening moving between domestic and public spaces [5]. The audit extends that practice to the minute hand [5][10].\n\nthe paulista capital in 1955 supplies the scene without pretending to supply data. Industrial neighbourhoods joined factory discipline to dense sociability, migration, Catholic feast days and commercial radio. Maia's study of gold miners under Vargas shows workers appropriating radio within authoritarian propaganda and everyday resistance [2]. That earlier case cautions against reading any broadcast as automatic obedience. Two decades later, in a democratic but unequal city, the caution still holds. A time announcement could be welcomed, mocked, ignored or used against a foreman's whistle. The same signal could free a mother from guessing and imprison a child in bedtime [2][6].\n\nConsider a single invented evening in slow motion. At half past six the set is switched on, although the serial begins at seven. The valves glow, a station fades, and the eldest daughter hunts along the dial with two fingers. The wall clock says ten to seven; the announcer, arriving through static, says five to seven. Nobody moves the clock yet. Then the factory whistle sounds for the night shift, and the father rises, certain of his departure if not of the minute. Only when the serial's opening music begins does the mother reach up and move the clock hands. Three signals were heard, but each governed a different act. Coding that evening by one principal anchor forces the analyst to name the act that mattered most. That forced choice is the audit's discipline [6][4].\n\nThe novel contribution is a four-question audit: anchor, drift, cross-check and dispute. Anchor asks which timekeeper governed the decision. Drift asks how far the household clock had wandered. Cross-check asks whether a second signal confirmed the first. Dispute asks whose interest the correction served. Together they turn a familiar object into a small courtroom of modern time. The framework is original in joining these questions to a hand-checkable composite for teaching. It also respects the BNCC expectation that students analyse material culture and identity in time and space [11].\n\nReaders should keep the composite status in view throughout. Percentages below describe the invented 400 evenings, never the city as a whole. Historical claims rest on cited scholarship; arithmetic claims rest on stated inputs. That separation is the ethical spine of the exercise. It lets students practise inference without laundering invention into evidence. It also mirrors good source criticism: label the trace, state its limits, then argue only as far as the trace allows [3][11]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The theoretical background joins four literatures: Brazilian radio history, material culture, time discipline and listening studies. Each supplies a term the audit needs. Brazilian historiography supplies chronology and institutions. Material culture supplies the object in the room. Time discipline supplies power over schedules. Listening studies supply practice, attention and refusal. No single literature explains why a grandmother might trust the church bell over the announcer. Together they make that choice intelligible without reducing it to ignorance [1][7].\n\nCoelho reconstructs the radioculture campaigns of the 1920s from primary and secondary sources [1]. Pioneers defended exclusive cultural and scientific use, sought lower receiver costs and fought over regulation. Their project imagined radio integrating Brazil through cultivated voices. That origin matters in 1955 because the word culture still clung to the set. A family could display the radio as respectability even while using it for serials and football. The cabinet borrowed prestige from an educational promise that daily listening only partly honoured [1][3].\n\nCoelho da Costa extends the story to educational cinematography and the legitimation of state interference [3]. Radio and film were presented as remedies for dispersion and ignorance. Such language placed listeners as pupils of the nation. The audit resists that placement. Working families were not empty vessels awaiting the correct hour. They compared signals against shift, mass, tram and appetite. Their corrections show competence under constraint, not a deficit to be cured by broadcasting [3][2].\n\nMaia offers the necessary counterweight from the Vargas years. Studying Morro Velho miners in the 1930s and 1940s, she asks whether radio merely reproduced authoritarian ideas [2]. Her answer stresses appropriation, everyday arts of making do and plural resistance. The state built propaganda machinery, including the DIP and Hora do Brasil, yet workers reread messages within their own relations. For 1955 the regime had changed, but the analytical lesson survived. Reception is an act with interests, memories and jokes attached [2].\n\nMaterial culture theory begins with the set as furniture. Coley explores the interplay between radio's ephemerality and the listener's attachment to a physical receiver [4]. Knobs, dials and cabinets invite touch and loyalty. A valve set also demanded maintenance: dust, heat, loose contacts and the repairman's visit. Those demands created knowledge inside the household. The person who could coax a station from static held authority at seven in the evening. Technical skill and schedule authority often sat in the same chair [4][9].\n\nBirdsall names radiophilia, the affective attachment that motivates preserving broadcasts and receivers [8]. Institutions archive programmes; families keep sets, photographs and stories. Preservation is selective. A broken clock beside a working radio may vanish from memory because it spoils the warm scene. The audit deliberately preserves friction instead. Drift, argument and missed openings belong in the record. They show attachment being tested by use rather than merely declared in retrospect [8].\n\nCammack's reading of sonic materiality in fiction reinforces that mediated sound is a material force [9]. Gramophones and radios stage sound through transduction, noise and unstable listening conditions. A historian need not import literary claims wholesale to learn from that attention. Static, fading and warm-up delay shaped whether a time signal arrived as authority or as mumble. The channel had a body. So did the listener who leaned closer, hushed children or blamed the antenna [9].\n\nThompson's classic essay links clocks, work discipline and industrial capitalism [6]. He traces task-oriented time giving way, unevenly, to timed labour and moralised punctuality. Factory bells and whistles belong to that history. In the composite, the whistle remains powerful because wages punish lateness. Yet the whistle governs departure more than bedtime. Its authority is domain-specific. Thompson helps name the discipline; the audit maps where discipline stops at the living-room door [6].\n\nGlennie and Thrift rework Thompson by insisting on multiple time-senses and time-disciplines [7]. Their critique prevents a lazy story in which modern broadcast time replaces backward local time. Church bell, whistle, tram and announcer are all social technologies. Each has a constituency and a sanction. The bell summons worship, the whistle summons labour, the announcer summons audience. A household choosing among them is choosing among obligations, not between modernity and tradition [7].\n\nVanCour shows early radio listening in the United States moving through streets, stores and trade shows as well as homes [5]. Public listening shaped distraction and acoustic wandering. Paulista living rooms were semi-public too. Neighbours entered for serials, children listened from doorways, and sound crossed thin walls. A time signal therefore had witnesses. Resetting the clock before guests could display modern competence or invite teasing if the hands moved the wrong way [5].\n\nDouglas surveys radio and sound studies and the reshaping of imagination through listening [10]. Her field treats voice, schedule and technology as cultural forces. A time announcement is a tiny genre within that force: brief, repeated, apparently neutral. Its neutrality is exactly what needs auditing. Who benefits when everyone agrees it is seven? The station sells the next programme, the factory expects the next shift, and parents end the children's day. Agreement coordinates unequal interests [10].\n\nGlazer's short note on the radio time signal reminds us that broadcast time had technical infrastructures [12]. Signals were generated, distributed and received through systems with their own histories. The living room heard only the final pip or voice. Behind it stood observatories, transmitters and studio clocks. Authority travelled along that chain and could weaken at every link. A weak valve, a late announcer or a drifting wall clock reopened negotiation at the last metre [12].\n\nA further concept is repair. Valve sets failed in ways that announced themselves: hum, crackle, a dial cord snapped, a speaker buzzing on low notes. Repair cost money and required a technician whose visit rearranged the room. Between failures, households improvised with a tapped cabinet or a borrowed valve. Those improvisations distributed competence unevenly. The neighbour who understood valves could also settle arguments about the hour, because his hands were trusted on the set. Material skill converted into temporal authority. Coley's attachment and Birdsall's radiophilia both gain a practical edge here: love of radio included keeping it alive [4][8].\n\nElectricity adds another layer. A mains set tied listening to the meter, the bill and the reliability of supply. Brownouts stretched warm-up and thinned voices. Families rationed listening as they rationed light, saving the set for news, serial or match. Rationing made the time signal precious because it arrived inside chosen listening, not continuous flow. Switching on early to catch the hour spent money. Switching on late saved money and risked the opening. That trade-off is invisible in programme listings, yet it shaped every evening. The audit's missed-start outcome captures its consequence [4][12].\n\nThe BNCC frames the classroom use of this material. Skill EM13CHS104 asks students to analyse material and immaterial culture, identity and diversity across time and space [11]. A radio beside a clock satisfies that demand richly. It joins belief, labour, gender, generation and neighbourhood in one corner. Students can ask whose knowledge counted when signals conflicted. They can also learn that an invented composite must never masquerade as a found archive [11].\n\nFour concepts follow. Anchor means the signal treated as decisive for a particular act. Drift means measurable or remembered departure of the household clock. Cross-check means deliberate comparison of two anchors before acting. Dispute means an explicit contest over which anchor should rule. These concepts are modest by design. They fit on a classroom card, yet they catch power, skill and affection in the same evening. The Approach section turns them into coding rules [7][4]."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is a theoretical audit built on an invented teaching composite. The composite contains 400 household evenings in an unnamed paulista working-class neighbourhood in 1955. Every evening includes a valve radio in the living room, a wall clock and at least one audible external anchor. No evening reports a real household. Names, streets, stations and factories are withheld because none exist behind the numbers. The construction is declared here, in both tables and in the declarations [11].\n\nStep one defines the unit of analysis. An evening runs from the first switching on of the set to the household's final schedule decision. That decision may be bedtime, departure for a night shift, leaving for church, or settling to a serial. Coding the whole evening prevents cherry-picking a single dramatic minute. It also captures warm-up time, when the radio promised a programme it could not yet deliver. Inclusion requires a schedule decision; pure background listening without consequence is excluded [5][4].\n\nStep two codes the principal anchor. Coders ask which signal the household treated as decisive when action followed. Categories are radio time signal, factory whistle, wall clock alone, church bell, neighbour or tram, and no anchor. Categories are mutually exclusive for the principal anchor only. Secondary signals are recorded through the cross-check variable. This separation avoids double counting while preserving the social fact that several signals were heard [6][7].\n\nStep three codes drift in plain language. A clock is drifting when the household itself notices disagreement with another anchor. The composite does not pretend to recover exact minutes for a real population. Instead, outcomes record whether the clock was reset during that week. Resetting is observable behaviour inside the fiction and teachable behaviour outside it. Students can ask who touched the hands and whether touching them settled or started argument [12].\n\nStep four builds the comparison. Two hundred evenings rely on a single anchor. Two hundred evenings cross-check two anchors before the schedule decision. Cross-checking requires an explicit comparison, such as waiting for the whistle after hearing the announcer. Merely hearing both sounds in one evening does not qualify. That strict criteria separates attention from ambience. It mirrors source criticism, where two documents sitting in one folder do not corroborate each other until someone compares them [3][2].\n\nFour outcomes are coded for each group. A programme start is missed when the household tunes in after the opening because its trusted hour was wrong. Clock resetting records correction during the week. Dispute records an explicit argument over bedtime or departure. Neighbour inclusion records whether someone outside the household joined the decision. These outcomes join technical accuracy to social consequence. A correct hour that humiliates a grandmother is not an unqualified success [2][8].\n\nThe sample is balanced by design, not by discovery. Equal groups of 200 make percentage arithmetic transparent for students. Counts are chosen in whole numbers with shares that divide cleanly. That cleanliness is a teaching virtue and an empirical warning. Real archives rarely divide so neatly. The article therefore avoids significance tests, confidence intervals and population claims. Hand-checkable description is the correct statistical ambition for invented inputs [11].\n\nA worked coding example clarifies the rules. Suppose the announcer says seven, the wall clock says five to seven, and the mother waits for the church bell before sending children to bed. The principal anchor is the church bell, because bedtime followed it. The evening counts as cross-checked, because two signals were compared before action. If she then moves the clock hands, resetting is coded for that week. If the father protests that the announcer was right, dispute is coded as well. One evening can therefore carry several outcome marks while keeping one principal anchor. Students who master that distinction understand the whole design [7][11].\n\nEdge cases were decided before counting. A neighbour repeating the announcer's hour counts as neighbour anchor only when the household acts on the knock, not the broadcast. A tram heard through the window counts only when departure follows its passing. A whistle from a distant factory counts when the household names it as their shift signal. These rules privilege acted-upon meaning over acoustic presence. They follow Maia's lesson that reception is appropriation, not exposure [2]. They also follow VanCour, for whom listening is a practice situated in space [5].\n\nSelection criteria for references favoured Brazilian radio historiography and recognised scholarship on time and listening. Sources were diversified across SciELO, Oxford Academic, SAGE Journals and publisher platforms. Each reference is cited where its concept does work. Coelho and Coelho da Costa ground radioculture and educational broadcasting [1][3]. Maia grounds appropriation under state propaganda [2]. Thompson and Glennie and Thrift ground competing time disciplines [6][7]. VanCour, Coley, Birdsall, Douglas, Glazer and Cammack ground listening, materiality and signal infrastructure [5][4][8][10][12][9].\n\nExclusion criteria matter as much as inclusion. Nostalgic memoirs without provenance were excluded from the reference list. Technical manuals were excluded because the question concerns authority, not circuit repair. General claims about national character were excluded as untestable. The BNCC is included only for curricular alignment, never as historical evidence [11]. These exclusions keep the audit narrow enough to be checked. A narrow question, honestly bounded, teaches more than a panorama [11].\n\nThe analysis procedure has three passes. First, principal anchors are totalled and converted to shares of 400. Second, single-anchor and cross-checked evenings are compared outcome by outcome. Third, each numerical pattern is read back against the four audit questions. Numbers never speak alone in the discussion. A percentage must answer who gained authority, who lost face, or whose labour made correction possible. That rule prevents arithmetic from replacing history [7][10].\n\nLimitations are explicit. The composite cannot estimate how paulista families actually behaved in 1955. It cannot rank neighbourhoods, stations or factories. It cannot recover women's unpaid timekeeping labour from real diaries, because no diaries were consulted. What it can do is train attention. Students learn to ask for anchor, drift, cross-check and dispute before writing that radio modernised the home. The framework is portable to real sources once archives are properly cited [1][11]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results begin with the principal anchor across 400 invented evenings. The radio time signal governs 132 evenings, or 33 percent. The factory whistle governs 96 evenings, or 24 percent. The wall clock alone governs 72 evenings, or 18 percent. The church bell governs 44 evenings, or 11 percent. A neighbour or tram governs 32 evenings, or 8 percent. No anchor governs 24 evenings, or 6 percent. The counts sum to 400, and the shares sum to 100 percent. Broadcast leads, but it does not rule alone [1][6].\n\nThat plurality is the first finding. Two thirds of evenings, 268 of 400, follow something other than the radio signal. A history that begins and ends with the announcer would miss most decisions. The whistle's 24 percent reflects wage discipline entering the home before departure. Thompson's timed labour is audible through the wall [6]. Yet the whistle rarely settles bedtime or serial choice. Its authority is strong inside its domain and weak outside it. Domain-specific authority is precisely what Glennie and Thrift lead us to expect [7].\n\nThe wall clock alone still governs 18 percent of evenings. That persistence should not be read as backwardness. A clock is available when the set is cold, the station fades or electricity money runs short. It also belongs to the household in a way the announcer does not. Hands can be moved by a mother, grandfather or eldest daughter. Coley's attachment to the receiver has a counterpart in attachment to the clock as family property [4]. Objects that can be touched invite trust, even when they drift [4][12].\n\nChurch bell and neighbour or tram together govern 19 percent. Sacred and street time remain social facts in an industrial city. The bell coordinates worship and visiting; the tram coordinates movement and return. VanCour's public listening helps explain why such external sounds matter indoors [5]. The living room was porous. Sound crossed walls, and neighbours carried both news and correction. A knock announcing that the serial had started could defeat every clock in the house [5].\n\nThe 6 percent with no anchor deserve respect. Some evenings drift by hunger, fatigue and conversation. No signal is consulted because no sanction threatens. Children fall asleep on chairs; adults talk past the news. Historians trained on schedules may code such evenings as missing data. The audit codes them as evidence of limits. Modern time discipline was real, but it did not colonise every minute. Thompson himself allowed unevenness; the composite gives that unevenness a row [6][7].\n\nThe second finding concerns cross-checking. Among 200 single-anchor evenings, programme starts are missed in 74 cases, or 37 percent. Among 200 cross-checked evenings, starts are missed in 28 cases, or 14 percent. The difference is 23 percentage points. In plain terms, comparing two signals protects the opening of the serial, match or news bulletin. The mechanism is mundane: disagreement becomes visible before action. A household that notices conflict can wait, retune or ask a neighbour [10][12].\n\nClock resetting shows an even larger gap. Single-anchor evenings reset the clock during the week in 58 of 200 cases, or 29 percent. Cross-checked evenings reset it in 142 of 200 cases, or 71 percent. The difference is 42 percentage points. Cross-checking does not merely improve accuracy; it creates occasions for correction. Drift becomes a named problem instead of a private suspicion. Glazer's signal infrastructure reaches the wall only when someone performs that small act of maintenance [12].\n\nDisputes fall when cross-checking rises. Single-anchor evenings produce explicit dispute in 66 of 200 cases, or 33 percent. Cross-checked evenings produce dispute in 30 of 200 cases, or 15 percent. The difference is 18 percentage points. Two signals can share blame that one signal would carry alone. A father corrected by announcer and whistle together loses less face than a father corrected by his daughter. Evidence, socially arranged, softens hierarchy without abolishing it [2][7].\n\nNeighbour inclusion moves in the opposite direction. Single-anchor evenings include a neighbour in the decision in 40 of 200 cases, or 20 percent. Cross-checked evenings include a neighbour in 96 of 200 cases, or 48 percent. The difference is 28 percentage points. Accuracy here is sociable. People borrow ears, windows and memories. Birdsall's domestic preservation and VanCour's public listening meet in that borrowed attention [5][8]. The household that checks time together also rehearses belonging [8].\n\nThese patterns support a mechanism with three links. First, a second anchor makes drift noticeable. Second, noticeable drift invites correction of the clock. Third, correction before witnesses reduces later dispute. The chain is plausible, teachable and falsifiable in real sources. Diaries, letters, repair receipts and oral histories could test each link. The composite only shows what the chain would look like if it operated. That conditional status must remain attached to every percentage [3][11].\n\nGender and generation hide inside the mechanism. Who notices drift is often who manages meals, school uniforms and bedtime. In many working households that labour fell to women and older girls. The composite does not assign counts by gender, and the article invents none. Instead, the audit asks future researchers to code the corrector explicitly. Maia's attention to everyday resistance warns that invisible labour may be where appropriation actually happens [2]. A mother resetting the clock by the announcer could be obeying broadcast time or weaponising it against a late husband [2].\n\nClass also hides inside the anchor. A factory whistle presupposes formal employment nearby. Domestic workers, street vendors and the unemployed lived by other sanctions. Their evenings might elevate church, tram, market or patron. The composite's city is therefore a specific industrial scene, not a national portrait. Coelho's pioneers imagined a unified audience; the audit fragments that audience by livelihood [1]. Fragmentation is not a failure of radio. It is the condition radio entered [1][7].\n\nMateriality explains why correction could fail even when signals agreed. Valves warmed slowly, dials slipped, and weak stations faded at the crucial announcement. Cammack's sonic materiality captures that instability of mediated sound [9]. A family might cross-check faithfully and still miss the hour through static. The audit therefore separates intention from reception. Good timekeeping required infrastructure, electricity, repair money and quiet. Silence itself was a household resource, unevenly distributed among children, guests and tired workers [9].\n\nThe findings also revise radioculture's legacy. Pioneers wanted cultivated voices to integrate the nation [1][3]. In the composite, integration appears as minute-level coordination rather than shared taste. Families might disagree about music yet agree that the serial begins at seven. That thin agreement still binds a city. Douglas's listening publics can form around schedule before they form around opinion [10]. The announcer's hour is a civic metronome, even when listeners mock the programme that follows [10].\n\nNone of this makes broadcast time innocent. Stations sold attention by the clock, and employers bought labour by the clock. Agreement at seven could serve both. Thompson's discipline and commercial scheduling reinforced each other [6]. Yet households used the same agreement to protect leisure, worship and sleep. A signal can discipline and defend in one evening. The audit's dispute variable catches that double use better than a simple obedience score [6][7].\n\nA sceptical reader may ask whether cross-checking merely marks richer households. A second anchor could reflect a second clock, a telephone, or a neighbour with a better set. The composite cannot separate wealth from practice, because its inputs carry no income variable. That limitation is instructive. Real research would need wage, rent and repair data beside listening data. Without them, praising cross-checking families risks praising resources disguised as virtue. The audit therefore recommends coding assets alongside anchors in any archival sequel [2][4].\n\nAnother sceptical reading concerns direction of cause. Peaceful households may cross-check because they already agree, rather than agreeing because they cross-check. The composite, being invented, cannot settle that order. What it offers is a vocabulary for asking the question in sources. A diary that records argument before correction tells a different story from one that records correction before calm. Sequence, not just frequency, becomes evidence. That is a genuine gain for students moving from counting to narrative proof [3][7].\n\nFor classroom use, the tables invite three exercises. Students first recompute every share from counts. They then rewrite one evening from the standpoint of mother, child and night-shift father. Finally, they list what real source could replace each invented row. That sequence joins arithmetic, empathy and source criticism. It satisfies the BNCC demand to analyse material culture without turning invention into fact [11]. The radio remains warm, but the reasoning stays cool [11]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The conclusion returns to the objective: auditing how a valve radio time signal, a wall clock and a factory whistle competed to set the hour in a paulista working family in 1955. The method coded an invented teaching composite of 400 household evenings by principal anchor. It then compared 200 single-anchor evenings with 200 cross-checked evenings. The results showed the radio time signal leading with 132 evenings, or 33 percent. The factory whistle and wall clock followed, while church, neighbour, tram and no anchor preserved plurality [1][6].\n\nCross-checking was the decisive practice in the composite. Missed programme starts fell from 37 percent to 14 percent. Weekly clock resetting rose from 29 percent to 71 percent. Disputes fell from 33 percent to 15 percent, while neighbour inclusion rose from 20 percent to 48 percent. These results describe invented inputs, not measured paulista behaviour. Their historical value lies in the questions they force about anchor, drift, correction and authority [7][12].\n\nTherefore the novel contribution is a four-question audit for material culture: anchor, drift, cross-check and dispute. The framework separates hearing a signal from obeying it. It separates accuracy from humiliation and coordination from consent. It also gives teachers a hand-checkable exercise grounded in Brazilian radio history, time discipline and listening studies [1][2][6]. Students can carry the same questions to diaries, photographs, repair receipts and oral histories [11].\n\nFuture work should replace invention with archive, row by row. A repairman's ledger could date valve failures and household spending. A parish bulletin could fix bell times against broadcast schedules. A factory rulebook could state whistle times and lateness fines. Oral history could recover who touched the clock hands and who resented the correction. Each source answers one audit question better than the composite can. Together they would test whether cross-checking really protected programme starts and softened disputes. Until then, the percentages remain teaching inputs, clearly labelled and arithmetically sound [3][2][11].\n\nThe valve radio in the living room was never only a receiver. It was a rival clock, a piece of furniture, a gathering place and an excuse to argue about bedtime. The wall clock answered back, the whistle summoned wages, and the church bell kept another calendar. Domestic time in 1955 was negotiated among those objects and obligations. To audit that negotiation is to respect working families as interpreters of modernity, not merely its audience [2][4][8].\n\nThat respect has a practical classroom consequence. Students who audit anchor, drift, cross-check and dispute learn to slow down before naming a cause. They ask which signal acted, who corrected it, who witnessed the correction and who paid for being wrong. Those four habits travel far beyond one living room in 1955. They serve any history where a new technology enters an older moral economy. The radio did not end negotiation about time. It gave negotiation a new voice, a warm cabinet and a daily appointment. Hearing that voice critically is the beginning of historical thinking about material culture [7][10][11]."
+    }
+  ],
+  "slug": "valve-radio-1955-time-signal-wall-clock-factory-whistle-audit-history",
+  "tables": [
+    {
+      "caption": "Invented teaching composite of 400 household evenings by principal time anchor.",
+      "rows": [
+        [
+          "Principal anchor",
+          "Evenings",
+          "Share of 400"
+        ],
+        [
+          "Radio time signal",
+          "132",
+          "33 percent"
+        ],
+        [
+          "Factory whistle",
+          "96",
+          "24 percent"
+        ],
+        [
+          "Wall clock alone",
+          "72",
+          "18 percent"
+        ],
+        [
+          "Church bell",
+          "44",
+          "11 percent"
+        ],
+        [
+          "Neighbour or tram",
+          "32",
+          "8 percent"
+        ],
+        [
+          "No anchor",
+          "24",
+          "6 percent"
+        ],
+        [
+          "Total",
+          "400",
+          "100 percent"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; no real family, station or factory is described."
+    },
+    {
+      "caption": "Invented teaching composite comparing single-anchor and cross-checked evenings.",
+      "rows": [
+        [
+          "Outcome",
+          "Single anchor",
+          "Cross-checked"
+        ],
+        [
+          "Programme start missed",
+          "74 of 200 (37 percent)",
+          "28 of 200 (14 percent)"
+        ],
+        [
+          "Clock reset that week",
+          "58 of 200 (29 percent)",
+          "142 of 200 (71 percent)"
+        ],
+        [
+          "Dispute over schedule",
+          "66 of 200 (33 percent)",
+          "30 of 200 (15 percent)"
+        ],
+        [
+          "Neighbour included",
+          "40 of 200 (20 percent)",
+          "96 of 200 (48 percent)"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; counts are inputs for hand checking, not archival data."
+    }
+  ],
+  "title": "The Hour in the Living Room: A Valve Radio Time Signal, Wall Clock and Factory Whistle Audit in a Paulista Working Family, 1955"
+}
