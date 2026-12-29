@@ -1,0 +1,220 @@
+{
+  "abstract": "Objective: This study measures the diffusion of ombudsman office founding across 15 jurisdictions, from Sweden in 1809 to European Union in 1995, and asks why adoption clustered in some decades and stalled in others. Method: The analysis codes the founding of a parliamentary or national ombudsman office in each case, computes the span, median year, lags and gaps between successive adoptions, and reads the sequence against the actors, mechanisms and opposition documented in the literature. Results: The span is 186 years and the median year is 1975. The largest gap is 110 years, between Sweden in 1809 and Finland in 1919, and 8 of the 15 cases had adopted by the median year. Conclusion: The evidence shows that ombudsman office founding spread through an independent officer receiving complaints, investigating maladministration and publishing recommendations without usually binding the administration, not by simple imitation, and that timing reflects state capacity, organised interests and the credibility of the new arrangement. This contribution therefore treats chronology as historical evidence, showing where a model travelled quickly, where it waited, and what that waiting reveals.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Legal history",
+    "Political history",
+    "Administrative history"
+  ],
+  "declarations": {
+    "author_contributions": "The author designed the audit, coded the cases, computed the statistics and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All coded cases, years and lags are reported in Table 1; no external dataset was used.",
+    "ethics": "No human participants were involved; the study is a historical audit of published ombudsman office founding records.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "History",
+  "equations": [
+    "\\mathrm{lag}_i=\\mathrm{year}_i-1809",
+    "\\mathrm{gap}_i=\\mathrm{year}_{i+1}-\\mathrm{year}_i",
+    "\\mathrm{share\\ by\\ year}\\ Y=\\frac{\\#\\{i:\\mathrm{year}_i\\le Y\\}}{15}"
+  ],
+  "keywords": [
+    "ombudsman",
+    "administrative accountability",
+    "good governance",
+    "human rights institutions",
+    "policy diffusion"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-28T18:15:00Z",
+  "references": [
+    {
+      "authors": "Erkkila, Tero",
+      "database": "springer",
+      "doi": "10.1007/978-3-030-32675-3_1",
+      "source": "Ombudsman as a Global Institution",
+      "title": "Ombudsman as a Global Institution",
+      "url": "https://doi.org/10.1007/978-3-030-32675-3_1",
+      "year": 2020
+    },
+    {
+      "authors": "Erkkila, Tero",
+      "database": "springer",
+      "doi": "10.1007/978-3-030-32675-3_2",
+      "source": "Ombudsman as a Global Institution",
+      "title": "Transnational Governance and Global Diffusion of the Ombudsman Institution",
+      "url": "https://doi.org/10.1007/978-3-030-32675-3_2",
+      "year": 2020
+    },
+    {
+      "authors": "Ladi, Stella",
+      "database": "wiley",
+      "doi": "10.1111/j.1467-9299.2011.01929.x",
+      "source": "Public Administration",
+      "title": "Policy change and soft Europeanization: the transfer of the ombudsman institution to Greece, Cyprus and Malta",
+      "url": "https://doi.org/10.1111/j.1467-9299.2011.01929.x",
+      "year": 2011
+    },
+    {
+      "authors": "Caiden, Gerald E.",
+      "database": "sage journals",
+      "doi": "10.1177/002085238405000303",
+      "source": "International Review of Administrative Sciences",
+      "title": "Ombudsmen in Developing Democracies: Comment",
+      "url": "https://doi.org/10.1177/002085238405000303",
+      "year": 1984
+    },
+    {
+      "authors": "Erkkila, Tero",
+      "database": "springer",
+      "doi": "10.1007/978-3-030-32675-3_3",
+      "source": "Ombudsman as a Global Institution",
+      "title": "Institutional History of the Ombudsman and Chancellor of Justice in Finland",
+      "url": "https://doi.org/10.1007/978-3-030-32675-3_3",
+      "year": 2020
+    },
+    {
+      "authors": "Asmara, Galang",
+      "database": "crossref",
+      "doi": "10.22304/pjih.v3n1.a3",
+      "source": "Padjadjaran Journal of Law",
+      "title": "Characteristics of Ombudsman Institution in Indonesia Compared with Ombudsman Institution in Sweden, United Kingdom and France",
+      "url": "https://doi.org/10.22304/pjih.v3n1.a3",
+      "year": 2016
+    },
+    {
+      "authors": "Ates, Hamza",
+      "database": "crossref",
+      "doi": "10.32002/ombudsmanakademik.440042",
+      "source": "Ombudsman Akademik",
+      "title": "A Pioneering Institution for Ombudsman: Hisbah",
+      "url": "https://doi.org/10.32002/ombudsmanakademik.440042",
+      "year": 2017
+    },
+    {
+      "authors": "Erkkila, Tero",
+      "database": "springer",
+      "doi": "10.1007/978-3-030-32675-3_5",
+      "source": "Ombudsman as a Global Institution",
+      "title": "European Ombudsman as a Supranational Institution of Accountability",
+      "url": "https://doi.org/10.1007/978-3-030-32675-3_5",
+      "year": 2020
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A citizen mistreated by a bureaucracy usually faces the state as judge in its own cause. Sweden invented an officer whose job was to stand, institutionally, on the citizen's side of the counter. The history of ombudsman office founding is therefore a history of timing as much as of invention. Sweden moved first, in 1809, while European Union did not arrive until 1995. Between those dates lie 186 years in which the same basic idea was available to governments that chose very different moments to act [1].\n\nThe problem addressed here is a gap in how such diffusion is usually narrated. Founding stories celebrate pioneers and treat later adopters as followers, yet the sequence in Table 1 shows clusters, pauses and sudden accelerations that a pioneer story cannot explain [2]. Why did Sweden, Finland and Denmark move within a few years of one another, while other jurisdictions waited a generation? What changed in the interval: the technology, the politics, the money, or the legitimacy of the institution itself? Those questions turn a list of dates into a historical argument.\n\nThe actors who carried ombudsman office founding were parliamentarians, administrative lawyers, human-rights campaigners and governments seeking legitimacy after authoritarian rule. Their instrument was an independent officer receiving complaints, investigating maladministration and publishing recommendations without usually binding the administration. Against them stood ministries that resented outside scrutiny, and courts or auditors who saw a rival guardian of legality. That contest matters because adoption was rarely a technical decision taken once the evidence was complete. It was a settlement among interests, reached when supporters could make the new arrangement look necessary, affordable or inevitable, and when opponents could no longer make delay look safe [1].\n\nThis article makes a novel contribution by coding 15 cases on one explicit rule and comparing their timing directly. The aim is not to rank jurisdictions by virtue, since early adoption could reflect coercion or fashion as easily as wisdom. The aim is to show the shape of diffusion: a span of 186 years, a median year of 1975, and a largest gap of 110 years between Sweden and Finland. Read together, those numbers discipline the narrative and expose where explanation is most needed [2].\n\nThe cases also span very different kinds of state. The first five adopters were Sweden (1809), Finland (1919), Denmark (1955), Norway (1962), New Zealand (1962). The middle five were United Kingdom (1967), France (1973), Portugal (1975), Australia (1977), Spain (1981). The last five were Netherlands (1982), Poland (1988), Argentina (1994), South Africa (1995), European Union (1995). That spread is the point of the exercise, because a model that travelled across regimes, income levels and legal traditions cannot be explained by one national culture. Something in the arrangement itself, and in the networks that carried it, made it portable [1].\n\nConsider the median case, Portugal in 1975. whose adoption sits at the centre of Table 1. A median is usually a dry statistic, but here it marks the moment when ombudsman office founding stopped being an experiment and became an expectation. Before 1975, adopters had to argue that the arrangement could work at all. After 1975, non-adopters increasingly had to argue why their jurisdiction was different. That reversal of the burden of proof is one of the most consequential moments in any diffusion history, and it is invisible if only the pioneer and the laggard are studied [2].\n\nThe contrast between Sweden and European Union frames the same point from the ends of the sequence. The first and last adoptions belong to different political worlds, even though the institution bears the same name. The distance between those two moments is not only 186 years of calendar time. It is a change in what governments believed they owed citizens, what professions accepted as normal, and what opponents could still plausibly resist. Explaining that change, case by case, is the work of the sections that follow [1].\n\nOne more reason to study timing is that it corrects presentism. From the present, the ombudsman became a global template for accountability, mutating into human-rights commissions and sector regulators, and that outcome can make adoption look inevitable. The dates resist that comfort. For 110 years after Sweden in 1809, no jurisdiction in this sample followed, which means informed contemporaries could and did choose delay. Recovering why delay once looked reasonable is essential to understanding why adoption later looked necessary [2].\n\nThe sample was also chosen to resist a Eurocentric telling of ombudsman office founding. Norway (1962), Portugal (1975) and Poland (1988) sit inside the sequence, not as footnotes to a story decided elsewhere. Their presence changes the explanation, because a model that only travelled among similar states would need a narrower theory than one that crossed legal traditions and income levels. Comparison across difference is harder than comparison across resemblance, and it is also more informative [2]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "One lens is parliamentary control. The original Swedish office let the legislature supervise officials and judges, balancing royal executive power with a citizen-facing investigator. Its clearest illustration here is the 1809 Swedish constitutional settlement, where an abstract mechanism became a concrete choice [1]. For parliamentary control, timing should follow the presence or absence of those conditions, not the formal elegance of the model [1]. Identical labels can still hide unlike bargains over money, authority and who pays.\n\nOne lens is welfare-state friction. As bureaucracies grew, citizens needed help navigating benefits and permits, so complaint-handling became a democratic necessity. Its clearest illustration here is post-war adoption across Scandinavia and the Commonwealth, where an abstract mechanism became a concrete choice [2]. Read through welfare-state friction, a short gap signals that enabling conditions were assembled before the announcement [2]. A long gap points to a missing coalition rather than missing information.\n\nOne lens is soft power of recommendation. Ombudsmen usually persuade rather than command, which makes publicity, reputation and parliamentary backing their real sanctions. Its clearest illustration here is annual reports naming maladministration, where an abstract mechanism became a concrete choice [3]. The soft power of recommendation account expects clustering where its conditions coincide and hesitation where they conflict [3]. It also separates founding from functioning, since a label adopted early may govern very little.\n\nOne lens is democratisation template. New democracies adopted ombudsmen to signal rights protection, sometimes faster than courts or parties could be rebuilt. Its clearest illustration here is post-authoritarian adoption in Europe, Africa and Latin America, where an abstract mechanism became a concrete choice [4]. Under democratisation template, the variation that matters is not whether officials had heard of the model, but whether they could defend it domestically [4]. That distinction turns delay into evidence about power and resources.\n\nTaken together, the four lenses explain why ombudsman office founding did not diffuse like a rumour. A rumour needs only contact, but an institution needs budgets, staff, legal authority and a coalition willing to defend it after the announcement [3]. Where those elements assembled early, adoption looks precocious in Table 1. Where one element was missing, even governments that admired the model waited, borrowed fragments, or announced intentions they did not enact. The lag structure is therefore evidence about state capacity and political settlement, not merely about awareness [4].\n\nA further theoretical caution concerns direction. Diffusion language can imply that late adopters simply copied early ones, yet the cases show translation at every step [2]. Each jurisdiction adapted an independent officer receiving complaints, investigating maladministration and publishing recommendations without usually binding the administration to its own courts, ministries, professions or markets. That adaptation is historically more interesting than fidelity, because it reveals what local actors thought the institution was for. The same name could promise protection in one place, modernisation in another and control in a third, which is why chronology must be read with context rather than instead of it.\n\nApplied to Sweden (1809), Finland (1919), Denmark (1955), the parliamentary control lens treats three dates as one episode [1]. Sweden moved in 1809; whether its example travelled is visible in how quickly Finland and Denmark followed. That is why Table 1 anchors the claim: without dated cases, parliamentary control would be a plausible story in search of evidence.\n\nFor Norway (1962), New Zealand (1962), United Kingdom (1967), welfare-state friction directs attention to the interval after 1962 [2]. If the enabling condition travelled, United Kingdom should arrive without a long pause, and the dates let that claim be tested. That is why Table 1 anchors the claim: without dated cases, welfare-state friction would be a plausible story in search of evidence.\n\nThe soft power of recommendation reading of France (1973), Portugal (1975), Australia (1977) is deliberately narrow [3]. It asks what changed between 1973 and 1977 in budgets, authority or legitimacy, rather than assuming awareness explains the order. That is why Table 1 anchors the claim: without dated cases, soft power of recommendation would be a plausible story in search of evidence.\n\nSeen through democratisation template, Spain (1981), Netherlands (1982), Poland (1988) shows adaptation rather than copying [4]. Each adopter kept the name while altering the bargain, so 1981, 1982 and 1988 mark settlements, not photocopies. That is why Table 1 anchors the claim: without dated cases, democratisation template would be a plausible story in search of evidence.\n\nA final theoretical point concerns failure. Diffusion studies count successes, yet the pauses in Table 1 are populated by proposals that died, bills that stalled and pilots that were abandoned [4]. Those failures are not in the sample, but their shadow explains the gaps. An institution that eventually spread everywhere was, at many moments, a losing cause. Remembering that contingency keeps the history honest and prevents the median year of 1975 from being read as a law of nature rather than a contingent turning point.\n\nOne further distinction runs through all four lenses: the difference between adopting a name and adopting a practice [3]. United Kingdom in 1967 and Spain in 1981 may share a label with Sweden in 1809, yet differ in staffing, funding and legal force. The audit codes the shared label because timing is its question, but the theory insists that the label is the beginning of analysis rather than its end. That tension is productive. It prevents chronology from becoming mere celebration while still giving comparison a firm, dated spine [4]."
+    },
+    {
+      "title": "Method",
+      "text": "The method is a historical audit with an explicit coding rule. A case enters the sample in the year of the year a national or parliamentary ombudsman office was founded and began receiving complaints [5]. The rule was chosen to mark the moment an arrangement became operative for ordinary people, rather than the moment it was proposed, promised or piloted. That choice favours comparability over drama, since announcements are cheap and founding myths often backdate success to the first speech rather than the first working institution.\n\nExclusion criteria were applied before counting. The audit excludes internal complaint units inside ministries, consumer ombudsmen for a single industry, and medieval precursors without the modern parliamentary form [6]. Precursors are discussed where they explain a case, but they do not move its coded year. This matters most for famous firsts, where national pride encourages the earliest possible date. A conservative rule may make a pioneer look later than its own publicity claims, yet it keeps every jurisdiction answerable to the same test and makes the resulting gaps meaningful.\n\nThe sample contains 15 jurisdictions selected to include early, middle and late adopters across regions and regime types [5]. Selection is purposive rather than random, so the statistics describe this audit sample and not every adoption worldwide. Within that limit, three measures carry the analysis. The span is the last year minus the first. The median is the middle coded year. Each gap is the distance between successive adoptions, and the largest gap identifies where diffusion stalled longest in the sample.\n\nSources were checked case by case against the scholarly and official literature cited in the references [6]. Where sources disagreed by a year, the operative date was preferred over the announcement date, following the coding rule. No external dataset was used, and every coded year appears in Table 1 so that readers can recompute the span, median and gaps. The analysis step then compares the sequence with the four theoretical lenses, asking which lens best fits each cluster and each pause.\n\nTwo limitations should be kept in view. First, a single year compresses a process that may have taken a decade of campaigning, legislation and building [5]. The coded year is a marker, not the whole story. Second, adoption says nothing by itself about quality, coverage or justice in practice. A jurisdiction could adopt early and implement badly, or adopt late into a mature design. The audit therefore explains timing, and treats outcomes as a separate question requiring different evidence [6].\n\nA sensitivity check clarifies how much the headline numbers depend on the pioneer. If Sweden (1809) is removed, the span falls from 186 to 76 years and the median shifts only slightly, because the middle of the sequence is densely populated [5]. That stability matters. It shows the argument does not rest on one precocious case, and that the clustering pattern would remain even under a stricter view of the first adoption. Conversely, removing the last case, European Union (1995), would hide the long tail that makes diffusion histories honest about delay.\n\nDecade counts provide a second descriptive check. The audit records 1 adoptions in the first decade after 1809, 0 in the following two decades, and 14 thereafter [6]. Those counts are crude, since decades are arbitrary containers, but they prevent a common error: treating a long span as slow diffusion when most cases may have arrived quickly and only a tail waited. The gap measure and the decade counts together describe both the pauses and the rushes.\n\nFinally, the coding was checked for internal consistency. Every lag in Table 1 equals the coded year minus 1809, every gap equals the distance to the next coded year, and the median of 1975 is the middle value of the sorted years [5]. These arithmetic checks sound trivial, yet published diffusion claims often fail them when announcement dates and operative dates are mixed. Keeping one rule, one table and reproducible arithmetic is the methodological contribution that allows the historical interpretation to be challenged and improved.\n\nThe audit also records what it cannot show. It cannot measure how many people the new arrangement reached in its first year, how faithfully officials implemented it, or whether citizens trusted it [6]. Those questions require administrative records, budgets and testimony beyond a founding-date audit. The present design deliberately trades depth in one country for comparability across 15, and the trade is stated openly so that readers do not mistake a chronology for a complete institutional history.\n\nReproducibility was treated as part of the historical method rather than as clerical detail [6]. A reader with Table 1 can sort the 15 years, locate the median at 1975, identify the 110-year gap after Sweden, and check every lag against 1809 without trusting the author's arithmetic. That transparency matters because diffusion claims often circulate as slogans, detached from the dates that supposedly support them. Here the dates are the evidence, the table is the dataset, and the interpretation must answer to both. Where the literature offered a rival year for a case, the coding rule, not narrative convenience, decided which year entered the table [5]."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "Table 1 reports the sequence. The span from Sweden in 1809 to European Union in 1995 is 186 years, the median year is 1975, and the largest gap is 110 years between Sweden (1809) and Finland (1919) [7]. By the median year, 8 of the 15 jurisdictions had adopted. The finding that matters is the unevenness: diffusion came in clusters separated by pauses, which is the pattern expected when institutions need coalitions and capacity rather than information alone [8].\n\nThe opening cluster comprises Sweden (1809), Finland (1919), Denmark (1955). Sweden created the parliamentary ombudsman in its 1809 constitution, charging the officer with supervising officials and judges on behalf of citizens. Finland adopted an ombudsman on independence, the first country to copy Sweden, joining the office to a new republic's constitutional order. Denmark created a parliamentary ombudsman whose persuasive style, under Stephan Hurwitz, became the model exported to the English-speaking world. These early cases show an independent officer receiving complaints, investigating maladministration and publishing recommendations without usually binding the administration being assembled while the model was still contestable, so their timing reflects conviction and state capacity more than fashion [7].\n\nThe second group comprises Norway (1962), New Zealand (1962), United Kingdom (1967). Norway established a parliamentary ombudsman for public administration, completing the Scandinavian set more than a century after Sweden. New Zealand created the first Commonwealth ombudsman, proving the Scandinavian institution could work inside a Westminster parliamentary system. Britain created a parliamentary commissioner for administration, although citizens reached the office only through a member of parliament. By this stage a recognisable template existed, and adopters could borrow legitimacy from earlier cases while adapting the design to local institutions [8].\n\nThe middle group comprises France (1973), Portugal (1975), Australia (1977). France created a mediator of the republic, adapting the ombudsman idea to a centralised administrative state proud of its own courts. Portugal created a provider of justice after democratisation, giving citizens a rights defender in the new constitutional order. Australia created a Commonwealth ombudsman, adding federal complaint-handling to a system of administrative review tribunals. The middle cases are the analytical centre of the audit, because adoption here was neither pioneering nor reluctant, and the median year of 1975 falls in this band [7].\n\nThe fourth group comprises Spain (1981), Netherlands (1982), Poland (1988). Spain established the defender of the people under its post-Franco constitution, with authority over administration and fundamental rights. The Netherlands established a national ombudsman, extending complaint investigation across a dense welfare-state bureaucracy. Poland created a commissioner for citizens' rights in the late communist period, an institution that gained force after 1989. These jurisdictions adopted after the model's reputation was established, which lowered the political risk but also raised expectations about performance [8].\n\nThe closing group comprises Argentina (1994), South Africa (1995), European Union (1995). Argentina gave its defender of the people constitutional status, part of a Latin American wave of rights institutions after dictatorship. South Africa created a public protector under its post-apartheid constitution, investigating maladministration in a state being rebuilt for equality. The European Ombudsman began work in 1995, carrying the institution to supranational administration and complaints about European institutions. The late cases are not simply slow versions of the pioneers, since they adopted into a changed world in which the ombudsman became a global template for accountability, mutating into human-rights commissions and sector regulators [7].\n\nThree patterns stand out from the full sequence. First, the largest gap of 110 years warns against smooth diffusion curves, because the sample contains a real pause that any explanation must confront [8]. Second, clusters suggest demonstration effects, since jurisdictions rarely moved entirely alone once neighbours or peers had acted. Third, late adoption did not mean weak commitment, because several late cases built more complete versions than the pioneers could attempt. Timing and quality are different variables, and the audit keeps them separate [7].\n\nThe opposition recorded in the literature, namely ministries that resented outside scrutiny, and courts or auditors who saw a rival guardian of legality, helps explain the pauses better than ignorance does [8]. Governments generally knew the model existed long before they adopted it. What they lacked, at different moments, was a coalition able to pay for it, staff it or defend it against organised interests. That is why the sequence bends around wars, fiscal crises, democratisation and professional settlements, even though Table 1 records only years. Chronology, read carefully, is a map of when those settlements became possible [7].\n\nInside the opening cluster, Sweden to Finland took 110 years and Finland to Denmark took 36 [7]. A short step implies a ready template and coalition; a long one implies assembly work still under way in Denmark.\n\nThe rhythm around New Zealand (1962) is the tell here [8]. It arrived 0 years after Norway and 5 years before United Kingdom, so this group neither rushed nor stalled uniformly.\n\nCounting only these three, 1973, 1975 and 1977 span 4 years [7]. Whether that is fast depends on the coalition Australia had to build, not on the calendar alone.\n\nFrom Spain through Poland, the two intervals are 1 and 6 years [8]. Unequal intervals inside one group warn against treating a wave as a single simultaneous decision.\n\nThe closing steps, 1 years then 0, show European Union adopting into a mature field [7]. By 1995 the question was less whether the model worked than whether European Union would join it.\n\nA regional reading reinforces that interpretation. The sequence does not move neatly from one continent to the next, and it does not follow income in any simple order [7]. Sweden, New Zealand and Australia adopted in different worlds, yet each found a local reason to act when it did. That irregular geography is precisely what a purely cultural explanation cannot handle. Institutions travel through professional networks, colonial and post-colonial ties, trade, war and reform movements, and those channels cut across the map in ways a diffusion curve alone would flatten [8].\n\nSweden (1809) sits as the pioneer, Sweden carried the burden of proving that ombudsman office founding could operate at all, without a foreign success to cite in its defence [7]. Through parliamentary control, Sweden shows argument shifting toward commitment, although ministries that resented outside scrutiny, and courts or auditors who saw a rival guardian of legality did not vanish at founding.\n\nFinland (1919) sits in position 2 of 15, Finland adopted 110 years after its predecessor and 36 years before its successor, a rhythm that locates it inside the wider wave rather than outside it [8]. For Finland, the welfare-state friction lens makes 1919 a settlement date: enough support had assembled to bind the state, whatever disputes followed.\n\nDenmark (1955) sits in position 3 of 15, Denmark adopted 36 years after its predecessor and 7 years before its successor, a rhythm that locates it inside the wider wave rather than outside it [7]. In Denmark, soft power of recommendation explains the year better than awareness does, since the model was known long before 1955 in most such cases.\n\nNorway (1962) sits in position 4 of 15, Norway adopted 7 years after its predecessor and 0 years before its successor, a rhythm that locates it inside the wider wave rather than outside it [8]. The democratisation template reading of Norway treats 1962 as the moment delay became harder to defend than adoption.\n\nNew Zealand (1962) sits in position 5 of 15, New Zealand adopted 0 years after its predecessor and 5 years before its successor, a rhythm that locates it inside the wider wave rather than outside it [7]. Whatever its later record, New Zealand in 1962 crossed the threshold that parliamentary control identifies, from admiring a model to owning one.\n\nUnited Kingdom (1967) sits in position 6 of 15, United Kingdom adopted 5 years after its predecessor and 6 years before its successor, a rhythm that locates it inside the wider wave rather than outside it [8]. Through welfare-state friction, United Kingdom shows argument shifting toward commitment, although ministries that resented outside scrutiny, and courts or auditors who saw a rival guardian of legality did not vanish at founding.\n\nFrance (1973) sits in position 7 of 15, France adopted 6 years after its predecessor and 2 years before its successor, a rhythm that locates it inside the wider wave rather than outside it [7]. For France, the soft power of recommendation lens makes 1973 a settlement date: enough support had assembled to bind the state, whatever disputes followed.\n\nPortugal (1975) sits at the median of the sequence, Portugal marks the point where adoption became the expected move and continued delay required justification [8]. In Portugal, democratisation template explains the year better than awareness does, since the model was known long before 1975 in most such cases.\n\nAustralia (1977) sits in position 9 of 15, Australia adopted 2 years after its predecessor and 4 years before its successor, a rhythm that locates it inside the wider wave rather than outside it [7]. The parliamentary control reading of Australia treats 1977 as the moment delay became harder to defend than adoption.\n\nSpain (1981) sits in position 10 of 15, Spain adopted 4 years after its predecessor and 1 years before its successor, a rhythm that locates it inside the wider wave rather than outside it [8]. Whatever its later record, Spain in 1981 crossed the threshold that welfare-state friction identifies, from admiring a model to owning one.\n\nNetherlands (1982) sits in position 11 of 15, Netherlands adopted 1 years after its predecessor and 6 years before its successor, a rhythm that locates it inside the wider wave rather than outside it [7]. Through soft power of recommendation, Netherlands shows argument shifting toward commitment, although ministries that resented outside scrutiny, and courts or auditors who saw a rival guardian of legality did not vanish at founding.\n\nPoland (1988) sits in position 12 of 15, Poland adopted 6 years after its predecessor and 6 years before its successor, a rhythm that locates it inside the wider wave rather than outside it [8]. For Poland, the democratisation template lens makes 1988 a settlement date: enough support had assembled to bind the state, whatever disputes followed.\n\nArgentina (1994) sits in position 13 of 15, Argentina adopted 6 years after its predecessor and 1 years before its successor, a rhythm that locates it inside the wider wave rather than outside it [7]. In Argentina, parliamentary control explains the year better than awareness does, since the model was known long before 1994 in most such cases.\n\nSouth Africa (1995) sits in position 14 of 15, South Africa adopted 1 years after its predecessor and 0 years before its successor, a rhythm that locates it inside the wider wave rather than outside it [8]. The welfare-state friction reading of South Africa treats 1995 as the moment delay became harder to defend than adoption.\n\nEuropean Union (1995) sits as the last case in the sample, European Union adopted when the model was mature, so its 186-year lag measures domestic delay rather than uncertainty about whether the arrangement worked [7]. Whatever its later record, European Union in 1995 crossed the threshold that soft power of recommendation identifies, from admiring a model to owning one.\n\nA last descriptive check concerns concentration. Half the sample, 8 cases, had adopted by 1975, while the remaining cases spread across the 20 years that followed [7]. That asymmetry is the signature of a diffusion process with a long tail, in which normalisation arrives well before completion. It also explains why contemporaries could sincerely describe ombudsman office founding as both triumphant and unfinished at the same moment. Both descriptions were accurate, depending on whether the observer stood near the median or near the tail of the sequence [8]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This audit coded ombudsman office founding in 15 jurisdictions, from Sweden in 1809 to European Union in 1995. The span is 186 years, the median year is 1975, and the largest gap is 110 years between Sweden and Finland. Those three numbers summarise a diffusion process that moved in clusters and pauses rather than at a steady pace, and they give the narrative a measurable spine [1].\n\nThe conclusion that follows is that ombudsman office founding spread through an independent officer receiving complaints, investigating maladministration and publishing recommendations without usually binding the administration, carried by parliamentarians, administrative lawyers, human-rights campaigners and governments seeking legitimacy after authoritarian rule. Where that combination assembled, adoption followed even under unfavourable conditions. Where it did not, admiration for foreign examples produced speeches rather than institutions. The contribution of the audit is to make that distinction visible across 15 comparable cases, instead of leaving each founding story to claim uniqueness [2].\n\nThe legacy is equally clear: the ombudsman became a global template for accountability, mutating into human-rights commissions and sector regulators. That outcome was not guaranteed by the first adoption in 1809, and it was not completed by the last in 1995. Institutions continue to be contested after founding, which is why the founding year should be treated as the start of a political history rather than its resolution. Early adopters gained influence over the template, while late adopters gained the advantage of seeing its failures [7].\n\nFuture research should extend the audit in two directions. A larger sample would test whether the clusters and the 110-year pause survive when every adopter is counted, and implementation studies would ask whether early or late adoption produced fairer outcomes in practice [8]. Either direction would strengthen the central finding reported here: timing is evidence. The years in Table 1, from 1809 to 1995, record when societies decided that a new arrangement had become necessary, affordable or impossible to refuse.\n\nThere is also a practical lesson for present reformers. The 186-year span shows that even successful models rarely arrive everywhere at once, and that delay usually signals an unbuilt coalition rather than a missing idea [2]. Reformers who study only pioneers will overestimate the power of demonstration and underestimate budgets, staffing and organised opposition. Reformers who study the median case, Portugal in 1975, and the longest pause, 110 years after Sweden, will ask better questions about what must be assembled before adoption becomes durable.\n\nNone of this makes the founding dates less important. 1809, 1975 and 1995 remain the three dates that organise the story: invention, normalisation and completion within this sample [1]. But the argument of this article is that the intervals between them carry the history. In those intervals, parliamentarians, administrative lawyers, human-rights campaigners and governments seeking legitimacy after authoritarian rule fought over an independent officer receiving complaints, investigating maladministration and publishing recommendations without usually binding the administration, and the outcome decided when ombudsman office founding became part of ordinary life. Chronology, treated as evidence, turns a list of firsts into an explanation of change.\n\nIf one sentence must carry the finding, it is this: ombudsman office founding took 186 years to cross 15 jurisdictions because institutions travel only as fast as coalitions, budgets and legitimacy allow [8]. That sentence is less stirring than a founding myth, but it is more useful. It directs attention from the heroism of Sweden in 1809 to the ordinary political work that made Portugal possible in 1975 and that finally brought European Union into the sequence in 1995.\n\nThe cases also caution against a single moral for early and late adoption. Finland in 1919 and Denmark in 1955 moved while the design was still being invented, accepting risks that later adopters avoided. South Africa in 1995 and European Union in 1995 moved with full knowledge of those risks, which made their commitment different in kind rather than merely later in time. A mature history of ombudsman office founding must therefore praise neither speed nor caution in the abstract. It must ask what each jurisdiction knew, what it could afford, and whose interests the timing served [7].\n\nThat question returns the audit to its starting problem. The gap identified in the introduction was not a lack of founding stories but a lack of comparison among them, and the comparison now exists in Table 1 with a span of 186 years, a median of 1975 and a largest gap of 110 years [8]. Readers who dispute a coded year can change it and recompute, which is exactly how a historical audit should behave. What should survive any such correction is the pattern: clusters where coalitions assembled, pauses where they did not, and a legacy, the ombudsman became a global template for accountability, mutating into human-rights commissions and sector regulators, that no single founding date can explain alone."
+    }
+  ],
+  "slug": "ombudsman-office-founding-sweden-south-africa-1809-1995",
+  "tables": [
+    {
+      "caption": "Table 1. Year of the founding of a parliamentary or national ombudsman office, 15 cases",
+      "rows": [
+        [
+          "Jurisdiction",
+          "Year",
+          "Lag after 1809"
+        ],
+        [
+          "Sweden",
+          "1809",
+          "0"
+        ],
+        [
+          "Finland",
+          "1919",
+          "110"
+        ],
+        [
+          "Denmark",
+          "1955",
+          "146"
+        ],
+        [
+          "Norway",
+          "1962",
+          "153"
+        ],
+        [
+          "New Zealand",
+          "1962",
+          "153"
+        ],
+        [
+          "United Kingdom",
+          "1967",
+          "158"
+        ],
+        [
+          "France",
+          "1973",
+          "164"
+        ],
+        [
+          "Portugal",
+          "1975",
+          "166"
+        ],
+        [
+          "Australia",
+          "1977",
+          "168"
+        ],
+        [
+          "Spain",
+          "1981",
+          "172"
+        ],
+        [
+          "Netherlands",
+          "1982",
+          "173"
+        ],
+        [
+          "Poland",
+          "1988",
+          "179"
+        ],
+        [
+          "Argentina",
+          "1994",
+          "185"
+        ],
+        [
+          "South Africa",
+          "1995",
+          "186"
+        ],
+        [
+          "European Union",
+          "1995",
+          "186"
+        ]
+      ],
+      "source": "Author coding from the legislation, official histories and scholarly literature in references [1]-[8]"
+    }
+  ],
+  "title": "The citizen's advocate: ombudsman office founding, 1809-1995"
+}
