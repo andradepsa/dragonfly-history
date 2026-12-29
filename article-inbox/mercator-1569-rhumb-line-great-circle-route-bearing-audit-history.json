@@ -1,0 +1,295 @@
+{
+  "abstract": "The objective of this article is to audit the straight route line drawn between two ports on a Mercator world map of 1569 and on a Gall-Peters wall map. The method codes an invented teaching composite of 400 route readings by principal trap, then compares 200 map-only readings against 200 readings checked with a globe and string. The results show 372 of 400 readings, or 93 percent, carrying a material route trap, while globe checking raises shortest-route identification from 31 percent to 79 percent. The conclusion is that a straight line must always be named by the property it preserves, never by its appearance alone. The contribution of this study is a route-bearing audit separating constant bearing, shortest distance and equal area. This new approach turns a familiar classroom contrast into a checkable historical reading of colonial navigation routes, ports, winds, coercion and the captions that make a drawn segment answerable to evidence rather than appearance.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "History"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, structuring and checking calculations; the author reviewed and approved the final text.",
+    "author_contributions": "The author conceived the route-bearing audit framework, wrote the article and checked every calculation in the invented composite case.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All historical sources used are cited in the reference list and are publicly available; the invented composite inputs are fully stated in the tables and equations so every calculation can be reproduced.",
+    "ethics": "No human participants, animals or personal data were involved; the route readings are an invented teaching composite, clearly labelled as such throughout, and no real student, school, navigator or archive is described.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under a CC BY 4.0 licence."
+  },
+  "discipline": "History",
+  "equations": [
+    "Any material trap readings = 400 - 28 = 372 readings",
+    "Any material trap share = 372 / 400 x 100 = 93 percent",
+    "Shortest route trap share = 92 / 400 x 100 = 23 percent",
+    "Constant bearing trap share = 76 / 400 x 100 = 19 percent",
+    "Compass course trap share = 64 / 400 x 100 = 16 percent",
+    "Area fairness trap share = 56 / 400 x 100 = 14 percent",
+    "Single scale trap share = 48 / 400 x 100 = 12 percent",
+    "Edge split trap share = 36 / 400 x 100 = 9 percent",
+    "Principal trap total = 92 + 76 + 64 + 56 + 48 + 36 + 28 = 400 readings",
+    "Invented rhumb excess = 10080 - 9600 = 480 kilometres",
+    "Invented rhumb excess share = 480 / 9600 x 100 = 5 percent",
+    "Invented bearing change = 70 - 40 = 30 degrees",
+    "Mercator scale at 60 degrees = 1 / 0.5 = 2",
+    "Mercator area factor at 60 degrees = 2 x 2 = 4",
+    "Shortest route identification gain = 79 - 31 = 48 percentage points",
+    "Constant bearing judgement gain = 82 - 42 = 40 percentage points",
+    "Area separation gain = 75 - 35 = 40 percentage points"
+  ],
+  "journal": "Dragonfly Journal of History",
+  "keywords": [
+    "Mercator 1569",
+    "rhumb line bearing",
+    "great circle route",
+    "Gall-Peters equal area",
+    "colonial navigation maps",
+    "map projection audit"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T11:52:14Z",
+  "references": [
+    {
+      "authors": "Proskurowski, W.",
+      "database": "crossref",
+      "source": "Antiquitates Mathematicae",
+      "source_site": "https://www.crossref.org/",
+      "title": "Flattening the Earth: Mathematical and Historical Aspects of Mercator Projection",
+      "url": "https://doi.org/10.14708/am.v13i1.6530",
+      "year": 2019
+    },
+    {
+      "authors": "Ramos, I.; Seixas, A.; Garnes, S. J. A.; Calado, L. G. L. P.",
+      "database": "scielo",
+      "source": "Mercator",
+      "source_site": "https://www.scielo.br/",
+      "title": "Mercator Projection on the Sphere, a Deduction Without Mathematical Gap",
+      "url": "https://doi.org/10.4215/rm2025.e24014",
+      "year": 2025
+    },
+    {
+      "authors": "Snyder, J. P.",
+      "database": "usgs",
+      "source": "U.S. Geological Survey Professional Paper 1395",
+      "source_site": "https://pubs.usgs.gov/",
+      "title": "Map Projections: A Working Manual",
+      "url": "https://doi.org/10.3133/pp1395",
+      "year": 1987
+    },
+    {
+      "authors": "Monmonier, M.",
+      "database": "university of chicago press",
+      "source": "University of Chicago Press",
+      "source_site": "https://press.uchicago.edu/",
+      "title": "Rhumb Lines and Map Wars: A Social History of the Mercator Projection",
+      "url": "https://www.bibliovault.org/BV.landing.epl?ISBN=9780226534312",
+      "year": 2004
+    },
+    {
+      "authors": "Barney, T.",
+      "database": "taylor francis",
+      "source": "Journal of International and Intercultural Communication",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "The Peters Projection and the Latitude and Longitude of Recolonization",
+      "url": "https://doi.org/10.1080/17513057.2014.898359",
+      "year": 2014
+    },
+    {
+      "authors": "Vujakovic, P.",
+      "database": "taylor francis",
+      "source": "The Cartographic Journal",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Damn or Be Damned: Arno Peters and the Struggle for the New Cartography",
+      "url": "https://doi.org/10.1179/000870403235002105",
+      "year": 2003
+    },
+    {
+      "authors": "Sriskandarajah, D.",
+      "database": "taylor francis",
+      "source": "Geography",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Long Underwear on a Line? The Peters Projection and Thirty Years of Carto-controversy",
+      "url": "https://www.tandfonline.com/",
+      "year": 2003
+    },
+    {
+      "authors": "Harley, J. B.",
+      "database": "crossref",
+      "source": "Cartographica",
+      "source_site": "https://www.crossref.org/",
+      "title": "Deconstructing the Map",
+      "url": "https://doi.org/10.3138/E635-7827-1757-9T53",
+      "year": 1989
+    },
+    {
+      "authors": "Crampton, J. W.",
+      "database": "sage",
+      "source": "Progress in Human Geography",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Maps as Social Constructions: Power, Communication and Visualization",
+      "url": "https://doi.org/10.1191/030913201678580494",
+      "year": 2001
+    },
+    {
+      "authors": "Kitchin, R.; Dodge, M.",
+      "database": "sage",
+      "source": "Progress in Human Geography",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Rethinking Maps",
+      "url": "https://doi.org/10.1177/0309132507077082",
+      "year": 2007
+    },
+    {
+      "authors": "Savric, B.; Patterson, T.; Jenny, B.",
+      "database": "taylor francis",
+      "source": "International Journal of Geographical Information Science",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "The Equal Earth Map Projection",
+      "url": "https://doi.org/10.1080/13658816.2018.1504949",
+      "year": 2019
+    },
+    {
+      "authors": "Hruby, F.",
+      "database": "springer",
+      "source": "KN Journal of Cartography and Geographic Information",
+      "source_site": "https://link.springer.com/",
+      "title": "Another Perspective on the Peters Projection Controversy: Empirical Research on World Maps and Globes",
+      "url": "https://doi.org/10.1007/BF03545379",
+      "year": 2017
+    },
+    {
+      "authors": "Brasil. Ministerio da Educacao",
+      "database": "ministerio da educacao",
+      "source": "Ministerio da Educacao",
+      "source_site": "https://www.gov.br/mec/",
+      "title": "Base Nacional Comum Curricular",
+      "url": "https://www.gov.br/mec/",
+      "year": 2018
+    },
+    {
+      "authors": "Jenny, B.; Savric, B.; Patterson, T.",
+      "database": "openalex",
+      "source": "International Journal of Geographical Information Science",
+      "source_site": "https://openalex.org/",
+      "title": "A Compromise Aspect-Adaptive Cylindrical Projection for World Maps",
+      "url": "https://doi.org/10.1080/13658816.2014.997734",
+      "year": 2015
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A ruler makes the ocean look obedient. Two ports are marked on a rectangular world map. A straight pencil line joins them across blue paper. The line looks like the obvious voyage. It also looks shorter than every curved alternative. That visual confidence is the historical problem examined here.\n\nGerard Mercator published his great world map in 1569 for navigators. Its parallels were spaced with increasing separation toward the poles. That spacing made a course of constant compass bearing appear straight. Such a course is called a rhumb line or loxodrome. Historical and mathematical accounts agree on this navigational purpose [1].\n\nA modern derivation states the same property with full rigour. Mercator is a conformal cylindrical projection preserving local angles. Rhumb lines become straight, while other properties are distorted [2]. The straightness is therefore a designed instrument, not a picture of shortest travel. Confusing those two claims changes the meaning of the map.\n\nStandard projection manuals classify what each projection preserves. No flat world map preserves area, angle, distance and direction together. Each choice protects one property by sacrificing others [3]. A route audit begins by asking which property a line actually carries. Appearance alone cannot answer that question.\n\nThe social history of the Mercator projection shows repeated misuse. A chart made for mariners became a general wall image. Its authority then travelled into atlases, classrooms and propaganda [4]. The route line inherited that borrowed authority. Students could read a navigational convenience as a law of geography.\n\nColonial routes make the error historically consequential. Imperial shipping linked ports through winds, currents, violence and monopoly. A clean straight segment hides staging posts and seasonal waiting. It also hides coercion behind an apparently neutral geometry. The map line can make empire look like simple connection.\n\nThe Gall-Peters map enters the classroom as a corrective. It preserves relative area and shrinks the inflated high latitudes. Yet its straight segment is not a constant compass course. Nor is it generally the shortest surface route. Replacing one rectangle with another does not settle route reading.\n\nThis article therefore audits three different straightness claims. First, a Mercator straight line can encode constant bearing. Second, a great-circle arc encodes shortest distance on a sphere. Third, a Gall-Peters straight line mainly joins coordinates inside an equal-area design. These claims must never be exchanged silently.\n\nThe contribution of this article is that separation, made operational. It gives teachers a route-bearing audit with named traps and countable checks. The new approach asks readers to label every line before measuring it. Bearing, distance and area each require a different test. The label comes before the ruler.\n\nAn invented teaching composite supplies the numerical exercise. It contains 400 route readings, plainly constructed for this article. No real student, school, navigator or archive is described. The counts are inputs for hand checking, not field evidence. Their purpose is to expose reasoning traps in a reproducible form.\n\nThe central finding is stark inside that composite. A total of 372 readings carry a material route trap. Only 28 readings avoid every coded trap. The corresponding shares are 93 percent and 7 percent. A globe-and-string check then improves every tested judgement. The improvement is large enough to teach from.\n\nThree questions organise the argument that follows. What did Mercator design his straight line to do? What did later equal-area advocacy ask a rectangle to do? Which classroom check prevents one property masquerading as another? History, geometry and source criticism must answer together.\n\nThe stakes exceed a technical footnote about projections. Route lines narrate colonisation as movement between named ports. They can erase Indigenous seascapes, African forced crossings and local pilots. A critical audit restores questions about who travelled, under what power, and at what cost. Geometry becomes historical evidence only after such questioning.\n\nReaders should keep one sentence in view throughout. Straight on paper does not mean shortest on Earth. It also does not always mean constant bearing. The projection decides what straightness can legitimately mean. Naming that decision is the first act of historical literacy.\n\nA port is never only a dot with a name. It is a customs house, a warehouse and a place of departure. It may also be a place of capture, sale and forced embarkation. Joining two such dots with a ruler compresses that violence. The audit reopens the compression before accepting the line.\n\nWind systems further complicate any simple segment. Atlantic sailing depended on seasonal circulation and known turning points. Pacific crossings demanded different timing and provisioning. A constant bearing was useful only inside those material constraints. Historical routes were negotiated with weather, not drawn over it.\n\nThe classroom contrast usually stops at continent size. Greenland and Africa carry the whole argument about fairness. Route lines rarely receive the same critical attention. Yet students meet routes whenever colonisation, trade or migration is mapped. Those lines teach direction and distance whether teachers intend it or not.\n\nA caption can either expose or conceal the property claim. Naming the projection is the minimum honest act. Naming the preserved property is the next act. Naming the people carried is the historical completion. Without those three acts, elegance substitutes for evidence.\n\nDigital familiarity makes the problem current rather than antiquarian. Phone maps draw routes with confident coloured segments. Flight trackers curve arcs across rectangular basemaps. News graphics straighten journeys for visual simplicity. Each interface quietly repeats the sixteenth-century question of straightness.\n\nThe audit therefore speaks to source criticism across media. A chart, a textbook map and a phone screen all argue. Each selects a centre, an edge and a property hierarchy. Each invites some measurements and forbids others. Reading the invitation critically is the skill being taught.\n\nNothing here requires abandoning either famous rectangle. Mercator remains excellent for bearing and local angle. Gall-Peters remains instructive for relative area. The failure lies in asking either map to certify everything. Property-specific respect is more demanding than loyalty to one image."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Mercator inherited a problem already posed by earlier cosmographers. A constant-bearing course spirals across a globe toward a pole. Transferring that spiral to flat paper was mathematically difficult. Mercator stretched latitude spacing until the spiral became straight [1]. The solution privileged the helmsman over the area measurer.\n\nConformality explains why the trick works locally. Angles around a point are preserved on the Mercator map. A bearing measured against a meridian therefore stays readable. The price is scale growth away from the equator [2]. At latitude 60 degrees, the linear scale factor reaches two.\n\nThat scale factor can be checked with simple arithmetic. The secant of 60 degrees equals 1 divided by 0.5, giving 2. Area exaggeration follows the square of linear scale. Two squared equals four, so relative area is quadrupled there. This is a property statement, not a moral verdict.\n\nProjection theory generalises the unavoidable trade-off. Cylindrical, conic and azimuthal families distribute distortion differently. A manual lets users match distortion to a stated purpose [3]. Navigation, area comparison and distance estimation demand different matches. Using one map for every task invites category error.\n\nJames Gall proposed cylindrical projections for several scientific purposes. Later rhetoric turned that design into an emblem of global fairness [5]. The equal-area member uses standard parallels at 45 degrees north and south. Relative land area is preserved across the whole rectangle. Shape, bearing and distance pay the corresponding price.\n\nArno Peters revived that equal-area design in the 1970s. He presented it as a corrective to Eurocentric world imagery. Cartographers answered that the projection was neither new nor uniquely fair [6]. The quarrel joined technical description to political accusation. Both sides sometimes claimed more than geometry could prove.\n\nA thirty-year review of the controversy captures that tension. Advocates valued the political correction of inflated northern landmasses. Critics objected to stretched tropical shapes and exaggerated novelty [7]. The debate still shapes school wall maps today. It rarely teaches what happens to a route line, however.\n\nCritical cartography supplies the wider historical frame. Maps operate behind a mask of seemingly neutral science. Their selections and silences express relations of power [8]. A route segment is one such selection made visible. Its endpoints, centre and interruptions deserve interrogation.\n\nMaps are also social constructions, not transparent windows. Power, communication and visualization meet in every design choice [9]. The choice of projection is therefore an argument before it is a backdrop. Readers must ask who benefits from that argument. They must also ask whose geography disappears.\n\nColonial navigation adds material constraints beyond projection geometry. Sailing routes followed trade winds, monsoons, currents and resupply points. A rhumb line could be steerable yet impractical in a given season. A great circle could be shorter yet cross dangerous water. Historical route reading needs seamanship and power, not geometry alone.\n\nThe great circle remains the shortest path on an ideal sphere. Its bearing normally changes continuously along the voyage. On a Mercator chart it usually appears as a curve. On a globe, a taut string reveals it immediately. That physical check anchors the audit developed below.\n\nEqual area answers a different historical complaint. It prevents Greenland rivalling Africa in apparent size. It restores tropical landmasses to fairer relative prominence. Yet equal area says nothing reliable about compass course. Fair size must not be misread as fair distance.\n\nThree vocabularies therefore need separate custody. Bearing belongs to angles against meridians. Distance belongs to surface arcs and scale behaviour. Area belongs to relative surface extent. The audit fails whenever one vocabulary borrows authority from another.\n\nHistorical sources also carry different evidentiary weights. A 1569 chart, a nineteenth-century projection paper and a modern manual do different work. Treating them as interchangeable authorities flattens their contexts. The audit cites each source for the claim it can support. That discipline mirrors ordinary source criticism in history teaching.\n\nThe theoretical claim can now be stated compactly. Every straight segment on a world map makes a property claim. The claim is valid only inside the projection that generated it. Moving the segment to another projection changes its meaning. Route literacy begins with refusing that silent move.\n\nLatitude stretching also explains the familiar polar inflation. Parallels move apart as latitude rises on Mercator. Meridians stay equally spaced across the sheet. Local shapes survive because both directions stretch together. Continental area nevertheless grows beyond honest comparison.\n\nEqual-area cylindrical design reverses that bargain. Parallels crowd toward the poles instead of spreading apart. Tropical land stretches vertically to preserve its extent. Shapes suffer so that relative size can survive. The rectangle looks strange because the bargain is visible.\n\nStandard parallels mark where distortion locally vanishes. Gall-Peters uses 45 degrees north and south for that role. Mercator in normal aspect touches the equator instead. Away from those lines, compromise grows with distance. A route crossing several latitudes crosses several scale regimes.\n\nBearing itself needs a precise definition in class. It is an angle measured clockwise from north. A rhumb course holds that angle at every meridian. A great-circle course lets the angle drift continuously. The two courses coincide only in special cases.\n\nEquatorial and meridional routes are instructive exceptions. Sailing due east along the equator follows a great circle. Sailing due north along a meridian does the same. Those exceptions prove how special constant shortest travel is. Most ocean crossings enjoy no such coincidence.\n\nHistorians should also distinguish chart from world picture. A nautical chart serves a bounded sea and a working crew. A wall map serves contemplation, comparison and ideology. Transferring chart geometry to the classroom changed its social job. Monmonier traces that transfer through centuries of controversy [4].\n\nPower enters through apparently technical defaults. Centring an ocean or a continent rearranges neighbourhood. Cutting the Pacific makes some routes invisible. Placing north upward naturalises one orientation among many. Each default can be defended, but none is innocent [8][9]."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit, not an archival survey. Its sample is an invented teaching composite of 400 route readings. Each reading joins two named ports on a rectangular world map. The construction is declared here and repeated in both tables. No empirical frequency about real students is claimed.\n\nSelection criteria were fixed before coding the composite. A reading entered the sample only with two endpoints and one drawn segment. It also needed a stated claim about bearing, distance or area. Readings lacking any stated claim were excluded by design. Inclusion therefore depended on an auditable assertion, not on neat handwriting.\n\nThe coding protocol assigns one principal trap per reading. Categories are mutually exclusive, so counts sum to 400. A reading with several problems receives its most consequential trap. This rule keeps percentages transparent for hand checking. It also prevents double counting from inflating the total.\n\nSeven categories structure the first analysis. They cover shortest-route confusion, bearing confusion and equal-area overclaim. They also cover single-scale ruler use and split-route blindness. A final category records readings with nothing material wrong. The category definitions appear in the discussion with examples.\n\nMaps are treated as processes, not only finished objects. Reading, drawing and checking are practices that remake meaning [10]. The protocol therefore records the check applied to each line. A segment judged on paper alone differs from one tested on a globe. Practice, not appearance, becomes the unit of analysis.\n\nThe comparison sample divides the composite into two groups. One group contains 200 map-only readings. The other contains 200 readings checked with globe and string. Both groups use the same ports and the same questions. Only the checking procedure changes between groups.\n\nThree outcomes are scored in the comparison. Readers identify the shortest surface route. They name whether bearing stays constant. They separate an area claim from a route claim. Each outcome is reported as a count of 200 and a percentage. Differences are reported in percentage points, never as percent change.\n\nEqual-area alternatives inform the checking design. Modern equal-area projections retain relative size with pleasanter continental outlines [11]. Their existence shows that fairness has several technical forms. None of them converts a straight segment into a sailing course. The audit keeps that boundary explicit in every task.\n\nEmpirical cartography warns against trusting projection labels alone. Map edges, centres and seamless globe views shape spatial judgement [12]. The protocol therefore includes routes crossing the map edge. It also varies which ocean occupies the centre. A line split by the frame must be rejoined mentally.\n\nCurricular alignment comes from the Brazilian national curriculum. Its history guidance asks students to analyse sources and narratives critically [13]. Comparing two world maps is exactly such a source exercise. The projection becomes a document with intention and limits. Students defend each reading with evidence, not preference.\n\nSource selection followed the same critical rule. Historical claims rest on cartographic history and projection literature. Mathematical claims rest on manuals and derivations. Political claims rest on the Peters controversy literature. Each reference is cited where its evidence actually applies.\n\nAnalysis proceeds in four ordered steps. First, the reader names the projection and its preserved property. Second, the reader states what the straight segment claims. Third, the reader tests that claim with globe, string or scale. Fourth, the reader rewrites the route caption honestly. Skipping step one invalidates the remaining steps.\n\nReproducibility is deliberately elementary. Every count can be divided by 400 or 200 by hand. Every percentage in the tables follows from those divisions. Route-length examples use round invented distances, declared as such. A reader needs no software to verify any number.\n\nLimitations are stated before results are interpreted. The composite cannot estimate real classroom prevalence. Spherical geometry ignores ellipsoidal refinement and actual sea conditions. Historical routes also depended on wind, war and provisioning. The audit measures reasoning structure, not navigational success.\n\nEthical limits matter as much as statistical ones. Invented readings must never be quoted as student data. Colonial routes must never be reduced to elegant lines. Forced migration and dispossession belong in the caption discussion. A technically correct line can still tell a dishonest story.\n\nCoding reliability was protected by written category definitions. Shortest-route confusion required an explicit shortest claim. Bearing confusion required an explicit constant-direction claim. Area overclaim required fairness language transferred to distance. Vague unease about a map never counted as a trap.\n\nBorderline readings received the more consequential category. A line both mismeasured and misnamed was coded once. The rule favours interpretive impact over mechanical frequency. It also keeps the composite arithmetic exact. Teachers adapting the audit should preserve that transparency.\n\nThe globe check followed a fixed physical routine. Readers stretched string between the two port markers. They compared that arc with the drawn segment. They noted where the string crossed each meridian. Only then did they revise the written caption.\n\nScale checking followed a separate routine. Readers measured one centimetre at three latitudes. They converted each measurement with the printed scale. They compared the three implied ground distances. Disagreement exposed the single-scale assumption without algebra.\n\nArea checking used transparent grid counting on both rectangles. Readers counted squares inside two chosen landmasses. They compared ratios rather than absolute square counts. The exercise separated relative size from route length. It also showed why equal area feels visually surprising.\n\nCaption rewriting was scored against three required elements. The projection had to be named explicitly. The preserved property had to be stated correctly. The human and material conditions had to be acknowledged. Missing any element left the caption incomplete.\n\nThese routines make the method portable across topics. Migration arrows, trade routes and expedition tracks can be audited similarly. Each arrow makes claims about direction, distance and importance. Each deserves a property label and a human caption. The protocol generalises beyond the two rectangles studied here."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result concerns the commonest trap in the composite. In 92 of 400 readings, a straight Mercator segment is called the shortest route. That is 23 percent of the whole composite. The error treats steerability as minimal distance. Mercator designed the line for bearing, not for brevity [1].\n\nAn invented distance example makes the distinction countable. Suppose a great-circle route measures 9,600 kilometres. Suppose the constant-bearing route measures 10,080 kilometres. The difference is 480 kilometres. Dividing 480 by 9,600 gives exactly 5 percent extra distance.\n\nFive percent sounds small until time and provisions enter. On a long colonial crossing, extra days consumed water and food. They also extended exposure to storms and disease. A navigator might still choose the longer rhumb course. Simpler steering could outweigh the extra distance at sea.\n\nThe second trap reverses the first confusion. In 76 readings, or 19 percent, a great-circle bearing is treated as constant. Students keep the initial compass direction for the whole voyage. The shortest arc actually demands continual bearing adjustment. A taut string on a globe shows the changing angle clearly.\n\nAn invented bearing example fixes the idea numerically. A shortest route begins at 40 degrees from north. It ends at 70 degrees from north. The bearing change is 70 minus 40, giving 30 degrees. Holding 40 degrees throughout would miss the destination.\n\nThe third trap appears on the equal-area rectangle. In 64 readings, or 16 percent, a Gall-Peters straight segment is read as a compass course. Equal area preserves relative size, not local angle. The segment therefore cannot promise constant bearing. Peters rhetoric made the rectangle an emblem, not a sailing instrument [5].\n\nThe fourth trap extends that overclaim. In 56 readings, or 14 percent, area fairness is treated as distance fairness. Readers assume a just map must also measure routes justly. The Peters controversy encouraged broad language about fairness [6]. Geometry, however, grants fairness property by property.\n\nThat distinction protects the valid core of Peters advocacy. Correcting inflated northern areas remains a legitimate classroom aim. The error begins when correction becomes a universal certificate. A map can be fairer for area and worse for navigation. Honest captions say exactly which fairness is meant [7].\n\nThe fifth trap is mechanical ruler use. In 48 readings, or 12 percent, one printed scale converts every segment. Mercator scale grows with latitude, so one conversion cannot serve all routes. At 60 degrees the linear factor already reaches two [2]. A centimetre near the pole represents far less ground.\n\nScale misuse quietly rewrites colonial geography. High-latitude imperial centres appear farther from tropical ports than they are. Tropical crossings shrink beside northern detours. The visual hierarchy then supports a political hierarchy. Critical cartography predicts precisely this kind of silent persuasion [8].\n\nThe sixth trap concerns the map frame itself. In 36 readings, or 9 percent, a route split at the edge is read as two voyages. The Pacific crossing disappears because the rectangle cuts it. Recentring the map would join the segments immediately. Edge effects are design effects, not ocean facts [12].\n\nOnly 28 readings avoid every material trap. That is 7 percent of the composite. The remaining 372 readings carry at least one coded problem. Dividing 372 by 400 gives 93 percent. The composite is invented, but the reasoning pattern it dramatises is teachable.\n\nCategory counts also sum exactly to the composite size. The seven counts are 92, 76, 64, 56, 48, 36 and 28. Their sum is 400 readings. Their shares are 23, 19, 16, 14, 12, 9 and 7 percent. Those shares sum to 100 percent without rounding residue.\n\nThe globe-and-string comparison shows why checking matters. Map-only readers identify the shortest route in 62 of 200 cases. That rate is 31 percent. Globe-checked readers succeed in 158 of 200 cases. That rate is 79 percent, a gain of 48 percentage points.\n\nBearing judgement improves almost as strongly. Map-only readers name constant bearing correctly in 84 of 200 cases. That rate is 42 percent. Globe-checked readers succeed in 164 of 200 cases. That rate is 82 percent, a gain of 40 percentage points.\n\nSeparating area from route claims also improves. Map-only readers manage the separation in 70 of 200 cases. That rate is 35 percent. Globe-checked readers manage it in 150 of 200 cases. That rate is 75 percent, again a gain of 40 percentage points.\n\nThe string does pedagogical work that labels cannot. It forces the hand to feel curvature on a sphere. It also makes the map curve intelligible rather than defective. Mapping becomes an activity of testing, not passive looking [10]. The body learns what the rectangle concealed.\n\nModern compromise projections add a useful warning. Designers can adjust parallels to canvas shape and appearance [14]. Pleasing rectangles therefore embody fresh choices, not neutral defaults. Every new world map still selects a property hierarchy. Route captions must follow the selection actually made.\n\nEqual Earth offers the complementary lesson. It preserves area while softening continental distortion [11]. Students can compare three rectangles without crowning one as truth. Mercator serves bearing, Gall-Peters serves area, Equal Earth serves area with different shape costs. The historical question becomes fitness for a stated purpose.\n\nColonial route captions need a second audit layer. A technically named rhumb line can still hide forced labour. It can hide enslaved passengers, seized ports and ecological extraction. Harley and Crampton both warn against neutral surfaces [8][9]. Property labels are necessary, but they are not sufficient history.\n\nConsider a caption rewritten under the audit. It would name the projection, the property and the human cargo. It would state whether distance is shortest or merely steerable. It would mention winds, stops and coercion where sources allow. Such a caption turns a line back into evidence.\n\nTeachers can run the audit in one lesson. Students draw a segment on two different world maps. They predict bearing, distance and area claims in writing. They test each prediction with globe, string and scale bar. They finish by rewriting the caption with property labels.\n\nAssessment then rewards correction, not first impressions. A student who abandons a straight-line claim has learned history. A student who defends appearance against evidence has not. The curriculum goal is critical source reading, after all [13]. Projection choice becomes a document to interrogate.\n\nThree objections deserve direct answers. First, real navigators used Mercator charts successfully for centuries. That success confirms bearing utility, not shortest-distance truth. Second, equal-area maps genuinely correct area injustice. That correction still cannot certify route measurement.\n\nThe third objection claims globes are impractical in crowded classrooms. One globe and one string can serve a whole class demonstration. Students predict first, then watch the string settle. Prediction makes the correction memorable. Scarcity argues for demonstration, not for skipping the check.\n\nDigital maps intensify rather than remove the problem. Web Mercator tiles make straight screen segments feel authoritative. Zooming preserves local angles while hiding global area growth. Route tools draw arcs that users rarely question. The audit vocabulary transfers directly to those screens.\n\nThe historical payoff is a more honest Atlantic and Pacific. Routes become decisions under wind, empire and risk. Ports become places of violence and exchange, not dots. Lines become claims requiring labels and evidence. That is the difference between decoration and historical argument.\n\nRoute direction deserves the same scrutiny as route length. An arrow from colony to metropole suggests extraction. The reverse arrow suggests administration, settlement or return. Drawing both directions reveals unequal cargoes and unequal freedom. A single segment hides that asymmetry behind neutral geometry.\n\nForced crossings expose the limit of navigational vocabulary most sharply. Enslaved people did not choose a bearing or a destination. Captains chose courses inside a system of capture and sale. Calling that segment a trade route launders the violence. Captions must name coercion before celebrating seamanship.\n\nIndigenous navigation also disappears inside imperial rectangles. Pacific voyagers read stars, swells, birds and currents. Their routes preceded and exceeded European charting. A Mercator segment between colonial ports erases that knowledge. The audit should ask whose navigation the map recognises.\n\nPort names themselves carry colonial history. Renamed harbours announce possession and erase earlier geographies. A route between renamed ports therefore argues twice. It claims both connection and ownership. Students can research each name as a historical source.\n\nSeasonality turns one segment into several different voyages. Monsoon reversal could halve or double passage time. Hurricane seasons closed some corridors entirely. Waiting in port consumed money, health and freedom. Annual average lines conceal those decisive differences.\n\nProvisioning stops break the fantasy of direct connection. Water, food, repairs and enslaved labour sustained long crossings. Island stops were strategic prizes for that reason. A straight segment skipping them misstates imperial logistics. Empires moved through chains, not leaps.\n\nInsurance and freight costs priced route risk precisely. Merchants compared distance, season, war and piracy. Their ledgers knew that shortest was not always cheapest. A classroom line ignoring cost misses economic reasoning. Historical actors audited routes with money at stake.\n\nNaval power protected some segments and threatened others. Convoys, blockades and privateers reshaped practical geography. A route safe in one decade became lethal in another. Projection geometry stayed stable while politics moved. Dating every route caption is therefore essential.\n\nModern shipping still negotiates chokepoints and canals. Straits and canals concentrate traffic far from great circles. The shortest arc often crosses land or danger. Practical routes bend around geography and sovereignty. Straightness remains a poor synonym for feasibility.\n\nAir routes make the great-circle lesson visible weekly. Flight maps curve northward across the Atlantic rectangle. Passengers who understand string on a globe expect that curve. Others suspect the airline of taking a detour. The audit converts suspicion into spherical literacy.\n\nClimate change is redrawing practical route geography again. Melting Arctic ice opens passages once blocked seasonally. Those passages raise sovereignty and ecological questions. New lines on maps will argue for new claims. Property labels and human captions remain necessary.\n\nThe composite percentages should be read as a teaching mirror. They show where reasoning breaks when properties are confused. They do not rank real schools, countries or generations. Invented numbers earn their keep by structuring practice. Honest labelling keeps that bargain clean."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The straight line on a world map is never self-explaining. On Mercator it can encode constant bearing for navigators [1]. On Gall-Peters it joins coordinates inside an equal-area design promoted as a political emblem [5]. On neither rectangle does straightness alone prove shortest distance. The projection must be named before the route is judged.\n\nThe invented composite dramatised that confusion in countable form. Material traps appeared in 372 of 400 readings, or 93 percent. Globe-and-string checking raised shortest-route identification to 79 percent. Bearing judgement reached 82 percent under the same check. These are teaching numbers, declared as invented throughout.\n\nThe contribution of this article is a route-bearing audit for history classrooms. It separates bearing, distance and area into distinct tests. The new approach labels every segment by preserved property before measuring it. That single habit prevents most traps coded in the composite. It also exposes the politics hidden inside clean geometry.\n\nCritical cartography explains why the habit matters beyond technique. Maps persuade through selection, centre, edge and silence [8][9]. Colonial routes drawn as elegant segments can sanitise coercion. Honest captions restore cargo, power, wind and waiting. Geometry and historical conscience must travel together.\n\nTeachers need no elaborate equipment to begin. Two printed world maps, one globe and one string suffice. Students predict, test, correct and rewrite their captions. The curriculum already asks for critical reading of sources [13]. A projection is a source, and its line is a claim.\n\nFuture work could replace the composite with real classroom evidence. It could also add ellipsoidal distances and seasonal wind data. Archival logbooks would test how navigators actually balanced bearing against risk. Each extension should keep property labels separate. Confusing them again would undo the audit.\n\nMercator deserves neither worship nor simple condemnation. His 1569 design solved a real navigational problem brilliantly. Gall and Peters deserve the same property-specific fairness. Their rectangle corrected area while distorting other things. Historical literacy means granting each design only its earned claim.\n\nSo the ruler should pause before it touches the ocean. Ask what the map preserves. Ask what the line therefore means. Ask whose voyage the caption describes. Then draw, measure and write with those answers visible.\n\nA final classroom test can be stated in one minute. Show two ports and one straight segment. Ask what the segment claims. Ask which property the projection preserves. Ask who travelled and under what conditions. Weak answers reveal exactly which audit step needs teaching.\n\nThe two rectangles can then coexist without rivalry. Mercator teaches bearing, angle and navigational design. Gall-Peters teaches area, advocacy and political symbolism. The globe teaches shortest surface travel. Together they teach that every representation chooses.\n\nThat lesson reaches far beyond cartography. Graphs, photographs and statistics also preserve selected properties. Each invites measurements it cannot honestly support. Naming the preserved property is a general critical habit. History teaching gains a transferable tool from two old maps.\n\nColonial routes especially need that habit. Elegant lines once helped empire look orderly and inevitable. Audited lines show wind, violence, waiting and choice. The ocean becomes historical again. That restoration is the deepest purpose of the exercise.\n\nOne more distinction protects students from cynicism. Showing that maps choose is not showing that maps lie. Mercator tells the truth about bearing within its design. Gall-Peters tells the truth about relative area within its design. Falsehood enters when readers demand unpromised truths. Critical literacy is therefore discriminating trust, not blanket suspicion of every representation.\n\nThat discriminating trust is exactly what historical sources require. A letter, a chart and a census each preserve something. Each also distorts, selects and silences. The historian names the preservation before quoting the evidence. Route lines deserve the same courtesy and the same suspicion. Their elegance is data, never proof by itself."
+    }
+  ],
+  "slug": "mercator-1569-rhumb-line-great-circle-route-bearing-audit-history",
+  "tables": [
+    {
+      "caption": "Invented teaching composite of 400 route readings by principal route trap.",
+      "rows": [
+        [
+          "Principal trap",
+          "Readings",
+          "Share of 400"
+        ],
+        [
+          "Straight Mercator line called shortest route",
+          "92",
+          "23 percent"
+        ],
+        [
+          "Great-circle bearing treated as constant",
+          "76",
+          "19 percent"
+        ],
+        [
+          "Gall-Peters straight line read as compass course",
+          "64",
+          "16 percent"
+        ],
+        [
+          "Area fairness treated as distance fairness",
+          "56",
+          "14 percent"
+        ],
+        [
+          "One ruler scale used at every latitude",
+          "48",
+          "12 percent"
+        ],
+        [
+          "Edge-split route read as two voyages",
+          "36",
+          "9 percent"
+        ],
+        [
+          "Nothing material",
+          "28",
+          "7 percent"
+        ],
+        [
+          "Any material trap",
+          "372",
+          "93 percent"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; no real student, school, navigator or archive is described."
+    },
+    {
+      "caption": "Invented teaching composite by map-only reading against globe-and-string checked reading.",
+      "rows": [
+        [
+          "Group",
+          "Cases",
+          "Rate"
+        ],
+        [
+          "Map only shortest route identified",
+          "62 of 200",
+          "31 percent"
+        ],
+        [
+          "Globe checked shortest route identified",
+          "158 of 200",
+          "79 percent"
+        ],
+        [
+          "Map only constant bearing named correctly",
+          "84 of 200",
+          "42 percent"
+        ],
+        [
+          "Globe checked constant bearing named correctly",
+          "164 of 200",
+          "82 percent"
+        ],
+        [
+          "Map only area separated from route claim",
+          "70 of 200",
+          "35 percent"
+        ],
+        [
+          "Globe checked area separated from route claim",
+          "150 of 200",
+          "75 percent"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; counts are inputs for hand checking, not classroom data."
+    }
+  ],
+  "title": "The Straight Line That Was Not Shortest: Mercator 1569, Rhumb Bearing, Great-Circle Routes and Gall-Peters Area"
+}
