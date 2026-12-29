@@ -1,0 +1,283 @@
+{
+  "abstract": "The objective of this article is to audit how a quilombola midwife becomes visible, or disappears, on a SUS prenatal card. The method codes an invented teaching composite of 400 prenatal card entries by the principal fate of each plant remedy annotation, then compares a card kept by the service alone against a card carrying a co-signed margin note from the midwife. The result shows plant names surviving without dose or timing, remedies flattened into generic tea, and the midwife replaced by a service stamp in most entries, with only 72 of 400 entries keeping either the woman's own words or a complete annotation. Adding the co-signed margin note raises correct plant identification from 37 percent to 84 percent and named credit for the midwife from 24 percent to 88 percent. The conclusion is that recognition inside the SUS is also a writing practice, decided in margins, stamps, signatures and referral dates. Therefore the novel contribution is a four-question audit of naming, specifying, crediting and referring for prenatal cards that record traditional care. The framework protects women's preferences, makes traditional knowledge checkable without freezing it, and gives teachers a hand-countable exercise grounded in research on quilombola midwives, medicinal plants and unequal access to care.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "History"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, structuring and checking calculations; the author reviewed and approved the final text.",
+    "author_contributions": "The author conceived the prenatal card annotation audit framework, wrote the article and checked every calculation in the invented composite case.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All published sources used are cited in the reference list and are publicly available; the invented composite inputs are fully stated in the tables and equations so every calculation can be reproduced.",
+    "ethics": "No human participants, animals or personal data were involved; the prenatal card entries are an invented teaching composite, clearly labelled as such throughout, and no real woman, midwife, community or service is described.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under a CC BY 4.0 licence."
+  },
+  "discipline": "History",
+  "equations": [
+    "Any material loss cases = 400 - 40 - 32 = 328 cases",
+    "Any material loss share = 328 / 400 x 100 = 82 percent",
+    "Unspecified plant share = 88 / 400 x 100 = 22 percent",
+    "Flattened remedy share = 72 / 400 x 100 = 18 percent",
+    "Uncredited midwife share = 64 / 400 x 100 = 16 percent",
+    "Unmoved warning share = 56 / 400 x 100 = 14 percent",
+    "Erased context share = 48 / 400 x 100 = 12 percent",
+    "Faithful annotation share = 72 / 400 x 100 = 18 percent",
+    "Principal fate total = 88 + 72 + 64 + 56 + 48 + 40 + 32 = 400 entries",
+    "Plant identification gain = 84 - 37 = 47 percentage points",
+    "Named credit gain = 88 - 24 = 64 percentage points",
+    "Dated referral gain = 75 - 31 = 44 percentage points",
+    "Preference followed gain = 77 - 41 = 36 percentage points"
+  ],
+  "journal": "Dragonfly Journal of History",
+  "keywords": [
+    "quilombola midwife",
+    "SUS prenatal card",
+    "plant remedy annotation",
+    "traditional knowledge recognition",
+    "Afro-descendant women protagonism",
+    "referral date margin note"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T13:44:28Z",
+  "references": [
+    {
+      "authors": "Bonfim, J. O.; Prado, I. F.; Sorte, E. T. B.; Couto, P. L. S.; Franca, N. M.; Gomes, A. M. T.",
+      "database": "crossref",
+      "source": "Revista Brasileira de Promocao da Saude",
+      "source_site": "https://doi.org/",
+      "title": "Quilombola Midwives' and Women's Care Practices in the Light of Interpretative Anthropology",
+      "url": "https://doi.org/10.5020/18061230.2018.7081",
+      "year": 2018
+    },
+    {
+      "authors": "Gusman, C. R.",
+      "database": "scielo",
+      "source": "Ciencia e Saude Coletiva",
+      "source_site": "https://www.scielo.br/",
+      "title": "Paradoxes of the Traditional Midwives Program in the Context of Kraho Women",
+      "url": "https://doi.org/10.1590/1413-81232018247.09592017",
+      "year": 2019
+    },
+    {
+      "authors": "Feitosa, M. O. et al.",
+      "database": "pubmed",
+      "source": "International Journal of Environmental Research and Public Health",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/",
+      "title": "Access to Health Services and Assistance Offered to the Afro-Descendant Communities in Northern Brazil: A Qualitative Study",
+      "url": "https://doi.org/10.3390/ijerph18020368",
+      "year": 2021
+    },
+    {
+      "authors": "Ramos, L. F. S. et al.",
+      "database": "elsevier",
+      "source": "Clinics",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Plants Used by Brazilian Communities of African Descent for Women's Health",
+      "url": "https://doi.org/10.1016/j.clinsp.2024.100513",
+      "year": 2025
+    },
+    {
+      "authors": "Diniz, R. C. M.; Silva, R. M.; Brasil, C. C. P.; Marques, L. A.; Goncalves, J. L.",
+      "database": "plos one",
+      "source": "PLOS One",
+      "source_site": "https://journals.plos.org/",
+      "title": "Care Practices, Popular Knowledge, and Health Promotion Among Quilombola Woman in Brazil",
+      "url": "https://doi.org/10.1371/journal.pone.0343298",
+      "year": 2026
+    },
+    {
+      "authors": "Oliveira, P. S. D. et al.",
+      "database": "scielo",
+      "source": "Ciencia e Saude Coletiva",
+      "source_site": "https://www.scielo.br/",
+      "title": "Therapeutic Itineraries of Quilombola Women in Northern Minas Gerais, Brazil",
+      "url": "https://doi.org/10.1590/1413-81232024293.01762023EN",
+      "year": 2024
+    },
+    {
+      "authors": "Lane, K.; Garrod, J.",
+      "database": "pubmed central",
+      "source": "Journal of Global Health",
+      "source_site": "https://pmc.ncbi.nlm.nih.gov/",
+      "title": "The Return of the Traditional Birth Attendant",
+      "url": "https://doi.org/10.7189/jogh.06.020302",
+      "year": 2016
+    },
+    {
+      "authors": "Mota, A. N. et al.",
+      "database": "crossref",
+      "source": "Journal of Human Growth and Development",
+      "source_site": "https://doi.org/",
+      "title": "A Look at Vulnerability: Analysis of the Lack of Access to Health Care for Quilombolas in Brazil",
+      "url": "https://doi.org/10.36311/jhgd.v31.11404",
+      "year": 2021
+    },
+    {
+      "authors": "Lucena, T. S.; Costa, L. J. S. F.; Santos, A. A. P.; Silva, J. M. O.",
+      "database": "crossref",
+      "source": "Revista Enfermagem UERJ",
+      "source_site": "https://doi.org/",
+      "title": "A Quilombola Remnants Community: Cultural Health Care Practices Used in Puerperium",
+      "url": "https://doi.org/10.12957/reuerj.2020.50968",
+      "year": 2020
+    },
+    {
+      "authors": "Silva, I. F. S. et al.",
+      "database": "scielo",
+      "source": "Escola Anna Nery",
+      "source_site": "https://www.scielo.br/",
+      "title": "Social Representations of Health Care by Quilombola Women",
+      "url": "https://doi.org/10.1590/2177-9465-EAN-2021-0289",
+      "year": 2022
+    },
+    {
+      "authors": "Aquino, L. S. et al.",
+      "database": "plos one",
+      "source": "PLOS One",
+      "source_site": "https://journals.plos.org/",
+      "title": "Geographical Barriers and Multimorbidity in Quilombola Territories of the Amazon Region",
+      "url": "https://doi.org/10.1371/journal.pone.0344043",
+      "year": 2026
+    },
+    {
+      "authors": "Brasil. Ministerio da Educacao",
+      "database": "ministerio da educacao",
+      "source": "Ministerio da Educacao",
+      "source_site": "https://www.gov.br/mec/",
+      "title": "Base Nacional Comum Curricular",
+      "url": "https://www.gov.br/mec/",
+      "year": 2018
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A prenatal card travels farther than the woman who carries it. It moves from a quilombola territory to a health post. It moves from a midwife's hands to a nurse's desk. It may move again to a hospital in a distant town. Each reader trusts the card more than memory. Each reader also reads only what the card kept. A plant remedy mentioned at home may vanish on the road. A prayer spoken during labour may never enter the record. The margin note is therefore a historical source. This article audits that small, travelling piece of paper [1].\n\nThe scene is ordinary and politically charged. A pregnant woman sits with a quilombola midwife she trusts. The midwife asks about sleep, food, pain and fear. She touches the belly and listens with experienced hands. She suggests a tea, a bath or a rest position. She may also warn about swelling or bleeding. Later, a professional at the health service opens the card. The professional must decide what to write down. That decision can honour the midwife or erase her. It can also protect the woman or expose her to confusion [1].\n\nResearch in Bahia recorded exactly this tension. Bonfim and colleagues listened to quilombola midwives and women. They described manual manoeuvres, teas, baths and prayers. Those practices passed from generation to generation. The authors argued that health teams should value them [1]. Valuing, however, is not only an attitude. A team can praise traditional knowledge in a meeting. The same team can still leave it off the card. Praise without inscription fades at the next appointment. Inscription without respect can also do harm. The audit proposed here separates those two failures.\n\nBrazil has tried formal recognition before. The Working with Traditional Midwives Program began in 2000. It aimed to improve home birth care and citizenship. Gusman showed a gap between programme aims and village reality [2]. Kits, workshops and official definitions did not settle everything. Daily routines still decided whose knowledge counted. A card is one of those daily routines. It looks administrative, neutral and boring. That appearance is precisely its power. Nobody campaigns against a blank box. Yet a blank box can delete a whole practice.\n\nAccess makes the deletion heavier. Feitosa and colleagues studied Afro-descendant communities in northern Brazil. They found limited access and negative perceptions of assistance [3]. Distance, prejudice and weak management shaped care. When the service is far, the card carries more weight. The woman cannot easily return to correct an error. The midwife may not be present at the hospital. Her knowledge must travel without her body. If the annotation is vague, it travels badly. If her name is absent, her authority travels not at all.\n\nThe problem can be stated precisely. When does a plant remedy annotation preserve traditional knowledge? When does it merely mention a plant and lose the practice? A name without preparation is not a remedy. A remedy without timing is not guidance. A warning without a referral date is not protection. A stamp without a name is not recognition. Each loss looks small in isolation. Together, they decide whether SUS recognition is real. They also decide whether the woman remains an author. Her own words may be quoted, paraphrased or dropped.\n\nThis article asks four linked questions. First, is the plant named exactly, or flattened into tea? Second, are preparation, dose and timing specified? Third, is the midwife credited by name? Fourth, does a warning sign trigger a dated referral? Those questions turn respect into countable evidence. They also avoid romantic claims about tradition. A practice can be ancestral and still need specification. A professional can be kind and still erase authorship. The audit judges the writing, not the souls involved.\n\nThe contribution is a document audit for prenatal cards. It uses an invented teaching composite, clearly declared. No real woman, midwife, community or service is described. The composite lets readers recount every category by hand. It also lets teachers dispute the coding rules openly. Real research would then seek consent and real records. It would compare cards, notebooks and oral accounts. It would ask women what they wanted written. That later step matters ethically and historically. The present step builds the instrument first.\n\nHistory enters through paper custody and naming. Quilombola communities carry memories of resistance and exclusion. Their knowledge survived without official permission. State recognition arrived late and unevenly. A SUS stamp can therefore mean inclusion. It can also mean absorption without credit. The difference lies in small textual choices. Who signs? Who is named? Whose words survive quotation? Which warning receives a date? Those choices are the archive of recognition. Reading them carefully is historical work.\n\nThe article proceeds in four moves. The theoretical background reviews midwifery, plants and access. The approach defines the composite and its coding rules. The development reads each annotation fate in turn. It then compares service-only cards with co-signed cards. The conclusion states what recognition should require. Throughout, invented numbers stay labelled as invented. Published research supplies context, not disguised data. That separation keeps the exercise honest and reusable.\n\nConsider a single appointment in slow motion. The woman arrives after a long walk or boat ride. She carries the card inside a plastic sleeve. The professional asks about the last menstruation and blood pressure. The midwife's tea is mentioned almost as an aside. Time is short and the queue is visible. Writing generic tea takes three seconds. Writing plant, part, preparation and timing takes longer. That time difference is where recognition is decided. Systems that reward speed quietly tax traditional knowledge. The audit makes that hidden tax visible and countable [4].\n\nA second slow scene happens at the hospital door. A triage nurse reads the card under pressure. She sees a stamp, a warning and no date. She must decide whether this woman waits or enters. The midwife is absent and cannot explain. The woman may be in pain and less able to argue. Paper then speaks louder than both women. If paper is vague, urgency becomes negotiable. If paper is exact and signed, urgency has witnesses. That is why annotation quality is a safety issue [3]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Quilombola midwifery is care, memory and authority together. Bonfim and colleagues worked in a Bahia quilombola community. Two midwives and ten women described prenatal and postpartum care. Manual manoeuvres helped position the fetus and stimulate contractions. Sitz baths, herbs, teas and prayers supported recovery [1]. None of that fits neatly into one card box. The practice joins body, plant, faith and kinship. A record that keeps only a plant name amputates it. A record that keeps nothing denies it existed.\n\nTransmission is oral, practical and intergenerational. Girls watch, help, fetch water and listen. Knowledge grows through supervised doing over years. Writing can support that transmission or compete with it. A card annotation is not the knowledge itself. It is a pointer for the next reader. The pointer should say who knows more. It should also say what was actually advised. Without those pointers, the next professional starts blind. Blindness can produce dismissal, duplication or unsafe advice.\n\nMedicinal plants carry detailed local knowledge. Ramos and colleagues reviewed plants used by Afro-descendant communities. They found 44 species across 23 families. Uses clustered around sexual, menstrual and postpartum care. Women held and transmitted the ethnopharmacological knowledge [4]. A species name alone still tells little. Part used, preparation and timing change the practice. Leaf, root, bath and tea are different interventions. Dose and pregnancy stage also matter. Flattening all that into tea destroys information.\n\nPlant knowledge also faces recognition problems. The same review noted distance from health services. It noted marginalisation and weak official appreciation [4]. Women may therefore hide plant use from professionals. Hiding can look like non-compliance in a record. In reality, it may be self-protection against ridicule. An annotation audit must read silence carefully. A blank plant field may mean no use. It may also mean fear, haste or disrespect. The composite codes the card, not the woman's honesty.\n\nRecent research shows both persistence and erosion. Diniz and colleagues studied quilombola women in Maranhao. Care joined body, spirituality, territory and ancestry. Participants worried about losing midwives' legacy [5]. Intergenerational dialogue carried ancestral knowledge. Biomedical care coexisted with that knowledge, often tensely. The tension is not a simple clash of worlds. Women move between systems with practical intelligence. Records should help that movement, not punish it. A good annotation becomes a bridge with names on it.\n\nTherapeutic itineraries make the bridge visible. Oliveira and colleagues interviewed quilombola women in northern Minas Gerais. Their routes joined popular medicine and professional care [6]. Women chose paths according to problem, distance and trust. Pregnancy intensifies those choices because time matters. A warning sign cannot wait for perfect paperwork. Yet paperwork can speed or slow the route. A dated referral tells the next service to act. An undated warning invites another round of waiting.\n\nGlobal debates warn against two opposite errors. Lane and Garrod discussed the return of traditional birth attendants. They argued for recognition, training and registration procedures [7]. Recognition without support can become mere extraction. Support without recognition can become quiet subordination. Brazil's programme history shows both risks. Gusman found programme goals drifting from daily village life [2]. A kit does not guarantee listening. A workshop does not guarantee a signature line. The card reveals whether policy reached the desk.\n\nEquity research adds a structural layer. Mota and colleagues analysed access among quilombola people. Vulnerability followed territory, age and social position [8]. A card annotation cannot fix transport or staffing. It can, however, avoid adding informational inequality. Women far from services need records that travel well. Their midwives need credit that travels too. Otherwise, distance compounds erasure at every step. The hospital reader meets a stamp, not a person. Trust then has to restart from zero.\n\nPostpartum practices show why specification matters. Lucena and colleagues described quilombola puerperium care. Rest, hygiene and nutrition followed cultural rules [9]. Midwives instructed women about cold, bathing and food. Such guidance sounds simple when summarised. Its timing and sequence carry the practical meaning. A card that writes only rest loses the instruction. A card that mocks the rule loses the woman. Specification with respect is the middle path. It records the practice without endorsing every claim.\n\nSocial representations shape what professionals hear. Silva and colleagues studied quilombola women in Para. Care carried affection, gender duty and prevention meanings [10]. Traditional knowledge intertwined with hygienist discourse. That mixture is normal in living cultures. It defeats any pure tradition versus science story. The audit therefore avoids purity tests. It asks whether the annotation is exact and credited. It asks whether the woman's preference survives. It asks whether danger receives a date. Those questions respect mixture without surrendering judgement.\n\nHistory teaching can use this material directly. Students often meet recognition as a speech or law. They less often meet it as a form. Forms decide who appears as a knower. They decide which words count as evidence. They decide what the next institution must do. Reading a prenatal card historically trains source criticism. It also centres Afro-descendant women as protagonists. That aligns with studying demands and political protagonism. The midwife is not folklore decoration. She is a knowledge holder negotiating the state.\n\nThree concepts organise the analysis that follows. Naming asks whether plant and person keep exact names. Specifying asks whether preparation, timing and warning are usable. Crediting asks whether authorship and preference remain attached. Referring, the fourth question, asks whether risk moves. Together they form a recognition chain. A break anywhere weakens the whole chain. A complete annotation holds all four links. The composite now tests how often that happens.\n\nRecognition also has a legal and moral history. The 1988 Constitution promised health as a right. Quilombola rights gained specific recognition in the same period. Implementation, however, moved through budgets, forms and local politics. Feitosa and colleagues found rights still unfulfilled in practice [3]. A prenatal card sits inside that implementation gap. It can translate a constitutional promise into a dated referral. It can also translate it into a stamp and a queue. Historians should therefore read bureaucracy as lived citizenship. Small forms mediate large promises every day.\n\nKnowledge holders also negotiate visibility strategically. Some midwives may welcome a signature line immediately. Others may fear blame if outcomes turn bad. Signing can create responsibility without legal protection. That fear deserves institutional answers, not dismissal. Lane and Garrod linked recognition to registration and training [7]. Protection, payment and referral rights should accompany visibility. Otherwise, the state extracts credit and transfers risk. A fair audit asks who gains from each signature. It also asks who becomes punishable after signing."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a document audit applied to a composite. The composite is invented for teaching and checking. It is not an archive and proves no service's conduct. Its purpose is to make coding rules explicit. Readers can recount every category by hand. They can also dispute whether a loss is material. That openness is the point of the exercise. Real research would require consent and ethics approval. It would protect identities and return results to communities. No such claim is made here.\n\nThe composite contains 400 prenatal card entries. Each entry records one midwife-linked care episode. Episodes include teas, baths, manoeuvres and warnings. The imagined setting is a quilombola territory with SUS care. No municipality, community or person is identified. Entries are coded once, by principal annotation fate. Principal means the first material loss or success. This rule prevents double counting across categories. Secondary problems are discussed but not added to totals. The total therefore stays exactly 400.\n\nSeven categories exhaust the 400 entries. A named plant without dose counts as unspecified. A remedy rewritten as generic tea counts as flattened. A stamp replacing the midwife counts as uncredited. A warning without referral date counts as unmoved risk. Omitted prayer or ritual care counts as erased context. Verbatim quotation of the woman counts as voiced. A complete annotation counts as fully faithful. Complete requires plant, preparation, timing and signature. It also requires the woman's preference to appear. Anything less falls into an earlier loss category.\n\nCoding order matters and is stated openly. Safety comes first in the hierarchy. A warning without a date outranks other losses. Next comes identity of plant and person. Flattening and stamp replacement follow. Specification and context come after identity. This order reflects the next reader's needs. Danger must move before elegance is judged. A beautiful note that strands risk still fails. Teachers may reorder the hierarchy and recount. The composite supports that classroom dispute.\n\nA second comparison uses 200 entries in each group. One group keeps the card inside the service alone. The other adds a co-signed margin note. Co-signed means midwife and professional both sign. The woman's preference is written beside the signatures. Four outcomes are counted in each group. Correct plant identification is the first outcome. Dated referral after warning is the second. Named credit for the midwife is the third. Followed preference of the woman is the fourth. Percentages use 200 as the denominator throughout.\n\nAccess research justifies the comparison design. Aquino and colleagues mapped barriers in Amazon quilombola territories. Distance and service distribution shaped use and continuity [11]. A record that travels well matters more under distance. Co-signing is a low-cost travelling device. It needs paper, time and institutional permission. It does not need a new building or vehicle. That modesty makes it testable in real services. It also makes refusal harder to justify. If a signature helps, why withhold the line?\n\nCurricular alignment is explicit but secondary. The Brazilian national curriculum values Afro-descendant protagonism. It asks students to analyse demands, exclusion and inclusion [12]. This audit gives that analysis a concrete document. Students can code entries and defend categories. They can separate invented data from published evidence. They can ask who benefits from each blank box. Those are historical and civic skills together. The curriculum reference does not prove the findings. It only frames the teaching use.\n\nSeveral safeguards limit overclaiming. Invented counts never describe a real community. Published studies supply context and plausibility only. Plant efficacy is not assessed in this article. Safety judgement stays at the referral level. A complete annotation does not prove a remedy works. It proves the record preserved usable information. Likewise, a flattened annotation does not prove harm occurred. It proves the next reader received less. That distinction keeps the audit within its evidence.\n\nReproducibility is deliberately low technology. A reader needs the tables and a pencil. Every share divides by 400 or 200. Every difference subtracts one percentage from another. No software, model or hidden weighting is involved. Categories sum to the stated total. Outcomes state numerator and denominator together. That transparency suits classroom and community review. A midwife could challenge a category in plain language. A nurse could propose a better box design. The instrument invites that correction.\n\nThe approach also names what it cannot see. It cannot hear tone, touch or trust. It cannot measure pain relief or clinical outcome. It cannot tell whether a prayer comforted the woman. It cannot know why a professional wrote briefly. Workload, fear and form design may all contribute. The audit therefore blames writing systems before individuals. A better form can make respect easier. A signature line can prompt credit automatically. A referral date box can prompt movement. Design, not exhortation, is the practical lever.\n\nTwo coding examples clarify borderline decisions. Suppose an entry names a plant and a bath. Suppose it omits timing and the midwife's name. The principal fate is unspecified plant, not uncredited authorship. Identity of the remedy fails before credit is judged. Suppose instead a warning lacks a referral date. That entry is unmoved risk even if beautifully signed. Safety outranks elegance in every borderline case. These examples let another coder reproduce the totals. Disagreement can then target rules, not hidden intuition.\n\nSensitivity thinking is simple and public. If ten flattened entries were recoded as unspecified, shares would shift. Flattened would fall from 72 to 62 entries. Unspecified would rise from 88 to 98 entries. The faithful total would remain exactly 72 entries. The main conclusion would survive that dispute. Only a large recoding of faithful entries changes the story. Readers can test such alternatives with the same tables. Transparency about sensitivity strengthens rather than weakens the instrument [11]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is specification failure. Eighty-eight entries named a plant without dose or timing. That is 22 percent of all 400 entries. The plant survived, but the practice did not. A later reader knows a name and little else. Was it a tea, a bath or a compress? Was it used once or daily? Was it stopped before labour or continued? The card cannot answer those questions. Naming alone creates an illusion of preservation. It may even create risk through vague imitation.\n\nFlattening is the second largest fate. Seventy-two entries rewrote the remedy as generic tea. That is 18 percent of the composite. Here even the plant name disappeared. Different species became one warm drink. Different preparations became one familiar word. The professional's vocabulary replaced the midwife's vocabulary. Translation happened without a dictionary or credit. Ramos and colleagues showed how varied plant uses are [4]. Generic tea cannot carry that variety. It turns knowledge into ambience.\n\nTogether, unspecified and flattened entries hold 160 cases. That combined share is 40 percent of the composite. Two in five annotations lose the usable practice. One keeps a name without instructions. The other keeps a drink without a name. Both look harmless during a busy appointment. Both fail the travelling test. The next reader cannot reconstruct what happened. The woman must explain again, if she can. Repetition burdens precisely those with least access [3].\n\nUncredited authorship follows closely. Sixty-four entries replaced the midwife with a service stamp. That is 16 percent of all entries. The institution appears; the knowledge holder vanishes. A stamp proves attendance, not authorship. It also blocks follow-up questions. Nobody can ask a stamp about preparation. Nobody can thank a stamp or correct it. Recognition policy promised visibility for traditional midwives [2]. The stamp delivers the opposite in miniature. It absorbs her work into the service brand.\n\nUnmoved risk is smaller but graver. Fifty-six entries noted a warning without a referral date. That is 14 percent of the composite. Swelling, bleeding or reduced movement appeared as words. No date told the next service when to act. The warning therefore waited inside the card. Oliveira and colleagues showed itineraries depend on timely routes [6]. An undated warning breaks the route at its start. It documents concern without organising response. Legally and ethically, that is a dangerous half-record.\n\nErased context holds 48 entries. That is 12 percent of the total. Prayer, ritual care or kin presence disappeared entirely. The card kept a body and lost a world. Bonfim and colleagues treated prayer as part of care [1]. Diniz and colleagues joined spirituality to territory and ancestry [5]. Omitting that context misdescribes why care worked socially. It also signals which knowledge the service respects. Plants may enter as chemistry. Prayer exits as superstition. That selective respect is still hierarchy.\n\nOnly 72 entries stayed faithful in either sense. Forty quoted the woman's own words verbatim. That is 10 percent of the composite. Thirty-two annotations were complete with signature. That is 8 percent of the total. Faithful entries therefore form 18 percent together. The remaining 328 entries carry a material loss. That loss share is 82 percent. The headline is severe, but categories matter more. Each loss points to a different repair. Vague praise cannot fix five distinct failures.\n\nVerbatim quotation deserves separate attention. A quoted preference preserves the woman as author. She may accept a bath and refuse a tea. She may want her mother present at birth. She may fear a hospital after earlier mistreatment. Quotation keeps those reasons in her phrasing. Paraphrase often softens refusal into non-compliance. Silva and colleagues showed care meanings are affective [10]. Exact words carry that affect better than codes. Quotation is therefore evidence, not decoration. It also disciplines the professional reader.\n\nComplete annotation is rare but instructive. It names plant, preparation, timing and midwife. It records preference and signs both parties. Such an entry can travel across distance. It can be questioned, corrected and followed. It does not freeze tradition into a recipe. The midwife can amend it at the next visit. Completeness means accountability, not final truth. Lucena and colleagues showed sequence matters in puerperium care [9]. A complete note preserves sequence for the next reader. Rarity shows the form does not prompt completeness.\n\nThe co-signed margin note changes every outcome. Correct plant identification rises from 37 to 84 percent. The gain is 47 percentage points. Named credit rises from 24 to 88 percent. That gain is 64 percentage points. Dated referral rises from 31 to 75 percent. That gain is 44 percentage points. Followed preference rises from 41 to 77 percent. That gain is 36 percentage points. Signature is not magic; it is a prompt. It forces a pause before the card closes.\n\nWhy would signing change plant identification? The midwife can correct a flattened name immediately. She can spell, pronounce or point to the plant. The professional must write while she watches. Watching changes care with words. It also creates a witness to the annotation. Later denial becomes harder for both sides. The woman sees her knowledge holder treated as author. That public respect may increase disclosure next time. Disclosure then improves safety information. Recognition and safety reinforce each other here.\n\nReferral gains follow a similar mechanism. A co-signer asks what happens next. A warning beside two signatures demands a date. The date converts concern into a shared commitment. Transport, companion and destination can be discussed. Aquino and colleagues showed geography shapes continuity of care [11]. A date does not shorten a river or road. It does prevent silent postponement. It gives the woman a claim at the next desk. Paper becomes leverage, not only memory.\n\nPreference gains are the ethical centre. A woman may accept referral but refuse a procedure. She may want the midwife present at hospital. She may prefer a bath before any medicine. Writing preference beside signatures protects negotiation. It stops later readers inventing consent. It also stops them inventing refusal. Mota and colleagues linked vulnerability to social position [8]. Preference writing counters that vulnerability textually. It does not equalise power completely. It makes unequal power harder to hide.\n\nObjections should be heard and answered. Professionals may fear endorsing unproven remedies. Annotation is not endorsement; it is documentation. A note can record use and advise caution together. Midwives may fear extraction of their knowledge. Co-signing with community control answers that fear. Women may fear exposure of intimate practices. Consent over each annotation answers that concern. Services may cite time pressure honestly. A short structured margin box saves later repetition. Each objection improves the design rather than killing it.\n\nHistorical reading deepens the practical proposal. Quilombola knowledge survived enslavement, land loss and neglect. State forms arrived as both promise and threat. A stamp can include a woman in SUS care. The same stamp can erase her midwife. Students should hold both truths together. That is source criticism applied to the present. It also honours Afro-descendant protagonism concretely [12]. The protagonist here writes, signs and corrects. She is not merely mentioned by others.\n\nThe audit can travel beyond prenatal cards. Birth notebooks, referral forms and discharge summaries qualify. Each document decides naming, specifying, crediting and referring. Each can be coded with the same four questions. Communities should adapt categories to local practice. Professionals should test whether boxes prompt completion. Researchers should compare oral accounts with written traces. Teachers should keep invented and real data separate. That separation is a lesson in evidence itself. Recognition becomes measurable without becoming cold.\n\nThe five losses also interact in real appointments. A flattened remedy makes the midwife harder to credit. An uncredited midwife is harder to consult about warnings. An undated warning makes preference easier to ignore. Erased prayer makes trust harder to rebuild later. Each blank box therefore lowers the value of neighbouring boxes. Repair should likewise be bundled, not piecemeal. A new margin box can prompt all four questions together. Plant, preparation, timing, preference, signature and date sit side by side. Completeness becomes the path of least resistance.\n\nWorkload remains the strongest practical objection. Professionals already face queues, targets and staff shortages. Asking for longer notes can sound like blame. The proposal answers with structure, not exhortation. Tick boxes for bath, tea, compress and rest save words. A printed referral date field saves searching later. A signature line saves reconstructing who advised what. Short structured writing can be faster than vague prose. It also prevents repeat explanations at the next service. Time spent once can return time many times.\n\nCommunity control must govern any real adaptation. Midwives should decide which practices may be written. Some sacred details may belong only in oral transmission. Women should decide which preferences travel to hospital. A card is carried through public spaces and queues. Privacy can be lost with a single visible note. Consent therefore needs granularity, not a blanket signature. Each annotation can carry a share or keep-private mark. That mark protects knowledge from extraction and exposure. Recognition without control is only a softer erasure [5].\n\nTeaching use can begin before any service reform. Students can code the composite in pairs and compare totals. They can defend borderline decisions with the hierarchy rules. They can then read Bonfim and Ramos against their coding [1][4]. Finally, they can redesign the margin box on paper. That sequence joins evidence, ethics and design. It also shows Afro-descendant women as contemporary protagonists. The lesson is not that tradition is fragile folklore. The lesson is that institutions must learn to write respectfully."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The margin note that travelled carried more than ink. In this invented composite, most annotations lost something material. Plants lost preparation, dose or timing. Remedies flattened into generic tea. Midwives disappeared behind service stamps. Warnings waited without referral dates. Prayer and kin context vanished from the record. Only a minority quoted the woman or completed the note. Those categories, not the headline rate, are the contribution. Each category names a repair a service can make.\n\nThe co-signed margin note changed every outcome counted. Plant identification, named credit and dated referral rose sharply. Followed preference rose as well. Signature worked as a prompt, witness and claim. It forced naming while the knower was present. It forced a date while risk was discussed. It protected preference before later readers arrived. Paper custody and authorship therefore belong inside recognition analysis. Who signs helps decide what happened. Who is named helps decide who knows.\n\nHistorians and teachers should read forms as sources. A prenatal card shows state inclusion in miniature. It also shows hierarchy in miniature. Bonfim and colleagues documented valued quilombola care practices [1]. Ramos and colleagues documented detailed plant knowledge [4]. Feitosa and colleagues documented unequal access and perception [3]. The audit connects those findings at the desk. It asks whether valued knowledge survives inscription. It asks whether unequal access is compounded by writing.\n\nServices should redesign the margin, not only exhort respect. Add lines for plant, preparation, timing and preference. Add a midwife name and signature beside the professional. Add a referral date box that cannot stay blank. Train teams to annotate without endorsing or mocking. Protect consent over intimate or sacred details. Return audit results to the community first. Those steps are modest, countable and revisable. They treat recognition as daily practice.\n\nFuture real research must start with community permission. It should compare cards, notebooks and oral histories. It should ask women what they wanted preserved. It should ask midwives what signing would mean. It should track whether referrals actually happened. Until then, this composite remains a teaching instrument. Its numbers are invented and labelled as such. Its questions are ready for honest use. A card that names, specifies, credits and refers finally lets the midwife travel with the woman.\n\nA final test is simple enough for any reader. Cover the stamp and look for a person. Cover the plant name and look for instructions. Cover the warning and look for a date. Cover the professional signature and look for the midwife. If those searches fail, recognition has not travelled. If they succeed, the card carries a relationship. That relationship can be questioned, trusted and continued. It honours the woman, the midwife and the next professional. Small margins can hold large histories when institutions let them [12].\n\nRecognition programmes should be judged at this scale. Gusman showed national aims drifting away from village routines [2]. A margin box is exactly such a routine. It either carries the programme into daily writing or exposes its absence. Counting signatures, dates and exact plant names gives managers honest feedback. Counting only workshops held gives comforting theatre. The audit therefore serves policy as well as history. It turns respect from a slogan into a traceable practice. That trace can be improved, disputed and finally trusted by the women whose care it records."
+    }
+  ],
+  "slug": "quilombola-midwife-sus-prenatal-card-plant-remedy-annotation-audit-history",
+  "tables": [
+    {
+      "caption": "Invented teaching composite of 400 prenatal card entries by principal annotation fate.",
+      "rows": [
+        [
+          "Principal annotation fate",
+          "Entries",
+          "Share of 400"
+        ],
+        [
+          "Plant named, dose and timing blank",
+          "88",
+          "22 percent"
+        ],
+        [
+          "Remedy flattened into generic tea",
+          "72",
+          "18 percent"
+        ],
+        [
+          "Midwife replaced by service stamp",
+          "64",
+          "16 percent"
+        ],
+        [
+          "Warning noted, no referral date",
+          "56",
+          "14 percent"
+        ],
+        [
+          "Prayer or ritual care omitted",
+          "48",
+          "12 percent"
+        ],
+        [
+          "Woman quoted verbatim",
+          "40",
+          "10 percent"
+        ],
+        [
+          "Complete annotation with signature",
+          "32",
+          "8 percent"
+        ],
+        [
+          "Any material loss",
+          "328",
+          "82 percent"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; no real woman, midwife, community or service is described."
+    },
+    {
+      "caption": "Invented teaching composite by service-only card against card with co-signed margin note.",
+      "rows": [
+        [
+          "Outcome",
+          "Cases",
+          "Rate"
+        ],
+        [
+          "Service-only plant identified",
+          "74 of 200",
+          "37 percent"
+        ],
+        [
+          "Co-signed plant identified",
+          "168 of 200",
+          "84 percent"
+        ],
+        [
+          "Service-only referral dated",
+          "62 of 200",
+          "31 percent"
+        ],
+        [
+          "Co-signed referral dated",
+          "150 of 200",
+          "75 percent"
+        ],
+        [
+          "Service-only midwife named",
+          "48 of 200",
+          "24 percent"
+        ],
+        [
+          "Co-signed midwife named",
+          "176 of 200",
+          "88 percent"
+        ],
+        [
+          "Service-only preference followed",
+          "82 of 200",
+          "41 percent"
+        ],
+        [
+          "Co-signed preference followed",
+          "154 of 200",
+          "77 percent"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; counts are inputs for hand checking, not service data."
+    }
+  ],
+  "title": "The Margin Note That Travelled: A Quilombola Midwife, the SUS Prenatal Card and Plant Remedy Annotation"
+}
