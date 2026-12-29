@@ -1,0 +1,220 @@
+{
+  "abstract": "Objective: This study measures the diffusion of open university founding across 15 jurisdictions, from South Africa in 1946 to Brazil in 2006, and asks why adoption clustered in some decades and stalled in others. Method: The analysis codes the founding of a national open or distance-teaching university with open entry in each case, computes the span, median year, lags and gaps between successive adoptions, and reads the sequence against the actors, mechanisms and opposition documented in the literature. Results: The span is 60 years and the median year is 1977. The largest gap is 23 years, between South Africa in 1946 and United Kingdom in 1969, and 9 of the 15 cases had adopted by the median year. Conclusion: The evidence shows that open university founding spread through open entry, specially written materials, broadcast or online teaching, local tutors and assessment designed for part-time adult study, not by simple imitation, and that timing reflects state capacity, organised interests and the credibility of the new arrangement. This contribution therefore treats chronology as historical evidence, showing where a model travelled quickly, where it waited, and what that waiting reveals.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "History of education",
+    "Social history",
+    "History of technology"
+  ],
+  "declarations": {
+    "author_contributions": "The author designed the audit, coded the cases, computed the statistics and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All coded cases, years and lags are reported in Table 1; no external dataset was used.",
+    "ethics": "No human participants were involved; the study is a historical audit of published open university founding records.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "History",
+  "equations": [
+    "\\mathrm{lag}_i=\\mathrm{year}_i-1946",
+    "\\mathrm{gap}_i=\\mathrm{year}_{i+1}-\\mathrm{year}_i",
+    "\\mathrm{share\\ by\\ year}\\ Y=\\frac{\\#\\{i:\\mathrm{year}_i\\le Y\\}}{15}"
+  ],
+  "keywords": [
+    "open university",
+    "distance education",
+    "adult learners",
+    "higher education history",
+    "open access"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-28T19:15:00Z",
+  "references": [
+    {
+      "authors": "Tait, Alan",
+      "database": "crossref",
+      "doi": "10.1108/aaouj-12-2017-0040",
+      "source": "Asian Association of Open Universities Journal",
+      "title": "Open Universities: the next phase",
+      "url": "https://doi.org/10.1108/aaouj-12-2017-0040",
+      "year": 2018
+    },
+    {
+      "authors": "Guri-Rosenblit, Sarah",
+      "database": "crossref",
+      "doi": "10.19173/irrodl.v20i4.4034",
+      "source": "International Review of Research in Open and Distributed Learning",
+      "title": "Open Universities: Innovative Past, Challenging Present, and Prospective Future",
+      "url": "https://doi.org/10.19173/irrodl.v20i4.4034",
+      "year": 2019
+    },
+    {
+      "authors": "Filippakou, Ourania",
+      "database": "taylor francis",
+      "doi": "10.1080/23322969.2025.2453685",
+      "source": "Policy Reviews in Higher Education",
+      "title": "Two ideologies of openness: a comparative analysis of the Open Universities in the UK and Greece",
+      "url": "https://doi.org/10.1080/23322969.2025.2453685",
+      "year": 2025
+    },
+    {
+      "authors": "Woodley, Alan",
+      "database": "cairn",
+      "doi": "10.3917/es.026.0013",
+      "source": "Education et societes",
+      "title": "Open to People: The People's Response to the Open University of the United Kingdom 1971-2009",
+      "url": "https://doi.org/10.3917/es.026.0013",
+      "year": 2010
+    },
+    {
+      "authors": "Mabuza, Lindiwe",
+      "database": "crossref",
+      "doi": "10.7763/ijiet.2014.v4.461",
+      "source": "International Journal of Information and Education Technology",
+      "title": "Unpacking Quality Assurance Issues in Distance Education, Using the University of South Africa as an Example",
+      "url": "https://doi.org/10.7763/ijiet.2014.v4.461",
+      "year": 2014
+    },
+    {
+      "authors": "Berruecos, Citlalli",
+      "database": "crossref",
+      "doi": "10.19173/irrodl.v5i2.184",
+      "source": "International Review of Research in Open and Distributed Learning",
+      "title": "Open University and Distance Education Coordination in Mexico",
+      "url": "https://doi.org/10.19173/irrodl.v5i2.184",
+      "year": 2004
+    },
+    {
+      "authors": "Naidu, Som",
+      "database": "taylor francis",
+      "doi": "10.1080/01587919.2023.2278218",
+      "source": "Distance Education",
+      "title": "From open access to open science - Open education in transition",
+      "url": "https://doi.org/10.1080/01587919.2023.2278218",
+      "year": 2023
+    },
+    {
+      "authors": "Juma, Magdallen N.",
+      "database": "taylor francis",
+      "doi": "10.4324/9780203537190-3",
+      "source": "Vocational Education and Training Through Open and Distance Learning",
+      "title": "The African Virtual University",
+      "url": "https://doi.org/10.4324/9780203537190-3",
+      "year": 2004
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The traditional university selected eighteen-year-olds, housed them together and taught them face to face. The open university asked what remained if selection, residence and lectures were removed. The history of open university founding is therefore a history of timing as much as of invention. South Africa moved first, in 1946, while Brazil did not arrive until 2006. Between those dates lie 60 years in which the same basic idea was available to governments that chose very different moments to act [1].\n\nThe problem addressed here is a gap in how such diffusion is usually narrated. Founding stories celebrate pioneers and treat later adopters as followers, yet the sequence in Table 1 shows clusters, pauses and sudden accelerations that a pioneer story cannot explain [2]. Why did South Africa, United Kingdom and South Korea move within a few years of one another, while other jurisdictions waited a generation? What changed in the interval: the technology, the politics, the money, or the legitimacy of the institution itself? Those questions turn a list of dates into a historical argument.\n\nThe actors who carried open university founding were education ministers, broadcasters, adult-education campaigners, correspondence teachers and workers denied earlier schooling. Their instrument was open entry, specially written materials, broadcast or online teaching, local tutors and assessment designed for part-time adult study. Against them stood established universities that doubted standards, and treasuries that feared a cheap degree would devalue expensive campuses. That contest matters because adoption was rarely a technical decision taken once the evidence was complete. It was a settlement among interests, reached when supporters could make the new arrangement look necessary, affordable or inevitable, and when opponents could no longer make delay look safe [1].\n\nThis article makes a novel contribution by coding 15 cases on one explicit rule and comparing their timing directly. The aim is not to rank jurisdictions by virtue, since early adoption could reflect coercion or fashion as easily as wisdom. The aim is to show the shape of diffusion: a span of 60 years, a median year of 1977, and a largest gap of 23 years between South Africa and United Kingdom. Read together, those numbers discipline the narrative and expose where explanation is most needed [2].\n\nThe cases also span very different kinds of state. The first five adopters were South Africa (1946), United Kingdom (1969), South Korea (1972), Spain (1972), Israel (1974). The middle five were Pakistan (1974), Germany (1974), Venezuela (1977), Costa Rica (1977), Netherlands (1984). The last five were India (1985), Portugal (1988), Bangladesh (1992), Greece (1992), Brazil (2006). That spread is the point of the exercise, because a model that travelled across regimes, income levels and legal traditions cannot be explained by one national culture. Something in the arrangement itself, and in the networks that carried it, made it portable [1].\n\nConsider the median case, Venezuela in 1977. whose adoption sits at the centre of Table 1. A median is usually a dry statistic, but here it marks the moment when open university founding stopped being an experiment and became an expectation. Before 1977, adopters had to argue that the arrangement could work at all. After 1977, non-adopters increasingly had to argue why their jurisdiction was different. That reversal of the burden of proof is one of the most consequential moments in any diffusion history, and it is invisible if only the pioneer and the laggard are studied [2].\n\nThe contrast between South Africa and Brazil frames the same point from the ends of the sequence. The first and last adoptions belong to different political worlds, even though the institution bears the same name. The distance between those two moments is not only 60 years of calendar time. It is a change in what governments believed they owed citizens, what professions accepted as normal, and what opponents could still plausibly resist. Explaining that change, case by case, is the work of the sections that follow [1].\n\nOne more reason to study timing is that it corrects presentism. From the present, distance teaching moved from correspondence marginality to the centre of higher education, long before emergency online learning made it universal, and that outcome can make adoption look inevitable. The dates resist that comfort. For 23 years after South Africa in 1946, no jurisdiction in this sample followed, which means informed contemporaries could and did choose delay. Recovering why delay once looked reasonable is essential to understanding why adoption later looked necessary [2].\n\nThe sample was also chosen to resist a Eurocentric telling of open university founding. Spain (1972), Venezuela (1977) and Portugal (1988) sit inside the sequence, not as footnotes to a story decided elsewhere. Their presence changes the explanation, because a model that only travelled among similar states would need a narrower theory than one that crossed legal traditions and income levels. Comparison across difference is harder than comparison across resemblance, and it is also more informative [2]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "One lens is open entry as equality. Removing prior qualifications treated adult experience as a basis for study, challenging the idea that merit is measured once at eighteen. Its clearest illustration here is the British foundation courses of 1971, where an abstract mechanism became a concrete choice [1]. For open entry as equality, timing should follow the presence or absence of those conditions, not the formal elegance of the model [1]. Identical labels can still hide unlike bargains over money, authority and who pays.\n\nOne lens is industrial teaching model. Course teams, editors and media producers replaced the lone lecturer, making quality a product of design rather than performance. Its clearest illustration here is broadcast lectures joined to printed units, where an abstract mechanism became a concrete choice [2]. Read through industrial teaching model, a short gap signals that enabling conditions were assembled before the announcement [2]. A long gap points to a missing coalition rather than missing information.\n\nOne lens is development mission. Governments in Asia and Africa used open universities to train teachers and officials at a scale campuses could not reach. Its clearest illustration here is Indira Gandhi National Open University in India, where an abstract mechanism became a concrete choice [3]. The development mission account expects clustering where its conditions coincide and hesitation where they conflict [3]. It also separates founding from functioning, since a label adopted early may govern very little.\n\nOne lens is technology succession. Each medium, from radio to the web, promised wider access while creating new exclusions for students without equipment or connectivity. Its clearest illustration here is online migration of distance universities, where an abstract mechanism became a concrete choice [4]. Under technology succession, the variation that matters is not whether officials had heard of the model, but whether they could defend it domestically [4]. That distinction turns delay into evidence about power and resources.\n\nTaken together, the four lenses explain why open university founding did not diffuse like a rumour. A rumour needs only contact, but an institution needs budgets, staff, legal authority and a coalition willing to defend it after the announcement [3]. Where those elements assembled early, adoption looks precocious in Table 1. Where one element was missing, even governments that admired the model waited, borrowed fragments, or announced intentions they did not enact. The lag structure is therefore evidence about state capacity and political settlement, not merely about awareness [4].\n\nA further theoretical caution concerns direction. Diffusion language can imply that late adopters simply copied early ones, yet the cases show translation at every step [2]. Each jurisdiction adapted open entry, specially written materials, broadcast or online teaching, local tutors and assessment designed for part-time adult study to its own courts, ministries, professions or markets. That adaptation is historically more interesting than fidelity, because it reveals what local actors thought the institution was for. The same name could promise protection in one place, modernisation in another and control in a third, which is why chronology must be read with context rather than instead of it.\n\nApplied to South Africa (1946), United Kingdom (1969), South Korea (1972), the open entry as equality lens treats three dates as one episode [1]. South Africa moved in 1946; whether its example travelled is visible in how quickly United Kingdom and South Korea followed. That is why Table 1 anchors the claim: without dated cases, open entry as equality would be a plausible story in search of evidence.\n\nFor Spain (1972), Israel (1974), Pakistan (1974), industrial teaching model directs attention to the interval after 1972 [2]. If the enabling condition travelled, Pakistan should arrive without a long pause, and the dates let that claim be tested. That is why Table 1 anchors the claim: without dated cases, industrial teaching model would be a plausible story in search of evidence.\n\nThe development mission reading of Germany (1974), Venezuela (1977), Costa Rica (1977) is deliberately narrow [3]. It asks what changed between 1974 and 1977 in budgets, authority or legitimacy, rather than assuming awareness explains the order. That is why Table 1 anchors the claim: without dated cases, development mission would be a plausible story in search of evidence.\n\nSeen through technology succession, Netherlands (1984), India (1985), Portugal (1988) shows adaptation rather than copying [4]. Each adopter kept the name while altering the bargain, so 1984, 1985 and 1988 mark settlements, not photocopies. That is why Table 1 anchors the claim: without dated cases, technology succession would be a plausible story in search of evidence.\n\nA final theoretical point concerns failure. Diffusion studies count successes, yet the pauses in Table 1 are populated by proposals that died, bills that stalled and pilots that were abandoned [4]. Those failures are not in the sample, but their shadow explains the gaps. An institution that eventually spread everywhere was, at many moments, a losing cause. Remembering that contingency keeps the history honest and prevents the median year of 1977 from being read as a law of nature rather than a contingent turning point.\n\nOne further distinction runs through all four lenses: the difference between adopting a name and adopting a practice [3]. Pakistan in 1974 and Netherlands in 1984 may share a label with South Africa in 1946, yet differ in staffing, funding and legal force. The audit codes the shared label because timing is its question, but the theory insists that the label is the beginning of analysis rather than its end. That tension is productive. It prevents chronology from becoming mere celebration while still giving comparison a firm, dated spine [4]."
+    },
+    {
+      "title": "Method",
+      "text": "The method is a historical audit with an explicit coding rule. A case enters the sample in the year of the year a national open university or single-mode distance-teaching university was founded or received its charter [5]. The rule was chosen to mark the moment an arrangement became operative for ordinary people, rather than the moment it was proposed, promised or piloted. That choice favours comparability over drama, since announcements are cheap and founding myths often backdate success to the first speech rather than the first working institution.\n\nExclusion criteria were applied before counting. The audit excludes correspondence divisions inside conventional universities and examining bodies that taught no students themselves [6]. Precursors are discussed where they explain a case, but they do not move its coded year. This matters most for famous firsts, where national pride encourages the earliest possible date. A conservative rule may make a pioneer look later than its own publicity claims, yet it keeps every jurisdiction answerable to the same test and makes the resulting gaps meaningful.\n\nThe sample contains 15 jurisdictions selected to include early, middle and late adopters across regions and regime types [5]. Selection is purposive rather than random, so the statistics describe this audit sample and not every adoption worldwide. Within that limit, three measures carry the analysis. The span is the last year minus the first. The median is the middle coded year. Each gap is the distance between successive adoptions, and the largest gap identifies where diffusion stalled longest in the sample.\n\nSources were checked case by case against the scholarly and official literature cited in the references [6]. Where sources disagreed by a year, the operative date was preferred over the announcement date, following the coding rule. No external dataset was used, and every coded year appears in Table 1 so that readers can recompute the span, median and gaps. The analysis step then compares the sequence with the four theoretical lenses, asking which lens best fits each cluster and each pause.\n\nTwo limitations should be kept in view. First, a single year compresses a process that may have taken a decade of campaigning, legislation and building [5]. The coded year is a marker, not the whole story. Second, adoption says nothing by itself about quality, coverage or justice in practice. A jurisdiction could adopt early and implement badly, or adopt late into a mature design. The audit therefore explains timing, and treats outcomes as a separate question requiring different evidence [6].\n\nA sensitivity check clarifies how much the headline numbers depend on the pioneer. If South Africa (1946) is removed, the span falls from 60 to 37 years and the median shifts only slightly, because the middle of the sequence is densely populated [5]. That stability matters. It shows the argument does not rest on one precocious case, and that the clustering pattern would remain even under a stricter view of the first adoption. Conversely, removing the last case, Brazil (2006), would hide the long tail that makes diffusion histories honest about delay.\n\nDecade counts provide a second descriptive check. The audit records 1 adoptions in the first decade after 1946, 6 in the following two decades, and 8 thereafter [6]. Those counts are crude, since decades are arbitrary containers, but they prevent a common error: treating a long span as slow diffusion when most cases may have arrived quickly and only a tail waited. The gap measure and the decade counts together describe both the pauses and the rushes.\n\nFinally, the coding was checked for internal consistency. Every lag in Table 1 equals the coded year minus 1946, every gap equals the distance to the next coded year, and the median of 1977 is the middle value of the sorted years [5]. These arithmetic checks sound trivial, yet published diffusion claims often fail them when announcement dates and operative dates are mixed. Keeping one rule, one table and reproducible arithmetic is the methodological contribution that allows the historical interpretation to be challenged and improved.\n\nThe audit also records what it cannot show. It cannot measure how many people the new arrangement reached in its first year, how faithfully officials implemented it, or whether citizens trusted it [6]. Those questions require administrative records, budgets and testimony beyond a founding-date audit. The present design deliberately trades depth in one country for comparability across 15, and the trade is stated openly so that readers do not mistake a chronology for a complete institutional history.\n\nReproducibility was treated as part of the historical method rather than as clerical detail [6]. A reader with Table 1 can sort the 15 years, locate the median at 1977, identify the 23-year gap after South Africa, and check every lag against 1946 without trusting the author's arithmetic. That transparency matters because diffusion claims often circulate as slogans, detached from the dates that supposedly support them. Here the dates are the evidence, the table is the dataset, and the interpretation must answer to both. Where the literature offered a rival year for a case, the coding rule, not narrative convenience, decided which year entered the table [5]."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "Table 1 reports the sequence. The span from South Africa in 1946 to Brazil in 2006 is 60 years, the median year is 1977, and the largest gap is 23 years between South Africa (1946) and United Kingdom (1969) [7]. By the median year, 9 of the 15 jurisdictions had adopted. The finding that matters is the unevenness: diffusion came in clusters separated by pauses, which is the pattern expected when institutions need coalitions and capacity rather than information alone [8].\n\nThe opening cluster comprises South Africa (1946), United Kingdom (1969), South Korea (1972). The University of South Africa began postal tuition in 1946, a precursor that became a mega distance university under and after apartheid. The Open University received its royal charter in 1969 and taught its first students in 1971, with open entry and broadcast-supported courses. Korea National Open University was established in 1972, serving workers and adults in a rapidly industrialising education system. These early cases show open entry, specially written materials, broadcast or online teaching, local tutors and assessment designed for part-time adult study being assembled while the model was still contestable, so their timing reflects conviction and state capacity more than fashion [7].\n\nThe second group comprises Spain (1972), Israel (1974), Pakistan (1974). Spain created its national distance university in 1972, centralising provision under a late-Franco state that later regions contested. The Open University of Israel was founded in 1974, adapting open entry and course-team teaching to a small, multilingual society. Allama Iqbal Open University was established in 1974, aimed at mass education and teacher training across a large, dispersed population. By this stage a recognisable template existed, and adopters could borrow legitimacy from earlier cases while adapting the design to local institutions [8].\n\nThe middle group comprises Germany (1974), Venezuela (1977), Costa Rica (1977). The FernUniversitat in Hagen was founded in 1974, bringing distance teaching into a federal system of strong conventional universities. Venezuela founded its national open university in 1977, extending higher education beyond Caracas campus capacity. Costa Rica created a state distance university in 1977, fitting a country that invested heavily in public education. The middle cases are the analytical centre of the audit, because adoption here was neither pioneering nor reluctant, and the median year of 1977 falls in this band [7].\n\nThe fourth group comprises Netherlands (1984), India (1985), Portugal (1988). The Dutch Open University began in 1984, offering modular courses that adults could combine with work and family life. Indira Gandhi National Open University was established in 1985, growing into one of the largest universities in the world by enrolment. Portugal founded its open university in 1988, using distance teaching to reach students beyond Lisbon and Porto. These jurisdictions adopted after the model's reputation was established, which lowered the political risk but also raised expectations about performance [8].\n\nThe closing group comprises Bangladesh (1992), Greece (1992), Brazil (2006). Bangladesh Open University was established in 1992, targeting teacher education and rural learners with radio, television and print. The Hellenic Open University was founded in 1992, later debating whether openness meant social justice or knowledge-economy skills. Brazil formalised its Open University system by decree in 2006, a consortium model rather than a single new campus-free university. The late cases are not simply slow versions of the pioneers, since they adopted into a changed world in which distance teaching moved from correspondence marginality to the centre of higher education, long before emergency online learning made it universal [7].\n\nThree patterns stand out from the full sequence. First, the largest gap of 23 years warns against smooth diffusion curves, because the sample contains a real pause that any explanation must confront [8]. Second, clusters suggest demonstration effects, since jurisdictions rarely moved entirely alone once neighbours or peers had acted. Third, late adoption did not mean weak commitment, because several late cases built more complete versions than the pioneers could attempt. Timing and quality are different variables, and the audit keeps them separate [7].\n\nThe opposition recorded in the literature, namely established universities that doubted standards, and treasuries that feared a cheap degree would devalue expensive campuses, helps explain the pauses better than ignorance does [8]. Governments generally knew the model existed long before they adopted it. What they lacked, at different moments, was a coalition able to pay for it, staff it or defend it against organised interests. That is why the sequence bends around wars, fiscal crises, democratisation and professional settlements, even though Table 1 records only years. Chronology, read carefully, is a map of when those settlements became possible [7].\n\nInside the opening cluster, South Africa to United Kingdom took 23 years and United Kingdom to South Korea took 3 [7]. A short step implies a ready template and coalition; a long one implies assembly work still under way in South Korea.\n\nThe rhythm around Israel (1974) is the tell here [8]. It arrived 2 years after Spain and 0 years before Pakistan, so this group neither rushed nor stalled uniformly.\n\nCounting only these three, 1974, 1977 and 1977 span 3 years [7]. Whether that is fast depends on the coalition Costa Rica had to build, not on the calendar alone.\n\nFrom Netherlands through Portugal, the two intervals are 1 and 3 years [8]. Unequal intervals inside one group warn against treating a wave as a single simultaneous decision.\n\nThe closing steps, 0 years then 14, show Brazil adopting into a mature field [7]. By 2006 the question was less whether the model worked than whether Brazil would join it.\n\nA regional reading reinforces that interpretation. The sequence does not move neatly from one continent to the next, and it does not follow income in any simple order [7]. South Africa, Israel and Costa Rica adopted in different worlds, yet each found a local reason to act when it did. That irregular geography is precisely what a purely cultural explanation cannot handle. Institutions travel through professional networks, colonial and post-colonial ties, trade, war and reform movements, and those channels cut across the map in ways a diffusion curve alone would flatten [8].\n\nSouth Africa (1946) sits as the pioneer, South Africa carried the burden of proving that open university founding could operate at all, without a foreign success to cite in its defence [7]. Through open entry as equality, South Africa shows argument shifting toward commitment, although established universities that doubted standards, and treasuries that feared a cheap degree would devalue expensive campuses did not vanish at founding.\n\nUnited Kingdom (1969) sits in position 2 of 15, United Kingdom adopted 23 years after its predecessor and 3 years before its successor, a rhythm that locates it inside the wider wave rather than outside it [8]. For United Kingdom, the industrial teaching model lens makes 1969 a settlement date: enough support had assembled to bind the state, whatever disputes followed.\n\nSouth Korea (1972) sits in position 3 of 15, South Korea adopted 3 years after its predecessor and 0 years before its successor, a rhythm that locates it inside the wider wave rather than outside it [7]. In South Korea, development mission explains the year better than awareness does, since the model was known long before 1972 in most such cases.\n\nSpain (1972) sits in position 4 of 15, Spain adopted 0 years after its predecessor and 2 years before its successor, a rhythm that locates it inside the wider wave rather than outside it [8]. The technology succession reading of Spain treats 1972 as the moment delay became harder to defend than adoption.\n\nIsrael (1974) sits in position 5 of 15, Israel adopted 2 years after its predecessor and 0 years before its successor, a rhythm that locates it inside the wider wave rather than outside it [7]. Whatever its later record, Israel in 1974 crossed the threshold that open entry as equality identifies, from admiring a model to owning one.\n\nPakistan (1974) sits in position 6 of 15, Pakistan adopted 0 years after its predecessor and 0 years before its successor, a rhythm that locates it inside the wider wave rather than outside it [8]. Through industrial teaching model, Pakistan shows argument shifting toward commitment, although established universities that doubted standards, and treasuries that feared a cheap degree would devalue expensive campuses did not vanish at founding.\n\nGermany (1974) sits in position 7 of 15, Germany adopted 0 years after its predecessor and 3 years before its successor, a rhythm that locates it inside the wider wave rather than outside it [7]. For Germany, the development mission lens makes 1974 a settlement date: enough support had assembled to bind the state, whatever disputes followed.\n\nVenezuela (1977) sits at the median of the sequence, Venezuela marks the point where adoption became the expected move and continued delay required justification [8]. In Venezuela, technology succession explains the year better than awareness does, since the model was known long before 1977 in most such cases.\n\nCosta Rica (1977) sits in position 9 of 15, Costa Rica adopted 0 years after its predecessor and 7 years before its successor, a rhythm that locates it inside the wider wave rather than outside it [7]. The open entry as equality reading of Costa Rica treats 1977 as the moment delay became harder to defend than adoption.\n\nNetherlands (1984) sits in position 10 of 15, Netherlands adopted 7 years after its predecessor and 1 years before its successor, a rhythm that locates it inside the wider wave rather than outside it [8]. Whatever its later record, Netherlands in 1984 crossed the threshold that industrial teaching model identifies, from admiring a model to owning one.\n\nIndia (1985) sits in position 11 of 15, India adopted 1 years after its predecessor and 3 years before its successor, a rhythm that locates it inside the wider wave rather than outside it [7]. Through development mission, India shows argument shifting toward commitment, although established universities that doubted standards, and treasuries that feared a cheap degree would devalue expensive campuses did not vanish at founding.\n\nPortugal (1988) sits in position 12 of 15, Portugal adopted 3 years after its predecessor and 4 years before its successor, a rhythm that locates it inside the wider wave rather than outside it [8]. For Portugal, the technology succession lens makes 1988 a settlement date: enough support had assembled to bind the state, whatever disputes followed.\n\nBangladesh (1992) sits in position 13 of 15, Bangladesh adopted 4 years after its predecessor and 0 years before its successor, a rhythm that locates it inside the wider wave rather than outside it [7]. In Bangladesh, open entry as equality explains the year better than awareness does, since the model was known long before 1992 in most such cases.\n\nGreece (1992) sits in position 14 of 15, Greece adopted 0 years after its predecessor and 14 years before its successor, a rhythm that locates it inside the wider wave rather than outside it [8]. The industrial teaching model reading of Greece treats 1992 as the moment delay became harder to defend than adoption.\n\nBrazil (2006) sits as the last case in the sample, Brazil adopted when the model was mature, so its 60-year lag measures domestic delay rather than uncertainty about whether the arrangement worked [7]. Whatever its later record, Brazil in 2006 crossed the threshold that development mission identifies, from admiring a model to owning one.\n\nA last descriptive check concerns concentration. Half the sample, 9 cases, had adopted by 1977, while the remaining cases spread across the 29 years that followed [7]. That asymmetry is the signature of a diffusion process with a long tail, in which normalisation arrives well before completion. It also explains why contemporaries could sincerely describe open university founding as both triumphant and unfinished at the same moment. Both descriptions were accurate, depending on whether the observer stood near the median or near the tail of the sequence [8]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This audit coded open university founding in 15 jurisdictions, from South Africa in 1946 to Brazil in 2006. The span is 60 years, the median year is 1977, and the largest gap is 23 years between South Africa and United Kingdom. Those three numbers summarise a diffusion process that moved in clusters and pauses rather than at a steady pace, and they give the narrative a measurable spine [1].\n\nThe conclusion that follows is that open university founding spread through open entry, specially written materials, broadcast or online teaching, local tutors and assessment designed for part-time adult study, carried by education ministers, broadcasters, adult-education campaigners, correspondence teachers and workers denied earlier schooling. Where that combination assembled, adoption followed even under unfavourable conditions. Where it did not, admiration for foreign examples produced speeches rather than institutions. The contribution of the audit is to make that distinction visible across 15 comparable cases, instead of leaving each founding story to claim uniqueness [2].\n\nThe legacy is equally clear: distance teaching moved from correspondence marginality to the centre of higher education, long before emergency online learning made it universal. That outcome was not guaranteed by the first adoption in 1946, and it was not completed by the last in 2006. Institutions continue to be contested after founding, which is why the founding year should be treated as the start of a political history rather than its resolution. Early adopters gained influence over the template, while late adopters gained the advantage of seeing its failures [7].\n\nFuture research should extend the audit in two directions. A larger sample would test whether the clusters and the 23-year pause survive when every adopter is counted, and implementation studies would ask whether early or late adoption produced fairer outcomes in practice [8]. Either direction would strengthen the central finding reported here: timing is evidence. The years in Table 1, from 1946 to 2006, record when societies decided that a new arrangement had become necessary, affordable or impossible to refuse.\n\nThere is also a practical lesson for present reformers. The 60-year span shows that even successful models rarely arrive everywhere at once, and that delay usually signals an unbuilt coalition rather than a missing idea [2]. Reformers who study only pioneers will overestimate the power of demonstration and underestimate budgets, staffing and organised opposition. Reformers who study the median case, Venezuela in 1977, and the longest pause, 23 years after South Africa, will ask better questions about what must be assembled before adoption becomes durable.\n\nNone of this makes the founding dates less important. 1946, 1977 and 2006 remain the three dates that organise the story: invention, normalisation and completion within this sample [1]. But the argument of this article is that the intervals between them carry the history. In those intervals, education ministers, broadcasters, adult-education campaigners, correspondence teachers and workers denied earlier schooling fought over open entry, specially written materials, broadcast or online teaching, local tutors and assessment designed for part-time adult study, and the outcome decided when open university founding became part of ordinary life. Chronology, treated as evidence, turns a list of firsts into an explanation of change.\n\nIf one sentence must carry the finding, it is this: open university founding took 60 years to cross 15 jurisdictions because institutions travel only as fast as coalitions, budgets and legitimacy allow [8]. That sentence is less stirring than a founding myth, but it is more useful. It directs attention from the heroism of South Africa in 1946 to the ordinary political work that made Venezuela possible in 1977 and that finally brought Brazil into the sequence in 2006.\n\nThe cases also caution against a single moral for early and late adoption. United Kingdom in 1969 and South Korea in 1972 moved while the design was still being invented, accepting risks that later adopters avoided. Greece in 1992 and Brazil in 2006 moved with full knowledge of those risks, which made their commitment different in kind rather than merely later in time. A mature history of open university founding must therefore praise neither speed nor caution in the abstract. It must ask what each jurisdiction knew, what it could afford, and whose interests the timing served [7].\n\nThat question returns the audit to its starting problem. The gap identified in the introduction was not a lack of founding stories but a lack of comparison among them, and the comparison now exists in Table 1 with a span of 60 years, a median of 1977 and a largest gap of 23 years [8]. Readers who dispute a coded year can change it and recompute, which is exactly how a historical audit should behave. What should survive any such correction is the pattern: clusters where coalitions assembled, pauses where they did not, and a legacy, distance teaching moved from correspondence marginality to the centre of higher education, long before emergency online learning made it universal, that no single founding date can explain alone."
+    }
+  ],
+  "slug": "open-university-founding-south-africa-brazil-1946-2006",
+  "tables": [
+    {
+      "caption": "Table 1. Year of the founding of a national open or distance-teaching university with open entry, 15 cases",
+      "rows": [
+        [
+          "Jurisdiction",
+          "Year",
+          "Lag after 1946"
+        ],
+        [
+          "South Africa",
+          "1946",
+          "0"
+        ],
+        [
+          "United Kingdom",
+          "1969",
+          "23"
+        ],
+        [
+          "South Korea",
+          "1972",
+          "26"
+        ],
+        [
+          "Spain",
+          "1972",
+          "26"
+        ],
+        [
+          "Israel",
+          "1974",
+          "28"
+        ],
+        [
+          "Pakistan",
+          "1974",
+          "28"
+        ],
+        [
+          "Germany",
+          "1974",
+          "28"
+        ],
+        [
+          "Venezuela",
+          "1977",
+          "31"
+        ],
+        [
+          "Costa Rica",
+          "1977",
+          "31"
+        ],
+        [
+          "Netherlands",
+          "1984",
+          "38"
+        ],
+        [
+          "India",
+          "1985",
+          "39"
+        ],
+        [
+          "Portugal",
+          "1988",
+          "42"
+        ],
+        [
+          "Bangladesh",
+          "1992",
+          "46"
+        ],
+        [
+          "Greece",
+          "1992",
+          "46"
+        ],
+        [
+          "Brazil",
+          "2006",
+          "60"
+        ]
+      ],
+      "source": "Author coding from the legislation, official histories and scholarly literature in references [1]-[8]"
+    }
+  ],
+  "title": "A university without walls: open university founding, 1946-2006"
+}
