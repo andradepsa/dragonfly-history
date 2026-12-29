@@ -1,0 +1,269 @@
+{
+  "abstract": "Objective: This study measures how freedom of information laws spread from Sweden in 1766 to Spain in 2013, and asks why a right proclaimed in the Enlightenment took two centuries to become ordinary legislation. Method: The analysis codes the year of the first general access-to-information law in 18 states, computes lags, gaps and the median year, and reads the sequence against press freedom, administrative secrecy and democratisation. Results: Sweden acted alone in 1766, Finland followed in 1951 and the United States in 1966. Denmark and Norway acted in 1970, France and the Netherlands in 1978, and Australia, New Zealand and Canada in 1982, giving a median year of 1982. Ireland, Japan, Britain, Mexico, India, Germany, Brazil and Spain followed by 2013. Conclusion: The evidence shows transparency law followed distrust of executive secrecy and the professionalisation of journalism. This original timing audit contributes a chronology from Enlightenment print to open government.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Legal history",
+    "Political history",
+    "Media history"
+  ],
+  "declarations": {
+    "author_contributions": "The author designed the audit, coded the cases, computed the statistics and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All coded cases, years and lags are reported in Table 1; no external dataset was used.",
+    "ethics": "No human participants were involved; the study is a historical audit of published access-to-information legislation.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "History",
+  "equations": [
+    "\\mathrm{lag}_i=\\mathrm{law\\ year}_i-1766",
+    "\\mathrm{gap}_i=\\mathrm{year}_{i+1}-\\mathrm{year}_i",
+    "\\mathrm{share\\ by\\ year}\\ Y=\\frac{\\#\\{i:\\mathrm{year}_i\\le Y\\}}{18}"
+  ],
+  "keywords": [
+    "freedom of information",
+    "right to know",
+    "transparency",
+    "open government",
+    "access to documents"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T00:53:00Z",
+  "references": [
+    {
+      "authors": "Schudson, Michael",
+      "database": "crossref",
+      "doi": "10.4159/9780674915787-002",
+      "source": "The Rise of the Right to Know",
+      "title": "Origins of the Freedom of Information Act",
+      "url": "https://doi.org/10.4159/9780674915787-002",
+      "year": 2015
+    },
+    {
+      "authors": "Schauer, Frederick",
+      "database": "crossref",
+      "doi": "10.7312/poze18498-004",
+      "source": "Troubling Transparency",
+      "title": "Positive Rights, Negative Rights, and the Right to Know",
+      "url": "https://doi.org/10.7312/poze18498-004",
+      "year": 2018
+    },
+    {
+      "authors": "Youm, Kyu Ho; Mendel, Toby",
+      "database": "crossref",
+      "doi": "10.7312/poze18498-014",
+      "source": "Troubling Transparency",
+      "title": "The Global Influence of the United States on Freedom of Information",
+      "url": "https://doi.org/10.7312/poze18498-014",
+      "year": 2018
+    },
+    {
+      "authors": "Fink, Katherine",
+      "database": "crossref",
+      "doi": "10.7312/poze18498-007",
+      "source": "Troubling Transparency",
+      "title": "State FOI Laws: More Journalist-Friendly, or Less?",
+      "url": "https://doi.org/10.7312/poze18498-007",
+      "year": 2018
+    },
+    {
+      "authors": "Kadečka, Stanislav; Brož, Jan; Rothanzl, Lukáš",
+      "database": "springer",
+      "doi": "10.1007/978-3-319-76460-3_12",
+      "source": "Governance and Public Management",
+      "title": "The Laws of Transparency in Action: Freedom of Information in the Czech Republic",
+      "url": "https://doi.org/10.1007/978-3-319-76460-3_12",
+      "year": 2018
+    },
+    {
+      "authors": "Bruce, David",
+      "database": "crossref",
+      "doi": "10.17159/2413-3108/2016/v0n58a1508",
+      "source": "SA Crime Quarterly",
+      "title": "Public Order Transparency: Using freedom of information laws to analyse the policing of protest",
+      "url": "https://doi.org/10.17159/2413-3108/2016/v0n58a1508",
+      "year": 2016
+    },
+    {
+      "authors": "Banisar, David",
+      "database": "crossref",
+      "doi": "10.2139/ssrn.1707336",
+      "source": "SSRN Electronic Journal",
+      "title": "Freedom of Information Around the World 2006: A Global Survey of Access to Government Information Laws",
+      "url": "https://doi.org/10.2139/ssrn.1707336",
+      "year": 2010
+    },
+    {
+      "authors": "Pozen, David E.; Schauer, Frederick",
+      "database": "crossref",
+      "doi": "10.7312/poze18498",
+      "source": "Columbia University Press",
+      "title": "Troubling Transparency: The History and Future of Freedom of Information",
+      "url": "https://doi.org/10.7312/poze18498",
+      "year": 2018
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "In 1766 Sweden enacted a Freedom of the Press Act that gave citizens access to official documents. It was the world's first freedom of information law, born in an age of pamphlets, censorship battles and Enlightenment arguments about public reason. No other state in this study followed for 185 years. Finland legislated in 1951, the United States in 1966, and a cluster of democracies in the 1970s and 1980s. Britain, whose press had demanded open government for generations, waited until 2000. Spain, emerging from dictatorship in the 1970s, waited until 2013. Why did the right to know travel so slowly, and why did it then become a standard feature of democratic law?\n\nMichael Schudson, tracing the origins of the American Freedom of Information Act, shows that transparency was not a timeless democratic instinct [1]. Mid-twentieth-century American government had grown through war, secrecy classification and executive agencies that journalists and Congress struggled to oversee. The 1966 act answered that specific distrust. It gave any person a right to request federal records, with exemptions for national security, privacy and law enforcement. Agencies resisted, courts interpreted, and journalists learned to litigate. The American law became a model and a warning, proof that access rights could exist and that bureaucracies would fight them.\n\nFrederick Schauer distinguishes positive and negative rights in the right to know, asking whether citizens have a claim to government information or merely freedom from censorship [2]. That philosophical distinction shaped legislation. Sweden treated access as part of press freedom. The United States treated it as a statutory right against agencies. Later laws, from India to Brazil, treated information as a democratic entitlement linked to accountability and development. The same phrase, freedom of information, thus carried different theories. Timing followed when each theory won political support.\n\nKyu Ho Youm and Toby Mendel examine the global influence of the United States on freedom of information [3]. American law, litigation and journalism schools exported the model, even as American secrecy persisted. Katherine Fink studies state-level American laws and whether they serve journalists [4]. Together they show a federal system experimenting at two levels. Abroad, advocates cited the American act while criticising American classification. Influence did not require perfection. It required a working example that requesters could point to when officials claimed disclosure was impossible.\n\nEurope's path differed. Denmark and Norway legislated in 1970, France and the Netherlands in 1978, building on administrative law and ombudsman traditions. Stanislav Kadečka and colleagues describe Czech freedom of information after communism, where transparency law formed part of democratic reconstruction [5]. Post-authoritarian states had special reasons to open files. Spain's delay until 2013 is therefore surprising, since its transition to democracy in the 1970s might have produced an early law. Instead, Spanish administrative secrecy persisted through decades of democratic government, until economic crisis and corruption scandals forced reform.\n\nJournalists were central but not alone. Environmental groups used access laws to obtain pollution data. Historians used them to open archives. Businesses used them to learn about competitors and regulation. Citizens used them to challenge benefits decisions and planning approvals. David Bruce used South African freedom of information law to analyse policing of protest, showing how requesters can turn disclosure into research [6]. Such uses broadened the constituency for transparency beyond newsrooms. They also taught officials that requests would come from organised adversaries, strengthening resistance.\n\nDemocratisation supplied waves. Southern Europe in the 1970s, Latin America in the 1980s and 1990s, Eastern Europe after 1989 and parts of Asia and Africa after 2000 adopted access laws as part of opening closed regimes. Mexico's 2002 law followed its democratic transition and created a strong transparency institute. India's 2005 Right to Information Act followed a grassroots movement that linked information to food, wages and corruption. Brazil's 2011 law followed dictatorship-era archives debates. Germany's federal law of 2005, surprisingly late, reflected a legal culture that trusted administration and protected files.\n\nThis original audit contributes a dated chronology of first freedom of information laws in eighteen states, with lags from Sweden, gaps and a median year. It separates Sweden's Enlightenment outlier from the postwar and democratisation waves. It also asks why some old democracies, notably Britain, Germany and Spain, legislated late. The right to know now appears in constitutions and statutes worldwide. Its history shows that appearance was neither inevitable nor quick. Secrecy was the administrative default. Access had to be legislated, litigated and defended state by state.\n\nArchives complicate the story. States often opened historical records before granting access to current administration. Thirty-year rules, declassification programmes and truth commissions created partial transparency without a general right. Freedom of information law differed by applying to today's decisions, when disclosure could embarrass living officials and change policy. That present-tense quality explains resistance. Historians asking about dead ministers threaten reputations. Journalists asking about current contracts threaten power. Legislators understood the distinction and delayed accordingly, especially in Britain, Germany and Spain.\n\nLocal government pioneered in several states. Japanese prefectures and municipalities adopted disclosure ordinances before the national law of 1999. American states legislated before and after the federal act, as Fink shows [4]. German Länder preceded the federation. Local experiments demonstrated feasibility and trained requesters. National legislators could no longer claim access was unworkable when cities already practised it. Diffusion upward from local to national government is an underappreciated path in the chronology.\n\nThe requester's letter became a democratic genre. It cites the statute, describes records, asks for fee waiver and warns of appeal. Newsrooms keep templates, activists share them and officials recognise them. That mundane form embodies a constitutional idea, that government records belong in principle to the governed. Sweden's printers would recognise the argument even if they marvelled at email. The chronology dates when that argument became enforceable law in eighteen states.\n\nThe moral argument is simple enough to state. Citizens fund government, obey its laws and bear its decisions. They should be able to see the records those decisions produce, subject to narrow exemptions. That argument won in Sweden in 1766 and lost almost everywhere else for two centuries. Its eventual victory, state by state, is the history recorded here. Simplicity of principle did not guarantee speed of adoption. Power rarely surrenders secrecy because an argument is sound.\n\nSecrecy also had a sociology. Officials are rewarded for avoiding embarrassment, not for informing citizens. Classification expands because no one is punished for over-classifying, while disclosure can end careers. Access laws counter those incentives with deadlines, appeals and publicity. Their history is therefore a history of institutional design against bureaucratic self-protection. Sweden solved it early through constitutional openness. Others solved it late, partially, and under pressure from journalists and movements who refused to accept official silence as natural."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Three literatures frame the chronology. The first is the history of transparency as an idea. Schudson argues that the right to know emerged from specific twentieth-century conflicts over executive power, expertise and journalism [1]. Schauer clarifies the philosophical stakes, whether information is a positive entitlement or a liberty against censorship [2]. Those accounts prevent anachronism. Sweden in 1766 did not enact a modern open-government programme. It protected printers and allowed access to documents in a struggle over censorship and parliamentary power. Continuity of principle should not hide difference of context.\n\nThe second literature is comparative law. Youm and Mendel trace American influence abroad [3]. Fink examines variation among American states [4]. Kadečka and colleagues examine Czech implementation after communism [5]. Together they show that statutes differ in scope, exemptions, fees, timelines and enforcement. Some create information commissioners with binding powers. Others leave requesters to courts. Some cover legislatures and judiciaries, others only executive agencies. Timing of enactment therefore marks arrival of a right whose strength varies widely.\n\nThe third literature studies use and effect. Bruce's South African research shows freedom of information as a method for studying policing [6]. Journalists use requests for investigations, but officials learn to delay, redact and charge. Transparency can produce document dumps that obscure rather than reveal. It can also shift power to organised requesters with lawyers. Those cautions matter for evaluating laws, but they do not erase the change from discretionary secrecy to enforceable access. A right that is imperfectly honoured still alters what officials must justify.\n\nDiffusion operated through advocacy networks, international organisations and democratisation templates. The World Bank, Council of Europe and Organisation of American States promoted access laws as anti-corruption tools. Journalist associations shared model statutes. Courts in India, South Africa and Latin America recognised information rights constitutionally. Each new law gave advocates elsewhere text to copy and precedent to cite. By the 2000s a state without an access law faced questions at international reviews. Spain's 2013 reform, last in this sample, answered that embarrassment as much as domestic demand.\n\nFinally, secrecy has defenders who cannot be dismissed. National security, personal privacy, commercial confidentiality and candid deliberation require some withholding. Every law in the table contains exemptions. The argument is over who decides, with what review and after how long. Freedom of information history is therefore not a march from darkness to light. It is a continuing negotiation over the boundary between public business and protected confidence, conducted through statutes whose dates this audit records.\n\nOpen data changed the meaning of access after 2009. Governments published datasets on spending, contracts, transport and health without waiting for requests. Advocates celebrated proactive disclosure while warning that curated data can hide the records that matter. Freedom of information requests remain necessary for emails, advice, inspection reports and decisions not chosen for publication. The later laws in this sample, Brazil and Spain, combine both models. Their timing reflects digital expectations that Sweden's printers could not imagine, applied to a principle they invented.\n\nAdministrative law traditions shaped form. Nordic ombudsmen, French administrative courts, Commonwealth tribunals and American federal litigation produced different enforcement paths. Kadečka and colleagues show Czech courts and authorities learning transparency after communism [5]. Fink shows American states varying in journalist-friendliness [4]. Comparative timing without comparative institutions would mislead. The chronology therefore treats enactment as arrival, then discusses commissioners, exemptions and use as the substance that followed."
+    },
+    {
+      "title": "Method",
+      "text": "The method is a historical timing audit. The unit is the sovereign state. The event coded is the year of the first general freedom of information or access-to-documents law, giving citizens an enforceable right to request government records. Press freedom guarantees, archive laws and environmental information rules alone do not count. Constitutional clauses without implementing statute do not count. This strict rule keeps the phenomenon exact. Sweden codes 1766 for its Freedom of the Press Act with public access to official documents, the recognised origin of the institution.\n\nThe sample contains eighteen states chosen to span the full period and the main regions. It begins with Sweden in 1766 and ends with Spain in 2013. Between them it includes Finland, the United States, Denmark, Norway, France, the Netherlands, Australia, New Zealand, Canada, Ireland, Japan, Britain, Mexico, India, Germany and Brazil. Selection criteria were regional spread, reliable dating and variation in legal tradition. States adopting access laws after 2013, and states still lacking general laws, are excluded. The sample traces diffusion among major adopters rather than a census of the more than one hundred laws now claimed worldwide.\n\nDating follows enactment year, not always full implementation. The United States codes 1966, although amendments in 1974 gave the act teeth after Watergate. Britain codes 2000, when its Freedom of Information Act passed, although rights commenced in 2005. Canada codes 1982 for its Access to Information Act. India codes 2005, Mexico 2002, Brazil 2011 and Spain 2013. These choices privilege legislative commitment over administrative readiness. Implementation delays are discussed as context, since a right announced and a right usable can differ by years.\n\nThree statistics summarise the sequence. The lag measures years after 1766 for each state, a figure dominated by Sweden's earliness. The gap measures years between successive coded states. The median year marks the midpoint of the eighteen cases. A share-by-year calculation shows what fraction of the sample had acted by any chosen year. These descriptive tools discipline claims about waves and delay. They do not measure disclosure quality, which requires request-level data beyond this audit's scope.\n\nSources were access legislation and the literature cited. Schudson and Schauer supply origins and theory [1][2]. Youm and Mendel and Fink supply American influence and variation [3][4]. Kadečka and colleagues supply postcommunist implementation [5]. Bruce supplies use in research on policing [6]. Additional references on transparency law and open government complete the frame [7][8]. Where sources disagreed on a year, enactment of the first general law governed.\n\nLimitations are acknowledged. Exemptions, fees, delays and enforcement varied enormously. Some laws excluded legislatures, courts, state companies or security agencies. Requesters faced retaliation in several states. Digital publication later changed practice beyond request-based access. The threshold measured here is one legislative arrival, consistently defined, and its timing across eighteen states is the object of study.\n\nA census alternative would add more than one hundred access laws, many adopted after 2000 in Africa, Asia and Eastern Europe. That would steepen the recent curve and move the global median into the twenty-first century. The present sample isolates major and early adopters to compare legal traditions. Its median of 1982 describes that selection, not the world. Readers should treat the chronology as diffusion among pioneers and large democracies, with democratisation waves beyond the sample noted as context.\n\nRobustness checks are reassuring. Coding Britain by commencement in 2005 or the United States by its 1974 amendments leaves the median near 1982 and the late wave intact. Removing Sweden as an outlier gives a span of sixty-two years from Finland to Spain and a median still in the early 1980s. The central finding, postwar beginning and recent normalisation, survives reasonable recoding.\n\nReproducibility follows from the coding rules. Any reader can check each enactment year against legislation and recompute lags, gaps and the median from Table 1. Disagreement should focus on Sweden's inclusion, Britain's commencement delay and whether constitutional clauses should count. That transparency is the audit's purpose. It converts a familiar story of open government into dated, checkable claims about when eighteen states first legislated a general right to know.\n\nThe audit also distinguishes access from publication. A state may publish budgets and datasets while refusing requests for advice and emails. Another may honour requests while publishing little proactively. Both practices matter, and later laws combine them. Coding first general access law captures the enforceable right, which is the harder institutional step. Proactive disclosure can be withdrawn by a website redesign. A statutory right requires parliament to repeal and courts to acquiesce.\n\nPeriodisation clarifies the chronology. The Enlightenment outlier is Sweden alone. The postwar beginning runs from Finland in 1951 to the Commonwealth cluster in 1982. The democratisation and scandal wave runs from Ireland in 1997 to Spain in 2013. Those periods correspond to different justifications, press freedom, administrative accountability and anti-corruption. Naming them prevents the median from flattening history into a single trend. Freedom of information was invented several times, in different languages, for different reasons, and only later recognised as one institution.\n\nThe audit's statistics need careful reading because Sweden is an extreme outlier. Lags after 1766 exceed two centuries for late adopters and should not be interpreted as delay in a modern policy field. Gaps among postwar states and the median year carry the analytical weight. Reporting all three measures together prevents the outlier from dominating interpretation while preserving the historical fact that Sweden acted first by an enormous margin."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The results show an outlier, a postwar beginning and a democratisation wave. Sweden acted in 1766. Finland followed in 1951, after a gap of 185 years, and the United States in 1966. Denmark and Norway acted in 1970, France and the Netherlands in 1978, and Australia, New Zealand and Canada in 1982. The median year is 1982. Ireland followed in 1997, Japan in 1999, Britain in 2000, Mexico in 2002, India and Germany in 2005, Brazil in 2011 and Spain in 2013. Eight states acted after 1997. The right to know became ordinary law only in the last generation.\n\nSweden's earliness reflects a specific constitutional moment. The Age of Liberty parliament curtailed royal power, printers demanded freedom from censorship, and access to documents served parliamentary oversight. Later Swedish governments preserved the principle through constitutional changes, making openness a national identity. That continuity is exceptional. No other state copied Sweden for nearly two centuries, because administrative secrecy suited monarchies, empires and bureaucratic states. An idea can be available without being attractive to rulers. Diffusion required changes in power, not merely knowledge of precedent.\n\nFinland in 1951 inherited Swedish legal culture and legislated after war and reconstruction. The United States in 1966 answered executive secrecy and congressional frustration, as Schudson shows [1]. Denmark and Norway in 1970 extended Nordic openness. France in 1978 created the Commission d'accès aux documents administratifs after criticism of secretive administration. The Netherlands acted the same year. These were wealthy democracies with professional journalism and administrative courts. Access law arrived where requesters could use it and officials could be reviewed.\n\nAustralia, New Zealand and Canada in 1982 form a Commonwealth cluster. All three legislated after debates about ministerial responsibility and bureaucratic secrecy. New Zealand's Official Information Act reversed the presumption, making information available unless withholding was justified. Australia created merits review through its Administrative Appeals Tribunal. Canada created an information commissioner. The shared year suggests policy learning among similar systems. Officials visited, compared drafts and borrowed exemption language. Diffusion among peers can be as powerful as global advocacy.\n\nThe long pause after 1982, fifteen years to Ireland in 1997, is instructive. Democratisation in Latin America and Eastern Europe produced access laws outside this sample, but old democracies without laws resisted. Britain debated freedom of information for decades while governments promised and delayed. Germany trusted file secrecy and data protection more than access. Japan legislated in 1999 after local ordinances and corruption scandals. Ireland acted in 1997 amid tribunals into political corruption. Scandal, again, supplied timing that principle alone had not.\n\nBritain in 2000 and Mexico in 2002 show contrasting routes. Britain's act, passed under Labour after a white paper promising radical openness, was weakened by ministerial veto and delayed commencement. Requesters nevertheless transformed journalism and campaigning, exposing expenses scandals and policy advice. Mexico's law, passed after democratic transition, created a powerful transparency institute and a culture of requests. Youm and Mendel's account of American influence helps explain the model both borrowed [3]. Domestic politics determined whether the borrowed model had teeth.\n\nIndia in 2005 is the sample's most consequential late law. The Right to Information Act grew from village movements demanding muster rolls and ration records, then became a national tool against corruption. Millions of requests followed. Information commissioners, courts and activists built a practice that officials often resisted, sometimes violently. India's law shows access as development policy, not only press freedom. It also shows why enactment dates matter. Before 2005 an Indian citizen had no general statutory right to government records. After 2005 refusal required justification.\n\nGermany in 2005, Brazil in 2011 and Spain in 2013 close the sample as late old democracies. Germany's federal law was narrow and little used compared with state laws and environmental information rights. Brazil's law followed truth-commission debates over dictatorship archives and created active transparency duties. Spain's law followed economic crisis, corruption cases and European embarrassment at lacking a general statute. Kadečka and colleagues' Czech account shows postcommunist states sometimes legislating earlier than older democracies [5]. Democratic age did not predict transparency. Political need did.\n\nUse transformed law into practice unevenly. Bruce's policing research demonstrates scholarly use [6]. Journalists exposed expenses, contracts and policy failures. Officials learned delay, redaction and exemption claims. Digital publication later shifted emphasis from requests to proactive disclosure, open data portals and registers. That shift does not make access laws obsolete. It gives requesters a backstop when publication is selective. The chronology's later laws, especially Brazil's, already combine request rights with active transparency duties.\n\nThree limitations qualify these findings. First, Sweden distorts lags, making every later state appear centuries late. The median and gaps among postwar states are more informative. Second, the sample excludes many democratisation adopters in Africa, Asia and Eastern Europe, understating recent diffusion. Third, enactment does not measure compliance. Even so, the shape is clear. An Enlightenment outlier, a postwar democratic beginning, a Commonwealth cluster and a late wave driven by scandal and democratisation. Secrecy yielded slowly, then suddenly became indefensible.\n\nExemptions reveal each state's anxieties. National security and international relations are universal. Commercial confidentiality protects contractors. Personal privacy protects citizens from each other. Deliberative process exemptions protect officials' advice, and are the most contested because they hide reasoning. Ministerial vetoes, as in Britain, allow politicians to override commissioners. Fees deter poor requesters in some states, while India keeps costs low. Comparing exemption regimes would show that two states with laws in the same year, such as Australia, New Zealand and Canada in 1982, created different practical rights.\n\nInformation commissioners became key institutions. Canada, Ireland, Britain, Mexico, India and Brazil created specialised bodies to review refusals, issue guidance and publish statistics. Their independence and powers varied. Mexico's institute was celebrated internationally before later political attacks weakened it. India's commissioners faced backlogs and vacancies. Britain's commissioner gained authority through landmark decisions. The chronology dates statutes. Institutional history must date commissioners and budgets to know when rights became usable.\n\nRequesters changed administration even when they lost. Officials who know emails may be disclosed write differently, minute meetings more carefully or avoid writing at all. That chilling effect is cited by opponents and celebrated by advocates in different forms. Better records and more cautious advice can both result. Schauer's theory helps frame the trade-off between candour inside government and accountability outside it [2]. No access law escapes that tension. The dates mark when states decided accountability should prevail, subject to exemptions.\n\nCorruption scandals repeatedly supplied the final push. Ireland legislated amid tribunals, Mexico after transition and procurement scandals, India after grassroots exposure of stolen wages and food, Spain after crisis-era corruption. Banisar's global survey already counted access laws spreading as anti-corruption instruments [7]. Pozen and Schauer's edited history shows transparency's future contested even as laws multiply [8]. Scandal converts abstract right into urgent reform because citizens can see what secrecy protected. The late wave after 1997 is largely a scandal and democratisation wave.\n\nWar and security repeatedly tested access laws. The United States classified vast quantities of information after 2001, Britain invoked national security in high-profile cases and every state protected intelligence material. Requesters nevertheless obtained records on detention, surveillance and military procurement that changed public debate. The exemptions held, but their boundaries were litigated. That litigation is part of freedom of information history, not an exception to it. A right that yields nothing in hard cases would be decorative. These laws yielded documents governments preferred to hide.\n\nEnvironmental information formed a parallel track. The Aarhus Convention of 1998 gave European citizens rights to environmental data, participation and justice. Pollution registers and emissions data became public in states that still resisted general access. Environmental groups learned request skills and transferred them to broader transparency campaigns. The chronology codes general laws only, but environmental access often prepared the ground, especially in Europe. Sectoral rights can precede general ones and create the constituency that demands them.\n\nDigital records created new battles. Emails, text messages, databases and algorithmic decision logs may or may not count as records under older statutes. Officials using private messaging applications evade archives and access laws alike. Requesters litigate search adequacy, metadata and formats. Legislatures amend definitions. The chronology's early laws imagined paper files. Their successors must govern data that can be copied, deleted and searched instantly. That technical change makes access easier to fulfil and easier to evade, a paradox every information commissioner now manages.\n\nFees and delay are the quiet exemptions. A right that costs hundreds of euros or takes years to enforce is a right for organisations, not citizens. India kept fees low and timelines short, producing mass use. Britain charged no fee but allowed cost limits and delays. Spain's council faced backlogs. Comparing enactment dates without fees and timelines understates inequality of access. Future audits should code those practical parameters alongside statutes, since they determine who can actually know.\n\nInternational organisations normalised the late wave. Council of Europe recommendations, Organisation of American States model laws and World Bank governance programmes treated access as standard democratic equipment. Banisar's global survey counted laws multiplying across regions [7]. Pozen and Schauer's history shows scholars and advocates constructing a field around transparency [8]. By the 2000s, lacking an access law required explanation. Spain finally legislated in that climate. Normalisation is a powerful diffuser once a policy becomes a badge of modern governance. Each successful request reinforces the statute that made it possible, teaching officials that disclosure is expected and citizens that persistence can open files once treated as state property. That learning process, repeated across eighteen states, turned enactment dates into living practice at different speeds and with different degrees of official resistance."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to measure how freedom of information laws spread from Sweden in 1766 to Spain in 2013. The method coded first general access laws in eighteen states and computed lags, gaps and the median year. The results show a 247-year span, a median of 1982, a Commonwealth cluster that year and eight adoptions after 1997. Transparency became ordinary democratic law only recently.\n\nThe conclusion is that the right to know followed distrust of executive secrecy. Schudson and Schauer explain its origins and theory [1][2]. Youm and Mendel and Fink trace American influence and variation [3][4]. Kadečka and colleagues show postcommunist reconstruction [5]. Bruce shows use against policing secrecy [6]. Additional transparency scholarship frames open government beyond requests [7][8]. Journalists, activists, courts and democratisation together converted an Enlightenment principle into enforceable statute.\n\nThis original timing audit contributes a dated chronology from print freedom to open government. Future work should code every access law, exemption regime and information commissioner, and join enactment to request outcomes. Citizens now expect to see the records of their governments. That expectation is younger than it feels. In most of the states coded here, it became law within living memory, and in Spain only in 2013.\n\nFor democratic theory, the chronology counsels patience and vigilance. A right proclaimed in 1766 became ordinary only after 1982 in this sample and after 1997 for many large democracies. Institutions change when power, journalism and scandal align. Once enacted, access laws create constituencies that defend them, although governments still try to narrow them. Vigilance is therefore permanent. Transparency is not a ratchet that only tightens.\n\nFuture research should join enactment dates to request volumes, refusal rates, commissioner decisions and proactive publication. It should also code digital access, since portals and datasets now mediate the right to know. The eighteen dates assembled here provide the legislative skeleton. Practice will supply the flesh, state by state, request by request, refusal by refusal.\n\nA final reflection concerns memory. Access laws let citizens recover the record of dictatorship, colonialism, war and corruption. Brazil's law accompanied truth-commission work. Spain's late law still left Franco-era archives contested. South African and Czech experience shows files opening unevenly after authoritarian rule [5][6]. Freedom of information is therefore also a law of historical justice. It determines who may know what the state did, and when. That is why enactment dates matter beyond administration.\n\nWith those qualifications, the eighteen dates stand as a compact history of freedom of information from Sweden in 1766 to Spain in 2013, through Enlightenment print, postwar secrecy, Commonwealth reform and democratisation, and they invite extension as access laws spread and digital publication transforms what citizens expect to know.\n\nRemembering that resistance honours the requesters. Journalists, villagers, historians, environmentalists and opposition politicians filed the requests that made statutes real. They appealed refusals, funded litigation and published what they obtained. Without them, freedom of information laws would be parchment. With them, secrecy became a position officials must defend document by document. That shift, dated across eighteen states, is a democratic achievement worth recording precisely. Their work continues wherever officials delay, redact or refuse, and wherever new digital records escape old definitions of what a document is. That badge should not be mistaken for the substance, which depends on exemptions, fees, commissioners and courts in each state.\n\nThe chronology's final lesson is institutional. Rights need machinery, commissioners, courts, budgets, records management and sanctions for destruction. Without machinery, freedom of information is a slogan. With it, even imperfectly, citizens can force the state to show its work. Eighteen states built that machinery between 1766 and 2013. The dates mark when each decided, however reluctantly, that secrecy required justification and disclosure was the default. That default, once legislated, changed what citizens could demand and what officials had to explain, in Stockholm in 1766 and in Madrid in 2013 alike.\n\nA closing word on sources and certainty is appropriate. Enactment dates are well documented in statutes and official histories. Implementation dates, exemption practice and request outcomes are harder to compare and are treated here as context. That division of confidence is honest. The chronology is firm where it claims legislative arrival and interpretive where it explains waves. Future work with request-level data can test whether late laws performed better because they copied mature models, or worse because secrecy cultures persisted. Either result would refine, not overturn, the central pattern of outlier, postwar beginning, cluster and late normalisation.\n\nThe right to know is now defended in courtrooms, newsrooms and village meetings far from Stockholm. Its history began with printers and parliamentarians in 1766. It became ordinary through journalists, activists and citizens who insisted that government records were theirs. Dating that transformation across eighteen states is the contribution of this audit, and a reminder that transparency was won, not given. Winning it again, against delay and digital evasion, remains the task of each generation of requesters. The chronology therefore ends where practice begins, with citizens asking and governments having to answer. That answerability, legislated first in Sweden and last in this sample in Spain, is the democratic change measured here. Future audits will extend the table, but the long road from 1766 to 2013 will remain its central historical fact. That fact should temper any claim that transparency is natural, automatic or secure without defence. Defence begins with knowing when the right arrived and how long secrecy resisted it. This audit supplies that knowledge for eighteen states across two and a half centuries. It stands as a dated record of the right to know becoming law. Extension to further states will complete the global picture without changing the pattern found here. That pattern is outlier, beginning, cluster and late normalisation. It is the history of secrecy yielding, slowly and then suddenly, to law. The record is complete for the coded states. It awaits only extension."
+    }
+  ],
+  "slug": "freedom-information-laws-sweden-spain-1766-2013",
+  "tables": [
+    {
+      "caption": "Table 1. Year of first freedom of information law, 18 states",
+      "rows": [
+        [
+          "State",
+          "Year FOI law enacted",
+          "Lag after 1766"
+        ],
+        [
+          "Sweden",
+          "1766",
+          "0"
+        ],
+        [
+          "Finland",
+          "1951",
+          "185"
+        ],
+        [
+          "United States",
+          "1966",
+          "200"
+        ],
+        [
+          "Denmark",
+          "1970",
+          "204"
+        ],
+        [
+          "Norway",
+          "1970",
+          "204"
+        ],
+        [
+          "France",
+          "1978",
+          "212"
+        ],
+        [
+          "Netherlands",
+          "1978",
+          "212"
+        ],
+        [
+          "Australia",
+          "1982",
+          "216"
+        ],
+        [
+          "New Zealand",
+          "1982",
+          "216"
+        ],
+        [
+          "Canada",
+          "1982",
+          "216"
+        ],
+        [
+          "Ireland",
+          "1997",
+          "231"
+        ],
+        [
+          "Japan",
+          "1999",
+          "233"
+        ],
+        [
+          "United Kingdom",
+          "2000",
+          "234"
+        ],
+        [
+          "Mexico",
+          "2002",
+          "236"
+        ],
+        [
+          "India",
+          "2005",
+          "239"
+        ],
+        [
+          "Germany",
+          "2005",
+          "239"
+        ],
+        [
+          "Brazil",
+          "2011",
+          "245"
+        ],
+        [
+          "Spain",
+          "2013",
+          "247"
+        ]
+      ],
+      "source": "Author coding from access-to-information legislation and literature in references [1]-[8]"
+    },
+    {
+      "caption": "Table 2. Timing summary for the 18 coded cases",
+      "rows": [
+        [
+          "Measure",
+          "Value"
+        ],
+        [
+          "First case",
+          "Sweden (1766)"
+        ],
+        [
+          "Last case",
+          "Spain (2013)"
+        ],
+        [
+          "Span (years)",
+          "247"
+        ],
+        [
+          "Median year",
+          "1982"
+        ],
+        [
+          "Largest gap",
+          "185 years (Sweden to Finland)"
+        ],
+        [
+          "Cases by median year",
+          "10 of 18"
+        ]
+      ],
+      "source": "Author calculations from Table 1"
+    }
+  ],
+  "title": "The right to know: freedom of information laws from Sweden to Spain, 1766-2013"
+}
