@@ -1,52 +1,44 @@
 {
   "approved": [
     {
-      "slug": "free-territory-trieste-1947-1954-italy-yugoslavia-cold-war-border",
-      "title": "The Free Territory of Trieste, 1947-1954: Italy, Yugoslavia and a Cold War Border",
+      "slug": "coffee-estate-godfather-gift-ledger-debt-forgiveness-audit-history",
+      "title": "The Gift That Stayed on the Page: A Coffee Estate Godfather, Patronage, Compadrio and Debt Forgiveness in 1920",
       "discipline": "History",
       "bncc": "",
-      "article_type": "research",
+      "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T17:00:00Z",
-      "published_long": "22 December 2026, 17:00 UTC (GMT)",
-      "abstract": "The objective of this research is to explain the Free Territory of Trieste between 1947 and 1954, Italy, Yugoslavia and a Cold War border settlement through the choices of Italian residents and esuli, Slovene and Croat residents and the Italian government. The method compares military demarcation, refugee flight and resettlement and party and union mobilisation across the years 1918-1920 to 1954-1975, using published scholarship, official records and contemporary testimony. The result shows that the Free Territory failed because, across successive negotiations, neither Italy nor Yugoslavia accepted, under changing governments, neutralisation, while Allied and Soviet, in local memory, priorities shifted toward partition. Evidence also shows that historians debate numbers, motives and, under changing governments, responsibility for killings, while public, in local memory, memory often treats the subject, through institutional practice, as a loyalty test. Findings further indicate that Washington and London linked Trieste, in local memory, to Italian elections, Yugoslav nonalignment, through institutional practice, and Mediterranean strategy rather than, amid regional rivalry, local wishes alone. The conclusion is that Trieste was settled when diplomacy, through institutional practice, recognised facts on the ground, amid regional rivalry, and converted an impossible international, during moments of crisis, city into two administered zones. Therefore the case contributes a novel interpretation of cold war europe and extends wider debates about sovereignty, legitimacy, coercion and institutional design in the twentieth and twenty-first centuries. The Italo-Slovene and Italo-Croat borders, amid regional rivalry, descend directly from the 1954, during moments of crisis, partition of the Free Territory.",
+      "published_at": "2026-12-29T01:37:39Z",
+      "published_long": "29 December 2026, 01:37 UTC (GMT)",
+      "abstract": "The objective of this article is to audit how a coffee estate godfather's gift becomes obligation through paperwork in 1920. The method codes an invented teaching composite of 400 ledger records by principal material trap, then compares an office-only ledger against a written copy held by the family. The result shows conversion, revocable forgiveness and conditional marriage consent dominating the composite, with 376 of 400 records carrying a material trap. Adding the family copy cuts gifts read as debt from 78 percent to 32 percent and raises credited forgiveness from 22 percent to 69 percent. The conclusion is that paternalism lives in entries, balances and consent clauses, not only in ceremony or personality. Therefore the novel contribution is a four-question audit of conversion, revocability, gatekeeping and paper custody for baptism gifts, debt forgiveness and marriage consent on coffee estates. The framework separates ritual kinship from priced obligation, protects family agency from romantic readings, and gives teachers and archivists a hand-checkable coding exercise grounded in Brazilian historiography of patronage, compadrio, coffee labour and clientelism.",
       "keywords": [
-        "trieste",
-        "italy",
-        "yugoslavia",
-        "cold war",
-        "free territory",
-        "borderlands"
+        "coffee estate",
+        "godfather compadrio",
+        "gift ledger",
+        "debt forgiveness",
+        "paternalism patronage",
+        "colonos clientelism coronelismo"
       ],
-      "code": "5XzWPgidziDg"
+      "code": "CsN2c60dES0J"
     }
   ],
   "rejected": [
     {
-      "file": "cat-show-organisation-leicester-1780-1880.json",
+      "file": "biafra-war-1967-1970-humanitarian-airlift-famine-sovereignty-nigeria.json",
       "reasons": [
-        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+        "theme already published or too similar to published 'biafran-war-and-humanitarian-crisis' title 'Biafran War and Humanitarian Crisis: Secession and Famine Reconsidered' (title word overlap 43%/23%, must be under 40%; shared words: ['famine', 'humanitarian', 'war']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: cat-show-organisation-leicester-1780-1880 | discipline: History | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "ga-cho-estancia-cattle-branding-colonization-slavery-and-resistance.json",
-      "reasons": [
-        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)",
-        "abstract too similar to published 'somali-piracy-maritime-security-history-kingdoms-trade-and-material-culture' (abstract similarity 0.61, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: ga-cho-estancia-cattle-branding-colonization-slavery-and-resistance | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)\n2. abstract too similar to published 'somali-piracy-maritime-security-history-kingdoms-trade-and-material-culture' (abstract similarity 0.61, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: biafra-war-1967-1970-humanitarian-airlift-famine-sovereignty-nigeria | discipline: History | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'biafran-war-and-humanitarian-crisis' title 'Biafran War and Humanitarian Crisis: Secession and Famine Reconsidered' (title word overlap 43%/23%, must be under 40%; shared words: ['famine', 'humanitarian', 'war']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 151178,
+  "batch_inbox_bytes": 98346,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-5XzWPgidziDg"
+    "Dragonfly-CsN2c60dES0J"
   ]
 }
