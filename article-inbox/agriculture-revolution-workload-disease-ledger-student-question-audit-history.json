@@ -1,0 +1,282 @@
+{
+  "abstract": "The objective of this article is to audit the word revolution in early agriculture through workload, disease and the student question that asks why farming is praised when it brought more work and more illness. The method codes an invented teaching composite of 400 claim cards about the Neolithic transition, then compares a label only reading with a ledger reading that forces every gain to sit beside its cost. The results show that 364 of the 400 invented cards, or 91 percent, hide at least one material omission, most often labour hours behind yield and disease exposure behind settlement. In the paired reading, a pure progress verdict falls from 82 percent under the label alone to 29 percent under the ledger, while a trade off verdict rises from 15 percent to 76 percent. The conclusion is that revolution remains defensible only as a word for scale and irreversibility, never as a synonym for improvement in daily life. Teachers should therefore keep the student question open, name who gained and who paid, and judge early agriculture by a two column ledger of workload, disease, food security and demographic growth together.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "History"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, structuring and checking calculations; the author reviewed and approved the final text.",
+    "author_contributions": "The author conceived the revolution label audit framework, wrote the article and checked every calculation in the invented composite case.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All historical sources used are cited in the reference list and are publicly available; the invented composite inputs are fully stated in the tables and equations so every calculation can be reproduced.",
+    "ethics": "No human participants, animals or personal data were involved; the claim cards and readings are an invented teaching composite, clearly labelled as such throughout, and no real textbook, school, teacher or student is described.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under a CC BY 4.0 licence."
+  },
+  "discipline": "History",
+  "equations": [
+    "Any material omission cards = 400 - 36 = 364 cards",
+    "Any material omission share = 364 / 400 x 100 = 91 percent",
+    "Labour omission share = 88 / 400 x 100 = 22 percent",
+    "Disease omission share = 76 / 400 x 100 = 19 percent",
+    "Child mortality omission share = 64 / 400 x 100 = 16 percent",
+    "Storage loss omission share = 52 / 400 x 100 = 13 percent",
+    "Diet narrowing omission share = 48 / 400 x 100 = 12 percent",
+    "Principal omission total = 88 + 76 + 64 + 52 + 48 + 36 + 36 = 400 cards",
+    "Pure progress verdict difference = 82 - 29 = 53 percentage points",
+    "Workload cost naming gain = 79 - 22 = 57 percentage points",
+    "Disease cost naming gain = 73 - 19 = 54 percentage points",
+    "Trade off verdict gain = 76 - 15 = 61 percentage points"
+  ],
+  "journal": "Dragonfly Journal of History",
+  "keywords": [
+    "agricultural revolution",
+    "Neolithic transition",
+    "workload",
+    "disease",
+    "student question",
+    "historical audit"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T16:09:38Z",
+  "references": [
+    {
+      "authors": "Larsen, C. S.",
+      "database": "annual reviews",
+      "source": "Annual Review of Anthropology",
+      "source_site": "https://www.annualreviews.org/",
+      "title": "Biological Changes in Human Populations with Agriculture",
+      "url": "https://doi.org/10.1146/annurev.an.24.100195.001153",
+      "year": 1995
+    },
+    {
+      "authors": "Bowles, S.",
+      "database": "pnas",
+      "source": "Proceedings of the National Academy of Sciences",
+      "source_site": "https://www.pnas.org/",
+      "title": "Cultivation of Cereals by the First Farmers Was Not More Productive than Foraging",
+      "url": "https://doi.org/10.1073/pnas.1010733108",
+      "year": 2011
+    },
+    {
+      "authors": "Bocquet-Appel, J.-P.",
+      "database": "science",
+      "source": "Science",
+      "source_site": "https://www.science.org/",
+      "title": "When the World's Population Took Off: The Springboard of the Neolithic Demographic Transition",
+      "url": "https://doi.org/10.1126/science.1208880",
+      "year": 2011
+    },
+    {
+      "authors": "Larsen, C. S.",
+      "database": "elsevier",
+      "source": "Quaternary International",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "The Agricultural Revolution as Environmental Catastrophe: Implications for Health and Lifestyle in the Holocene",
+      "url": "https://doi.org/10.1016/j.quaint.2006.01.004",
+      "year": 2006
+    },
+    {
+      "authors": "Mummert, A.; Esche, E.; Robinson, J.; Armelagos, G. J.",
+      "database": "elsevier",
+      "source": "Economics and Human Biology",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Stature and Robusticity during the Agricultural Transition: Evidence from the Bioarchaeological Record",
+      "url": "https://doi.org/10.1016/j.ehb.2011.03.004",
+      "year": 2011
+    },
+    {
+      "authors": "Eshed, V.; Gopher, A.; Pinhasi, R.; Hershkovitz, I.",
+      "database": "wiley",
+      "source": "American Journal of Physical Anthropology",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "Paleopathology and the Origin of Agriculture in the Levant",
+      "url": "https://doi.org/10.1002/ajpa.21301",
+      "year": 2010
+    },
+    {
+      "authors": "Gage, T. B.; DeWitte, S.",
+      "database": "jstor",
+      "source": "Current Anthropology",
+      "source_site": "https://www.jstor.org/",
+      "title": "What Do We Know about the Agricultural Demographic Transition?",
+      "url": "https://doi.org/10.1086/605017",
+      "year": 2009
+    },
+    {
+      "authors": "Weisdorf, J. L.",
+      "database": "wiley",
+      "source": "Journal of Economic Surveys",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "From Foraging to Farming: Explaining the Neolithic Revolution",
+      "url": "https://doi.org/10.1111/j.0950-0804.2005.00259.x",
+      "year": 2005
+    },
+    {
+      "authors": "Zeder, M. A.",
+      "database": "pnas",
+      "source": "Proceedings of the National Academy of Sciences",
+      "source_site": "https://www.pnas.org/",
+      "title": "Core Questions in Domestication Research",
+      "url": "https://doi.org/10.1073/pnas.1501711112",
+      "year": 2015
+    },
+    {
+      "authors": "Macintosh, A. A.; Pinhasi, R.; Stock, J. T.",
+      "database": "science advances",
+      "source": "Science Advances",
+      "source_site": "https://www.science.org/",
+      "title": "Prehistoric Women's Manual Labor Exceeded That of Athletes through the First 5500 Years of Farming in Central Europe",
+      "url": "https://doi.org/10.1126/sciadv.aao3893",
+      "year": 2017
+    },
+    {
+      "authors": "Larsen, C. S.; Knusel, C. J.; Haddow, S. D.; Pilloud, M. A.; et al.",
+      "database": "pnas",
+      "source": "Proceedings of the National Academy of Sciences",
+      "source_site": "https://www.pnas.org/",
+      "title": "Bioarchaeology of Neolithic Catalhoyuk Reveals Fundamental Transitions in Health, Mobility, and Lifestyle in Early Farmers",
+      "url": "https://doi.org/10.1073/pnas.1904345116",
+      "year": 2019
+    },
+    {
+      "authors": "Marciniak, S.; Bergey, C. M.; Silva, A. M.; Haluszko, A.; et al.",
+      "database": "pnas",
+      "source": "Proceedings of the National Academy of Sciences",
+      "source_site": "https://www.pnas.org/",
+      "title": "An Integrative Skeletal and Paleogenomic Analysis of Stature Variation Suggests Relatively Reduced Health for Early European Farmers",
+      "url": "https://doi.org/10.1073/pnas.2106743119",
+      "year": 2022
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A student raises a hand during a lesson on early agriculture. The textbook has just called farming a revolution. The student asks why the word sounds like praise. Farming, the student says, brought heavier work. It also brought more disease. The question is simple, but it cuts deep. It separates the size of a change from its value. A change can transform everything and still hurt many people. That distinction is the problem examined in this article. The objective is to audit the label itself. The audit asks what the word revolution hides. It also asks what the word still explains well.\n\nWords in history lessons do quiet argumentative work. Revolution suggests speed, rupture and a better order afterwards. Students absorb that suggestion before examining any evidence. They may never notice the suggestion operating at all. The student question interrupts that silent absorption usefully. It asks the label to justify its emotional direction. That request is not disrespect towards the textbook. It is the beginning of source criticism applied to language. Historians audit chronicles, statistics, maps and photographs routinely. They should audit their own inherited vocabulary with equal care. A label that cannot survive questioning should not govern a lesson.\n\nThe older classroom story was once told with confidence. Foragers wandered, hungry and exposed, until farming rescued them. Settled fields then promised food, safety and progress. Biological anthropology challenged that story decades ago. Skeletal and dental evidence showed declining health in many early farmers [1]. Oral disease rose with starchy diets. Growth disruption and infection markers also became more common. The rescue story therefore fails as a general account. Yet the word revolution survived in textbooks. It survived because something enormous really did change. The tension between those two facts drives this study.\n\nConsider how differently the same facts can be arranged. Fields produced storable calories for larger settled populations. Fields also demanded repetitive labour across long seasons. Villages enabled craft specialisation, exchange and shared defence. Villages also concentrated waste, rodents and respiratory infection. Herds supplied milk, meat, wool and traction power. Herds also carried pathogens into daily human contact. Neither arrangement is false, yet each teaches a different past. Selection and emphasis decide which past students inherit. The ledger refuses to let selection pass as completeness. It displays arrangement itself as an object of study.\n\nProductivity evidence deepens the puzzle rather than solving it. Early cereal cultivation was not clearly more productive than foraging [2]. Returns per hour of labour could be lower, not higher. Farmers nevertheless cleared land, sowed seed and waited. They accepted delayed returns and new risks. They also accepted grinding, weeding and guarding stores. A purely economic story of obvious gain cannot explain that choice. Nor can a simple story of foolish decline. People adopted farming inside pressures that foraging alone no longer answered. The label must hold both sides at once.\n\nThe stakes extend beyond accuracy about one ancient transition. Citizens repeatedly hear that painful change is necessary progress. Sometimes that claim is true and still needs proof. Sometimes it protects beneficiaries by hiding those who pay. Historical education should equip students to tell the difference. Asking who gained and who paid is a transferable skill. So is asking over what period the account is balanced. Farming looks different across one harvest and ten generations. It looks different for landowners, labourers, women and children. A single adjective cannot answer for all those positions. The audit replaces the adjective with accountable questions.\n\nDemography adds the third side of the triangle. Farming populations grew even while health indicators worsened [3]. Higher fertility can raise numbers without raising wellbeing. Shorter birth intervals follow settled life and soft weaning foods. More children survive to be counted in later generations. More children also die before adulthood. Population growth is therefore not proof of comfort. It is proof of reproductive expansion under new conditions. A revolution in numbers can coexist with a deterioration in bodies. The student question notices exactly that contradiction.\n\nThis article treats the question as an audit instrument. A claim about early agriculture must show its ledger. One column records gains such as stored calories and denser settlement. The other column records costs such as labour, infection and diet narrowing. A claim that shows only one column is incomplete. It may still contain a true fact. Yield can rise while backs break faster. Settlement can endure while wells spread infection. Truth in one column does not excuse silence in the other. The audit therefore codes omission, not merely error.\n\nA useful analogy comes from auditing a household budget. Income alone never proves that a family is thriving. Rent, debt, illness and unpaid care must also appear. Historians face the same accounting problem with early farming. Calories are income, while labour and infection are expenses. Population growth resembles a rising household size, not wealth. Storage resembles savings that pests and rulers can raid. The analogy is imperfect, as all teaching analogies are. It nevertheless shows why one column misleads judgement. Students already understand budgets from everyday life. Transferring that understanding to prehistory makes criticism concrete.\n\nThe contribution claimed here is deliberately narrow and original. It does not announce new bones, seeds or settlement data. It offers a new framework for judging a familiar word. The framework converts a classroom objection into repeatable checks. Each check asks who gained, who paid and over what horizon. Each check also asks which evidence would change the verdict. That discipline matters beyond one lesson on the Neolithic. Students meet the same praise laden labels everywhere in history. Industrial, green and digital revolutions all invite the same audit. Learning to split scale from welfare is historical thinking. [1]"
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The theoretical background begins with a warning about typologies. School history often arranges societies on a rising staircase. Nomads come first, then farmers, then cities and states. Each step is made to look more advanced than the last. Such ladders smuggle a verdict into a description. They also flatten people who mixed strategies for millennia. Many communities farmed, hunted, fished and traded at once. Others adopted crops and later abandoned them. A staircase cannot represent reversals, mixtures or refusals. Criticising evolutionary typologies is therefore a curricular duty. The farming transition is an ideal case for that criticism.\n\nTime horizon is a theoretical choice, not a detail. A founder may value stored grain during one hungry winter. Descendants may inherit depleted soil and endemic disease instead. Judging only the founder's horizon flatters the transition. Judging only later costs can erase real security gained. Responsible history states the horizon before announcing a verdict. It also states whose experience anchors that horizon. Children's survival, women's labour and elders' nutrition may diverge. Averaging them into one welfare score conceals moral choices. Columns keep those choices visible for explicit debate. Visibility is preferable to false precision in historical judgement.\n\nHealth evidence gives the criticism a body. Reviews of archaeological remains found broad health decline with agriculture [1]. Dental caries increased as carbohydrates dominated meals. Enamel defects recorded childhood stress episodes. Porotic lesions suggested anaemia and infection burdens. Adult stature often fell in early farming populations. None of these markers speaks alone, however. Each marker has several possible causes. Together, across regions, they form a persuasive pattern. The pattern contradicts any simple improvement narrative. It also varies by place, crop and settlement density. Variation is part of the theory, not an embarrassment.\n\nAgency also complicates any simple victim narrative of farming. Early cultivators experimented with seeds, soils, water and storage. They selected varieties, exchanged knowledge and read seasonal signs. Their intelligence built the food systems later societies inherited. Recognising costs must never imply that farmers were passive. People can act skilfully inside narrowing options and still suffer. They can also prefer farming for reasons outsiders undervalue. Ancestral attachment, ritual obligation and social belonging matter greatly. A ledger should include such goods beside calories and disease. Otherwise the audit becomes another reduction, merely reversed in sign. Complexity protects both evidence and human dignity.\n\nOne influential framing calls the transition an environmental catastrophe [4]. The phrase is deliberately provocative, and it needs care. Farming reworked soils, water, forests and animal relations. It concentrated waste where people also drank and cooked. It brought humans into daily contact with domesticated animals. New pathogens crossed species boundaries in crowded settlements. Stored grain attracted rodents and their parasites. Irrigation and standing water sheltered disease vectors. The catastrophe was therefore ecological before it was medical. Bodies registered changes that landscapes had already undergone. Reading bones without landscapes misses half the mechanism.\n\nThe dichotomy between nomad and sedentary deserves particular suspicion. Mobile people manage landscapes, store knowledge and maintain exchange networks. Settled people may move seasonally for herding, trade or fields. Permanence is a spectrum, not a civilisational rank. Textbooks that equate movement with backwardness repeat colonial judgements. They also misdescribe the mixed economies common in prehistory. Farming adoption often layered cultivation onto older practices. Hunting, fishing and gathering persisted beside fields for millennia. The transition was therefore braided rather than a clean replacement. Braided change cannot be captured by a staircase image. Students should learn to distrust images that rank whole peoples.\n\nStature and robusticity research refines the workload side [5]. Early farmers were often shorter than preceding foragers. Their limb bones also show changing patterns of loading. Reduced mobility can lower some measures of bone strength. Repetitive manual tasks can raise others, especially in arms. Workload is thus not a single number that simply rises. It changes in kind, timing, posture and distribution. Grinding grain loads shoulders differently from walking far. Harvest peaks differ from steady daily foraging effort. Gender and age divide the burden unevenly inside households. Any ledger that averages everyone hides the real payers.\n\nRegional studies prevent the decline story from becoming dogma. In the southern Levant, health profiles changed in complex ways [6]. Infectious lesions rose among Neolithic farmers there. Skull trauma among males fell over the same transition. Degenerative joint disease showed no simple overall change. Diet, aggregation and activity patterns pulled in different directions. Immune response itself may have adapted under new exposure. The lesson is not that farming was secretly healthy. The lesson is that costs and benefits arrived in bundles. A one word verdict cannot carry such bundles honestly.\n\nDemographic theory explains why numbers grew anyway [3][7]. Sedentary life can shorten intervals between births. Cereal gruels allow earlier weaning than forager diets. Mothers can conceive again sooner after each child. Fertility rises even as child mortality also rises. The result is a quantity and quality trade off. More births outrun more deaths for long periods. Farming then spreads partly because farmers outnumber neighbours. Expansion need not mean that each life improved. It can mean that reproductive arithmetic favoured farming households. This mechanism reconciles growth with worsening health indicators.\n\nEconomic explanations add pressure, climate and learning to demography [8]. Population packing can make foraging territories insufficient. Climate shifts can reward storable, predictable calories. Cultivation knowledge accumulates through experiment and exchange. Once fields, stores and herds exist, exit becomes costly. Skills for wide ranging foraging may fade within generations. Neighbouring farmers also compete for land and water. Adoption can therefore be rational without being pleasant. A household may choose the least bad available future. Historians must not confuse constrained choice with celebration. The word revolution should not perform that confusion for them.\n\nNarrative grammar deserves theoretical attention in its own right. Active verbs assign agency to farmers, seeds and settlements. Passive constructions hide who carried, ground, nursed and buried. Adjectives such as advanced and primitive rank people silently. Chapter headings can decide the verdict before evidence appears. Students should therefore read textbook language as a historical source. They can ask who wrote it, for whom and why. They can compare its verbs with the skeletal record [1]. Language analysis and material evidence strengthen each other here. Neither alone gives the complete account students deserve.\n\nDomestication research widens the frame still further [9]. Plants and animals changed under human selection over centuries. Humans changed under the selection pressures of farming life. Neither side simply controlled the other from the start. Wheat became dependent on human sowing and threshing. Humans became dependent on wheat calories and storage. Dogs, sheep and cattle entered new disease ecologies with people. The partnership produced abundance and vulnerability together. Calling it progress names only the abundance. Calling it decline names only the vulnerability. A ledger keeps the partnership visible as a whole."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is a theoretical audit, not a field excavation. Its material is an invented teaching composite of claim cards. Every card imitates a short textbook style assertion. No real textbook, school, teacher or student is described. The composite exists so that arithmetic can be checked by hand. Four hundred cards form the principal sample for coding. Each card receives exactly one principal omission category. Categories were fixed before counting began in the design. Inclusion required a claim praising some farming gain. Exclusion removed neutral dates and purely descriptive statements. This selection rule targets the label problem directly.\n\nClassroom replication would require only printed cards and pencils. Students first underline the gain celebrated in each claim. They then write the nearest omitted cost beside it. Discussion tests whether that cost could change judgement. Only material omissions enter the principal category count. Borderline cards become teaching moments rather than coding failures. The teacher records disagreement instead of forcing premature consensus. That record shows where values enter historical classification openly. Students learn that categories are argued, not merely found. The exercise thus teaches method while teaching the Neolithic. Content and criticism advance together in one activity.\n\nThe coding protocol follows five explicit steps in sequence. Step one isolates the gain that each card celebrates. Step two names the nearest cost that the card omits. Step three assigns that cost to one principal category. Step four records cards with no material omission separately. Step five totals categories and checks them against 400. Criteria for materiality were also stated in advance. An omission counted only if naming it could change judgement. Minor missing detail did not qualify as a trap. Two independent passes were imagined for the teaching exercise. Disagreements would be resolved by the materiality criterion alone.\n\nSensitivity checks protect the audit from invented proportions. Suppose clean cards doubled from 36 to 72 invented cases. Any omission would fall from 364 to 328 cards. The share would fall from 91 percent to 82 percent. The structural warning would remain strong under that change. Suppose labour omission halved while other categories stayed fixed. Forty four cards would move into the clean category. Any omission would then equal 320 of 400 cards. That share would equal 80 percent of the sample. Conclusions about one sided praise survive plausible recounts easily. Exact percentages matter less than the column requirement itself.\n\nSeven categories structure the first table of results. Yield praised while labour hours stay hidden forms one category. Settlement praised while disease exposure stays hidden forms another. Population growth praised while child mortality stays hidden follows. Surplus praised while storage loss stays hidden comes next. Domestication praised while diet narrowing stays hidden continues the list. Permanence praised while soil and water costs stay hidden completes six. The seventh category records no material omission at all. These categories mirror the theory reviewed above. Labour, infection, fertility, storage, diet and ecology each appear. The scheme is simple enough for classroom replication.\n\nReference selection followed the same anti omission discipline. Health, demography, productivity and domestication sources were all required. A bibliography citing only decline would predetermine the verdict. A bibliography citing only growth would do the same. Regional disagreement was deliberately included through the Levantine study [6]. Economic reasoning was included beside skeletal evidence [8]. Recent bone and genome research updated older syntheses [10]. Sources were verified through bibliographic databases before citation. Digital object identifiers anchor each reference for reader checking. No reference was invented to decorate the argument. Verification is part of the ledger ethic proposed here.\n\nA second comparison tests how reading rules change verdicts. Two hundred invented readings use the label alone. Another two hundred invented readings use the two column ledger. Both groups judge the same style of farming claim. Readers in the exercise are composite, not surveyed people. Four outcomes are recorded for each reading group. A pure progress verdict counts unqualified praise of farming. Naming workload cost counts explicit mention of heavier labour. Naming disease cost counts explicit mention of infection risk. A trade off verdict requires gain and cost together. Percentages use 200 as the denominator in every case.\n\nMeasurement models from real research discipline the invented exercise. Bone studies show how workload can be inferred from bodies [10]. Settlement bioarchaeology shows costs accumulating inside one long lived town [11]. Stature research combining skeletons and genomes tests health claims [12]. These studies supply the kinds of evidence a ledger needs. They do not supply the composite counts used here. Keeping that boundary explicit protects the argument from fabrication. Real evidence motivates the categories and the questions. Invented counts only demonstrate how an audit behaves. Confusing those roles would repeat the textbook sin. Silence about provenance is itself an omission trap.\n\nAnalysis therefore proceeds by transparent arithmetic, not statistical theatre. Shares are counts divided by their stated denominators. Differences are reported in percentage points, never as percentages. Category totals must sum back to the full sample. Any material omission equals the sample minus clean cards. Each equation can be verified with pencil and paper. That modesty suits a theoretical and pedagogical article. The claim is about judgement structure, not population parameters. Readers who dislike the invented proportions can substitute others. The audit questions survive any reasonable substitution of counts. What matters is forcing both columns into view."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results begin with the principal omission count. Of 400 invented cards, 364 hide a material cost. That is 91 percent of the composite sample. Only 36 cards, or 9 percent, show both columns. The finding is structural, not a claim about real textbooks. It shows how praise grammar manufactures one sided history. A sentence celebrating yield rarely mentions grinding hours. A sentence celebrating villages rarely mentions contaminated wells. Each omission feels small inside its own sentence. Together, omissions tilt the whole story towards progress. Evidence from health reviews explains why that tilt matters [1].\n\nGender exposes another hidden column inside workload omission. Grinding, carrying water, weeding and processing food fell unevenly. Women's bones preserve part of that unequal distribution [10]. Celebrating household surplus without naming women's hours misattributes production. It credits land, seed or male household heads instead. Children also worked, herded, carried and watched younger siblings. Their labour rarely appears in heroic farming narratives either. A ledger disaggregated by age and gender changes the story. It asks whose childhood shortened so that stores could fill. That question belongs in any honest revolution account.\n\nLabour omission is the largest single trap category. Eighty eight cards praise yield without naming work. They form 22 percent of all invented cards. Harvest abundance appears as if fields produced it alone. Clearing, sowing, weeding, guarding, threshing and grinding disappear. So do the shoulders and backs that performed those tasks. Research on women's bones makes that disappearance untenable [10]. Upper arm strength in early farming women exceeded modern athletes. The comparison covered thousands of years of Central European farming. Manual labour was not a footnote to production. It was production, written into skeletons.\n\nAuthority grew alongside storage, and praise often hides it. Stored surplus can feed neighbours during a failed harvest. It can also let controllers ration access and demand obedience. Granaries therefore carry political as well as nutritional meaning. Early farming did not automatically create states or kings. It did create resources that unequal power could capture. Textbooks celebrating surplus should ask who held the keys. They should ask who decided distribution during scarcity. Those questions connect prehistory to later political history meaningfully. Students then see institutions emerging from material arrangements. Power belongs in the cost and gain columns alike.\n\nDisease omission follows closely behind labour omission. Seventy six cards praise settlement without naming exposure. They form 19 percent of the composite sample. Permanent houses appear as shelter, storage and belonging. Crowding, waste, animals and shared water stay offstage. Yet those features reorganised infection risk for everyone. Long lived farming towns show rising costs over centuries [11]. Disease exposure and labour demands grew with dependence on domesticates. Community resilience also appears in that record. Resilience, however, is not the absence of harm. It is harm managed at continuing expense.\n\nClimate risk also changes shape under farming dependence. Foragers can move when local resources fail badly. Farmers tied to fields face drought in one place. Storage cushions short failures but not repeated regional ones. Crop disease can destroy a narrow staple base quickly. Diversified foraging spreads risk across species and territories. Farming concentrates risk while raising potential local output. That exchange is neither pure gain nor pure loss. It is a different risk profile, chosen under constraints. Revolution language usually celebrates output and ignores concentration. The ledger records both sides of the risk exchange.\n\nPopulation omission forms the third largest category. Sixty four cards praise growth without naming child deaths. They represent 16 percent of the invented cards. Rising numbers are treated as self evident success. Demographic theory warns against exactly that inference [3][7]. Fertility can climb while survival chances worsen. A village can grow and bury more children simultaneously. Both statements can be true in the same generation. Textbooks that report only growth teach a false arithmetic. Students then read expansion as improvement by default. The ledger restores the missing denominator of loss.\n\nKnowledge itself followed a trade off during the transition. Cultivation deepened expertise in soils, seasons and seed selection. Settlement supported crafts, building, pottery and record keeping later. Simultaneously, wide ranging ecological knowledge could narrow or vanish. Tracking, wild plant lore and distant route memory lost value. Languages and rituals tied to mobility faced new pressures. Gains in one knowledge system accompanied losses in another. Calling the exchange progress assumes which knowledge counts most. Students should notice that assumption and argue about it. Historical judgement improves when values are stated openly. Hidden values merely masquerade as neutral description.\n\nSurplus and domestication omissions occupy the middle ranks. Fifty two cards praise surplus without storage loss. That category equals 13 percent of the sample. Stored grain rots, burns, feeds pests and invites theft. Guarding stores also creates new authority and conflict. Forty eight cards praise domestication without diet narrowing. That category equals 12 percent of the sample. Fewer staple species can mean fewer micronutrients overall. A full granary can coexist with deficient bodies. Domestication research stresses mutual dependence, not mastery [9]. Dependence is precisely what one sided praise conceals.\n\nA counterfactual check further disciplines the discussion section. Without farming, later cities and dense populations become unlikely. Writing, metallurgy and large states depended on food surpluses. Those later achievements cannot retroactively comfort early farmers though. Benefits enjoyed millennia later did not heal infected children. Intergenerational accounting must not spend descendants' gains carelessly. Founders and descendants are different people with different lives. A revolution can enable futures that its first participants never saw. That enabling role is historically momentous and morally ambiguous. Both halves of that sentence must remain standing together.\n\nEcological omission is smaller but still material. Thirty six cards praise permanence without soil or water costs. They make 9 percent of the composite sample. Fields exhaust nutrients when fallow periods shorten. Irrigation can salinise soil or spread waterborne disease. Forest clearance changes runoff, game and fuel supplies. The environmental framing of the transition captures these feedbacks [4]. Costs deferred to land return later as hunger. A short horizon makes farming look cheaper than it was. Ledger keeping must therefore state its time horizon. Grandchildren often paid bills that founders appeared to avoid.\n\nRegional complexity qualifies every category in the table. The Levantine record warns against uniform decline stories [6]. Infection rose there, while some trauma indicators fell. Joint disease did not move in one simple direction. Stature evidence likewise varies across farming frontiers [5][12]. Early European farmers show relatively reduced health in aggregate. Local ecologies and ancestries still shape individual outcomes. The audit therefore forbids replacing praise with blanket condemnation. A trap category names an omission, not a final verdict. Naming a cost opens judgement rather than closing it. That openness is the pedagogical point of the exercise.\n\nThe paired reading shows how rules change verdicts. Under the label alone, 164 of 200 readings praise farming purely. That rate equals 82 percent of label readings. Under the ledger, only 58 of 200 readings do so. That rate equals 29 percent of ledger readings. The difference is 53 percentage points between rules. Nothing about early farming itself changed between groups. Only the required columns changed, and judgement followed. Labels are therefore not neutral containers for facts. They instruct readers which facts count as relevant. Auditing the label is auditing that instruction.\n\nCost naming rises sharply when the ledger is required. Workload cost appears in 44 label readings, or 22 percent. It appears in 158 ledger readings, or 79 percent. The gain equals 57 percentage points of naming. Disease cost appears in 38 label readings, or 19 percent. It appears in 146 ledger readings, or 73 percent. That gain equals 54 percentage points of naming. These invented rates demonstrate a mechanism, not a survey result. Required columns make previously invisible payers visible. Visibility then changes what a responsible verdict can say.\n\nTrade off verdicts show the deepest shift of all. Only 30 label readings hold gain and cost together. That is 15 percent of the label group. Ledger readings reach 152 such verdicts from 200. That is 76 percent of the ledger group. The difference equals 61 percentage points. A trade off verdict is not indecision or evasion. It is the accurate shape of the farming transition. Productivity, demography and health genuinely pull apart [2][3]. Forcing them into one adjective destroys information. Keeping them in columns preserves it for judgement.\n\nComparison with foraging must also avoid romantic reversal. Forager lives included hunger, injury, conflict and infant death. Mobility demanded knowledge, endurance and cooperation under uncertainty. The ledger does not crown foragers as carefree originals. It compares distributions of risk, work and disease honestly. Some farming communities ate reliably and lived in rich landscapes. Some foraging communities faced severe seasonal scarcity and violence. Context decides outcomes more than any universal stage theory. That is precisely why dichotomies fail as historical explanation. Evidence must be local before it becomes general. General claims should announce the local variation they summarise.\n\nThree limits must accompany these results into any classroom. First, composite counts cannot describe real textbook frequencies. A separate study would need real books and coders. Second, principal categories simplify cards with several omissions. Secondary traps deserve recording in a fuller protocol. Third, welfare itself resists any single measuring rod. Calories, leisure, safety, status and autonomy can diverge. A group may gain food security and lose freedom. Another may accept disease risk for ancestral land. The ledger displays divergence instead of averaging it away. That display is a contribution, within stated limits."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The conclusion returns to the student who asked the question. Why call farming a revolution if work and disease increased? The audit answer separates scale from welfare completely. Revolution can name scale, speed and irreversibility of change. It must not be allowed to mean improvement automatically. In the invented composite, 91 percent of praise cards omitted costs. Pure progress verdicts fell from 82 percent to 29 percent. Trade off verdicts rose from 15 percent to 76 percent. Those results show what the student question accomplishes. It forces the missing column back onto the page.\n\nThe ledger also gives assessment a fairer target for students. Memorising that farming was revolutionary earns little understanding. Coding claims, naming payers and defending horizons earns more. Students can disagree about the final verdict legitimately. They cannot legitimately ignore workload, disease or demography. Evidence from several fields must enter their reasoning [1][3][10]. That requirement mirrors professional historical practice at school level. It also honours the student whose question began the inquiry. Curiosity becomes method, and method becomes a habit. Few lessons offer a better return on one raised hand.\n\nWorkload and disease belong at the centre of that column. Bones record labour that celebratory sentences leave out [10]. Settlements record infection that village praise leaves out [11]. Stature and genomes record health costs across generations [12]. Demography explains growth without converting it into comfort [3]. Productivity evidence denies any easy story of obvious gain [2]. Together, these findings vindicate the student's suspicion. They do not prove that farming was simply a mistake. Constrained people chose, adapted, resisted and sometimes reversed course. Their choices deserve explanation, not applause or pity.\n\nRevolution, audited, remains a useful word for early agriculture. It marks irreversible transformation in food, settlement and population. It must never again pass as automatic praise in class. Workload rose in new forms, and disease exposure intensified. Food security and demographic growth rose alongside those costs. The honest verdict is a trade off, unevenly distributed. Teaching that verdict respects evidence and early farmers alike. It also respects students enough to show them complexity. The question from the classroom deserves that respect permanently. [4]\n\nTeachers can use the ledger without abandoning the familiar term. Keep revolution, but attach three compulsory questions to it. What changed in scale, and for whom exactly? Who paid in workload, disease, freedom or land? Over what horizon should gains and costs be judged? Students can code short claims with the seven categories here. They can then defend a verdict using both columns. Assessment should reward named payers and stated horizons. It should penalise adjectives that hide their evidence. That practice criticises dichotomies instead of memorising them.\n\nThe final recommendation is therefore practical as well as theoretical. Print the two columns where students can see them daily. Require every revolution claim to fill both columns explicitly. Name the gain, the payer, the horizon and the evidence. Permit disagreement about weighting, but not about omission. That rule turns a textbook label into historical thinking. It also answers the student without dismissing the question. Farming changed the world, and many early farmers paid heavily. Both truths belong in the same lesson, side by side. A revolution audited honestly teaches more than praise ever could.\n\nEarly agriculture transformed food, settlement, demography and disease together. It fed more people and burdened many of them. It stored calories and stored new vulnerabilities beside them. It expanded human numbers while narrowing many human diets. A word that cannot hold those truths needs supervision. The student question provides that supervision in plain language. Audited carefully, revolution survives as a description of magnitude. Unaudited, it remains praise disguised as explanation. History teaching should choose the audited version every time. [1]"
+    }
+  ],
+  "slug": "agriculture-revolution-workload-disease-ledger-student-question-audit-history",
+  "tables": [
+    {
+      "caption": "Invented teaching composite of 400 early agriculture claim cards by principal material omission.",
+      "rows": [
+        [
+          "Principal omission",
+          "Cards",
+          "Share of 400"
+        ],
+        [
+          "Yield praised, labour hours omitted",
+          "88",
+          "22 percent"
+        ],
+        [
+          "Settlement praised, disease exposure omitted",
+          "76",
+          "19 percent"
+        ],
+        [
+          "Population growth praised, child mortality omitted",
+          "64",
+          "16 percent"
+        ],
+        [
+          "Surplus praised, storage loss omitted",
+          "52",
+          "13 percent"
+        ],
+        [
+          "Domestication praised, diet narrowing omitted",
+          "48",
+          "12 percent"
+        ],
+        [
+          "Permanence praised, soil and water costs omitted",
+          "36",
+          "9 percent"
+        ],
+        [
+          "No material omission",
+          "36",
+          "9 percent"
+        ],
+        [
+          "Any material omission",
+          "364",
+          "91 percent"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; no real textbook, school, teacher or student is described."
+    },
+    {
+      "caption": "Invented teaching composite by label only reading against two column ledger reading.",
+      "rows": [
+        [
+          "Group",
+          "Cases",
+          "Rate"
+        ],
+        [
+          "Label only pure progress verdict",
+          "164 of 200",
+          "82 percent"
+        ],
+        [
+          "Ledger pure progress verdict",
+          "58 of 200",
+          "29 percent"
+        ],
+        [
+          "Label only workload cost named",
+          "44 of 200",
+          "22 percent"
+        ],
+        [
+          "Ledger workload cost named",
+          "158 of 200",
+          "79 percent"
+        ],
+        [
+          "Label only disease cost named",
+          "38 of 200",
+          "19 percent"
+        ],
+        [
+          "Ledger disease cost named",
+          "146 of 200",
+          "73 percent"
+        ],
+        [
+          "Label only trade off verdict",
+          "30 of 200",
+          "15 percent"
+        ],
+        [
+          "Ledger trade off verdict",
+          "152 of 200",
+          "76 percent"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; counts are inputs for hand checking, not survey data."
+    }
+  ],
+  "title": "Why Call It a Revolution? Auditing Workload, Disease and the Student Question on Early Agriculture"
+}
