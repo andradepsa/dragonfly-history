@@ -1,0 +1,264 @@
+{
+  "abstract": "Objective: This study measures how comprehensive smoke-free workplace laws spread from Ireland in 2004 to Austria in 2019, and asks why a reform predicted to fail in pubs became normal within a decade. Method: The analysis codes the year enclosed workplaces, including bars and restaurants, became smoke-free in 16 states, computes lags, gaps and the median year, and reads the sequence against the Framework Convention on Tobacco Control and hospitality lobbying. Results: The span is only 15 years and the median year is 2008. Ten of the sixteen states acted by 2008, within four years of Ireland, while Austria waited until 2019 after repealing an earlier ban. The largest gap is five years, between Brazil and Russia in 2014 and Austria in 2019. Conclusion: The evidence shows demonstration effects at unusual speed. Ireland proved that a total workplace ban was enforceable and popular, removing the main argument for delay elsewhere. This original timing audit contributes a chronology showing that health evidence mattered most after one state had absorbed the political risk of going first.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Public health history",
+    "Political history",
+    "Tobacco control"
+  ],
+  "declarations": {
+    "author_contributions": "The author designed the audit, coded the cases, computed the statistics and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All coded states, years and lags are reported in Table 1; no external dataset was used.",
+    "ethics": "No human participants were involved; the study is a historical audit of published smoke-free legislation.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "History",
+  "equations": [
+    "\\mathrm{lag}_i=\\mathrm{smoke\\!-\\!free\\ year}_i-2004",
+    "\\mathrm{gap}_i=\\mathrm{year}_{i+1}-\\mathrm{year}_i",
+    "\\mathrm{share\\ by\\ year}\\ Y=\\frac{\\#\\{i:\\mathrm{year}_i\\le Y\\}}{16}"
+  ],
+  "keywords": [
+    "smoke-free law",
+    "secondhand smoke",
+    "tobacco control",
+    "workplace health",
+    "Ireland"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T01:20:00Z",
+  "references": [
+    {
+      "authors": "Howell, Fenton",
+      "database": "crossref",
+      "doi": "10.1136/bmj.328.7444.847",
+      "source": "BMJ",
+      "title": "Ireland's workplaces, going smoke free",
+      "url": "https://doi.org/10.1136/bmj.328.7444.847",
+      "year": 2004
+    },
+    {
+      "authors": "Fong, Geoffrey T.; Hyland, Andrew; Borland, Ron; Hammond, David; Hastings, Gerard",
+      "database": "crossref",
+      "doi": "10.1136/tc.2005.013649",
+      "source": "Tobacco Control",
+      "title": "Reductions in tobacco smoke pollution and increases in support for smoke-free public places following the implementation of comprehensive smoke-free workplace legislation in the Republic of Ireland: findings from the ITC Ireland/UK Survey",
+      "url": "https://doi.org/10.1136/tc.2005.013649",
+      "year": 2006
+    },
+    {
+      "authors": "Frazer, Kate; McHugh, Jack; Callinan, Joanne E.; Kelleher, Cecily",
+      "database": "wiley",
+      "doi": "10.1002/14651858.cd011856.pub2",
+      "source": "Cochrane Database of Systematic Reviews",
+      "title": "Impact of institutional smoking bans on reducing harms and secondhand smoke exposure",
+      "url": "https://doi.org/10.1002/14651858.cd011856.pub2",
+      "year": 2016
+    },
+    {
+      "authors": "Been, Jasper V.; Nurmatov, Ulugbek B.; Cox, Bianca; Nawrot, Tim S.; van Schayck, Constant P.",
+      "database": "elsevier",
+      "doi": "10.1016/s0140-6736(14)60082-9",
+      "source": "The Lancet",
+      "title": "Effect of smoke-free legislation on perinatal and child health: a systematic review and meta-analysis",
+      "url": "https://doi.org/10.1016/s0140-6736(14)60082-9",
+      "year": 2014
+    },
+    {
+      "authors": "Cornelsen, Laura; McGowan, Yvonne; Currie-Murphy, Laura M.; Normand, Charles",
+      "database": "wiley",
+      "doi": "10.1111/add.12486",
+      "source": "Addiction",
+      "title": "Systematic review and meta-analysis of the economic impact of smoking bans in restaurants and bars",
+      "url": "https://doi.org/10.1111/add.12486",
+      "year": 2014
+    },
+    {
+      "authors": "Joossens, Luk; Raw, Martin",
+      "database": "crossref",
+      "doi": "10.1136/tc.2005.015347",
+      "source": "Tobacco Control",
+      "title": "The Tobacco Control Scale: a new scale to measure country activity",
+      "url": "https://doi.org/10.1136/tc.2005.015347",
+      "year": 2006
+    },
+    {
+      "authors": "Hoffman, Steven J.; Tan, Charlie",
+      "database": "springer",
+      "doi": "10.1186/s12889-015-2041-6",
+      "source": "BMC Public Health",
+      "title": "Overview of systematic reviews on the health-related effects of government tobacco control policies",
+      "url": "https://doi.org/10.1186/s12889-015-2041-6",
+      "year": 2015
+    },
+    {
+      "authors": "Schiavone, Sara; Anderson, Carrie; Mons, Ute; Winkler, Volker",
+      "database": "elsevier",
+      "doi": "10.1016/j.ypmed.2021.106868",
+      "source": "Preventive Medicine",
+      "title": "Prevalence of second-hand tobacco smoke in relation to smoke-free legislation in the European Union",
+      "url": "https://doi.org/10.1016/j.ypmed.2021.106868",
+      "year": 2022
+    },
+    {
+      "authors": "Heydari, Gholamreza",
+      "database": "crossref",
+      "doi": "10.18332/tpc/128457",
+      "source": "Tobacco Prevention & Cessation",
+      "title": "Quantitative analysis of WHO report on the global tobacco epidemic 2019: Which region is better on MPOWER implementation?",
+      "url": "https://doi.org/10.18332/tpc/128457",
+      "year": 2020
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "On 29 March 2004 Ireland became the first country to ban smoking in all enclosed workplaces, including bars and restaurants. Publicans had predicted ruin, smokers had predicted defiance, and commentators had treated the Irish pub as the hardest possible test. Within months, compliance was high and the predicted collapse in trade had not occurred. Fenton Howell's contemporary account in the BMJ called the move ground-breaking and a beacon for other jurisdictions [1]. The question of this study is how quickly that beacon was followed, and which states still held back.\n\nBy November 2019 Austria finally implemented a comprehensive ban covering bars and restaurants, after legislating, delaying and repealing an earlier version. Between Ireland and Austria lie only 15 years, a short span for a reform that rearranged daily life in workplaces, cafes and pubs. The speed is the puzzle. Tobacco had been known to kill for decades, and secondhand smoke had been classified as a carcinogen years before 2004. Evidence alone does not explain why the comprehensive workplace ban arrived when it did, nor why it then spread so fast.\n\nBefore Ireland, smoke-free policy was usually partial. Offices, hospitals, schools, aircraft and public transport restricted smoking, while bars and restaurants were treated as special places where smoking was part of the product. California had banned smoking in bars in 1998, and several American cities had comprehensive ordinances. National governments, however, hesitated to include hospitality, fearing lobbying from tobacco companies, publicans and smokers' rights groups. The Irish decision broke that hesitation by framing bar workers as workers entitled to the same protection as office staff [1][2].\n\nThat framing mattered. A ban justified by protecting customers could be answered with choice: non-smokers could go elsewhere. A ban justified by protecting employees was harder to answer, because a bartender could not easily choose clean air without choosing another job. Ireland's health minister and the Office of Tobacco Control built the case on occupational health, supported by evidence on secondhand smoke. The law's success then converted an abstract right into a visible practice: people stepped outside, pubs remained open, and air inside cleared within days.\n\nNorway followed in June 2004 and New Zealand in December 2004. Italy, a country where smoking in cafes had seemed culturally embedded, implemented its ban in January 2005. Sweden followed in 2005, and Uruguay in 2006 became the first Latin American state with comprehensive smoke-free public places. Each adoption weakened the cultural-exception argument for the next country. If Ireland could do it in pubs, Italy in cafes and Uruguay ahead of its richer neighbours, delay elsewhere required a specific political explanation rather than a general claim about national character.\n\nThe Framework Convention on Tobacco Control supplied international backing. Adopted in 2003 and in force from 2005, its Article 8 required protection from exposure to tobacco smoke in indoor workplaces, public transport and indoor public places. Guidelines later clarified that ventilation and smoking rooms did not protect health. The convention did not impose a date, and enforcement varied, but it gave health ministries a treaty argument against hospitality lobbying. Timing after 2004 therefore reflects both demonstration from Ireland and a new international norm that made partial measures look inadequate.\n\nBritain illustrates the staged route inside one state. Scotland implemented its ban in March 2006, Wales and Northern Ireland in April 2007, and England in July 2007. This study codes the United Kingdom to 2007, when the last part completed the change. Devolution allowed Scotland to move first and absorb the argument about pub trade, after which English resistance weakened. Similar staging occurred in Germany, where states legislated at different speeds, and in Spain, where a partial law in 2006 was replaced by a comprehensive ban in 2011.\n\nFrance completed its ban in bars and restaurants in January 2008, after workplaces and public places had moved in 2007. The Netherlands extended its workplace ban to hospitality in July 2008. India introduced national smoke-free rules in 2008, although enforcement and smoking-room exceptions complicate comparison. Turkey extended its ban to enclosed public places including hospitality in 2009. By the end of the decade, the comprehensive ban had become the expected policy in much of Europe and in several large states beyond it. The median year in this sample, 2008, captures that tipping point.\n\nLater adopters show the remaining obstacles. Spain needed a second law in 2011 to remove exceptions that had made the 2006 law confusing and weakly enforced. Bulgaria implemented a comprehensive ban in 2012. Russia and Brazil both completed national bans in 2014, Russia through a phased federal law and Brazil through regulation of a 2011 law. Austria, by contrast, legislated a total ban in 2015, repealed it in 2018 under a new coalition, and reinstated it in 2019. Lobbying and party politics could still delay, but no longer prevent, the reform.\n\nHealth evidence accumulated alongside adoption. Studies of bar workers showed rapid improvements in respiratory symptoms and lung function after bans. Systematic reviews linked smoke-free legislation to reductions in hospital admissions for heart attacks and to improved perinatal and child health [3][4]. Those findings strengthened later adopters' cases, but they followed Ireland rather than preceding it. The sequence is important for policy history: the first mover acted on secondhand-smoke evidence and occupational principle, and the fuller health dividend became visible only after enough states had acted to study.\n\nEconomic fears also receded with evidence. Reviews of restaurant and bar revenues found no consistent negative impact from smoking bans, once general economic trends were taken into account [5]. That finding removed the hospitality industry's strongest argument, although individual venues near borders or dependent on smoking customers could still lose trade. Public support typically rose after implementation, including among smokers, as clean air became the new normal [2]. A reform that opponents had framed as prohibitionist came to be experienced as a change in where smoking happened, not whether it could happen at all.\n\nThis study contributes a timing audit of comprehensive smoke-free laws in 16 states. It does not estimate health effects, which systematic reviews have done, and it does not score every partial restriction. Its contribution is chronological: to show how a first mover, a treaty norm and accumulating evidence compressed diffusion into 15 years, and to identify the late cases where lobbying still bought time. That chronology can inform current debates about outdoor bans, vaping and smoke-free generations, where similar arguments about feasibility and trade are heard again.\n\nA note on scope is necessary. Smoke-free here means enclosed workplaces including bars and restaurants, without separately ventilated smoking rooms as the normal solution. Partial bans, designated smoking areas and outdoor restrictions are discussed as context but do not count as adoption. That strict rule is why some states with earlier workplace restrictions appear later in Table 1. The question is when hospitality workers received the same protection as other workers, because that was the politically contested threshold Ireland crossed in 2004.\n\nVentilation was the main technical alternative offered by opponents. Tobacco companies and hospitality associations argued that air conditioning and separate smoking rooms could protect non-smokers while preserving choice. Health authorities increasingly rejected that claim, because smoke migrates, doors open, and workers must enter smoking areas to serve and clean. The Framework Convention guidelines eventually stated the point plainly: engineering controls do not eliminate exposure. That scientific judgement turned a compromise into a loophole, and it explains why this audit codes smoking-room regimes as incomplete rather than comprehensive adoption.\n\nThe Irish preparation is worth recalling because first movers are rarely spontaneous. Ireland had a voluntary workplace code in the 1990s, an Office of Tobacco Control, and a health minister willing to announce a date and hold it through delay from January to March 2004. Trade unions supported protection for bar workers, while publicans organised against the ban. The government framed the issue as occupational health rather than moral disapproval of smoking. That preparation, not national temperament, made the demonstration credible when other governments examined it."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Public-health theory begins with exposure. Secondhand smoke contains carcinogens and fine particles, and hospitality workers faced some of the highest occupational exposures. Frazer and colleagues' Cochrane review found that institutional smoking bans reduced secondhand-smoke exposure and related harms [3]. Been and colleagues' systematic review linked smoke-free legislation to improved perinatal and child health [4]. That evidence predicts support for comprehensive bans, but it does not predict timing. Exposure science was strong before 2004, yet national hospitality bans waited for a political demonstration.\n\nDemonstration-effect theory fills that gap. A first mover absorbs uncertainty about compliance, trade and popularity. If the reform survives, later governments can copy a proven model and cite foreign experience against domestic lobbyists. Ireland was an unusually effective demonstration because the Irish pub was internationally recognised as a smoking venue. Success there was more persuasive than success in a place already known for restrictive health policy. Fong and colleagues showed that support for total bans rose among Irish smokers after implementation [2], giving later reformers evidence that opposition would soften.\n\nPolicy-diffusion research also stresses international norms and epistemic communities. The Framework Convention on Tobacco Control created obligations, reporting and conferences through which health officials compared laws. Joossens and Raw's Tobacco Control Scale ranked European countries and made smoke-free policy a visible dimension of performance [6]. Ranking shames laggards and rewards leaders. Once Ireland, Norway, Italy and others had acted, a state retaining smoking rooms had to explain why its workers deserved less protection. Norm pressure rarely acts alone, but it changes the burden of proof in domestic debate.\n\nInterest-group theory predicts resistance where tobacco production, hospitality associations or smokers' organisations are strong. Austria's repeal and reinstatement, Spain's weak first law and Germany's state-by-state variation all fit that prediction. So does the long delay in some tobacco-growing or high-smoking states. Yet interest groups lost almost everywhere in this sample within 15 years. Their defeat requires explanation: health framing, treaty norms, demonstration effects and rising public support together outweighed concentrated lobbying. Timing shows when that balance tipped in each political system.\n\nEconomic-impact research removed a key veto argument. Cornelsen and colleagues' systematic review found no consistent evidence that smoking bans harmed restaurant and bar revenues [5]. Hoffman and Tan's overview of tobacco-control policies likewise found health benefits from smoke-free laws within a broader policy package [7]. Once finance ministries and local governments no longer feared a collapse in hospitality tax receipts, health ministries could win cabinet arguments. Evidence about trade therefore mattered politically even though the reform's justification was health.\n\nRecent European research shows both progress and remaining exposure. Schiavone and colleagues found that secondhand-smoke prevalence in the European Union varied with the comprehensiveness of smoke-free legislation [8]. Where bans covered hospitality without exceptions, exposure fell further. That finding supports the strict coding rule used here: partial bans and smoking rooms leave workers exposed and should not count as comprehensive adoption. It also explains why Spain's 2006 law and Austria's pre-2019 arrangements are treated as precursors rather than adoption.\n\nMPOWER monitoring by the World Health Organization placed smoke-free environments inside a package with taxation, advertising bans, warnings, cessation help and monitoring. Heydari's analysis of MPOWER implementation shows uneven progress across regions [9]. A state could adopt a smoke-free law while doing little on tax or cessation, or the reverse. Timing of the workplace ban therefore should not be read as overall tobacco-control virtue. Ireland led on smoke-free workplaces while other states led on price or packaging. The audit isolates one policy whose diffusion was exceptionally fast.\n\nBehavioural theory adds that bans change norms as well as exposure. When smoking moves outside, it becomes more visible as an exception and less woven into meals, drinks and work breaks. Smokers report more quit attempts, and non-smokers come to expect clean air as a right. Those norm shifts help explain rising support after implementation [2]. They also create momentum for later measures, from outdoor restrictions to plain packaging. A workplace ban is thus both a health intervention and a signal that tobacco use is no longer the default in shared indoor space.\n\nTogether, these theories predict a tipping-point pattern: long hesitation while hospitality is exempt, rapid adoption after a credible first mover, and a short tail of states where lobbying or federal complexity delays completion. They also predict that design matters, with smoking-room exceptions marking incomplete adoption. The evidence below tests those predictions against the dates, gaps and late cases in Table 1.\n\nRisk-framing theory helps explain why occupational health succeeded where customer choice had stalled. A customer who dislikes smoke can be told to choose another venue; a worker who needs a job cannot choose clean air so easily. Framing the ban as worker protection recruited unions and labour inspectorates, not only doctors. It also made exemptions for small bars look like unequal protection for their staff. Spain's size-based exemptions and Austria's small-venue rules were vulnerable to exactly that argument, which reformers used when demanding comprehensive replacement laws.\n\nFederalism cuts both ways in diffusion theory. Devolved Scotland could move before England, and American states and cities could move before the federal government, creating demonstrations inside one country. Federal complexity can also delay national completion, as in Germany's state-by-state bans and India's uneven enforcement. The coding rule here records national completion, so federal pioneers appear later than their first region. That choice is conservative for measuring speed. A subnational audit would show even earlier experimentation, but it would answer a different question about national responsibility."
+    },
+    {
+      "title": "Method",
+      "text": "The method is a historical timing audit of comprehensive smoke-free workplace laws. The sample contains 16 states that adopted between 2004 and 2019, chosen to include the first mover, the rapid European and global followers, large states such as India, Russia and Brazil, and the late Austrian case. It is purposive rather than exhaustive. Many more states adopted smoke-free laws in the same period, and a full census would show even denser diffusion. The sample is designed to compare timing across regions and political systems, not to list every law.\n\nThe coding rule is the year enclosed workplaces, including bars and restaurants, became smoke-free by national law without smoking rooms as the normal arrangement. Earlier restrictions in offices, hospitals, schools or transport do not count. Partial hospitality bans with size exemptions or ventilated smoking rooms do not count until replaced by a comprehensive rule. That is why Spain is coded to 2011 rather than 2006, Brazil to 2014 rather than the 2011 federal law, and Austria to 2019 rather than its repealed 2015 legislation.\n\nFederal and devolved states require judgement. The United Kingdom is coded to 2007, when England completed a process Scotland began in 2006. India is coded to 2008, when national rules prohibited smoking in public places including workplaces, although enforcement and exceptions varied by state and venue. Russia is coded to 2014, when the phased federal ban reached bars, restaurants and other enclosed public places. Those choices record national completion rather than first regional action, keeping the unit of analysis consistent.\n\nDates are implementation years, not announcement or passage years, where the two differ. Ireland is 2004, Norway 2004, New Zealand 2004, Italy 2005 and Sweden 2005. France is 2008, when bars and restaurants were included, rather than 2007, when other workplaces moved. Turkey is 2009, when hospitality was included. Using implementation dates measures when workers and customers actually encountered smoke-free air, which is the event whose diffusion is under study.\n\nThree statistics summarise the sequence. Lag is measured from Ireland in 2004. Gaps between successive adoptions show clustering and pauses. The median year and cumulative share show concentration. No regression is attempted on 16 purposive cases. Instead, dates are read against demonstration effects, treaty norms, lobbying and health evidence, using the literature cited in the text [1][2][6][8]. The numbers establish speed; the interpretation explains it.\n\nSelection excludes subnational pioneers such as California, whose 1998 bar ban preceded Ireland but was not a national law. It also excludes states whose bans remained partial throughout the period, and states that adopted after 2019. Those exclusions are scope choices, not claims that subnational action was unimportant. California and American cities helped prove feasibility before Ireland, and their experience informed Irish campaigners. A national timing audit necessarily starts where national responsibility was accepted.\n\nSources were checked against tobacco-control reviews, European monitoring and country accounts [2][6][8][9]. Where a law allowed smoking rooms, the case was not coded as comprehensive until that allowance ended or became exceptional. That strictness may move a date later than some official lists, which count partial bans as smoke-free policy. The difference is intentional and stated here, so a reader using a looser definition can recode and compare. The central finding of rapid diffusion survives looser coding, because partial bans also clustered after 2004.\n\nThe main limitation is enforcement. A comprehensive law on paper can coexist with smoking in rural bars, private clubs or informal workplaces. India and Russia illustrate the gap between national rule and uniform practice. Conversely, some states with partial laws achieved low exposure through voluntary action. Timing therefore records legal commitment, not measured air quality. Schiavone and colleagues' exposure data are the necessary complement [8], and the discussion treats legal dates and exposure as related but distinct outcomes.\n\nA second limitation is that the sample ends in 2019 with Austria. Smoke-free policy has since extended outdoors, to cars carrying children, to beaches and parks in some places, and to vaping products. Those extensions are a new diffusion process with different arguments. Including them would blur the threshold studied here, which was the inclusion of hospitality workers in enclosed-workplace protection. The audit closes where that threshold was finally crossed in the sample, leaving later extensions for separate analysis.\n\nReplicability is straightforward from Table 1. A reader who codes Spain to 2006, Brazil to 2011 or the United Kingdom to Scotland in 2006 will shift individual lags by a few years. The median will remain near 2008 and the span will remain short. No reasonable recoding turns smoke-free diffusion into a century-long process. That robustness is the quantitative core of the argument: once Ireland acted, comprehensive bans became normal with unusual speed.\n\nComprehensiveness was checked against three criteria: enclosed workplaces covered, bars and restaurants included, and no routine smoking-room exception. A law meeting only the first criterion was treated as partial. A law meeting the first two but allowing separately ventilated smoking rooms was treated as transitional until the exception ended. That rule affects Spain, Brazil and Austria most directly. It also affects India, where smoking areas were permitted in some venues; India is retained with an enforcement caveat because national rules prohibited smoking in public places including workplaces from 2008 and the case represents large-state adoption in Asia."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The headline result is speed. Sixteen states adopted comprehensive smoke-free workplace laws within 15 years, from Ireland in 2004 to Austria in 2019. The median year is 2008, only four years after the first mover. Ten states, nearly two-thirds of the sample, had acted by 2008. By the standards of social and health reform, that is a tipping point rather than gradual diffusion. The rest of this section traces how the tipping point formed and why a short tail remained.\n\nThe first cluster is immediate. Ireland, Norway and New Zealand all acted in 2004, Italy and Sweden in 2005, and Uruguay in 2006. Six adoptions in three years, across Europe, Oceania and Latin America, show that Ireland's demonstration travelled quickly. Each government could cite Irish compliance and trade data against domestic predictions of disaster [1][2]. Italy's adoption was symbolically important because cafe smoking had been treated as cultural. Uruguay's was important because it showed that a middle-income state could lead its region rather than wait for richer neighbours.\n\nThe United Kingdom in 2007 and France, the Netherlands and India in 2008 form the median cluster. By the end of 2008, ten of the sixteen states had comprehensive laws. That concentration coincides with the Framework Convention's guidelines on Article 8, which clarified that smoking rooms and ventilation did not protect health. Treaty norm and demonstration reinforced each other. A health minister in 2008 could argue that comprehensive bans were both internationally required and practically proven, a combination unavailable to Ireland in 2004.\n\nTurkey in 2009 extends the pattern to a large, high-smoking state where tea houses and restaurants were central social spaces. Its inclusion matters because it counters the claim that smoke-free laws were a northern European cultural preference. Spain's comprehensive law in 2011 then shows correction of a partial model. The 2006 Spanish law, with exemptions and smoking areas, had produced confusion and uneven protection. Replacing it acknowledged that partial bans create loopholes and resentment among businesses that comply. Design learning is visible in the date itself.\n\nBulgaria in 2012, Russia and Brazil in 2014 form a later cluster of large or high-smoking states. Their adoption shows diffusion reaching places where tobacco industry influence, enforcement capacity or federal complexity might have predicted longer delay. Brazil's path, from federal law in 2011 to national regulation in 2014, and Russia's phased law, both required administrative follow-through. The dates record completion of that process. By 2014, fifteen of the sixteen sample states had acted, leaving Austria as the conspicuous European exception.\n\nThe largest gap is five years, from Brazil and Russia in 2014 to Austria in 2019. In a longer reform history that gap would be trivial. Here it marks the tail: a state that had legislated a total ban, repealed it after an election, and then reinstated it. Austria's delay was therefore political reversal, not ignorance of evidence or lack of models. Hospitality lobbying and a coalition agreement bought four years. The eventual 2019 ban, covering bars and restaurants without smoking rooms, confirmed that delay had become harder to sustain than adoption.\n\nPublic support dynamics help explain the speed. In Ireland, support for total bans rose after implementation even among smokers, and reported smoking in bars fell from near universal to rare [2]. Similar patterns were found elsewhere: feared disruption faded, clean air became expected, and repeal became unpopular. That feedback loop distinguishes smoke-free laws from reforms whose costs remain salient. Once implemented, the policy created its own constituency of workers and customers who preferred smoke-free venues. Opponents had to argue for bringing smoke back indoors, a much harder case than preventing the ban.\n\nHealth effects reinforced the loop. Bar workers' respiratory symptoms improved quickly, and population studies linked bans to fewer heart-attack admissions and better child health [3][4]. Those results arrived too late to cause Ireland's decision, but in time to support later adopters and to defend laws against repeal. Evidence thus played two roles: secondhand-smoke science justified the first move, and outcome studies protected the diffusion that followed. Policy history should distinguish those roles rather than treating evidence as a single stock that mechanically produces law.\n\nEconomic evidence played a parallel protective role. Systematic review found no consistent harm to hospitality revenues [5], undermining claims that bans would close pubs and restaurants. Individual businesses could still suffer, especially where smoking customers migrated, but sector-wide collapse did not occur. That distinction mattered in cabinet debates, where finance and tourism ministries needed assurance. A reform can survive concentrated complaints if aggregate data show no disaster. Ireland supplied the first aggregate reassurance; later studies generalised it.\n\nEnforcement variation qualifies the triumph. India, Russia and Bulgaria adopted comprehensive laws in systems where inspection and penalties were uneven. Exposure data show that comprehensiveness on paper predicts lower secondhand smoke, but not its elimination [8]. Informal workplaces, private clubs and rural venues could remain smoky. The timing audit therefore measures legal diffusion, which was rapid, rather than exposure elimination, which was slower and incomplete. Both matter, and confusing them would overstate what a date in Table 1 proves.\n\nGender and class run through the benefits. Hospitality workforces are disproportionately female, young and low-paid, so smoke-free laws protected workers with little bargaining power to demand clean air individually. That distributional fact strengthened the occupational-health framing. A bartender's right not to breathe smoke at work was harder to dismiss than a customer's preference. Later extensions to outdoor areas and cars raised different distributional questions, but the enclosed-workplace ban rested on a clear inequality of exposure that the law could remedy.\n\nComparison with other health reforms highlights the role of a visible first mover. Seat-belt laws, for example, spread over decades despite strong evidence, because each state debated liberty and enforcement separately. Smoke-free laws spread in 15 years because Ireland's experience was directly observable in a beloved institution, the pub, and because a treaty supplied a common standard. Visibility plus norm plus evidence produced compression. Where any one element was missing, as in Austria's party-political reversal, delay could still occur, but the direction of travel was clear.\n\nFor current policy, the chronology offers a disciplined analogy. Outdoor smoking bans, vaping restrictions and smoke-free generation proposals face familiar arguments about trade, liberty and feasibility. The 2004 to 2019 sequence suggests that a credible first mover, framed around protecting others rather than punishing smokers, can shift what seems possible. It also warns that partial measures with smoking-room loopholes tend to require correction, as Spain learned. Design comprehensiveness at the start is cheaper than legislating twice.\n\nFuture research should code exposure and enforcement alongside adoption dates, and extend the sample to a full census of states. It should also track reversals, of which Austria is the sample's example, and extensions to outdoor and product-specific rules. Those additions would test whether the tipping-point pattern holds globally. On present evidence, it holds for the states studied: hesitation before 2004, rapid adoption to 2008, and a short, politically explicable tail to 2019.\n\nThe 2004 cluster deserves emphasis because simultaneity can be mistaken for coordination. Ireland acted in March, Norway in June and New Zealand in December, each after domestic preparation that predated Irish implementation. They were not simply copying a finished Irish model; they were parallel pioneers whose near-simultaneous action amplified the signal. Italy and Sweden in 2005 then showed that the model worked in cafe and restaurant cultures different from Ireland's. Diffusion was therefore both sequential and simultaneous, which helps explain why the median arrived only four years after the first date.\n\nSpain's correction from partial to comprehensive law is a design lesson with a date attached. The 2006 law allowed smoking areas in larger venues and left small bars to choose, producing uneven protection and complaints from compliant businesses. The 2011 law removed those exceptions and aligned Spain with the comprehensive norm. Five years were spent learning that loopholes undermine both health protection and fairness between venues. Later adopters could skip that stage by legislating comprehensively at once, as Russia and Brazil largely did in their phased national rules.\n\nAustria's reversal is the sample's warning against irreversibility. A total ban legislated in 2015 was repealed in 2018 after a change of coalition, despite evidence from neighbours and support among health professionals. Reinstatement in 2019 required new legislation and enforcement effort. The episode shows that diffusion can stall when hospitality lobbying finds a party-political vehicle. It also shows the limits of reversal: Austria returned to the comprehensive norm within a year, because the European context and domestic health argument had not changed.\n\nExposure data give the chronology a material check. Where laws were comprehensive, secondhand-smoke prevalence fell further than where exceptions remained [8]. That pattern validates the strict coding rule: dates that mark the end of smoking-room exceptions correspond to real differences in air quality. It also cautions against celebrating adoption in states with weak enforcement. Legal diffusion was rapid; exposure diffusion depended on inspection, penalties and social acceptance. Both processes belong in a full history, and Table 1 records the first so that the second can be measured against it."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this study was to measure the spread of comprehensive smoke-free workplace laws from Ireland in 2004 to Austria in 2019 and to explain its speed. The method coded the year enclosed workplaces including bars and restaurants became smoke-free in 16 states. The results show a span of 15 years, a median year of 2008, ten adopters by 2008 and a largest gap of five years before Austria. Diffusion was compressed into a tipping point with a short tail.\n\nThe conclusion is that demonstration mattered as much as evidence. Secondhand-smoke science justified action before 2004, but hospitality exemption survived until Ireland proved a total ban enforceable and popular. The Framework Convention then supplied a norm, outcome studies supplied protection against repeal, and economic reviews removed the trade argument. Each later adopter faced a weaker case for delay than the one before. That weakening, visible in the dates, is the mechanism behind the speed.\n\nThis original audit contributes a replicable chronology and a caution. The chronology can be extended to a full census, coded for enforcement and exposure, or compared with outdoor and vaping restrictions. The caution is that a legal date does not guarantee clean air everywhere, especially in informal workplaces. Austria's repeal and reinstatement also show that adoption can be reversed when party politics shifts, although reversal proved temporary.\n\nFor policy makers, the practical lesson is to frame protection around workers who cannot choose their air, to legislate comprehensively without smoking-room loopholes, and to prepare for support to rise after implementation. Ireland's experience suggests that feared trade losses should be tested against evidence rather than conceded in advance. A first mover absorbs risk, but later movers have no excuse for treating proven feasibility as unknown.\n\nSmoke-free workplaces became normal because one state treated bar workers as workers and survived the experiment. Within fifteen years, that principle had travelled across Europe, Latin America, Asia and Oceania in this sample. The pub, cafe and restaurant did not disappear; the smoke moved outside. That simple, visible change is why the chronology is so short, and why it remains a model of rapid health-policy diffusion.\n\nThree extensions would strengthen the audit. First, a full census would show how many states adopted in each year and whether the tipping point was global or concentrated in Europe. Second, enforcement and exposure measures would separate legal commitment from clean air in practice. Third, tracking outdoor, car and vaping rules would test whether the same demonstration logic governs the next stage. Each extension builds on the threshold coded here, which was the inclusion of hospitality workers in enclosed-workplace protection.\n\nThe broader lesson concerns the politics of feasibility. Before 2004, comprehensive bans were described as culturally impossible in precisely the places that adopted them first. After Ireland, impossibility claims required evidence. That shift in burden of proof is a recurring feature of health-policy diffusion, from seat belts to plain packaging. A credible first mover does not end argument, but it changes what opponents must prove. The fifteen-year chronology is the quantitative trace of that change.\n\nIn short, smoke-free workplaces spread quickly because evidence, treaty norm and demonstration aligned. Ireland absorbed the risk, Norway and New Zealand amplified the signal, and by 2008 comprehensive protection was the median expectation in this sample. Austria's delay and reversal mark the tail, not the trend. The result is a reform whose normality now makes its contested birth easy to forget, which is why dating it carefully matters."
+    }
+  ],
+  "slug": "smoke-free-workplace-laws-ireland-austria-2004-2019",
+  "tables": [
+    {
+      "caption": "Table 1. Year enclosed workplaces including bars and restaurants became smoke-free, 16 states",
+      "rows": [
+        [
+          "Case",
+          "Year",
+          "Lag after 2004"
+        ],
+        [
+          "Ireland",
+          "2004",
+          "0"
+        ],
+        [
+          "Norway",
+          "2004",
+          "0"
+        ],
+        [
+          "New Zealand",
+          "2004",
+          "0"
+        ],
+        [
+          "Italy",
+          "2005",
+          "1"
+        ],
+        [
+          "Sweden",
+          "2005",
+          "1"
+        ],
+        [
+          "Uruguay",
+          "2006",
+          "2"
+        ],
+        [
+          "United Kingdom",
+          "2007",
+          "3"
+        ],
+        [
+          "France",
+          "2008",
+          "4"
+        ],
+        [
+          "Netherlands",
+          "2008",
+          "4"
+        ],
+        [
+          "India",
+          "2008",
+          "4"
+        ],
+        [
+          "Turkey",
+          "2009",
+          "5"
+        ],
+        [
+          "Spain",
+          "2011",
+          "7"
+        ],
+        [
+          "Bulgaria",
+          "2012",
+          "8"
+        ],
+        [
+          "Russia",
+          "2014",
+          "10"
+        ],
+        [
+          "Brazil",
+          "2014",
+          "10"
+        ],
+        [
+          "Austria",
+          "2019",
+          "15"
+        ]
+      ],
+      "source": "Author coding from tobacco-control reviews and monitoring in references [1]-[9]"
+    },
+    {
+      "caption": "Table 2. Timing summary for the 16 coded cases",
+      "rows": [
+        [
+          "Measure",
+          "Value"
+        ],
+        [
+          "Span, 2004-2019",
+          "15 years"
+        ],
+        [
+          "Median year",
+          "2008"
+        ],
+        [
+          "States by 2008",
+          "10 of 16 (62 percent)"
+        ],
+        [
+          "Largest gap",
+          "5 years, Brazil and Russia 2014 to Austria 2019"
+        ],
+        [
+          "Adopters in 2004",
+          "3 of 16"
+        ]
+      ],
+      "source": "Author calculations from Table 1"
+    }
+  ],
+  "title": "Fifteen years to clear air: comprehensive smoke-free workplace laws, 2004-2019"
+}
