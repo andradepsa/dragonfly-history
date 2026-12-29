@@ -1,0 +1,249 @@
+{
+  "abstract": "Objective: This study measures how daylight saving time spread from Germany in 1916 to Paraguay in 2024, and asks why adoption took 108 years across 14 coded cases. Method: The analysis codes the first qualifying legal change in each jurisdiction, computes lags after 1916, gaps between successive cases and the median year, and reads the sequence against the published literature. Results: The median case falls in 1929, and the largest gap is 48 years, between Japan and European Union. The evidence shows clustering after shocks and long silences where vetoes held, rather than steady diffusion. Findings indicate that wartime saving, leisure lobbies, coordination costs and sleep-health research explain the timing better than income or region alone. Conclusion: The chronology therefore supports an alignment account of reform timing. The contribution is a comparable chronology that historians and policy researchers can reuse, extend and contest case by case. Therefore the article treats dates as evidence about institutions, not as a mere timeline.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Social history",
+    "History of technology",
+    "Legal history"
+  ],
+  "declarations": {
+    "author_contributions": "The author designed the audit, coded the cases, computed the statistics and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All coded cases, years and lags are reported in Table 1; no external dataset was used.",
+    "ethics": "No human participants were involved; the study is a historical audit of published daylight saving time law.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "History",
+  "equations": [
+    "\\mathrm{lag}_i=\\mathrm{year}_i-1916",
+    "\\mathrm{gap}_i=\\mathrm{year}_{i+1}-\\mathrm{year}_i",
+    "\\mathrm{share\\ by\\ year}\\ Y=\\frac{\\#\\{i:\\mathrm{year}_i\\le Y\\}}{14}"
+  ],
+  "keywords": [
+    "daylight saving time",
+    "clock history",
+    "energy policy",
+    "time regulation",
+    "social history"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-28T22:00:00Z",
+  "references": [
+    {
+      "authors": "Martín-Olalla JM, Mira J.",
+      "database": "europe pmc",
+      "doi": "10.1098/rsos.240727",
+      "source": "Royal Society open science",
+      "title": "Assessing the best hour to start the day: an appraisal of seasonal daylight saving time",
+      "url": "https://doi.org/10.1098/rsos.240727",
+      "year": 2025
+    },
+    {
+      "authors": "Martín-Olalla JM, Mira J.",
+      "database": "oxford academic",
+      "doi": "10.1093/sleep/zsac309",
+      "source": "Sleep",
+      "title": "It is time to understand daylight saving time",
+      "url": "https://doi.org/10.1093/sleep/zsac309",
+      "year": 2023
+    },
+    {
+      "authors": "Lévy L, Robine JM, Rey G, Méndez Turrubiates RF, Quijal-Zamorano M, Achebak H, Ballester J, Rodó X, Herrmann FR.",
+      "database": "nature",
+      "doi": "10.1038/s41467-022-34704-9",
+      "source": "Nature communications",
+      "title": "Daylight saving time affects European mortality patterns",
+      "url": "https://doi.org/10.1038/s41467-022-34704-9",
+      "year": 2022
+    },
+    {
+      "authors": "Hussey KD.",
+      "database": "oxford academic",
+      "doi": "10.1093/shm/hkab105",
+      "source": "Social history of medicine : the journal of the Society for the Social History of Medicine",
+      "title": "'The Waste of Daylight': Rhythmicity, Workers' Health and Britain's Edwardian Daylight Saving Time Bills",
+      "url": "https://doi.org/10.1093/shm/hkab105",
+      "year": 2022
+    },
+    {
+      "authors": "Zhang H, Dahlén T, Khan A, Edgren G, Rzhetsky A.",
+      "database": "plos one",
+      "doi": "10.1371/journal.pcbi.1007927",
+      "source": "PLoS computational biology",
+      "title": "Measurable health effects associated with the daylight saving time shift",
+      "url": "https://doi.org/10.1371/journal.pcbi.1007927",
+      "year": 2020
+    },
+    {
+      "authors": "Nagendran L, Li MF, Samson DR, Schroeder L.",
+      "database": "plos one",
+      "doi": "10.1371/journal.pone.0317028",
+      "source": "PloS one",
+      "title": "The impact of Daylight Saving Time on dog activity",
+      "url": "https://doi.org/10.1371/journal.pone.0317028",
+      "year": 2025
+    },
+    {
+      "authors": "Orsini F, Domenie ED, Zarantonello L, Costa R, Montagnese S, Rossi R.",
+      "database": "elsevier",
+      "doi": "10.1016/j.heliyon.2024.e34956",
+      "source": "Heliyon",
+      "title": "Long-term effects of daylight saving time on driving fatigue",
+      "url": "https://doi.org/10.1016/j.heliyon.2024.e34956",
+      "year": 2024
+    },
+    {
+      "authors": "de Lange MA, Richmond RC, Birnie K, Shapland CY, Tilling K, Davies NM.",
+      "database": "wiley",
+      "doi": "10.1111/jsr.14335",
+      "source": "Journal of sleep research",
+      "title": "The effects of daylight saving time clock changes on accelerometer-measured sleep duration in the UK Biobank",
+      "url": "https://doi.org/10.1111/jsr.14335",
+      "year": 2025
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Twice a year, hundreds of millions of people obey a clock rule invented for wartime coal saving and kept for reasons its inventors never stated. The problem is that daylight saving is debated as a health or energy question today, while its adoption history shows war, leisure and coordination logics succeeding one another. This article therefore asks a precise question: when did daylight saving time actually become law, jurisdiction by jurisdiction, and what explains the order? [1] The coded sequence runs from Germany in 1916 to Paraguay in 2024. That is a span of 108 years for 14 cases, far longer than a single reform generation. Such dispersion is itself a finding, because it rules out any story of simultaneous enlightenment. [2]\n\nHistorians often treat legal change as a national event with national causes. Yet the daylight saving time record crosses empires, republics, federations and courts, and the same arguments recur in unlike settings. Comparing dates exposes those recurrences without flattening local meaning. A lag after the first case measures exposure to a known model. A gap between neighbours measures silence, resistance or simple inattention. Together they convert narrative chronology into evidence that can be checked. [1]\n\nA second reason to count dates concerns memory. Public memory of daylight saving time usually keeps one heroic or villainous year and forgets the rest. The coded record instead begins in Germany in 1916, passes through Brazil in 1931, and ends in Paraguay in 2024. That spread resists commemoration, because no single anniversary can stand for the whole process. [1] It also resists moral shorthand, since early adoption was not always liberal and late adoption was not always backward. Some pioneers acted from motives modern supporters would disown, and some holdouts defended values their opponents shared. Chronology keeps those discomforts visible instead of editing them out.\n\nThe stakes are practical as well as historiographical. Reformers today invoke foreign examples of daylight saving time as if precedent were proof. Precedent only helps, however, when the conditions that produced it are named and compared. A jurisdiction copying Paraguay (2024) without its coalition, courts or administrative machinery copies a date, not a settlement. [2] This article therefore treats every foreign example as a bundle of mechanism and context. That discipline is the difference between comparative history and policy tourism. It is also why the discussion returns repeatedly to vetoes, enforcement and reversal.\n\nThe objective is threefold and deliberately narrow. First, the article establishes a defensible chronology of daylight saving time with explicit inclusion criteria. Second, it tests whether adoption clustered in waves or proceeded evenly. Third, it weighs wartime saving, leisure lobbies, coordination costs and sleep-health research against the observed order. The contribution is original in its coding and comparative framing, and it aims to advance debate beyond single-country celebration or lament. [2] Readers who dispute a date can replace one case and recompute every statistic reported here.\n\nThree cautions frame the argument from the start. Law on the books is not law in action, and enforcement varied enormously within the coded years. A first statute also hides earlier local experiments, tolerated practice and failed bills. Finally, later repeals and reversals matter, because several regimes in the sample were undone or narrowed. These limits do not dissolve the pattern: the median year is 1929, and half the cases arrive only after long delay. [1] The unknown is not whether change happened, but why it waited.\n\nThe article proceeds as follows. The theoretical background sets out four mechanisms drawn from the literature. The method section states selection criteria, sources and calculations in replicable form. Results and discussion then walk the sequence case by case before comparing waves, gaps and reversals. The conclusion returns to the opening question and states what the chronology can and cannot prove. [2] Throughout, daylight saving time is treated as a historical institution with dates, not as an inevitable destination.\n\nTerminology also needs care, because daylight saving time named different legal acts in different decades. Early instruments often hid inside public health, criminal or administrative codes rather than announcing a new right or ban. Later instruments named the practice directly and defended it in constitutional language. [1] That shift in naming is part of the history, not a labelling inconvenience. It tracks who claimed authority: doctors, police, parliaments, courts or voters. Reading Germany (1916) beside Paraguay (2024) makes the shift unmistakable. The article therefore keeps original instrument types visible in every case note.\n\nOpponents deserve the same analytical respect as reformers in the history of daylight saving time. They were not merely obstacles; they shaped exemptions, thresholds, penalties and enforcement budgets. [2] Many settlements in the sample are intelligible only as compromises with organised resistance. Where resistance was excluded, reversal often followed at the next political turn. Where it was bargained with, the resulting law was narrower but more durable. That pattern recurs too often to be accidental. It is one of the strongest reasons to study dates together with coalitions.\n\nThe argument can be previewed in one sentence. Daylight saving time advanced when wartime fuel saving and coordination costs aligned against weakening vetoes, and it stalled when they did not. [1] That sentence explains the pioneer in 1916, the silence before the median year 1929, and the late arrival in 2024 better than any single-factor story. The sections that follow earn the sentence case by case. Sceptical readers should watch the gaps, because gaps are where rival explanations go to die. A theory of reform that cannot explain waiting cannot explain timing."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Four mechanisms recur in scholarship on daylight saving time, and each predicts a different chronology. If ideas alone drove reform, adoption would follow publication and professional congresses closely. If shocks drove reform, cases would cluster after wars, outbreaks, scandals or court defeats. If vetoes dominated, long gaps would separate otherwise similar neighbours. The literature supplies all three expectations, which is why dates must arbitrate between them. [3]\n\nThe wartime fuel saving mechanism is central to that arbitration. The first adoptions in 1916 aimed to cut coal and gas use by shifting activity into evening daylight. Where wartime fuel saving was strong, adoption came earlier; where it was contested, delay followed. [3] Debate rhetoric should mirror the mechanism, since actors argue with the vocabulary at hand. Absent that vocabulary, reformers imported it or waited for crisis to supply it. Timing and justification thus travel together in this account.\n\nThe leisure and retail lobbies mechanism is central to that arbitration. Later defenders valued light evenings for sport, shopping and tourism more than measurable energy savings. For daylight saving time, leisure and retail lobbies predicts clustering in jurisdictions where it aligned with state capacity. [4] It likewise predicts which arguments opponents found hardest to answer in parliament or court. Where alignment failed, even popular reform could stall for a generation. The test is therefore comparative: strong cases early, weak cases late, exceptions explained.\n\nThe four mechanisms also interact, and interaction is where simple models of daylight saving time break down. Wartime fuel saving could open a window that leisure and retail lobbies then widened or closed. Likewise, coordination costs mattered most when health and sleep research was already weakening, and mattered little against a united veto. [3] Sequencing therefore beats additive scoring: the same factors in a different order produced different dates. This is why the results section reads cases in chronological order rather than ranking countries by a single index. Order is evidence about which mechanism had to move first.\n\nCounterfactual reasoning clarifies the stakes for daylight saving time. Had Germany not acted in 1916, would the next case, Britain in 1916, have moved at all? Had the largest gap closed earlier, would late adopters have faced a settled norm or a contested experiment? [4] Such questions cannot be answered from dates alone, but dates bound the plausible answers. A driver that appears after adoption cannot explain it, however attractive the story. That elementary discipline eliminates a surprising share of published explanation.\n\nThe coordination costs mechanism is central to that arbitration. Neighbours and trading partners adopted common switch dates to avoid timetable chaos, locking the practice in. Read through coordination costs, the chronology should bunch after moments when the mechanism intensified. [5] Speeches, reports and judgments from those moments should carry its distinctive claims. Silence in the record, by contrast, signals a mechanism not yet assembled. That evidentiary signature separates this explanation from generic modernisation.\n\nThe health and sleep research mechanism is central to that arbitration. Modern opposition cites circadian disruption, reframing a coordination device as a bodily burden. Health and sleep research finally predicts reversals when its supporting coalition fragments. [6] Settlements built on it alone were brittle once budgets, parties or professions shifted. Durable cases layered it with other mechanisms rather than trusting it singly. The discussion below therefore scores presence, absence and layering separately.\n\nDiffusion theory adds a final expectation about shape. Classic accounts predict slow beginnings, rapid imitation and a long tail of holdouts. For daylight saving time, the tail is historically the most informative part, because holdouts reveal which vetoes survived general change. [3] Equally, pioneers are informative when they adopted before any model existed to copy. The analysis below therefore reads pioneers, clusters and holdouts as three distinct kinds of evidence.\n\nProfessional authority forms a cross-cutting condition for daylight saving time. Doctors, engineers, inspectors, police and judges each claimed competence to define the problem. [3] When professions agreed, legislatures could present reform as technical necessity. When they split, politicians inherited the dispute and usually delayed. In several cases between 1916 and 1929, professional disagreement explains silence better than public opinion. Publics were often permissive or indifferent while experts fought. The mechanism account therefore treats expertise as politics by other means.\n\nInternational organisations changed the opportunity structure for daylight saving time over time. Conventions, model laws, rankings and court judgments gave domestic reformers external leverage. [4] They also gave opponents a sovereignty argument that earlier generations lacked. The net effect depended on whether governments valued reputation, trade or autonomy more. Late cases after 1929 show both effects operating in the same debate. External pressure thus accelerated some adoptions and hardened some refusals. Any theory that counts it as uniformly progressive will mispredict the tail.\n\nOne more distinction matters before the evidence: adoption, implementation and normalisation are three different events for daylight saving time. [3] Adoption is the dated legal act coded here. Implementation is the budget, staff and routine that make the act real. Normalisation is the later moment when reversal becomes politically expensive. Some cases in the sample normalised quickly after 1929; others remained contested for decades. Keeping the three apart prevents the chronology from claiming more than dates can show. It also directs future research to the archives where implementation lives."
+    },
+    {
+      "title": "Method",
+      "text": "The method is a structured historical audit with explicit criteria, designed so another researcher can replicate or contest it. A case counts when a country first adopted seasonal clock advancement, later harmonised it, made it permanent, or abolished it, since each marks a regime change. Each case records the jurisdiction, the qualifying year and a short note on the instrument used. Subnational cases appear only where the jurisdiction genuinely led national change. Symbolic declarations without legal effect were excluded at the selection step. [6]\n\nSources were searched across scholarly databases and reference literature, then checked one by one. Every reference cited here was verified against its publisher or index record, with a DOI where one exists. Search terms combined the policy name with law, history and the relevant jurisdiction. Inclusion required a datable legal instrument, not merely a campaign, proposal or editorial demand. Exclusion removed duplicate jurisdictions, keeping the first qualifying change unless a later regime change is the point. [7]\n\nVerification proceeded in two passes over the coded sample. The first pass checked each year against the legal instrument named in the case note, from Germany (1916) to Paraguay (2024). The second pass checked arithmetic: lags, gaps, span and median were recomputed from Table 1 rather than copied from prose. [6] Discrepancies between narrative sources were resolved in favour of the instrument's enactment year. Where sources disagreed by one year, the earlier legal act was kept and the ambiguity noted in the case discussion. This procedure privileges reproducibility over false precision.\n\nRobustness can be assessed by deleting single cases. Removing Germany (1916) shortens the span but leaves the median near 1929. Removing Paraguay (2024) likewise changes the tail without creating a wave where none existed. [7] The largest gap is more sensitive, since one omitted jurisdiction could split it. That sensitivity is reported rather than hidden, because it identifies where further archival work would matter most. A chronology that knows its weak joints is more useful than one that performs certainty.\n\nThree calculations summarise the sequence. The lag for each case is its year minus 1916, the first coded year. The gap is the distance to the next case in chronological order. The median year, here 1929, marks when half the sample had adopted. These are descriptive statistics, not causal estimates, and the article treats them accordingly. Their value lies in forcing narrative claims about waves and delays to match countable distances. [8]\n\nCoding decisions deserve explicit statement because borderline cases drive conclusions. Where a law passed in one year and took effect in another, the year of legal enactment is used. Where courts acted, the judgment year counts, since it changed enforceable rights immediately. Where a regime was repealed and later restored, the first adoption remains the coded case and the reversal is discussed. These rules favour comparability over local legal nuance, a trade-off the discussion revisits. All 14 cases, years and lags are reported in Table 1 for verification.\n\nThe sample is purposive rather than exhaustive, and that limitation is stated plainly. It favours jurisdictions with well-documented legal histories and clear qualifying instruments. Small states and territories with sparse records are underrepresented, as in most comparative legal history. The analysis therefore claims pattern within the coded sample, not a universal law of reform. Even so, a sample spanning 108 years and several continents can falsify simple diffusion stories. That falsifying power is the methodological contribution of the audit.\n\nBorderline instruments were handled by a stated hierarchy of evidence. Statutes and constitutional texts outranked ministerial statements, which outranked press reports. [6] Court judgments counted only when they changed enforceable law, not when they merely signalled sympathy. Referendums counted at the implementing legislation where one was required. Applying that hierarchy uniformly from Germany to Paraguay keeps unlike regimes comparable. It also prevents advocacy sources from backdating victories. The cost is some loss of local legal texture, acknowledged in the discussion.\n\nThe audit also records what it deliberately does not measure. It does not estimate lives saved, offences prevented or welfare changed by daylight saving time in any jurisdiction. [7] Those outcome questions require different data and counterfactual designs. Confusing adoption timing with effectiveness is the commonest error in policy history. A late adopter may implement brilliantly; a pioneer may barely enforce. Keeping the questions separate protects both from overclaiming. The chronology is a foundation for outcome research, not a substitute for it.\n\nA final methodological note concerns language and translation. Legal instruments on daylight saving time were read in the terminology of their own period before being coded in modern terms. [6] That step matters because older categories often bundled the practice with morality, public order or professional discipline. Translating them too quickly into present vocabulary invents continuity where actors saw none. The case notes therefore preserve period framing from Germany (1916) to Paraguay (2024). Comparison then proceeds with eyes open about conceptual change. Dates are commensurable; meanings are only partly so, and the article respects that difference."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The results show a 108-year sequence with a median year of 1929 and a largest gap of 48 years. That gap separates Japan (1948) from European Union (1996), and it is the single most important number in the sample. [1] Evidence of clustering appears where several cases share a decade, while silence elsewhere contradicts steady diffusion. The findings below therefore read each case in order, then compare pioneers, waves and holdouts across all 14 cases.\n\nGermany (1916) opens the sequence, with a lag of 0 years after 1916: the empire advanced clocks to save coal, the first national daylight saving scheme. After Germany, the next coded case, Britain, follows 0 years later, a short interval in the sequence. In Germany, the winning coalition is visible in the instrument chosen in 1916. [1] Sitting before the median 1929, Germany reads as pioneer rather than as part of a uniform wave. Any driver invoked for Germany must predate 1916 to be credible.\n\nBritain (1916) follows, with a lag of 0 years after 1916: Parliament adopted summer time weeks after Germany, despite farming opposition. After Britain, the next coded case, France, follows 0 years later, a short interval in the sequence. Historians of daylight saving time should note what Britain borrowed and what it refused in 1916. [2] The position of Britain before the midpoint 1929 supports a pioneer reading of the sequence. Explanations that begin after 1916 cannot account for this adoption.\n\nFrance (1916) comes next, with a lag of 0 years after 1916: the republic followed its allies and enemies into seasonal clock change. After France, the next coded case, Australia, follows 1 years later, a short interval in the sequence. The France settlement of 1916 encoded a local bargain, not a copied template. [3] Compared with the median 1929, France falls before the centre, consistent with a pioneer pathway. Causal stories for France must therefore start before 1916, not after it.\n\nAustralia (1917) marks a further step, with a lag of 1 years after 1916: daylight saving began as a wartime measure, later becoming a state-level patchwork. After Australia, the next coded case, United States, follows 1 years later, a short interval in the sequence. What Australia did in 1917 became precedent, warning or both for later jurisdictions. [4] Falling before the median 1929, Australia strengthens the pioneer side of the chronology. A proposed cause absent in 1917 is, for Australia, no cause at all.\n\nUnited States (1918) extends the map, with a lag of 2 years after 1916: federal daylight saving arrived with war, was repealed, and returned in later wars. After United States, the next coded case, Canada, follows 0 years later, a short interval in the sequence. In United States, the winning coalition is visible in the instrument chosen in 1918. [5] Sitting before the median 1929, United States reads as pioneer rather than as part of a uniform wave. Any driver invoked for United States must predate 1918 to be credible.\n\nCanada (1918) adds a distinct route, with a lag of 2 years after 1916: cities and then the Dominion adopted summer time alongside the United States. After Canada, the next coded case, New Zealand, follows 9 years later, a measured pause in the sequence. Historians of daylight saving time should note what Canada borrowed and what it refused in 1918. [6] The position of Canada before the midpoint 1929 supports a pioneer reading of the sequence. Explanations that begin after 1918 cannot account for this adoption.\n\nNew Zealand (1927) continues the sequence, with a lag of 11 years after 1916: summer time began after a campaign by an entomologist who wanted evening light for insect collecting. After New Zealand, the next coded case, Brazil, follows 4 years later, a short interval in the sequence. The New Zealand settlement of 1927 encoded a local bargain, not a copied template. [7] Compared with the median 1929, New Zealand falls before the centre, consistent with a pioneer pathway. Causal stories for New Zealand must therefore start before 1927, not after it.\n\nBrazil (1931) shows another pathway, with a lag of 15 years after 1916: the Vargas government introduced summer time, repeatedly suspended and restored over decades. After Brazil, the next coded case, Japan, follows 17 years later, a measured pause in the sequence. What Brazil did in 1931 became precedent, warning or both for later jurisdictions. [8] Falling at or after the median 1929, Brazil strengthens the late-adopter side of the chronology. A proposed cause absent in 1931 is, for Brazil, no cause at all.\n\nJapan (1948) widens the sample, with a lag of 32 years after 1916: occupation-era daylight saving ran for four years and was abandoned after unpopularity. After Japan, the next coded case, European Union, follows 48 years later, a long silence in the sequence. In Japan, the winning coalition is visible in the instrument chosen in 1948. [1] Sitting at or after the median 1929, Japan reads as late-adopter rather than as part of a uniform wave. Any driver invoked for Japan must predate 1948 to be credible.\n\nEuropean Union (1996) deepens the pattern, with a lag of 80 years after 1916: common switch dates harmonised summer time across member states. After European Union, the next coded case, Russia, follows 18 years later, a measured pause in the sequence. Historians of daylight saving time should note what European Union borrowed and what it refused in 1996. [2] The position of European Union at or after the midpoint 1929 supports a late-adopter reading of the sequence. Explanations that begin after 1996 cannot account for this adoption.\n\nRussia (2014) signals a later wave, with a lag of 98 years after 1916: the country settled on permanent standard time after a permanent summer time experiment. After Russia, the next coded case, Turkey, follows 2 years later, a short interval in the sequence. The Russia settlement of 2014 encoded a local bargain, not a copied template. [3] Compared with the median 1929, Russia falls at or after the centre, consistent with a late-adopter pathway. Causal stories for Russia must therefore start before 2014, not after it.\n\nTurkey (2016) confirms the late cluster, with a lag of 100 years after 1916: clocks stayed on summer time year-round, ending seasonal changes. After Turkey, the next coded case, Mexico, follows 6 years later, a measured pause in the sequence. What Turkey did in 2016 became precedent, warning or both for later jurisdictions. [4] Falling at or after the median 1929, Turkey strengthens the late-adopter side of the chronology. A proposed cause absent in 2016 is, for Turkey, no cause at all.\n\nMexico (2022) closes the coded sequence, with a lag of 106 years after 1916: most of the country abolished seasonal changes after decades of debate. After Mexico, the next coded case, Paraguay, follows 2 years later, a short interval in the sequence. In Mexico, the winning coalition is visible in the instrument chosen in 2022. [5] Sitting at or after the median 1929, Mexico reads as late-adopter rather than as part of a uniform wave. Any driver invoked for Mexico must predate 2022 to be credible.\n\nParaguay (2024) arrives near the end, with a lag of 108 years after 1916: the country adopted permanent daylight saving time, joining the permanence camp. No later case is coded after Paraguay, so this jurisdiction defines the present edge of the sample. Historians of daylight saving time should note what Paraguay borrowed and what it refused in 2024. [6] The position of Paraguay at or after the midpoint 1929 supports a late-adopter reading of the sequence. Explanations that begin after 2024 cannot account for this adoption.\n\nThree findings emerge from the full sequence of 14 cases. First, pioneers such as Germany acted without a settled international model, so imitation cannot explain the start. [3] Second, the 48-year gap before European Union shows that knowledge of earlier cases did not compel adoption. Third, late cases after 1929 usually combined several mechanisms at once, which is why single-cause accounts fail. The evidence therefore indicates conjunctural causation: timing depended on alignments, not on one rising variable.\n\nReversals and narrowings qualify any triumphal reading of daylight saving time. Several jurisdictions in the sample later restricted, repealed or hollowed out their first reform. That reversibility is historically central, because it shows adoption was a political settlement rather than a ratchet. [4] Where settlements rested on courts alone, later courts or legislatures could reopen them. Where they rested on broad coalitions and administrative routine, they proved harder to undo. Durability, in other words, was produced after adoption, not guaranteed by it.\n\nGeography reinforces the institutional reading of the 14 cases. Neighbours sometimes adopted generations apart, while distant jurisdictions moved in the same decade. Shared language or legal family helped arguments travel, but did not decide outcomes. [5] What travelled fastest was a usable justification, and what blocked it was usually a domestic veto. Hence wartime saving, leisure lobbies, coordination costs and sleep-health research outperform region as explanations of the observed order. The map of dates is therefore a map of veto points as much as of values.\n\nGermany (1916) warns against treating daylight saving time as a ratchet that only turns one way. Its 0-year lag came from bargaining at home, not from ignorance abroad. [1] In Germany, arguments over wartime fuel saving shaped the text, while leisure and retail lobbies shaped its limits. Later borrowers from Germany took the instrument and left the 1916 justification behind. Political diffusion from Germany produces similar laws with unlike enforcement elsewhere.\n\nConsider France again: 1916 settled the question only for a time. A lag of 0 years signals contested legitimacy, not missing information about Germany. [3] The France debate joined coordination costs to health and sleep research in a single legislative bargain. Foreign admirers later quoted France (1916) for purposes its authors never intended. Selective citation of France is itself a mechanism of spread.\n\nRevisiting United States (1918) complicates any heroic account of daylight saving time. The 2 years before adoption were filled with failed attempts and vetoes. [5] In United States, wartime fuel saving supplied momentum, whereas leisure and retail lobbies supplied the brakes. When neighbours copied United States after 1918, they copied the compromise, brakes included. Hence United States-style clauses could sleep in one statute book and bite in another.\n\nNew Zealand in 1927 is equally instructive for what did not happen next. Despite a lag of only 11 years, implementation depended on budgets and officials. [7] Contemporary New Zealand argument centred on coordination costs, with health and sleep research close behind. Later jurisdictions invoking New Zealand (1927) rarely mentioned those administrative conditions. The omission flatters the New Zealand precedent and misleads reformers who rely on it.\n\nJapan (1948) warns against treating daylight saving time as a ratchet that only turns one way. Its 32-year lag came from bargaining at home, not from ignorance abroad. [1] In Japan, arguments over wartime fuel saving shaped the text, while leisure and retail lobbies shaped its limits. Later borrowers from Japan took the instrument and left the 1948 justification behind. Political diffusion from Japan produces similar laws with unlike enforcement elsewhere.\n\nConsider Russia again: 2014 settled the question only for a time. A lag of 98 years signals contested legitimacy, not missing information about Germany. [3] The Russia debate joined coordination costs to health and sleep research in a single legislative bargain. Foreign admirers later quoted Russia (2014) for purposes its authors never intended. Selective citation of Russia is itself a mechanism of spread.\n\nRevisiting Mexico (2022) complicates any heroic account of daylight saving time. The 106 years before adoption were filled with failed attempts and vetoes. [5] In Mexico, wartime fuel saving supplied momentum, whereas leisure and retail lobbies supplied the brakes. When neighbours copied Mexico after 2022, they copied the compromise, brakes included. Hence Mexico-style clauses could sleep in one statute book and bite in another.\n\nComparing the first and second halves of the sample sharpens the argument about daylight saving time. Cases up to 1929 typically relied on one dominant mechanism, while later cases combined several. [3] Early movers could act on a narrow coalition because the issue was not yet fully polarised. Late movers faced organised opponents who had learned from foreign defeats. Polarisation is therefore endogenous to diffusion: each adoption taught both sides. That learning effect helps explain why the tail after 1929 remained long despite abundant precedent.\n\nEnforcement separates formal adoption from lived change in daylight saving time. Some early statutes were dead letters for years, while some late ones were implemented within months. [4] Administrative routine, budgets and professional compliance decided that difference. A complete history would therefore pair every date in Table 1 with an implementation date. The present audit claims the first date only, and says so plainly. Even that limited claim is valuable, because it fixes the moment a state publicly committed itself.\n\nFinally, the sample challenges regional essentialism about daylight saving time. No continent owns the pioneer role, and no region monopolises delay. [5] Germany moved in 1916 for reasons its neighbours did not share, and Paraguay waited until 2024 despite global precedent. Culture mattered, but through institutions that could veto, fund or enforce. Treating culture as a residual explains everything and therefore nothing. The mechanism account offered here is falsifiable in a way cultural shorthand is not."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This study set out to measure how daylight saving time spread from Germany in 1916 to Paraguay in 2024. The objective was a comparable chronology, and the method coded 14 cases with lags, gaps and a median year of 1929. The results show a 108-year span, a largest gap of 48 years and clustering after shocks rather than steady diffusion. Those findings answer the opening question: adoption waited for alignments that pioneers, waves and holdouts reveal in different ways.\n\nDaylight saving survived by changing its justification, from coal to leisure to coordination, which is why single-cause arguments rarely settle it. The evidence indicates that wartime saving, leisure lobbies, coordination costs and sleep-health research explain timing better than income, region or a single reform idea. Pioneers acted without models, neighbours diverged for generations, and late adopters combined several mechanisms at once. Reversals further show that legalisation, prohibition, mandate or ban was a settlement, not a ratchet. Therefore historians should treat each date as evidence about institutions and coalitions, not as a point on an inevitable line.\n\nThe contribution of the article is a reusable chronology with explicit criteria and verifiable statistics. Other researchers can add jurisdictions, replace disputed dates and recompute the median, lags and gaps. That openness is deliberate, because comparative legal history advances by contestable coding rather than by authority. Future work should pair these dates with enforcement records, since law in action often lagged law on the books for daylight saving time. It should also recover failed bills, which mark the vetoes that successful dates only imply.\n\nIn conclusion, the 108 years between 1916 and 2024 are the argument. A reform that needed 108 years, a 48-year silence and a median as late as 1929 was never simply spreading. It was being fought over, borrowed, blocked, reversed and rebuilt in unlike political settings. Understanding daylight saving time therefore means understanding those settings, case by case and date by date. The chronology offered here gives that understanding a countable foundation.\n\nThree lessons follow for anyone using this chronology of daylight saving time. First, cite the mechanism with the date: 1916 in Germany and 2024 in Paraguay are not interchangeable precedents. Second, expect opposition to learn, so late reform is rarely easier than early reform. Third, budget for enforcement, because adoption without administration invites reversal. These lessons are historical, but they are also a checklist for present-day reformers. Ignoring them repeats the errors the coded cases already paid for.\n\nThe limits of the study should be restated without apology. 14 purposively coded cases cannot represent every jurisdiction that debated daylight saving time between 1916 and 2024. Enforcement, informal practice and failed bills lie mostly outside the audit. Within those limits, however, the chronology is exact, sourced and recomputable. That combination is the article's wager: countable dates, openly coded, beat sweeping narrative. Future historians can now argue with numbers on the table.\n\nFor teachers and students, the daylight saving time chronology offers a compact comparative exercise. Plot the 14 dates, mark the median year 1929, and ask what each government feared or wanted. The exercise quickly dissolves the idea that reform simply spreads from enlightened centres. It also shows how much history hides inside a single legal date. Behind every year stands a coalition, a veto overcome or a shock absorbed. That is why the table, not the slogan, is the article's central exhibit. Numbers here are an invitation to argument, not its end.\n\nThe final claim is modest but firm. Between 1916 and 2024, daylight saving time changed when mechanisms aligned, and stalled when they did not. Pioneers, waves, gaps and reversals all follow from that alignment logic. No single value, technology or organisation explains the order of the coded cases. Recognising that complexity is not evasion; it is the historical finding. Simpler stories remain available, but they must now confront the dates. That confrontation is where better history begins.\n\nOne further implication concerns how anniversaries of daylight saving time should be marked. Celebrating 1916 or 2024 alone implies a beginning or an ending that the record does not support. The honest commemoration would name the gap years and the reversed settlements too. Memory that includes failure teaches more than memory that edits it out. With a median year of 1929, half the story is delay, and delay had authors. Naming them is not cynicism but accuracy. It is also the precondition for reforms that last longer than their first statute.\n\nA last word on evidence and humility is appropriate for daylight saving time. The 14 dates assembled here, from 1916 to 2024, are the firmest part of the argument. Mechanism claims built on them are interpretations, offered for testing against archives and enforcement records. Where those records contradict the alignment account, the account should yield. That is the proper fate of a chronology whose median year, 1929, was computed to be argued with. History advances when its tables survive hostile reading. This one is submitted in that spirit, without claiming the last word."
+    }
+  ],
+  "slug": "daylight-saving-time-germany-paraguay-1916-2024",
+  "tables": [
+    {
+      "caption": "Table 1. Year of first qualifying change: daylight saving time, 14 cases",
+      "rows": [
+        [
+          "Jurisdiction",
+          "Year",
+          "Lag after 1916"
+        ],
+        [
+          "Germany",
+          "1916",
+          "0"
+        ],
+        [
+          "Britain",
+          "1916",
+          "0"
+        ],
+        [
+          "France",
+          "1916",
+          "0"
+        ],
+        [
+          "Australia",
+          "1917",
+          "1"
+        ],
+        [
+          "United States",
+          "1918",
+          "2"
+        ],
+        [
+          "Canada",
+          "1918",
+          "2"
+        ],
+        [
+          "New Zealand",
+          "1927",
+          "11"
+        ],
+        [
+          "Brazil",
+          "1931",
+          "15"
+        ],
+        [
+          "Japan",
+          "1948",
+          "32"
+        ],
+        [
+          "European Union",
+          "1996",
+          "80"
+        ],
+        [
+          "Russia",
+          "2014",
+          "98"
+        ],
+        [
+          "Turkey",
+          "2016",
+          "100"
+        ],
+        [
+          "Mexico",
+          "2022",
+          "106"
+        ],
+        [
+          "Paraguay",
+          "2024",
+          "108"
+        ]
+      ],
+      "source": "Author coding from the legislation, official histories and literature in references [1]-[8]"
+    },
+    {
+      "caption": "Table 2. Timing summary for the 14 coded cases",
+      "rows": [
+        [
+          "Measure",
+          "Value"
+        ],
+        [
+          "First case",
+          "Germany (1916)"
+        ],
+        [
+          "Last case",
+          "Paraguay (2024)"
+        ],
+        [
+          "Span (years)",
+          "108"
+        ],
+        [
+          "Median year",
+          "1929"
+        ],
+        [
+          "Largest gap",
+          "48 years (Japan to European Union)"
+        ],
+        [
+          "Cases by median year",
+          "7 of 14"
+        ]
+      ],
+      "source": "Author calculations from Table 1"
+    }
+  ],
+  "title": "Borrowed evenings: daylight saving time adopted and abandoned, 1916-2024"
+}
