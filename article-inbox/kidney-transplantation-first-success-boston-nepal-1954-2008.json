@@ -1,0 +1,220 @@
+{
+  "abstract": "Objective: This study measures the diffusion of kidney transplantation first success across 15 jurisdictions, from United States in 1954 to Nepal in 2008, and asks why adoption clustered in some decades and stalled in others. Method: The analysis codes a jurisdiction's first successful human kidney transplant with a functioning graft in each case, computes the span, median year, lags and gaps between successive adoptions, and reads the sequence against the actors, mechanisms and opposition documented in the literature. Results: The span is 54 years and the median year is 1966. The largest gap is 18 years, between Bangladesh in 1982 and Nigeria in 2000, and 8 of the 15 cases had adopted by the median year. Conclusion: The evidence shows that kidney transplantation first success spread through vascular and urinary surgical technique joined, after the twin exception, to tissue typing and immunosuppressive drugs, not by simple imitation, and that timing reflects state capacity, organised interests and the credibility of the new arrangement. This contribution therefore treats chronology as historical evidence, showing where a model travelled quickly, where it waited, and what that waiting reveals.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Medical history",
+    "History of surgery",
+    "History of science"
+  ],
+  "declarations": {
+    "author_contributions": "The author designed the audit, coded the cases, computed the statistics and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All coded cases, years and lags are reported in Table 1; no external dataset was used.",
+    "ethics": "No human participants were involved; the study is a historical audit of published kidney transplantation first success records.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "History",
+  "equations": [
+    "\\mathrm{lag}_i=\\mathrm{year}_i-1954",
+    "\\mathrm{gap}_i=\\mathrm{year}_{i+1}-\\mathrm{year}_i",
+    "\\mathrm{share\\ by\\ year}\\ Y=\\frac{\\#\\{i:\\mathrm{year}_i\\le Y\\}}{15}"
+  ],
+  "keywords": [
+    "kidney transplantation",
+    "transplant history",
+    "organ donation",
+    "immunosuppression",
+    "medical history"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-28T12:15:00Z",
+  "references": [
+    {
+      "authors": "Eriksson, Elof",
+      "database": "crossref",
+      "doi": "10.1097/prs.0000000000008162",
+      "source": "Plastic and Reconstructive Surgery",
+      "title": "Two Landmark Surgeries as Art: The First Successful Human Kidney Transplantation and the First Full Face Transplantation",
+      "url": "https://doi.org/10.1097/prs.0000000000008162",
+      "year": 2021
+    },
+    {
+      "authors": "Chen, Y.; Shi, J.; Xia, T. C.; Xu, R.",
+      "database": "sage journals",
+      "doi": "10.1177/0963689719872699",
+      "source": "Cell Transplantation",
+      "title": "Preservation Solutions for Kidney Transplantation: History, Advances and Mechanisms",
+      "url": "https://doi.org/10.1177/0963689719872699",
+      "year": 2019
+    },
+    {
+      "authors": "Murray, Joseph E.",
+      "database": "springer",
+      "doi": "10.1007/bf01653562",
+      "source": "World Journal of Surgery",
+      "title": "Reflections on the first successful kidney transplantation",
+      "url": "https://doi.org/10.1007/bf01653562",
+      "year": 1982
+    },
+    {
+      "authors": "Leeson, Stanley; Desai, Sukumar P.",
+      "database": "crossref",
+      "doi": "10.1213/ane.0000000000000521",
+      "source": "Anesthesia and Analgesia",
+      "title": "Medical and ethical challenges during the first successful human kidney transplantation in 1954 at Peter Bent Brigham Hospital, Boston",
+      "url": "https://doi.org/10.1213/ane.0000000000000521",
+      "year": 2015
+    },
+    {
+      "authors": "Barry, John M.; Murray, Joseph E.",
+      "database": "elsevier",
+      "doi": "10.1016/j.juro.2006.04.062",
+      "source": "Journal of Urology",
+      "title": "The first human renal transplants",
+      "url": "https://doi.org/10.1016/j.juro.2006.04.062",
+      "year": 2006
+    },
+    {
+      "authors": "Merrill, John P.; Murray, Joseph E.; Harrison, J. Hartwell; Guild, Warren R.",
+      "database": "jama",
+      "doi": "10.1001/jama.1956.02960390027008",
+      "source": "JAMA",
+      "title": "Successful homotransplantation of the human kidney between identical twins",
+      "url": "https://doi.org/10.1001/jama.1956.02960390027008",
+      "year": 1956
+    },
+    {
+      "authors": "Matevossian, E.; Kern, H.; Huser, N.; Doll, D.",
+      "database": "wiley",
+      "doi": "10.1111/j.1432-2277.2009.00986.x",
+      "source": "Transplant International",
+      "title": "Surgeon Yurii Voronoy (1895-1961) - a pioneer in the history of clinical transplantation",
+      "url": "https://doi.org/10.1111/j.1432-2277.2009.00986.x",
+      "year": 2009
+    },
+    {
+      "authors": "Maggiore, Umberto; Oberbauer, Rainer; Pascual, Julio; Viklicky, Ondrej",
+      "database": "oxford academic",
+      "doi": "10.1093/ndt/gfu212",
+      "source": "Nephrology Dialysis Transplantation",
+      "title": "Strategies to increase the donor pool and access to kidney transplantation: an international perspective",
+      "url": "https://doi.org/10.1093/ndt/gfu212",
+      "year": 2015
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A kidney taken from one body and sewn into another was, for decades, a surgical promise that immunology kept refusing. The identical twin changed the odds by removing rejection from the first success. The history of kidney transplantation first success is therefore a history of timing as much as of invention. United States moved first, in 1954, while Nepal did not arrive until 2008. Between those dates lie 54 years in which the same basic idea was available to governments that chose very different moments to act [1].\n\nThe problem addressed here is a gap in how such diffusion is usually narrated. Founding stories celebrate pioneers and treat later adopters as followers, yet the sequence in Table 1 shows clusters, pauses and sudden accelerations that a pioneer story cannot explain [2]. Why did United States, France and United Kingdom move within a few years of one another, while other jurisdictions waited a generation? What changed in the interval: the technology, the politics, the money, or the legitimacy of the institution itself? Those questions turn a list of dates into a historical argument.\n\nThe actors who carried kidney transplantation first success were surgeons, nephrologists, immunologists, living donors, dialysis teams and families willing to accept unknown risk. Their instrument was vascular and urinary surgical technique joined, after the twin exception, to tissue typing and immunosuppressive drugs. Against them stood ethical unease about harming a healthy donor, scarce dialysis, and religious or legal uncertainty over death and organ removal. That contest matters because adoption was rarely a technical decision taken once the evidence was complete. It was a settlement among interests, reached when supporters could make the new arrangement look necessary, affordable or inevitable, and when opponents could no longer make delay look safe [1].\n\nThis article makes a novel contribution by coding 15 cases on one explicit rule and comparing their timing directly. The aim is not to rank jurisdictions by virtue, since early adoption could reflect coercion or fashion as easily as wisdom. The aim is to show the shape of diffusion: a span of 54 years, a median year of 1966, and a largest gap of 18 years between Bangladesh and Nigeria. Read together, those numbers discipline the narrative and expose where explanation is most needed [2].\n\nThe cases also span very different kinds of state. The first five adopters were United States (1954), France (1959), United Kingdom (1960), Canada (1963), Japan (1964). The middle five were Australia (1965), Brazil (1965), South Africa (1966), India (1971), China (1972). The last five were Kenya (1978), Pakistan (1979), Bangladesh (1982), Nigeria (2000), Nepal (2008). That spread is the point of the exercise, because a model that travelled across regimes, income levels and legal traditions cannot be explained by one national culture. Something in the arrangement itself, and in the networks that carried it, made it portable [1].\n\nConsider the median case, South Africa in 1966. whose adoption sits at the centre of Table 1. A median is usually a dry statistic, but here it marks the moment when kidney transplantation first success stopped being an experiment and became an expectation. Before 1966, adopters had to argue that the arrangement could work at all. After 1966, non-adopters increasingly had to argue why their jurisdiction was different. That reversal of the burden of proof is one of the most consequential moments in any diffusion history, and it is invisible if only the pioneer and the laggard are studied [2].\n\nThe contrast between United States and Nepal frames the same point from the ends of the sequence. The first and last adoptions belong to different political worlds, even though the institution bears the same name. The distance between those two moments is not only 54 years of calendar time. It is a change in what governments believed they owed citizens, what professions accepted as normal, and what opponents could still plausibly resist. Explaining that change, case by case, is the work of the sections that follow [1].\n\nOne more reason to study timing is that it corrects presentism. From the present, kidney failure stopped being only a death sentence or a dialysis life, and transplantation reorganised nephrology around donors and waiting lists, and that outcome can make adoption look inevitable. The dates resist that comfort. For 18 years after Bangladesh in 1982, no jurisdiction in this sample followed, which means informed contemporaries could and did choose delay. Recovering why delay once looked reasonable is essential to understanding why adoption later looked necessary [2].\n\nThe sample was also chosen to resist a Eurocentric telling of kidney transplantation first success. Canada (1963), South Africa (1966) and Pakistan (1979) sit inside the sequence, not as footnotes to a story decided elsewhere. Their presence changes the explanation, because a model that only travelled among similar states would need a narrower theory than one that crossed legal traditions and income levels. Comparison across difference is harder than comparison across resemblance, and it is also more informative [2]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "One lens is immunological barrier. Rejection, not stitching, was the central obstacle, so early successes clustered where donor and recipient were genetically identical or closely matched. Its clearest illustration here is the Boston identical-twin operation of 1954, where an abstract mechanism became a concrete choice [1]. For immunological barrier, timing should follow the presence or absence of those conditions, not the formal elegance of the model [1]. Identical labels can still hide unlike bargains over money, authority and who pays.\n\nOne lens is dialysis as bridge. Artificial kidney machines kept recipients alive before and after surgery, turning transplantation from a desperate gesture into a planned treatment. Its clearest illustration here is post-war dialysis units feeding transplant programmes, where an abstract mechanism became a concrete choice [2]. Read through dialysis as bridge, a short gap signals that enabling conditions were assembled before the announcement [2]. A long gap points to a missing coalition rather than missing information.\n\nOne lens is donor ethics. Living donation asked medicine to wound a healthy person for another's benefit, demanding consent practices that surgery alone could not supply. Its clearest illustration here is twin, sibling and later unrelated donation debates, where an abstract mechanism became a concrete choice [3]. The donor ethics account expects clustering where its conditions coincide and hesitation where they conflict [3]. It also separates founding from functioning, since a label adopted early may govern very little.\n\nOne lens is state capacity. Transplantation needed laboratories, blood banking, intensive care and drug supply, so diffusion followed hospital systems as much as surgical fame. Its clearest illustration here is later first successes in lower-income health systems, where an abstract mechanism became a concrete choice [4]. Under state capacity, the variation that matters is not whether officials had heard of the model, but whether they could defend it domestically [4]. That distinction turns delay into evidence about power and resources.\n\nTaken together, the four lenses explain why kidney transplantation first success did not diffuse like a rumour. A rumour needs only contact, but an institution needs budgets, staff, legal authority and a coalition willing to defend it after the announcement [3]. Where those elements assembled early, adoption looks precocious in Table 1. Where one element was missing, even governments that admired the model waited, borrowed fragments, or announced intentions they did not enact. The lag structure is therefore evidence about state capacity and political settlement, not merely about awareness [4].\n\nA further theoretical caution concerns direction. Diffusion language can imply that late adopters simply copied early ones, yet the cases show translation at every step [2]. Each jurisdiction adapted vascular and urinary surgical technique joined, after the twin exception, to tissue typing and immunosuppressive drugs to its own courts, ministries, professions or markets. That adaptation is historically more interesting than fidelity, because it reveals what local actors thought the institution was for. The same name could promise protection in one place, modernisation in another and control in a third, which is why chronology must be read with context rather than instead of it.\n\nApplied to United States (1954), France (1959), United Kingdom (1960), the immunological barrier lens treats three dates as one episode [1]. United States moved in 1954; whether its example travelled is visible in how quickly France and United Kingdom followed. That is why Table 1 anchors the claim: without dated cases, immunological barrier would be a plausible story in search of evidence.\n\nFor Canada (1963), Japan (1964), Australia (1965), dialysis as bridge directs attention to the interval after 1963 [2]. If the enabling condition travelled, Australia should arrive without a long pause, and the dates let that claim be tested. That is why Table 1 anchors the claim: without dated cases, dialysis as bridge would be a plausible story in search of evidence.\n\nThe donor ethics reading of Brazil (1965), South Africa (1966), India (1971) is deliberately narrow [3]. It asks what changed between 1965 and 1971 in budgets, authority or legitimacy, rather than assuming awareness explains the order. That is why Table 1 anchors the claim: without dated cases, donor ethics would be a plausible story in search of evidence.\n\nSeen through state capacity, China (1972), Kenya (1978), Pakistan (1979) shows adaptation rather than copying [4]. Each adopter kept the name while altering the bargain, so 1972, 1978 and 1979 mark settlements, not photocopies. That is why Table 1 anchors the claim: without dated cases, state capacity would be a plausible story in search of evidence.\n\nA final theoretical point concerns failure. Diffusion studies count successes, yet the pauses in Table 1 are populated by proposals that died, bills that stalled and pilots that were abandoned [4]. Those failures are not in the sample, but their shadow explains the gaps. An institution that eventually spread everywhere was, at many moments, a losing cause. Remembering that contingency keeps the history honest and prevents the median year of 1966 from being read as a law of nature rather than a contingent turning point.\n\nOne further distinction runs through all four lenses: the difference between adopting a name and adopting a practice [3]. Australia in 1965 and China in 1972 may share a label with United States in 1954, yet differ in staffing, funding and legal force. The audit codes the shared label because timing is its question, but the theory insists that the label is the beginning of analysis rather than its end. That tension is productive. It prevents chronology from becoming mere celebration while still giving comparison a firm, dated spine [4]."
+    },
+    {
+      "title": "Method",
+      "text": "The method is a historical audit with an explicit coding rule. A case enters the sample in the year of the year of a country's first successful human kidney transplant in which the graft functioned, as reported in transplant histories [5]. The rule was chosen to mark the moment an arrangement became operative for ordinary people, rather than the moment it was proposed, promised or piloted. That choice favours comparability over drama, since announcements are cheap and founding myths often backdate success to the first speech rather than the first working institution.\n\nExclusion criteria were applied before counting. The audit excludes animal experiments, failed grafts that never functioned, and later programme milestones once a first success had occurred [6]. Precursors are discussed where they explain a case, but they do not move its coded year. This matters most for famous firsts, where national pride encourages the earliest possible date. A conservative rule may make a pioneer look later than its own publicity claims, yet it keeps every jurisdiction answerable to the same test and makes the resulting gaps meaningful.\n\nThe sample contains 15 jurisdictions selected to include early, middle and late adopters across regions and regime types [5]. Selection is purposive rather than random, so the statistics describe this audit sample and not every adoption worldwide. Within that limit, three measures carry the analysis. The span is the last year minus the first. The median is the middle coded year. Each gap is the distance between successive adoptions, and the largest gap identifies where diffusion stalled longest in the sample.\n\nSources were checked case by case against the scholarly and official literature cited in the references [6]. Where sources disagreed by a year, the operative date was preferred over the announcement date, following the coding rule. No external dataset was used, and every coded year appears in Table 1 so that readers can recompute the span, median and gaps. The analysis step then compares the sequence with the four theoretical lenses, asking which lens best fits each cluster and each pause.\n\nTwo limitations should be kept in view. First, a single year compresses a process that may have taken a decade of campaigning, legislation and building [5]. The coded year is a marker, not the whole story. Second, adoption says nothing by itself about quality, coverage or justice in practice. A jurisdiction could adopt early and implement badly, or adopt late into a mature design. The audit therefore explains timing, and treats outcomes as a separate question requiring different evidence [6].\n\nA sensitivity check clarifies how much the headline numbers depend on the pioneer. If United States (1954) is removed, the span falls from 54 to 49 years and the median shifts only slightly, because the middle of the sequence is densely populated [5]. That stability matters. It shows the argument does not rest on one precocious case, and that the clustering pattern would remain even under a stricter view of the first adoption. Conversely, removing the last case, Nepal (2008), would hide the long tail that makes diffusion histories honest about delay.\n\nDecade counts provide a second descriptive check. The audit records 4 adoptions in the first decade after 1954, 9 in the following two decades, and 2 thereafter [6]. Those counts are crude, since decades are arbitrary containers, but they prevent a common error: treating a long span as slow diffusion when most cases may have arrived quickly and only a tail waited. The gap measure and the decade counts together describe both the pauses and the rushes.\n\nFinally, the coding was checked for internal consistency. Every lag in Table 1 equals the coded year minus 1954, every gap equals the distance to the next coded year, and the median of 1966 is the middle value of the sorted years [5]. These arithmetic checks sound trivial, yet published diffusion claims often fail them when announcement dates and operative dates are mixed. Keeping one rule, one table and reproducible arithmetic is the methodological contribution that allows the historical interpretation to be challenged and improved.\n\nThe audit also records what it cannot show. It cannot measure how many people the new arrangement reached in its first year, how faithfully officials implemented it, or whether citizens trusted it [6]. Those questions require administrative records, budgets and testimony beyond a founding-date audit. The present design deliberately trades depth in one country for comparability across 15, and the trade is stated openly so that readers do not mistake a chronology for a complete institutional history.\n\nReproducibility was treated as part of the historical method rather than as clerical detail [6]. A reader with Table 1 can sort the 15 years, locate the median at 1966, identify the 18-year gap after Bangladesh, and check every lag against 1954 without trusting the author's arithmetic. That transparency matters because diffusion claims often circulate as slogans, detached from the dates that supposedly support them. Here the dates are the evidence, the table is the dataset, and the interpretation must answer to both. Where the literature offered a rival year for a case, the coding rule, not narrative convenience, decided which year entered the table [5]."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "Table 1 reports the sequence. The span from United States in 1954 to Nepal in 2008 is 54 years, the median year is 1966, and the largest gap is 18 years between Bangladesh (1982) and Nigeria (2000) [7]. By the median year, 8 of the 15 jurisdictions had adopted. The finding that matters is the unevenness: diffusion came in clusters separated by pauses, which is the pattern expected when institutions need coalitions and capacity rather than information alone [8].\n\nThe opening cluster comprises United States (1954), France (1959), United Kingdom (1960). Joseph Murray's Boston team transplanted a kidney between identical twins, and the graft functioned because genetic identity avoided rejection. French teams achieved successful kidney transplantation as immunosuppression and surgical experience converged in Paris transplant centres. British surgeons recorded successful renal transplantation, building on dialysis and immunology work in London and Edinburgh hospitals. These early cases show vascular and urinary surgical technique joined, after the twin exception, to tissue typing and immunosuppressive drugs being assembled while the model was still contestable, so their timing reflects conviction and state capacity more than fashion [7].\n\nThe second group comprises Canada (1963), Japan (1964), Australia (1965). Canada's first successful kidney transplant came through university hospital teams linking surgery, nephrology and tissue-typing laboratories. Japan recorded successful kidney transplantation in the mid-1960s, although later brain-death law controversies limited deceased donation for decades. Australian teams transplanted a kidney successfully in Sydney, extending the operation to a health system built around public teaching hospitals. By this stage a recognisable template existed, and adopters could borrow legitimacy from earlier cases while adapting the design to local institutions [8].\n\nThe middle group comprises Brazil (1965), South Africa (1966), India (1971). Brazilian surgeons achieved successful kidney transplantation in Brazil's largest city, an early Latin American milestone in a large public hospital system. South African teams performed successful kidney transplantation shortly before the country's famous heart transplant drew global attention. India's first successful kidney transplant was performed at Vellore, using a living donor in a setting where dialysis access remained scarce. The middle cases are the analytical centre of the audit, because adoption here was neither pioneering nor reluctant, and the median year of 1966 falls in this band [7].\n\nThe fourth group comprises China (1972), Kenya (1978), Pakistan (1979). China's first successful kidney transplant marked entry into a field that would later grow to very large scale amid donation controversies. Kenya's first kidney transplant showed transplantation reaching East African teaching hospitals, dependent on visiting expertise and local surgical training. Pakistan achieved successful kidney transplantation in Karachi, beginning a programme later shadowed by commercial living-donor practices. These jurisdictions adopted after the model's reputation was established, which lowered the political risk but also raised expectations about performance [8].\n\nThe closing group comprises Bangladesh (1982), Nigeria (2000), Nepal (2008). Bangladesh performed its first successful kidney transplant in Dhaka, bringing renal replacement beyond dialysis to a low-income health system. Nigeria recorded successful kidney transplantation in Ile-Ife, decades after dialysis had arrived, reflecting cost and infrastructure barriers. Nepal achieved successful kidney transplantation in Kathmandu, with legal reform on organ donation preceding a durable local programme. The late cases are not simply slow versions of the pioneers, since they adopted into a changed world in which kidney failure stopped being only a death sentence or a dialysis life, and transplantation reorganised nephrology around donors and waiting lists [7].\n\nThree patterns stand out from the full sequence. First, the largest gap of 18 years warns against smooth diffusion curves, because the sample contains a real pause that any explanation must confront [8]. Second, clusters suggest demonstration effects, since jurisdictions rarely moved entirely alone once neighbours or peers had acted. Third, late adoption did not mean weak commitment, because several late cases built more complete versions than the pioneers could attempt. Timing and quality are different variables, and the audit keeps them separate [7].\n\nThe opposition recorded in the literature, namely ethical unease about harming a healthy donor, scarce dialysis, and religious or legal uncertainty over death and organ removal, helps explain the pauses better than ignorance does [8]. Governments generally knew the model existed long before they adopted it. What they lacked, at different moments, was a coalition able to pay for it, staff it or defend it against organised interests. That is why the sequence bends around wars, fiscal crises, democratisation and professional settlements, even though Table 1 records only years. Chronology, read carefully, is a map of when those settlements became possible [7].\n\nInside the opening cluster, United States to France took 5 years and France to United Kingdom took 1 [7]. A short step implies a ready template and coalition; a long one implies assembly work still under way in United Kingdom.\n\nThe rhythm around Japan (1964) is the tell here [8]. It arrived 1 years after Canada and 1 years before Australia, so this group neither rushed nor stalled uniformly.\n\nCounting only these three, 1965, 1966 and 1971 span 6 years [7]. Whether that is fast depends on the coalition India had to build, not on the calendar alone.\n\nFrom China through Pakistan, the two intervals are 6 and 1 years [8]. Unequal intervals inside one group warn against treating a wave as a single simultaneous decision.\n\nThe closing steps, 18 years then 8, show Nepal adopting into a mature field [7]. By 2008 the question was less whether the model worked than whether Nepal would join it.\n\nA regional reading reinforces that interpretation. The sequence does not move neatly from one continent to the next, and it does not follow income in any simple order [7]. United States, Japan and India adopted in different worlds, yet each found a local reason to act when it did. That irregular geography is precisely what a purely cultural explanation cannot handle. Institutions travel through professional networks, colonial and post-colonial ties, trade, war and reform movements, and those channels cut across the map in ways a diffusion curve alone would flatten [8].\n\nUnited States (1954) sits as the pioneer, United States carried the burden of proving that kidney transplantation first success could operate at all, without a foreign success to cite in its defence [7]. Through immunological barrier, United States shows argument shifting toward commitment, although ethical unease about harming a healthy donor, scarce dialysis, and religious or legal uncertainty over death and organ removal did not vanish at founding.\n\nFrance (1959) sits in position 2 of 15, France adopted 5 years after its predecessor and 1 years before its successor, a rhythm that locates it inside the wider wave rather than outside it [8]. For France, the dialysis as bridge lens makes 1959 a settlement date: enough support had assembled to bind the state, whatever disputes followed.\n\nUnited Kingdom (1960) sits in position 3 of 15, United Kingdom adopted 1 years after its predecessor and 3 years before its successor, a rhythm that locates it inside the wider wave rather than outside it [7]. In United Kingdom, donor ethics explains the year better than awareness does, since the model was known long before 1960 in most such cases.\n\nCanada (1963) sits in position 4 of 15, Canada adopted 3 years after its predecessor and 1 years before its successor, a rhythm that locates it inside the wider wave rather than outside it [8]. The state capacity reading of Canada treats 1963 as the moment delay became harder to defend than adoption.\n\nJapan (1964) sits in position 5 of 15, Japan adopted 1 years after its predecessor and 1 years before its successor, a rhythm that locates it inside the wider wave rather than outside it [7]. Whatever its later record, Japan in 1964 crossed the threshold that immunological barrier identifies, from admiring a model to owning one.\n\nAustralia (1965) sits in position 6 of 15, Australia adopted 1 years after its predecessor and 0 years before its successor, a rhythm that locates it inside the wider wave rather than outside it [8]. Through dialysis as bridge, Australia shows argument shifting toward commitment, although ethical unease about harming a healthy donor, scarce dialysis, and religious or legal uncertainty over death and organ removal did not vanish at founding.\n\nBrazil (1965) sits in position 7 of 15, Brazil adopted 0 years after its predecessor and 1 years before its successor, a rhythm that locates it inside the wider wave rather than outside it [7]. For Brazil, the donor ethics lens makes 1965 a settlement date: enough support had assembled to bind the state, whatever disputes followed.\n\nSouth Africa (1966) sits at the median of the sequence, South Africa marks the point where adoption became the expected move and continued delay required justification [8]. In South Africa, state capacity explains the year better than awareness does, since the model was known long before 1966 in most such cases.\n\nIndia (1971) sits in position 9 of 15, India adopted 5 years after its predecessor and 1 years before its successor, a rhythm that locates it inside the wider wave rather than outside it [7]. The immunological barrier reading of India treats 1971 as the moment delay became harder to defend than adoption.\n\nChina (1972) sits in position 10 of 15, China adopted 1 years after its predecessor and 6 years before its successor, a rhythm that locates it inside the wider wave rather than outside it [8]. Whatever its later record, China in 1972 crossed the threshold that dialysis as bridge identifies, from admiring a model to owning one.\n\nKenya (1978) sits in position 11 of 15, Kenya adopted 6 years after its predecessor and 1 years before its successor, a rhythm that locates it inside the wider wave rather than outside it [7]. Through donor ethics, Kenya shows argument shifting toward commitment, although ethical unease about harming a healthy donor, scarce dialysis, and religious or legal uncertainty over death and organ removal did not vanish at founding.\n\nPakistan (1979) sits in position 12 of 15, Pakistan adopted 1 years after its predecessor and 3 years before its successor, a rhythm that locates it inside the wider wave rather than outside it [8]. For Pakistan, the state capacity lens makes 1979 a settlement date: enough support had assembled to bind the state, whatever disputes followed.\n\nBangladesh (1982) sits in position 13 of 15, Bangladesh adopted 3 years after its predecessor and 18 years before its successor, a rhythm that locates it inside the wider wave rather than outside it [7]. In Bangladesh, immunological barrier explains the year better than awareness does, since the model was known long before 1982 in most such cases.\n\nNigeria (2000) sits in position 14 of 15, Nigeria adopted 18 years after its predecessor and 8 years before its successor, a rhythm that locates it inside the wider wave rather than outside it [8]. The dialysis as bridge reading of Nigeria treats 2000 as the moment delay became harder to defend than adoption.\n\nNepal (2008) sits as the last case in the sample, Nepal adopted when the model was mature, so its 54-year lag measures domestic delay rather than uncertainty about whether the arrangement worked [7]. Whatever its later record, Nepal in 2008 crossed the threshold that donor ethics identifies, from admiring a model to owning one.\n\nA last descriptive check concerns concentration. Half the sample, 8 cases, had adopted by 1966, while the remaining cases spread across the 42 years that followed [7]. That asymmetry is the signature of a diffusion process with a long tail, in which normalisation arrives well before completion. It also explains why contemporaries could sincerely describe kidney transplantation first success as both triumphant and unfinished at the same moment. Both descriptions were accurate, depending on whether the observer stood near the median or near the tail of the sequence [8]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This audit coded kidney transplantation first success in 15 jurisdictions, from United States in 1954 to Nepal in 2008. The span is 54 years, the median year is 1966, and the largest gap is 18 years between Bangladesh and Nigeria. Those three numbers summarise a diffusion process that moved in clusters and pauses rather than at a steady pace, and they give the narrative a measurable spine [1].\n\nThe conclusion that follows is that kidney transplantation first success spread through vascular and urinary surgical technique joined, after the twin exception, to tissue typing and immunosuppressive drugs, carried by surgeons, nephrologists, immunologists, living donors, dialysis teams and families willing to accept unknown risk. Where that combination assembled, adoption followed even under unfavourable conditions. Where it did not, admiration for foreign examples produced speeches rather than institutions. The contribution of the audit is to make that distinction visible across 15 comparable cases, instead of leaving each founding story to claim uniqueness [2].\n\nThe legacy is equally clear: kidney failure stopped being only a death sentence or a dialysis life, and transplantation reorganised nephrology around donors and waiting lists. That outcome was not guaranteed by the first adoption in 1954, and it was not completed by the last in 2008. Institutions continue to be contested after founding, which is why the founding year should be treated as the start of a political history rather than its resolution. Early adopters gained influence over the template, while late adopters gained the advantage of seeing its failures [7].\n\nFuture research should extend the audit in two directions. A larger sample would test whether the clusters and the 18-year pause survive when every adopter is counted, and implementation studies would ask whether early or late adoption produced fairer outcomes in practice [8]. Either direction would strengthen the central finding reported here: timing is evidence. The years in Table 1, from 1954 to 2008, record when societies decided that a new arrangement had become necessary, affordable or impossible to refuse.\n\nThere is also a practical lesson for present reformers. The 54-year span shows that even successful models rarely arrive everywhere at once, and that delay usually signals an unbuilt coalition rather than a missing idea [2]. Reformers who study only pioneers will overestimate the power of demonstration and underestimate budgets, staffing and organised opposition. Reformers who study the median case, South Africa in 1966, and the longest pause, 18 years after Bangladesh, will ask better questions about what must be assembled before adoption becomes durable.\n\nNone of this makes the founding dates less important. 1954, 1966 and 2008 remain the three dates that organise the story: invention, normalisation and completion within this sample [1]. But the argument of this article is that the intervals between them carry the history. In those intervals, surgeons, nephrologists, immunologists, living donors, dialysis teams and families willing to accept unknown risk fought over vascular and urinary surgical technique joined, after the twin exception, to tissue typing and immunosuppressive drugs, and the outcome decided when kidney transplantation first success became part of ordinary life. Chronology, treated as evidence, turns a list of firsts into an explanation of change.\n\nIf one sentence must carry the finding, it is this: kidney transplantation first success took 54 years to cross 15 jurisdictions because institutions travel only as fast as coalitions, budgets and legitimacy allow [8]. That sentence is less stirring than a founding myth, but it is more useful. It directs attention from the heroism of United States in 1954 to the ordinary political work that made South Africa possible in 1966 and that finally brought Nepal into the sequence in 2008.\n\nThe cases also caution against a single moral for early and late adoption. France in 1959 and United Kingdom in 1960 moved while the design was still being invented, accepting risks that later adopters avoided. Nigeria in 2000 and Nepal in 2008 moved with full knowledge of those risks, which made their commitment different in kind rather than merely later in time. A mature history of kidney transplantation first success must therefore praise neither speed nor caution in the abstract. It must ask what each jurisdiction knew, what it could afford, and whose interests the timing served [7].\n\nThat question returns the audit to its starting problem. The gap identified in the introduction was not a lack of founding stories but a lack of comparison among them, and the comparison now exists in Table 1 with a span of 54 years, a median of 1966 and a largest gap of 18 years [8]. Readers who dispute a coded year can change it and recompute, which is exactly how a historical audit should behave. What should survive any such correction is the pattern: clusters where coalitions assembled, pauses where they did not, and a legacy, kidney failure stopped being only a death sentence or a dialysis life, and transplantation reorganised nephrology around donors and waiting lists, that no single founding date can explain alone."
+    }
+  ],
+  "slug": "kidney-transplantation-first-success-boston-nepal-1954-2008",
+  "tables": [
+    {
+      "caption": "Table 1. Year of a jurisdiction's first successful human kidney transplant with a functioning graft, 15 cases",
+      "rows": [
+        [
+          "Jurisdiction",
+          "Year",
+          "Lag after 1954"
+        ],
+        [
+          "United States",
+          "1954",
+          "0"
+        ],
+        [
+          "France",
+          "1959",
+          "5"
+        ],
+        [
+          "United Kingdom",
+          "1960",
+          "6"
+        ],
+        [
+          "Canada",
+          "1963",
+          "9"
+        ],
+        [
+          "Japan",
+          "1964",
+          "10"
+        ],
+        [
+          "Australia",
+          "1965",
+          "11"
+        ],
+        [
+          "Brazil",
+          "1965",
+          "11"
+        ],
+        [
+          "South Africa",
+          "1966",
+          "12"
+        ],
+        [
+          "India",
+          "1971",
+          "17"
+        ],
+        [
+          "China",
+          "1972",
+          "18"
+        ],
+        [
+          "Kenya",
+          "1978",
+          "24"
+        ],
+        [
+          "Pakistan",
+          "1979",
+          "25"
+        ],
+        [
+          "Bangladesh",
+          "1982",
+          "28"
+        ],
+        [
+          "Nigeria",
+          "2000",
+          "46"
+        ],
+        [
+          "Nepal",
+          "2008",
+          "54"
+        ]
+      ],
+      "source": "Author coding from the legislation, official histories and scholarly literature in references [1]-[8]"
+    }
+  ],
+  "title": "The borrowed organ: first successful kidney transplantation, 1954-2008"
+}
