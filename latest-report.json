@@ -1,86 +1,22 @@
 {
-  "approved": [
-    {
-      "slug": "death-penalty-abolition-two-step-ordinary-all-crimes-lag",
-      "title": "Abolition in two steps: the lag between ending the death penalty for ordinary crimes and for all crimes, 1863-1998",
-      "discipline": "History",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-28T23:55:00Z",
-      "published_long": "28 December 2026, 23:55 UTC (GMT)",
-      "abstract": "Objective: This study measures the lag between two legal steps in death penalty abolition: ending capital punishment for ordinary crimes and ending it for all crimes, including wartime and military offences. Method: The analysis codes both years for 16 states, from Venezuela in 1863 to France in 1981, using standard abolitionist listings checked against recent diffusion research. Each case receives a two-step lag, a single-step or two-step classification, and a place in the sorted sequence. Descriptive statistics summarise the lags and test whether complete abolition usually followed quickly. Results: Eleven of 16 states, or 68.8 percent, abolished in two steps, while five abolished at once. Among two-step cases the median lag is 47 years and the mean is 50.3 years. The longest lags are the Netherlands at 112 years and Portugal at 109 years. Conclusion: Abolition was usually a two-step process separated by generations, not a single decision. Ordinary-crimes abolition was the historically decisive break, while all-crimes abolition often arrived as later legal tidying. The contribution is a transparent lag audit that separates those steps.",
-      "keywords": [
-        "death penalty abolition",
-        "two-step abolition",
-        "ordinary crimes",
-        "capital punishment",
-        "diffusion"
-      ],
-      "code": "oXUi9yVHyGpe"
-    },
-    {
-      "slug": "gregorian-calendar-adoption-lag-confessional-waves-1582-1923",
-      "title": "Three centuries to share one calendar: adoption lags and confessional waves in the Gregorian reform, 1582-1923",
-      "discipline": "History",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-28T23:40:00Z",
-      "published_long": "28 December 2026, 23:40 UTC (GMT)",
-      "abstract": "Objective: This study measures how long polities took to adopt the Gregorian calendar after the reform of 1582, and tests whether adoption lags followed confessional waves rather than a smooth spread of a better calendar. Method: The analysis codes the first civil adoption year for 21 polities, from Spain, Portugal, Poland-Lithuania and France in 1582 to Greece in 1923. Each case receives a lag in years, a confessional or civil context, and a wave assignment. Descriptive statistics, inter-adoption gaps and wave shares summarise the sequence. Sensitivity checks discuss contested codings such as Sweden, Britain and the Ottoman Empire. Results: The full span is 341 years, the median adoption year is 1753, and the mean is 1769.8. Nine of 21 cases, or 42.9 percent, had adopted by 1700, while seven cases cluster in 1912-1923. Two empty intervals dominate the chronology: 113 years after Hungary in 1587 and 120 years after Sweden in 1753. Conclusion: Gregorian adoption was not gradual diffusion. It moved in confessional and state-building waves, separated by long silences, so a technically superior calendar still needed political carriers. The contribution is a transparent lag audit that historians can extend, recode and compare with other standards.",
-      "keywords": [
-        "Gregorian calendar",
-        "adoption lag",
-        "confessional waves",
-        "standardisation",
-        "chronology"
-      ],
-      "code": "zTZn0mVD4tLq"
-    },
-    {
-      "slug": "slavery-abolition-americas-timing-lags-routes-haiti-brazil-1804-1888",
-      "title": "Eighty-four years to end legal slavery in the Americas: abolition timing, lags and routes from Haiti to Brazil, 1804-1888",
-      "discipline": "History",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-28T23:50:00Z",
-      "published_long": "28 December 2026, 23:50 UTC (GMT)",
-      "abstract": "Objective: This study measures the timing of legal slavery abolition across the Americas and asks whether emancipation followed one route or several distinct routes. Method: The analysis codes a final abolition year for 14 jurisdictions, from Haiti in 1804 to Brazil in 1888. Each case receives a lag after Haiti, a route classification covering revolution, legislation, war and gradual statutes, and a place in the sorted sequence. Descriptive statistics, inter-abolition gaps and cumulative shares summarise the pattern. Coding disputes, including Mexico, Britain and gradual laws, receive explicit sensitivity checks. Results: The span is 84 years, the median abolition year is 1853.5, and the mean is also 1853.5. Nine of 14 cases, or 64.3 percent, had abolished by 1854, while Cuba and Brazil waited until 1886 and 1888. The largest gap is the 25 years between Haiti and Mexico. Conclusion: Abolition timing was neither a single wave nor random. Revolutionary emancipation came first, legislative abolition clustered at mid-century, and the last slave societies ended slavery only after long gradual erosion. The contribution is a transparent timing audit that separates the date of legal abolition from the longer struggle around it.",
-      "keywords": [
-        "abolition of slavery",
-        "emancipation timing",
-        "Americas",
-        "Haiti",
-        "Brazil"
-      ],
-      "code": "cUaI5udGDF2C"
-    }
-  ],
+  "approved": [],
   "rejected": [
     {
-      "file": "gibbon-decline-fall-narrative-archives-silence-and-representation.json",
+      "file": "jesuit-college-libraries-colonial-development-dictatorship-and-democratization.json",
       "reasons": [
-        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)",
-        "abstract too similar to published 'bandeirantes-interior-expansion-expeditions-development-dictatorship-and-democratization' (abstract similarity 0.64, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)",
+        "theme already published or too similar to published 'bandeirantes-interior-expansion-expeditions-development-dictatorship-and-democratization' title 'Bandeirantes interior expansion expeditions: development dictatorship and democratization' (title word overlap 43%/27%, must be under 40%; shared words: ['democratization', 'development', 'dictatorship']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "abstract too similar to published 'bandeirantes-interior-expansion-expeditions-development-dictatorship-and-democratization' (abstract similarity 0.71, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: gibbon-decline-fall-narrative-archives-silence-and-representation | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'bandeirantes-interior-expansion-expeditions-development-dictatorship-and-democratization' (abstract similarity 0.64, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: jesuit-college-libraries-colonial-development-dictatorship-and-democratization | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)\n2. theme already published or too similar to published 'bandeirantes-interior-expansion-expeditions-development-dictatorship-and-democratization' title 'Bandeirantes interior expansion expeditions: development dictatorship and democratization' (title word overlap 43%/27%, must be under 40%; shared words: ['democratization', 'development', 'dictatorship']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n3. abstract too similar to published 'bandeirantes-interior-expansion-expeditions-development-dictatorship-and-democratization' (abstract similarity 0.71, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 177067,
+  "batch_inbox_bytes": 50489,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-oXUi9yVHyGpe",
-    "Dragonfly-zTZn0mVD4tLq",
-    "Dragonfly-cUaI5udGDF2C"
-  ]
+  "code_check": []
 }
