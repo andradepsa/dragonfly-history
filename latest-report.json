@@ -1,12 +1,136 @@
 {
-  "approved": [],
-  "rejected": [],
+  "approved": [
+    {
+      "slug": "newsboys-bundles-headlines-and-selling-evening-papers-on-street-corners",
+      "title": "Newsboys bundles headlines and selling evening papers on street corners",
+      "discipline": "History",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:36:00Z",
+      "published_long": "21 December 2026, 18:36 UTC (GMT)",
+      "abstract": "The objective of this review is to examine newsboys bundles headlines and selling evening papers on street corners and its wider significance. It asks about newsboys bundles and selling evening papers and its effects on access, livelihood and everyday life in street corners outside stations and theatres. The approach is a structured review and comparative analysis of published studies and local evidence. Sources were selected for attention to newsboys, paper bundles and papers sold per evening. The findings show that buying bundles at wholesale links papers sold per evening to bundle price changes in uneven ways. Evidence also reveals legal patterns where child labour against schooling becomes most visible. Results indicate that unsold returns and newsboy earnings should be read together. A novel contribution is a new framework joining newsboy, bundle and headline. The conclusion is that newsboys bundles and selling evening papers deserves practical attention from wholesale agents and planners. Therefore this article contributes evidence, method and a clear objective for future comparative work.",
+      "keywords": [
+        "paper bundles",
+        "headline boards",
+        "buying bundles at wholesale",
+        "newsboy bundle",
+        "press and print culture"
+      ],
+      "code": "MXXUFwhOVufv",
+      "republished": true
+    },
+    {
+      "slug": "proofreaders-marginal-marks-and-correcting-errors-before-the-press-run",
+      "title": "Proofreaders marginal marks and correcting errors before the press run",
+      "discipline": "History",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:38:00Z",
+      "published_long": "21 December 2026, 18:38 UTC (GMT)",
+      "abstract": "The objective of this review is to examine proofreaders marginal marks and correcting errors before the press run and its wider significance. It asks about proofreaders marginal marks and correcting errors and its effects on access, livelihood and everyday life in a printing office reading room beside the press hall. The approach is a structured review and comparative analysis of published studies and local evidence. Sources were selected for attention to proofreaders, proof sheets and errors caught per page. The findings show that reading against copy links errors caught per page to reprint costs in uneven ways. Evidence also reveals flexible patterns where accuracy against deadlines becomes most visible. Results indicate that pages passed per shift and correction time should be read together. A novel contribution is a new framework joining proofreader, proof and marginal. The conclusion is that proofreaders marginal marks and correcting errors deserves practical attention from copy holders and planners. Therefore this article contributes evidence, method and a clear objective for future comparative work.",
+      "keywords": [
+        "proof sheets",
+        "copy manuscripts",
+        "reading against copy",
+        "proofreader proof",
+        "press and print culture"
+      ],
+      "code": "RC4R0MjiR5P8",
+      "republished": true
+    },
+    {
+      "slug": "street-photographers-box-cameras-and-portraits-on-the-promenade",
+      "title": "Street photographers box cameras and portraits on the promenade",
+      "discipline": "History",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:34:00Z",
+      "published_long": "21 December 2026, 18:34 UTC (GMT)",
+      "abstract": "The objective of this review is to examine street photographers box cameras and portraits on the promenade and its wider significance. It asks about street photographers box cameras and promenade portraits and its effects on access, livelihood and everyday life in a seaside promenade and town square. The approach is a structured review and comparative analysis of published studies and local evidence. Sources were selected for attention to photographers, box cameras and portraits sold per day. The findings show that posing sitters links portraits sold per day to pitch licences in uneven ways. Evidence also reveals paid patterns where cheap portraits against studio prices becomes most visible. Results indicate that price per print and plates used should be read together. A novel contribution is a new framework joining photographer, box and camera. The conclusion is that street photographers box cameras and promenade portraits deserves practical attention from holidaymakers and planners. Therefore this article contributes evidence, method and a clear objective for future comparative work.",
+      "keywords": [
+        "box cameras",
+        "tripods",
+        "posing sitters",
+        "photographer box",
+        "everyday life and material culture"
+      ],
+      "code": "jfggTmRBJcgV",
+      "republished": true
+    }
+  ],
+  "rejected": [
+    {
+      "file": "classified-advertisements-matrimonial-notices-and-reading-strangers-lives.json",
+      "reasons": [
+        "page/JSON missing reference [7]: expected 'B, N. (2025). Advertisement Effectiveness: \"Impact Of Celebrity Endorsement And '"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: classified-advertisements-matrimonial-notices-and-reading-strangers-lives | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. page/JSON missing reference [7]: expected 'B, N. (2025). Advertisement Effectiveness: \"Impact Of Celebrity Endorsement And '\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "history-citizenship-war-online-courses-challenges-and-responses-30794.json",
+      "reasons": [
+        "theme already published or too similar to published 'history-revolution-war-online-courses-challenges-and-responses-30785' title 'Revolution and War in Online Courses: Challenges And Responses' (title word overlap 83%/71%, must be under 40%; shared words: ['challenges', 'courses', 'online', 'responses', 'war']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "abstract too similar to published 'history-revolution-war-online-courses-challenges-and-responses-30785' (abstract similarity 0.66, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: history-citizenship-war-online-courses-challenges-and-responses-30794 | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'history-revolution-war-online-courses-challenges-and-responses-30785' title 'Revolution and War in Online Courses: Challenges And Responses' (title word overlap 83%/71%, must be under 40%; shared words: ['challenges', 'courses', 'online', 'responses', 'war']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n2. abstract too similar to published 'history-revolution-war-online-courses-challenges-and-responses-30785' (abstract similarity 0.66, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "history-constitution-war-online-courses-challenges-and-responses-30793.json",
+      "reasons": [
+        "theme already published or too similar to published 'history-revolution-war-online-courses-challenges-and-responses-30785' title 'Revolution and War in Online Courses: Challenges And Responses' (title word overlap 83%/71%, must be under 40%; shared words: ['challenges', 'courses', 'online', 'responses', 'war']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "abstract too similar to published 'history-revolution-war-online-courses-challenges-and-responses-30785' (abstract similarity 0.66, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: history-constitution-war-online-courses-challenges-and-responses-30793 | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'history-revolution-war-online-courses-challenges-and-responses-30785' title 'Revolution and War in Online Courses: Challenges And Responses' (title word overlap 83%/71%, must be under 40%; shared words: ['challenges', 'courses', 'online', 'responses', 'war']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n2. abstract too similar to published 'history-revolution-war-online-courses-challenges-and-responses-30785' (abstract similarity 0.66, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "history-diplomacy-war-online-courses-challenges-and-responses-30792.json",
+      "reasons": [
+        "theme already published or too similar to published 'history-revolution-war-online-courses-challenges-and-responses-30785' title 'Revolution and War in Online Courses: Challenges And Responses' (title word overlap 83%/71%, must be under 40%; shared words: ['challenges', 'courses', 'online', 'responses', 'war']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "abstract too similar to published 'history-revolution-war-online-courses-challenges-and-responses-30785' (abstract similarity 0.66, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: history-diplomacy-war-online-courses-challenges-and-responses-30792 | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'history-revolution-war-online-courses-challenges-and-responses-30785' title 'Revolution and War in Online Courses: Challenges And Responses' (title word overlap 83%/71%, must be under 40%; shared words: ['challenges', 'courses', 'online', 'responses', 'war']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n2. abstract too similar to published 'history-revolution-war-online-courses-challenges-and-responses-30785' (abstract similarity 0.66, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "money-order-service-use-salzburg-1820-1900.json",
+      "reasons": [
+        "published_at '2026-12-31T20:15:00Z' is in the future (now 2026-12-30T21:24:54Z UTC): set it to a past UTC time",
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: money-order-service-use-salzburg-1820-1900 | discipline: History | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. published_at '2026-12-31T20:15:00Z' is in the future (now 2026-12-30T21:24:54Z UTC): set it to a past UTC time\n2. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "rowing-club-formation-moravia-1800-1914.json",
+      "reasons": [
+        "published_at '2026-12-31T20:18:00Z' is in the future (now 2026-12-30T21:24:54Z UTC): set it to a past UTC time",
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: rowing-club-formation-moravia-1800-1914 | discipline: History | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. published_at '2026-12-31T20:18:00Z' is in the future (now 2026-12-30T21:24:54Z UTC): set it to a past UTC time\n2. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "storage-warehouse-operation-slovenia-1830-1914.json",
+      "reasons": [
+        "published_at '2026-12-31T20:16:30Z' is in the future (now 2026-12-30T21:24:54Z UTC): set it to a past UTC time",
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/10 references count on this theme (theme 0, synonym/acronym 1, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: storage-warehouse-operation-slovenia-1830-1914 | discipline: History | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. published_at '2026-12-31T20:16:30Z' is in the future (now 2026-12-30T21:24:54Z UTC): set it to a past UTC time\n2. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/10 references count on this theme (theme 0, synonym/acronym 1, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 489666,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-MXXUFwhOVufv",
+    "Dragonfly-RC4R0MjiR5P8",
+    "Dragonfly-jfggTmRBJcgV"
+  ]
 }
