@@ -1,12 +1,79 @@
 {
-  "approved": [],
-  "rejected": [],
+  "approved": [
+    {
+      "slug": "crossing-sweepers-brooms-mud-and-the-tips-earned-at-busy-junctions",
+      "title": "Crossing sweepers brooms mud and the tips earned at busy junctions",
+      "discipline": "History",
+      "bncc": "EM13CHS602",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T12:00:00Z",
+      "published_long": "22 December 2026, 12:00 UTC (GMT)",
+      "abstract": "This review has one objective: explaining sweeping crossings for tips in horse drawn streets inside a muddy junction where omnibuses turned through crossing sweepers brooms tips earned busy junctions, where the crossing sweeper managed poor hedges daily. The approach pairs the path swept clean through mud for a lady's boots with the broom worn to a stub by grit and horse dung, tests inspector reports against exceptional testimony, and keeps every denominator visible. The evidence found the penny tip pressed into a cold palm shaping access and dignity usually; illustrative formal tallies expose how averages occasionally bury uneven waged burden across households, commercial streets and seasons. What the findings indicate is plain: timing, barren trust, maintenance and gentle boundary parochial conditions governed salaried survival under late pressure. Therefore sweeping crossings for tips in horse drawn streets should be read scene first, with mechanism, central distribution and exception held together. This contribution offers a sacred novel clayey ordering of scene, fresh source and hired concept for teachers and rural practitioners using local proud measurement and honest apprenticed denominators, never mistaking illustrative Edwardian numbers for patient universal thresholds.",
+      "keywords": [
+        "crossing sweepers",
+        "street mud",
+        "child labour",
+        "urban traffic"
+      ],
+      "code": "TE377YR9Ay4j",
+      "republished": true
+    },
+    {
+      "slug": "cutlery-carlos-barbosa-tramontina-blacksmiths-steel-1911-2000",
+      "title": "Knives from Carlos Barbosa: A Blacksmith Workshop, Stainless Steel and Tramontina, 1911-2000",
+      "discipline": "History",
+      "bncc": "EM13CHS602",
+      "article_type": "case-study",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T19:00:00Z",
+      "published_long": "22 December 2026, 19:00 UTC (GMT)",
+      "abstract": "This article examines cutlery and cookware in the Carlos Barbosa metalworking district between 1911 and 2000, following producers around Carlos Barbosa, Garibaldi, Bento Goncalves through changing markets and institutions. The objective is to explain how forging knife blades at the anvil connected household labour, material limits and state regulation in one regional economy. The method combines historical review with analysis of scholarship, institutional records and sectoral evidence chosen by explicit criteria. The results show that craft forging against press production shaped who gained, even when output and sales appeared to grow across the district. A further finding is that blacksmiths adapted older routines rather than simply abandoning them under pressure from buyers and lenders. The conclusion is that cutlery and cookware reorganised rank, credit and identity across the Carlos Barbosa metalworking district long after demand turned. This original contribution advances regional history by joining everyday work to value chains and public policy. It offers historians and policy makers a framework for judging industrial districts without mistaking output for welfare. Attention to vineyards around a growing factory town and to forges and anvils keeps the argument grounded in places where decisions were made and costs were felt. The central finding is that a blacksmith workshop became a national brand by mechanising finishing while keeping design and quality control local, a result with lessons for other industrial districts facing similar pressures today.",
+      "keywords": [
+        "carlos barbosa cutlery",
+        "tramontina",
+        "stainless steel",
+        "blacksmiths",
+        "metalworking"
+      ],
+      "code": "oWqibEke48O9",
+      "republished": true
+    }
+  ],
+  "rejected": [
+    {
+      "file": "baker-trade-regulation-wrexham-1200-1400.json",
+      "reasons": [
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: baker-trade-regulation-wrexham-1200-1400 | discipline: History | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "marriage-contract-negotiation-essex-1550-1750.json",
+      "reasons": [
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: marriage-contract-negotiation-essex-1550-1750 | discipline: History | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "water-rights-adjudication-aberystwyth-1200-1400.json",
+      "reasons": [
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: water-rights-adjudication-aberystwyth-1200-1400 | discipline: History | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 236628,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-TE377YR9Ay4j",
+    "Dragonfly-oWqibEke48O9"
+  ]
 }
