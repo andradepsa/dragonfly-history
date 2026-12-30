@@ -1,71 +1,53 @@
 {
   "approved": [
     {
-      "slug": "clarim-alvorada-black-press-print-citizenship-1924-1933",
-      "title": "O Clarim da Alvorada and the Black Press, 1924-1933: Print, Honour and Citizenship",
+      "slug": "tennessee-valley-authority-dams-1933-electricity-flood-control-displacement",
+      "title": "Tennessee Valley Authority Dams after 1933: Electricity, Flood Control and Displaced River Communities",
       "discipline": "History",
       "bncc": "",
-      "article_type": "review",
+      "article_type": "case-study",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T18:40:00Z",
-      "published_long": "21 December 2026, 18:40 UTC (GMT)",
-      "abstract": "The objective of this review is to explain how O Clarim da Alvorada and the Black press in the Paulista capital turned print into citizenship between 1924 and 1933. The approach compares earlier Black newspapers, Jose Correia Leite and Jayme de Aguiar editorship, literary and society pages, campaigns against racism and unemployment, gendered respectability, Pan-African links and the rise of Frente Negra Brasileira. The main result is that the newspaper was a school, club and political organ at once. Evidence shows poetry and social notes beside denunciations of police abuse, job discrimination and exclusion, preparing readers for mass Black organisation. The conclusion is that honour and protest were not opposites in its pages; respectability was a tactic and a constraint. Therefore Black press history contributes to understanding citizenship as printed self-recognition under racial hierarchy. That argument also explains why poem, society note, advertisement, denunciation and international news belong in one newspaper analysis. Each genre taught reader a different citizenship: beauty, belonging, consumption, protest and diaspora imagination. Black press formed public by joining those lessons on same page.",
+      "published_at": "2026-12-22T00:12:00Z",
+      "published_long": "22 December 2026, 00:12 UTC (GMT)",
+      "abstract": "This article's objective is to explain Tennessee Valley Authority dams after 1933 through electricity, flood control, and displaced river communities. Its method compares Muscle Shoals origins, Norris Dam, regional planning, rural electrification, racial exclusion, reservoir displacement, wartime power, and later coal and nuclear transitions. Evidence indicates that the TVA brought cheap public power, navigation, flood management, fertiliser, reforestation, and jobs to a poor region while flooding farms, towns, cemeteries, and Black and white communities. Public ownership challenged private utilities, yet federal expertise could override local consent and distribute benefits unequally. The conclusion offers an original interpretation of the TVA as democratic infrastructure with authoritarian edges. It extends environmental history by linking river engineering, energy access, race, regional development, and the long cost of reservoirs. Women household labour, Black citizenship, coal ash, nuclear waste, and international dam models are treated as connected evidence. The analysis distinguishes public ownership from democratic control throughout the valley transformation.",
       "keywords": [
-        "black press",
-        "clarim da alvorada",
-        "jose correia leite",
-        "jayme de aguiar",
-        "frente negra",
-        "citizenship"
+        "tennessee valley authority",
+        "hydroelectric dams",
+        "rural electrification",
+        "flood control",
+        "displaced communities"
       ],
-      "code": "EEdeQIpO8JGD",
-      "republished": true
-    },
-    {
-      "slug": "sea-bathing-costumes-policing-beaches-rio-1850-1950",
-      "title": "Sea Bathing, Bathing Costumes and the Policing of Beaches in Rio de Janeiro, 1850-1950",
-      "discipline": "History",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T00:38:00Z",
-      "published_long": "22 December 2026, 00:38 UTC (GMT)",
-      "abstract": "The objective of this review is to explain how sea bathing, bathing costumes and the policing of beaches transformed Rio de Janeiro between 1850 and 1950. The approach follows therapeutic bathing at dawn, bathing platforms near the centre and the invention of beach-going at Copacabana in the 1920s. The main result shows that Cariocas bathed for health, refreshment, washing, sociability and display long before tanning became fashionable. Police measured costumes, chased shirtless men and enforced hours, sorting bodies by gender, race and class. Urban reform displaced poor residents while beachfront leisure claimed democratic innocence. The conclusion is that the beach became a national symbol through negotiation and exclusion, not natural openness. This original contribution extends leisure history toward the shoreline, where modesty and pleasure were publicly measured. Police regulations, photographs and medical guides show dawn therapy giving way to tanning, display and measured bathing costumes. Sea bathing in Rio de Janeiro joined health, fashion, segregation and pleasure, while policing sorted bodies along the shoreline.",
-      "keywords": [
-        "sea bathing",
-        "bathing costumes",
-        "beaches",
-        "policing",
-        "Rio de Janeiro",
-        "leisure"
-      ],
-      "code": "Va8XTwWltw2e",
+      "code": "K6zZFSw0NCTP",
       "republished": true
     }
   ],
   "rejected": [
     {
-      "file": "history-reform-revolution-museums-history-and-development-92127.json",
+      "file": "churchwarden-account-keeping-avignon-1700-1850.json",
       "reasons": [
-        "theme already published or too similar to published 'public-history-museums-shared-authority' title 'Public History: Museums, Shared Authority and Difficult Pasts' (title word overlap 40%/20%, must be under 40%; shared words: ['history', 'museums']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
-        "theme already published or too similar to published 'paris-museum-natural-history-collections-revolution-empire-1793-1850' title 'A Republic of Specimens: The Paris Museum of Natural History from Revolution to Empire, 1793-1850' (title word overlap 40%/15%, must be under 40%; shared words: ['history', 'revolution']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
-        "theme already published or too similar to published 'young-turk-revolution-and-ottoman-reform' title 'Young Turk Revolution and Ottoman Reform: Chronology, Comparison and Nationalism' (title word overlap 40%/18%, must be under 40%; shared words: ['reform', 'revolution']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
-        "theme already published or too similar to published 'napoleonic-code-legal-export-revolution-reform-and-counter-revolution' title 'Napoleonic code legal export: revolution reform and counter-revolution' (title word overlap 40%/20%, must be under 40%; shared words: ['reform', 'revolution']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+        "published_at '2026-12-31T20:22:30Z' is in the future (now 2026-12-30T21:37:01Z UTC): set it to a past UTC time",
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: history-reform-revolution-museums-history-and-development-92127 | discipline: History | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'public-history-museums-shared-authority' title 'Public History: Museums, Shared Authority and Difficult Pasts' (title word overlap 40%/20%, must be under 40%; shared words: ['history', 'museums']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n2. theme already published or too similar to published 'paris-museum-natural-history-collections-revolution-empire-1793-1850' title 'A Republic of Specimens: The Paris Museum of Natural History from Revolution to Empire, 1793-1850' (title word overlap 40%/15%, must be under 40%; shared words: ['history', 'revolution']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n3. theme already published or too similar to published 'young-turk-revolution-and-ottoman-reform' title 'Young Turk Revolution and Ottoman Reform: Chronology, Comparison and Nationalism' (title word overlap 40%/18%, must be under 40%; shared words: ['reform', 'revolution']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n4. theme already published or too similar to published 'napoleonic-code-legal-export-revolution-reform-and-counter-revolution' title 'Napoleonic code legal export: revolution reform and counter-revolution' (title word overlap 40%/20%, must be under 40%; shared words: ['reform', 'revolution']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: churchwarden-account-keeping-avignon-1700-1850 | discipline: History | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. published_at '2026-12-31T20:22:30Z' is in the future (now 2026-12-30T21:37:01Z UTC): set it to a past UTC time\n2. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "counting-agent-organisation-frosinone-1900-1945.json",
+      "reasons": [
+        "published_at '2026-12-31T20:24:00Z' is in the future (now 2026-12-30T21:37:01Z UTC): set it to a past UTC time",
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/10 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[6]', '[7]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: counting-agent-organisation-frosinone-1900-1945 | discipline: History | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. published_at '2026-12-31T20:24:00Z' is in the future (now 2026-12-30T21:37:01Z UTC): set it to a past UTC time\n2. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/10 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[6]', '[7]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 139688,
+  "batch_inbox_bytes": 145738,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-EEdeQIpO8JGD",
-    "Dragonfly-Va8XTwWltw2e"
+    "Dragonfly-K6zZFSw0NCTP"
   ]
 }
