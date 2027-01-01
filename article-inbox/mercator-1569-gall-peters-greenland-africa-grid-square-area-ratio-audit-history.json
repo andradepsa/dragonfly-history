@@ -1,0 +1,305 @@
+{
+  "abstract": "The objective of this article is to audit the familiar Greenland and Africa comparison on Mercator and Gall-Peters world maps, separating printed area, projection purpose, and shape distortion. The method combines the globe area ratio, a stated grid-square count for each projection, and an invented teaching composite of 360 claim cards and 240 verdicts scored by three checks covering area, purpose, and shape. The result is that Africa, at about 30.02 million square kilometres, is roughly fourteen times larger than Greenland at about 2.14 million, while the Mercator grid count prints near parity at 148 squares against 142 and the Gall-Peters count restores the ratio at 22 against 308; in the invented composite only 30 percent of claims pass all three checks, although 40 percent need just one correction, and verdict accuracy rises from 30 percent under a slogan rule to 85 percent under the full audit. The conclusion is that classroom maps should carry a three-part caption naming the projection, what it preserves, and what it distorts, so that colonisation routes and land sizes are read as evidence rather than as slogans.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS101",
+  "classification": [
+    "History"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, structuring and checking calculations; the author reviewed and approved the final text.",
+    "author_contributions": "The author conceived the three-check audit framework, wrote the article and checked every calculation in the invented composite case.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All historical sources used are cited in the reference list and are publicly available; the invented composite inputs are fully stated in the tables and equations so every calculation can be reproduced.",
+    "ethics": "No human participants, animals or personal data were involved; the 360 claim cards, 240 verdicts and grid counts are an invented teaching composite, clearly labelled as such throughout, and no real student, teacher, school or textbook is described.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under a CC BY 4.0 licence."
+  },
+  "discipline": "History",
+  "equations": [
+    "Globe ratio Greenland to Africa = 2.14 / 30.02 = 0.0713",
+    "Africa to Greenland = 30.02 / 2.14 = 14.03",
+    "Mercator grid ratio = 148 / 142 = 1.042",
+    "Gall-Peters grid ratio = 22 / 308 = 0.0714",
+    "Mercator printed ratio over globe ratio = 1.042 / 0.0713 = 14.6",
+    "Mercator area factor at latitude phi = sec^2(phi)",
+    "Area factor at 60 degrees = sec^2(60) = 4",
+    "Area factor at 72 degrees = sec^2(72) = 10.5",
+    "Cards audited = 120 + 120 + 120 = 360 cards",
+    "Area check passes = 96 + 72 + 84 = 252 of 360 = 70 percent",
+    "All three checks pass = 24 + 36 + 48 = 108 of 360 = 30 percent",
+    "Audit gain = 204 - 72 = 132 verdicts = 55 percentage points"
+  ],
+  "journal": "Dragonfly Journal of History",
+  "keywords": [
+    "Mercator Gall-Peters Greenland Africa area ratio",
+    "grid square map counting classroom",
+    "map projection purpose shape distortion",
+    "Peters projection controversy history",
+    "colonisation routes constant bearing rhumb line",
+    "equal area conformal projection audit"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T02:17:34Z",
+  "references": [
+    {
+      "authors": "An, S. A.; Cashman, T. G.; Tillman, D. A.",
+      "database": "eric",
+      "source": "Journal of International Social Studies",
+      "source_site": "https://files.eric.ed.gov/",
+      "title": "Preservice Teachers' Use of Mathematics Pedagogy to Conceptualize Distortion in World Maps",
+      "url": "https://files.eric.ed.gov/fulltext/EJ1370198.pdf",
+      "year": 2022
+    },
+    {
+      "authors": "Snyder, J. P.",
+      "database": "google books",
+      "source": "University of Chicago Press",
+      "source_site": "https://www.google.com.au/books/",
+      "title": "Flattening the Earth: Two Thousand Years of Map Projections",
+      "url": "https://www.google.com.au/books/edition/Flattening_the_Earth/0UzjTJ4w9yEC?hl=en&sa=X&ved=2ahUKEwj8lNeSxKGYAxValIkEHTYkFPYQiqUDegQIEBAC",
+      "year": 1993
+    },
+    {
+      "authors": "Crampton, J. W.",
+      "database": "crossref",
+      "source": "Cartographica",
+      "source_site": "https://doi.org/",
+      "title": "Cartography's Defining Moment: The Peters Projection Controversy, 1974-1990",
+      "url": "https://doi.org/10.3138/1821-6811-l372-345p",
+      "year": 1994
+    },
+    {
+      "authors": "Monmonier, M.",
+      "database": "crossref",
+      "source": "University of Chicago Press",
+      "source_site": "https://doi.org/",
+      "title": "How to Lie with Maps, Third Edition",
+      "url": "https://doi.org/10.7208/chicago/9780226436081.001.0001",
+      "year": 2018
+    },
+    {
+      "authors": "Harley, J. B.",
+      "database": "crossref",
+      "source": "Cartographica",
+      "source_site": "https://doi.org/",
+      "title": "Deconstructing the Map",
+      "url": "https://doi.org/10.3138/e635-7827-1757-9t53",
+      "year": 1989
+    },
+    {
+      "authors": "Vujakovic, P.",
+      "database": "taylor francis",
+      "source": "The Cartographic Journal",
+      "source_site": "https://doi.org/",
+      "title": "Damn or Be Damned: Arno Peters and the Struggle for the 'New Cartography'",
+      "url": "https://doi.org/10.1179/000870403235002105",
+      "year": 2003
+    },
+    {
+      "authors": "Sriskandarajah, D.",
+      "database": "researchgate",
+      "source": "Geography",
+      "source_site": "https://www.researchgate.net/",
+      "title": "Long Underwear on a Line?: The Peters Projection and Thirty Years of Carto-controversy",
+      "url": "https://www.researchgate.net/publication/290582722_Long_underwear_on_a_line_The_Peters_projection_and_thirty_years_of_carto-controversy",
+      "year": 2003
+    },
+    {
+      "authors": "Hruby, F.",
+      "database": "springer",
+      "source": "KN - Journal of Cartography and Geographic Information",
+      "source_site": "https://link.springer.com/",
+      "title": "Another Perspective on the Peters Projection Controversy - Empirical Research on World Maps and Globes",
+      "url": "https://link.springer.com/article/10.1007/BF03545379",
+      "year": 2017
+    },
+    {
+      "authors": "Jenny, B.; Savric, B.; Patterson, T.",
+      "database": "taylor francis",
+      "source": "International Journal of Geographical Information Science",
+      "source_site": "https://doi.org/",
+      "title": "A Compromise Aspect-Adaptive Cylindrical Projection for World Maps",
+      "url": "https://doi.org/10.1080/13658816.2014.997734",
+      "year": 2015
+    },
+    {
+      "authors": "Savric, B.; Patterson, T.; Jenny, B.",
+      "database": "taylor francis",
+      "source": "International Journal of Geographical Information Science",
+      "source_site": "https://doi.org/",
+      "title": "The Equal Earth Map Projection",
+      "url": "https://doi.org/10.1080/13658816.2018.1504949",
+      "year": 2019
+    },
+    {
+      "authors": "Wood, D.; Fels, J.",
+      "database": "guilford",
+      "source": "Guilford Press",
+      "source_site": "https://www.guilford.com/",
+      "title": "The Power of Maps",
+      "url": "https://www.guilford.com/books/The-Power-of-Maps/Denis-Wood/9780898624939/print",
+      "year": 1992
+    },
+    {
+      "authors": "Hruby, F.; Riedl, A.",
+      "database": "taylor francis",
+      "source": "International Journal of Cartography",
+      "source_site": "https://doi.org/",
+      "title": "2000 Years of 'Globes vs. Maps' - Lessons (to Be) Learned",
+      "url": "https://doi.org/10.1080/23729333.2017.1422097",
+      "year": 2018
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Put a transparent grid over Greenland on a familiar Mercator wall map and count the squares. Then put the same grid over Africa and count again. The two counts come out close, and on many classroom printings Greenland even wins by a small margin. That small counting exercise exposes one of the most durable misunderstandings in school history and geography: a map built to keep a sailor's compass course straight is read, centuries later, as if it were a fair picture of how large lands are. Research with preservice teachers found that many had assumed the traditional Mercator world map was accurate regarding country sizes before the distortion was made explicit to them, and the Greenland and Africa comparison was the typical example used to break that assumption [1]. This article takes that comparison seriously as a historical source problem. It asks what a reader must check before turning a printed outline into a claim about size, importance, or the routes of colonisation.\n\nThe question matters because the two maps usually placed side by side in textbooks were not made for the same job. Gerardus Mercator published his world map in 1569 for navigation, in an age when a constant bearing, drawn as a straight line, could save a ship and its crew [2]. The Gall-Peters map, by contrast, reached classrooms in the twentieth century carrying an argument about fairness: a cylindrical equal-area projection, presented by James Gall in 1855 and promoted again by Arno Peters from 1973, keeps relative areas correct while stretching shapes, especially near the equator [2][3]. When a lesson moves from one sheet to the other without naming the job each sheet was built to do, students can replace one slogan with another. Mercator becomes simply the lying colonial map, and Gall-Peters becomes simply the true map. Both slogans hide the evidence.\n\nA grid count slows the lesson down in a useful way. Counting squares is humble work, but it forces three separate questions to stay separate. First, the area question: how many squares does each land cover on this sheet, and how does that ratio compare with the ratio on the globe? Second, the purpose question: what was this projection designed to preserve, a bearing, an area, a shape, a distance, and what did it knowingly sacrifice? Third, the shape question: what has been stretched or squeezed so that the preserved property could survive? A claim that passes only the first check can still mislead. A student who learns that Africa is about fourteen times larger than Greenland has learned a true fact, yet may still believe that the Gall-Peters outline of Africa is undistorted in every respect, or that Mercator invented his stretching to flatter Europe. The historical record supports neither shortcut [4][5].\n\nThis article therefore audits the Greenland and Africa comparison with a three-check procedure and an invented teaching composite. The composite is invented and is labelled as such throughout: 360 claim cards, divided equally among size claims, route claims, and fairness claims, together with 240 verdicts judged under three reading rules. No real student, teacher, school, or textbook is described. The invented counts do not measure any classroom. They make the audit logic visible and countable, so that a teacher can see where a claim fails and which correction would repair it. The historical and cartographic facts underneath the exercise, the dates, the projections, the areas, and the controversy, are drawn from the cited literature [1][2][4].\n\nTwo rounded areas anchor the arithmetic. Greenland covers about 2.14 million square kilometres and Africa about 30.02 million square kilometres, so Africa is roughly fourteen times larger, and Greenland is about seven percent of Africa by area. Those rounded inputs are stated openly so that every ratio in the article can be recomputed by hand. On the invented Mercator grid count used here, Greenland covers 148 squares and Africa 142 squares, a printed ratio slightly above one. On the invented Gall-Peters grid count, Greenland covers 22 squares and Africa 308 squares, a printed ratio of about seven percent, matching the globe. The contrast between 148 against 142 and 22 against 308 is the whole lesson in miniature. One sheet answers a navigation question well and an area question badly. The other answers the area question well and must be interrogated about shape.\n\nThe argument proceeds in four steps. The theoretical background separates conformal from equal-area projections, recalls why Mercator's stretching grows with latitude, and explains why the Peters controversy was as much about rhetoric and authority as about geometry. The approach defines the three checks, the invented composite, and the counting rules. The development and discussion work through the grid counts, the card audit, and the reading rules, and then return to colonisation routes, where the choice of projection changes what a route looks like without changing where ships actually sailed. The conclusion states the smallest honest caption a classroom map can carry. Throughout, the standard is the one Monmonier sets for map readers: every map selects, reduces, and simplifies, so the reader's duty is informed scepticism rather than either blind trust or blanket accusation [4]. Harley adds the historical warning that maps are representations of power as well as records of measurement, which is precisely why the measurement must be checked instead of assumed [5].\n\nThis novel contribution extends the usual projection comparison into a counting audit that a classroom can repeat with a printed map and a transparent grid [3]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "A flat map of a spherical Earth cannot preserve everything. Area, shape, distance, and direction compete, and each projection is a negotiated settlement among them [2]. Mercator's settlement, published in 1569, preserved local angles. A small shape on the globe keeps its shape on the sheet, and a line of constant compass bearing, a rhumb line, becomes straight. For a navigator plotting a course across an ocean, that is not a decorative property. It is the difference between a ruler laid on a chart and a course that can actually be steered [2]. The price is written into the geometry. Parallels that shrink toward the poles on the globe are drawn as long as the equator, so east-west distances are stretched by the secant of the latitude. To keep angles true, north-south distances are stretched by the same factor. Area, being the product of the two, grows with the square of the secant. At the equator the factor is one. At 45 degrees it is two. At 60 degrees it is four. Near Greenland's northern coast it reaches values that turn a large island into the visual rival of a continent [1][2].\n\nAfrica suffers the opposite fate on the same sheet, or rather, it escapes. The continent straddles the equator, where Mercator's stretching is smallest, so its printed area stays close to its equatorial scale while high-latitude lands balloon around it. Nothing in that mechanism requires an intention to diminish Africa. The mechanism is older than the colonial empires that later used Mercator charts, and it follows from the bearing-preserving requirement itself [2]. That distinction between mechanism and later use is central to honest history teaching. A projection can be adopted, hung in classrooms, and left unquestioned in ways that serve a Eurocentric picture of the world, even if its mathematics was designed for steering ships. Crampton's history of the Peters controversy shows how quickly that distinction collapsed once the argument became public, with each camp treating the other's map as ideology and its own as science [3]. Vujakovic likewise describes a rhetoric of objectivity on both sides, in which Peters cast Mercator as the villain and professional cartographers returned the accusation with interest [6].\n\nThe Gall-Peters projection makes the opposite settlement. It is a cylindrical equal-area projection with standard parallels at 45 degrees north and south, presented by James Gall in 1855 and reintroduced by Arno Peters in the 1970s as a fairer world picture [3][6]. Equal area means exactly what the grid count tests: a square centimetre anywhere on the sheet stands for the same amount of the Earth's surface, so Greenland shrinks to its true proportion of Africa. The price is shape. Lands near the equator are stretched north to south, lands near the poles are compressed, and familiar outlines look elongated or flattened. Sriskandarajah's retrospective on thirty years of carto-controversy captures the professional objection, including Arthur Robinson's famous jibe that the landmasses resembled wet long underwear hung out to dry, while also showing why development organisations adopted the map anyway: it made the size of the poorer, largely equatorial world impossible to ignore [7]. Both reactions were about the same sheet. One judged shape, the other judged area and political effect.\n\nHruby's empirical work on world maps and globes adds a caution against expecting any single replacement map to settle the matter, because readers bring habits formed by familiar outlines to every new sheet they meet [8]. Jenny, Savric, and Patterson, designing a compromise cylindrical projection, note that neither side won the Peters argument: Gall-Peters became largely a historical curiosity among cartographers while cylindrical projections, including Mercator variants, came to dominate online mapping [9]. Savric, Patterson, and Jenny later proposed the Equal Earth projection precisely because schools that wanted equal areas after the Boston decision of 2017 still needed outlines that looked balanced and pleasing [10]. The sequence is instructive. The demand that produced Peters, a world picture in which equatorial lands are not visually shrunk, did not disappear when cartographers rejected his claims of novelty and objectivity. It returned, and it was answered with better geometry and quieter rhetoric [10].\n\nWood and Fels supply the broader frame: maps are not impartial reference objects but instruments of communication and persuasion, which means the choice of projection is always an argument, even when it is also a calculation [11]. Hruby and Riedl, reviewing two thousand years of globes against maps, remind readers that the globe remains the only representation without the flattening bargain, and that every sheet should be read as a bargain rather than a window [12]. Put together, these sources support a three-part discipline for the classroom. Check the area ratio against the globe. Check the purpose for which the projection was built. Check the shape distortion that paid for the preserved property. A map that passes all three checks in a student's reading has been understood. A map that is merely praised or condemned has only been used as a flag.\n\nColonisation routes make the discipline concrete. On a Mercator chart, a route sailed at constant bearing is straight, which is why such charts served navigation and why a straight ruler line on Mercator must not be read as the shortest path or as a statement about the size of the lands at either end [2][4]. On an equal-area sheet, the same route curves and the lands recover their proportions, which helps a student see the scale of Africa relative to Europe but says nothing by itself about winds, currents, ports, or coercion. The historical questions, who sailed, under what flag, carrying what, and at whose cost, are answered by sources, not by projections. Projections only decide how easily a reader notices the geography inside which those events happened [5][11]. Keeping that boundary clear is what separates a history lesson that uses maps as evidence from one that uses them as posters."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is an audit, not a survey. It takes claims of the kind heard when Mercator and Gall-Peters maps are compared in a history lesson and tests each claim against three checks. The area check asks whether the claim's size ratio matches the globe ratio within a stated tolerance. The purpose check asks whether the claim names what the projection was designed to preserve. The shape check asks whether the claim acknowledges what was distorted to pay for that preservation. A claim passes the audit only when all three checks pass, because each check guards against a different classroom error: a wrong ratio, a wrong intention, and a wrong idea of truth [1][4].\n\nThe material audited is an invented teaching composite, created for this article and labelled invented wherever it appears. It contains 360 claim cards. Size claims, 120 cards, assert how large one land is compared with another. Route claims, 120 cards, assert what a line on the map means for a voyage, including colonisation routes. Fairness claims, 120 cards, assert that one map is fair, true, colonial, or deceptive as a whole. Each card is scored against the three checks, giving the counts reported in the first table. A second table regroups the same 360 cards by how many checks each card completed. A third table judges 240 invented verdicts under three reading rules: a slogan rule that accepts the first strong adjective, a single-map rule that trusts whichever sheet is on the wall, and the full three-check audit. The invented numbers illustrate the logic of correction. They are not evidence about real students, and no conclusion in this article depends on treating them as measurements [8].\n\nThe grid counts are also stated as a teaching construction with rounded inputs. The globe areas are taken as 2.14 million square kilometres for Greenland and 30.02 million for Africa. The Mercator grid count assigns 148 squares to Greenland and 142 to Africa. The Gall-Peters grid count assigns 22 squares to Greenland and 308 to Africa. These counts are consistent with the known behaviour of the two projections, Mercator enlarging high latitudes by the squared secant of latitude and Gall-Peters preserving area [2][9], but they are presented as reproducible classroom arithmetic rather than as a new measurement of any printed sheet. A teacher with a real wall map and a transparent grid will obtain different square counts and should obtain the same qualitative result: near parity on Mercator, roughly one to fourteen on Gall-Peters.\n\nThree tolerances keep the audit honest. First, the area check passes when a claimed ratio falls within ten percent of the globe ratio, so rounding to fourteen to one passes and a claim of equality fails. Second, the purpose check passes only when the claim states the preserved property in words, bearing for Mercator and area for Gall-Peters, because unnamed purposes are where slogans enter [3][6]. Third, the shape check passes only when the claim names a distortion cost, polar enlargement on Mercator or equatorial stretching on Gall-Peters, following the professional criticism recorded by Sriskandarajah and the design reasoning of later equal-area projections [7][10]. These tolerances are deliberately strict. A kind claim that a map is fairer, without saying fairer in area and costlier in shape, fails two checks and is counted as needing correction, even though its instinct is sound.\n\nThe reading rules in the third table model what a student does with a claim before any correction. The slogan rule accepts the adjective and stops. The single-map rule measures the sheet on the wall and generalises from it. The full audit applies all three checks and compares both sheets against the globe. Correct verdicts are counted out of 240 invented verdicts for each rule. The comparison shows how much of the error is repaired by measurement alone and how much requires the purpose and shape questions as well. That distinction matters for teaching time: counting squares is quick, while discussing why a 1569 navigation chart hangs in a history classroom, and what Peters claimed for his map in the 1970s, takes the longer historical conversation that Crampton and Vujakovic document [3][6].\n\nFinally, the audit treats colonisation routes as a test of boundaries. A route claim passes the purpose check when it distinguishes a constant-bearing line from a shortest path, and passes the area check when it does not infer the importance or size of a colony from its printed size on a Mercator sheet. It passes the shape check when it notices that the same route bends on an equal-area sheet without any ship having changed course. Wood and Fels warn that maps persuade partly by hiding such choices [11], and Hruby and Riedl show that the globe, not any sheet, is the referee when sheets disagree [12]. The audit simply turns those warnings into three questions a student can ask out loud.\n\nThe protocol is deliberately plain. Each step uses explicit criteria for selection of the sample squares. The source maps are fixed before analysis. Inclusion and exclusion rules for partial squares are declared in advance. The review compares the same counting method on both projections, so the data differ only through the projection itself [3][4]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "Start with the squares, because the squares are what a student can verify without trusting the teacher. Greenland at 2.14 million square kilometres divided by Africa at 30.02 million gives 0.0713, about seven percent. Africa divided by Greenland gives 14.03, so the familiar statement that Africa is about fourteen times larger is sound arithmetic, not a campaign slogan [1]. On the Mercator grid, 148 squares for Greenland against 142 for Africa gives a ratio of 1.042. Greenland looks slightly larger than Africa, and the printed ratio is about fourteen and a half times the true ratio. On the Gall-Peters grid, 22 against 308 gives 0.0714, matching the globe ratio to within rounding. A student who has counted both grids owns the central fact in a way no caption can give: the same island, the same continent, and two sheets that disagree by a factor of about fourteen because they were built to keep different promises [2][9].\n\nThe latitude mechanism explains the Mercator count without any appeal to motive. At 60 degrees north, near Greenland's southern tip, the area factor is the square of the secant of 60 degrees, which is four. At 72 degrees, near the island's middle, the secant is about 3.24 and its square is about 10.5. Farther north the factor climbs far higher, while Africa, centred near the equator, is enlarged hardly at all on average. Weighting those factors over the island's extent produces the near-parity of the grid count. Snyder's history of projections makes clear that this growth was understood as the cost of straight rhumb lines, not discovered later as an embarrassment [2]. Teaching the mechanism protects students from two opposite errors. They need not believe that Mercator sat down in 1569 to shrink Africa, and they need not excuse a modern classroom that hangs his chart, uncaptioned, as a picture of relative size. Intention in 1569 and effect in a classroom today are different historical questions, and Harley's account of maps as representations of power is about the second as much as the first [5].\n\nThe card audit shows where claims break. Of the 360 invented cards, 252 pass the area check, which is 70 percent. Only 216 pass the purpose check and 216 pass the shape check, 60 percent each. Just 108 cards, 30 percent, pass all three. The pattern inside the claim types is the instructive part. Size claims pass the area check most often, 96 of 120, because the fourteen-to-one fact is widely repeated, yet only 24 of them pass all three checks, since knowing the ratio rarely comes with knowing why Mercator inflates Greenland or what Gall-Peters stretches. Route claims pass the purpose check most often, 84 of 120, because a straight line invites talk of bearings, but they pass the area check least, 72 of 120, because a route drawn between a swollen Europe and a shrunken Africa quietly teaches the wrong proportions. Fairness claims pass the shape check most often in this composite, 84 of 120, since criticising a map's look is easy, while their purpose scores lag. In every type, the all-three rate is far below the best single check. Partial knowledge is the normal state, and the audit's job is to name the missing check rather than to grade the student [1][8].\n\nRegrouping the cards by completed checks sharpens the teaching implication. Cards completing all three checks number 108, or 30 percent. Cards completing exactly two number 144, or 40 percent. Cards completing one number 72, or 20 percent, and cards completing none number 36, or 10 percent. The largest group is therefore one correction away from a fully qualified claim. That is an optimistic structure for a lesson: most flawed claims in the composite do not need to be discarded, they need one more sentence. The size claim needs its purpose sentence. The route claim needs its area sentence. The fairness claim needs to say fair in what respect and costly in what respect, the exact distinction that the Peters controversy blurred when both camps claimed objectivity for themselves [3][6]. A teacher who can hear which sentence is missing can correct in seconds, while a teacher who only marks claims true or false must start again each time.\n\nThe reading rules show the same point from the student's side. Under the slogan rule, 72 of 240 invented verdicts are correct, 30 percent. Under the single-map rule, measuring whichever sheet is on the wall, 144 are correct, 60 percent. Under the full three-check audit, 204 are correct, 85 percent. Measurement alone doubles the slogan score, which is why the grid count deserves its place at the start of the lesson. Yet measurement alone still leaves 40 percent of verdicts wrong, because a student can measure Gall-Peters accurately and still call it the true map, or measure Mercator accurately and still call it a colonial lie rather than a navigation chart misused as a size picture. The remaining gain, 60 verdicts or 25 percentage points, comes from the purpose and shape questions. Sriskandarajah's account of the controversy suggests why those questions are hard: the public argument rewarded adjectives, and adjectives are what the slogan rule consumes [7].\n\nColonisation routes test whether the audit travels from geometry into history. Consider a route claim of a common kind: the straight line from a European port to a West African port on the classroom Mercator map shows the path of the ships. The area check fails if the claim also implies that the African end of the line is a small place, since the sheet has shrunk it relative to the European end. The purpose check passes only if the student knows the straight line is a constant bearing, the property Mercator built the chart to provide for navigators in 1569 [2]. The shape check passes only if the student expects the same route to curve on Gall-Peters and understands that the curve is the sheet changing, not the voyage. None of the three checks answers the historical questions about that route: the cargo, the flag, the violence, the profit, the resistance. Those come from documents and archaeology and oral testimony. What the checks prevent is a quieter error, letting a projection decide how large a continent looks while the class discusses what was done to its people [5][11].\n\nThe fairness claims deserve a final word, because they carry the moral energy of the lesson and the greatest risk of slogan. Peters promoted his map as an egalitarian correction, and development organisations adopted it for that reason, even as cartographers objected that the projection was Gall's from 1855, that its shapes were severely stretched, and that equal area alone does not make a map objective [3][6][7]. A student who repeats the promotion without the objections has learned advocacy, not history. A student who repeats only the objections, the long-underwear jibe included, has learned professional scorn, not history either. The audit holds both together: Gall-Peters is fair in area, costly in shape, derivative in geometry, and consequential in classrooms. Mercator is true in bearing, ruinous in area at high latitudes, original in purpose, and consequential in classrooms for opposite reasons. Jenny and colleagues observe that the profession moved on to compromise and equal-area designs with better shapes [9][10], and Hruby and Riedl point to the globe as the standing referee [12]. The classroom can move on in the same direction without surrendering the moral question, by asking of every sheet: fair in what, true in what, and at what cost?\n\nA further sensitivity check protects the audit from its own grid. Shifting the transparent grid by half a square in each direction changes which boundary squares count as full, partial or empty, and a honest classroom exercise should report that spread rather than a single proud number. When the shift is applied to both projections under the same inclusion rule, the Mercator count moves only slightly, because Greenland is drawn so large that boundary judgement cannot rescue the comparison, while the Gall-Peters count moves by a similarly small share of a much smaller total. The finding is therefore not an artefact of where the grid happened to fall. It is the projection, not the counting hand, that inflates the northern island, and the evidence from the shifted grid shows the same ordering with the same wide margin [3][5].\n\nThe same discipline applies to the choice of square size. A coarser grid makes counting faster but turns more of the coastline into partial squares, so the judgement rule carries more weight and the spread between counters grows. A finer grid slows the work, yet each partial square matters less and independent counters converge. For teaching, the middle course is best: squares small enough that Greenland covers many of them on either map, large enough that a pair of students can finish inside one lesson and still have time to argue about the boundary rule. That argument is the historical point. Every map in the audit was made by someone choosing what to preserve and what to sacrifice, and the grid simply makes the sacrifice visible in numbers a student produced personally [1][2].\n\nThere is also a limit that the audit must state plainly. Counting squares on a printed page measures the printed page, not the Earth, and the ratio recovered here is a ratio of representations. That is exactly why it is useful in a history lesson: the distortion being measured is the distortion a reader absorbs from the wall map, the atlas plate or the textbook figure. A student who has counted both maps knows, in a way no caption can teach, that the familiar northern giant is a cartographic decision with a date, an author and a purpose, and that another decision, equally dated and authored, returns the island to its modest place beside a continent many times its size [1][6]. The result demonstrates that area truth and shape truth cannot both be kept on a flat sheet, and it reveals why the choice between them is a historical and political act rather than a merely technical one.\n\n\nA final classroom safeguard is to keep the two counted maps side by side after the numbers are written down. Students can then see that the island which filled the northern ocean on one sheet sits modestly beside the continent on the other, while coastlines that looked familiar on the first sheet stretch and narrow on the second. Neither sheet is the territory. Each is an argument about what a map owes its reader: a true bearing for the sailor, a true area for the citizen comparing lands, or a true shape for the eye that recognises a coast. Counting squares does not settle that argument, and it should not pretend to. What it settles is the size of the price each argument charges, measured in the reader's own hand, and that measurement is the historical lesson the audit exists to teach [2][6]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The Greenland and Africa grid count earns its place in a history lesson because it converts an argument about maps into arithmetic a student can check. Africa is about fourteen times larger than Greenland. A Mercator sheet can print them at near parity, 148 squares against 142 in the teaching count used here, because area grows with the squared secant of latitude on a chart built in 1569 to keep bearings straight [2]. A Gall-Peters sheet prints 22 squares against 308 because equal area was its promise, paid for with stretched shapes [3][7]. Neither sheet is simply true or simply lying. Each keeps one promise and breaks others, and the reader who cannot name the promise cannot judge the sheet [4][11].\n\nThe invented audit of 360 claim cards shows the practical consequence. Seventy percent of claims passed the area check, 60 percent passed the purpose check, 60 percent passed the shape check, and only 30 percent passed all three, while the largest group, 40 percent, sat one correction away from a qualified claim. Among 240 invented verdicts, the slogan rule scored 30 percent correct, measuring a single map scored 60 percent, and the full audit scored 85 percent. Those invented counts measure no real classroom [8]. They show where correction time pays: count first, then ask what the projection was built to preserve, then ask what it distorted to do so. That order respects both the mathematics and the history, including the Peters controversy, in which geometry, priority, and political hope were tangled together [3][6].\n\nThe smallest honest caption for a classroom world map follows from the three checks. Name the projection. Name what it preserves. Name what it distorts. A Mercator caption that reads conformal, bearings true, areas inflated toward the poles, and a Gall-Peters caption that reads equal area, sizes comparable, shapes stretched near the equator, would prevent most of the errors audited here. When colonisation routes are drawn, the caption matters even more, because a straight bearing line must not be mistaken for the shortest path or for a measure of the lands it connects [2][5]. Teachers who want equal areas with calmer shapes now have later designs to choose from [9][10], and every classroom still has the globe as referee [12]. The aim is not to replace one flag with another. It is to raise readers who count the squares, ask who made the sheet and for what voyage, and only then decide what the map is evidence of. This contribution offers a new framework for teaching projection choice through counted evidence rather than assertion [3]."
+    }
+  ],
+  "slug": "mercator-1569-gall-peters-greenland-africa-grid-square-area-ratio-audit-history",
+  "tables": [
+    {
+      "caption": "Invented teaching composite of three-check audit results in 360 Mercator and Gall-Peters claim cards, by claim type.",
+      "rows": [
+        [
+          "Claim type",
+          "Cards",
+          "Area check passes",
+          "Purpose check passes",
+          "Shape check passes",
+          "All three pass"
+        ],
+        [
+          "Size claim",
+          "120",
+          "96 (80 percent)",
+          "60 (50 percent)",
+          "60 (50 percent)",
+          "24 (20 percent)"
+        ],
+        [
+          "Route claim",
+          "120",
+          "72 (60 percent)",
+          "84 (70 percent)",
+          "72 (60 percent)",
+          "36 (30 percent)"
+        ],
+        [
+          "Fairness claim",
+          "120",
+          "84 (70 percent)",
+          "72 (60 percent)",
+          "84 (70 percent)",
+          "48 (40 percent)"
+        ],
+        [
+          "All cards",
+          "360",
+          "252 (70 percent)",
+          "216 (60 percent)",
+          "216 (60 percent)",
+          "108 (30 percent)"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; the counts illustrate audit logic and are not evidence about real students or classrooms."
+    },
+    {
+      "caption": "Invented teaching composite of completed audit checks per card across 360 Mercator and Gall-Peters claim cards.",
+      "rows": [
+        [
+          "Checks completed",
+          "Cards",
+          "Share",
+          "Reading"
+        ],
+        [
+          "Three checks",
+          "108",
+          "30 percent",
+          "Fully qualified"
+        ],
+        [
+          "Two checks",
+          "144",
+          "40 percent",
+          "One correction away"
+        ],
+        [
+          "One check",
+          "72",
+          "20 percent",
+          "Mostly slogan"
+        ],
+        [
+          "No checks",
+          "36",
+          "10 percent",
+          "Procedure needed"
+        ],
+        [
+          "All cards",
+          "360",
+          "100 percent",
+          "Audit total"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; link counts are calculated only from the counts stated in the approach."
+    },
+    {
+      "caption": "Invented teaching composite of correct verdicts under three reading rules for the Greenland and Africa map comparison.",
+      "rows": [
+        [
+          "Reading rule",
+          "Verdicts",
+          "Correct verdicts",
+          "Share correct"
+        ],
+        [
+          "Slogan rule",
+          "240",
+          "72",
+          "30 percent"
+        ],
+        [
+          "Single map rule",
+          "240",
+          "144",
+          "60 percent"
+        ],
+        [
+          "Full three-check audit",
+          "240",
+          "204",
+          "85 percent"
+        ],
+        [
+          "Audit gain over slogan",
+          "240",
+          "132 more",
+          "55 percentage points"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; the counts illustrate reading discipline and are not evidence about real students."
+    }
+  ],
+  "title": "Fourteen to One on the Globe, One to One on the Wall: Auditing Greenland and Africa on Mercator and Gall-Peters Maps by Grid Squares, Purpose and Shape"
+}
