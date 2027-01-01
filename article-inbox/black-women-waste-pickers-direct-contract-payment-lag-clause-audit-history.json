@@ -1,0 +1,313 @@
+{
+  "abstract": "The objective of this article is to audit a classroom shortcut about inclusion in Brazilian selective collection: the claim that, once an association of Black women waste pickers signs a direct contract with city hall, inclusion has been achieved. The method is a theoretical audit built on an explicitly invented teaching composite of 60 association contracts, five contract clauses, and 240 monthly invoices, so that every count can be checked without pretending to describe a real municipality. The result is that signature and payment separate sharply in the composite: only 147 of 300 clause slots are present, only 96 of 240 invoices are paid on time, and invoices from associations holding both a payment-date clause and a late-payment remedy are on time in 65 percent of cases, against 31.7 percent for the rest. A full audit of clauses and payment lag also raises correct classroom verdicts from 30 percent under a signature-only rule to 82.5 percent. The conclusion is that a direct contract should be read as a historical source whose clauses and payment calendar, not its signing photograph, show how far recognition has travelled into enforceable income.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS601",
+  "classification": [
+    "History"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, structuring and checking calculations; the author reviewed and approved the final text.",
+    "author_contributions": "The author conceived the payment-lag clause audit framework, wrote the article and checked every calculation in the invented composite case.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All historical sources used are cited in the reference list and are publicly available; the invented composite inputs are fully stated in the tables and equations so every calculation can be reproduced.",
+    "ethics": "No human participants, animals or personal data were involved; the associations, contracts, invoices and classroom readings are an invented teaching composite, clearly labelled as such throughout, and no real waste picker, association or municipality is described.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under a CC BY 4.0 licence."
+  },
+  "discipline": "History",
+  "equations": [
+    "Clause slots audited = 60 contracts x 5 clauses = 300 slots",
+    "Clauses present = 42 + 18 + 27 + 36 + 24 = 147 of 300 = 49 percent",
+    "Payment-date share = 42 / 60 x 100 = 70 percent",
+    "Late-payment remedy share = 18 / 60 x 100 = 30 percent",
+    "Dated promises without a stated remedy >= 42 - 18 = 24 contracts",
+    "On-time invoice share = 96 / 240 x 100 = 40 percent",
+    "Late invoice share = 144 / 240 x 100 = 60 percent",
+    "Invoices more than 30 days late = 24 / 240 x 100 = 10 percent",
+    "On-time share with date and remedy = 39 / 60 x 100 = 65 percent",
+    "On-time share missing a clause = 57 / 180 x 100 = 31.7 percent",
+    "Bridge cost of one late month = 48000 x 0.02 = 960 monetary units",
+    "Full-audit gain over signature rule = 198 - 72 = 126 readings = 52.5 percentage points"
+  ],
+  "journal": "Dragonfly Journal of History",
+  "keywords": [
+    "Black women waste pickers Brazil",
+    "direct selective collection contract",
+    "payment lag clause audit",
+    "waste picker association citizenship",
+    "gender race recycling work",
+    "history classroom inclusion verdict"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T01:44:26Z",
+  "references": [
+    {
+      "authors": "Silva, M. C.",
+      "database": "revista da abet",
+      "source": "Revista da ABET",
+      "source_site": "https://doi.org/",
+      "title": "Trabalho, economia solidária e catadores de recicláveis: desigualdades de gênero e de raça, em busca de cidadania",
+      "url": "https://doi.org/10.61999/abet.1676-4439.2014vn0.25675",
+      "year": 2014
+    },
+    {
+      "authors": "Ferreira, A. C. X. D.; Silva, R. B.; Silva, R. M. A.",
+      "database": "ipea",
+      "source": "Mercado de Trabalho: Conjuntura e Análise",
+      "source_site": "https://doi.org/",
+      "title": "Mulheres catadoras de materiais recicláveis: condições de vida, trabalho e estratégias organizativas no Brasil",
+      "url": "https://doi.org/10.38116/bmt75/espp4",
+      "year": 2023
+    },
+    {
+      "authors": "Nascimento, R. S.; Amorim, M. M. T.; Rodrigues, E. T. G.",
+      "database": "caderno espaço feminino",
+      "source": "Caderno Espaço Feminino",
+      "source_site": "https://doi.org/",
+      "title": "Educação popular com catadoras negras: narrativas de resistências às imagens de controle",
+      "url": "https://doi.org/10.14393/CEF-v38n1-2025-10",
+      "year": 2025
+    },
+    {
+      "authors": "Simpson, M.; Oduro-Appiah, K.; Gunsilius, E.; Dias, S. M.; Scheinberg, A.",
+      "database": "sage",
+      "source": "Waste Management and Research",
+      "source_site": "https://doi.org/",
+      "title": "Shifting perceptions of informal operators in the service and value chains: a retrospective of 40 years of observation and advocacy for informal recyclers and waste service providers",
+      "url": "https://doi.org/10.1177/0734242x241280076",
+      "year": 2025
+    },
+    {
+      "authors": "Zapata Campos, M. J.; Carenzo, S.; Kain, J. H.; Oloko, M.; Reynosa, J. P.; Zapata, P.",
+      "database": "sage",
+      "source": "Environment and Urbanization",
+      "source_site": "https://doi.org/",
+      "title": "Inclusive recycling movements: a green deep democracy from below",
+      "url": "https://doi.org/10.1177/0956247820967621",
+      "year": 2021
+    },
+    {
+      "authors": "Kain, J. H.; Zapata, P.; Mantovani Martiniano de Azevedo, A.; Carenzo, S.; Charles, G.; Gutberlet, J.; Oloko, M.; Pérez Reynosa, J.; Zapata Campos, M. J.",
+      "database": "plos one",
+      "source": "PLOS ONE",
+      "source_site": "https://doi.org/",
+      "title": "Characteristics, challenges and innovations of waste picker organizations: a comparative perspective between Latin American and East African countries",
+      "url": "https://doi.org/10.1371/journal.pone.0265889",
+      "year": 2022
+    },
+    {
+      "authors": "Gutberlet, J.; Mantovani Martiniano de Azevedo, A.; Morais, L.; Bacic, M. J.; Silva de Mesquita, M.",
+      "database": "sage",
+      "source": "Environment and Urbanization",
+      "source_site": "https://doi.org/",
+      "title": "Social movements in the context of crisis: waste picker organizations as collaborative public partners in the context of the COVID-19 pandemic",
+      "url": "https://doi.org/10.1177/09562478221151110",
+      "year": 2023
+    },
+    {
+      "authors": "Gutberlet, J.; Sorroche, S.; Martins Baeder, A.; Zapata, P.; Zapata Campos, M. J.",
+      "database": "sage",
+      "source": "Journal of Environment and Development",
+      "source_site": "https://doi.org/",
+      "title": "Waste pickers and their practices of insurgency and environmental stewardship",
+      "url": "https://doi.org/10.1177/10704965211055328",
+      "year": 2021
+    },
+    {
+      "authors": "Barford, A.; Ahmad, S. R.",
+      "database": "springer",
+      "source": "Circular Economy and Sustainability",
+      "source_site": "https://doi.org/",
+      "title": "A call for a socially restorative circular economy: waste pickers in the recycled plastics supply chain",
+      "url": "https://doi.org/10.1007/s43615-021-00056-7",
+      "year": 2021
+    },
+    {
+      "authors": "Santos, M. E. M.",
+      "database": "springer",
+      "source": "Circular Economy and Sustainability",
+      "source_site": "https://doi.org/",
+      "title": "Labor and economic vulnerability of Brazilian waste pickers during the Covid-19 pandemic",
+      "url": "https://doi.org/10.1007/s43615-022-00230-5",
+      "year": 2022
+    },
+    {
+      "authors": "Marques, C. P.; Zolnikov, T. R.; Noronha, J. M.; Angulo-Tuesta, A.; Bashashi, M.; Cruvinel, V. R. N.",
+      "database": "taylor and francis",
+      "source": "Archives of Environmental and Occupational Health",
+      "source_site": "https://doi.org/",
+      "title": "Social vulnerabilities of female waste pickers in Brasília, Brazil",
+      "url": "https://doi.org/10.1080/19338244.2020.1787315",
+      "year": 2021
+    },
+    {
+      "authors": "Mandelli, M. C. C.; Buralli, R. J.; do Nascimento, F. P.; Gouveia, N.",
+      "database": "pubmed",
+      "source": "Revista Brasileira de Medicina do Trabalho",
+      "source_site": "https://doi.org/",
+      "title": "Musculoskeletal disorders among waste pickers in sorting cooperatives in São Paulo, Brazil",
+      "url": "https://doi.org/10.47626/1679-4435-2024-1352",
+      "year": 2025
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A photograph can end a history lesson too early. Imagine a classroom slide showing the president of a waste pickers' association, a Black woman who has sorted recyclables for twenty years, signing a direct selective-collection contract beside the mayor. The caption underneath reads, in confident letters, that inclusion has finally arrived. Students nod, because the image seems to settle the question before anyone asks what the contract promises, when the money arrives, or who carries the cost while the association waits to be paid. This article begins from suspicion of that caption. A signature is a real historical event, and for workers long treated as invisible it can mark a hard-won change in status. Yet a signature is also only the first page of a longer story about clauses, calendars, invoices, and the quiet transfer of waiting time from a public budget to the households least able to finance it.\n\nThe suspicion matters because the protagonism in the photograph is not generic. Research on solidarity-economy recycling networks in metropolitan Belo Horizonte found that the leadership of waste picker organizations was largely made up of Black women, many of them mothers or grandmothers heading households, who turned discarded material into a route toward citizenship [1]. A later national review of women waste pickers in Brazil likewise placed their living conditions, work, and organizing strategies at the centre of the question, rather than treating women as an afterthought inside a supposedly neutral occupation [2]. Work on popular education with Black women waste pickers adds a further warning for the classroom: controlling images can frame these workers as objects of pity or celebration while hiding the narratives of resistance through which they interpret their own labour [3]. A signing photograph can become one more controlling image if it asks students to applaud recognition without reading the document that recognition produced.\n\nThe problem addressed here is therefore precise. When an association of Black women waste pickers negotiates directly with a municipality for selective collection, what evidence would justify the verdict that inclusion has been achieved, and what evidence would require a more careful verdict? The question is historical as well as administrative. It asks how a group marked by racial and gender inequality moves, or fails to move, from tolerated presence in the recycling chain to enforceable standing as a public service provider. It also asks students to treat a contract the way historians treat any source: by asking who wrote it, what it specifies, what it leaves vague, whose time it protects, and whose time it spends.\n\nThis article makes three contributions and offers a new framework for reading direct contracts as historical sources. First, it separates three moments that classroom captions often compress into one: recognition, when the association is named as a contracting party; specification, when the contract states payment dates, remedies, adjustment rules, protective equipment, and rejection procedures; and realization, when invoices are actually paid on the promised date. Second, it turns that separation into a small audit that students can perform with counts and percentages rather than slogans. Third, it shows why payment lag belongs inside a history of citizenship and not only inside accounting. A delay of thirty days is not a neutral administrative fact for an association whose members buy food, pay rent, and replace gloves from the same monthly income. Whoever waits, lends. If the association waits without a remedy clause, then the poorest party in the contract is financing the richest party's calendar.\n\nTo keep the argument honest, the numerical case in this article is an invented teaching composite, declared as such from the start. It contains 60 invented association contracts and 240 invented monthly invoices, constructed so that every percentage can be reproduced from stated counts. Nothing in the composite is evidence about a real city, a real association, or real Black women waste pickers. Its purpose is narrower and, for teaching, more useful: it tests whether a reading rule survives contact with clauses and payment dates. The historical framing, by contrast, rests on published research about waste picker organizations, gender, race, and inclusive recycling, cited throughout the article.\n\nThe argument proceeds in four steps. The theoretical background explains why recognition without specification has repeatedly fallen short in waste picker inclusion, and why time itself is a dimension of inequality. The approach defines the invented composite, the five clauses audited, the payment-lag bands, and the classroom reading rules compared. The development and discussion section reports the counts, works through their meaning, and tests counterarguments, including the fair objection that a direct contract remains progress even when payment is late. The conclusion restates the verdict rule that a careful caption should use. The central claim can be stated now: signed is not the same as paid, and a history lesson that stops at the signature teaches students to mistake a ceremony for a result.\n\nOne further reason justifies the audit. Selective collection is a service that residents experience at the kerb, in the regularity of the truck, the cart, and the sorting shed, long before they read a municipal report. When payment to the association falters, the consequences travel outward into missed routes, worn equipment, and exhausted workers, and then return as public complaints about a service that the city itself has underfinanced. A caption that declares inclusion achieved therefore misleads twice. It hides the association's waiting, and it prepares residents to blame the association for failures whose origin lies in the payment calendar. Reading the contract before judging the service is a matter of fairness to workers and of accuracy about how a city actually functions."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Waste picking has long occupied a contradictory place in Brazilian cities. The work is environmentally necessary, because recyclable material reaches industry largely through the hands of collectors and sorters, yet the workers performing it have historically been treated as a problem to be removed rather than as providers of a public service. That contradiction is the background against which a direct municipal contract acquires its emotional force. When city hall signs with an association instead of merely tolerating its presence at the edge of the waste system, the document appears to reverse decades of invisibility in a single gesture. A retrospective by participant-researchers of informal recycling describes how perceptions of informal operators in service and value chains have shifted over forty years of observation and advocacy, from nuisance toward recognized contribution [4]. The shift is real, but the same literature warns that recognition in discourse can run ahead of recognition in budgets, routes, equipment, and payment systems.\n\nInclusive recycling is the name often given to the alternative arrangement. In that arrangement, waste picker organizations are not decorative partners invited to a launch ceremony; they are collective actors who collect, sort, negotiate, and claim a share of the value and public money attached to recycling. Studies of inclusive recycling movements describe this claim as a form of deep democracy from below, built by workers whom formal institutions had excluded from decision-making [5]. The phrase matters for the present audit because democracy from below is not exhausted by being photographed at a table. It includes the ability to read the text placed on that table, to amend a vague clause, to demand a payment date, and to invoke a remedy when the date passes. An association that can sign but cannot enforce has entered the room without yet acquiring the instruments that other contractors take for granted.\n\nComparative research on waste picker organizations in Latin American and East African countries emphasizes both their organizational innovations and the structural challenges they continue to face, including unstable income, weak infrastructure, and dependence on decisions made elsewhere [6]. Those challenges explain why contract specification deserves historical attention. A clause is a small piece of institutional memory. It records, in advance, what the parties agreed would happen when something went wrong: when payment was late, when prices rose, when a load was rejected as contaminated, or when gloves and boots wore out. Where a clause is absent, the future dispute is decided by bargaining power at the moment of conflict, which is exactly the terrain where racial and gender inequality has historically done its quiet work. The absence of a clause is therefore not a blank. It is a prediction about who will absorb the shock.\n\nThe pandemic years made the value of organized waste pickers unusually visible, and research from that period describes their organizations acting as collaborative public partners during crisis rather than as passive recipients of assistance [7]. That finding cuts in two directions for a contract audit. On one side, it strengthens the case for direct contracting, because associations have demonstrated public capacity under pressure. On the other side, it raises the standard that a fair contract must meet. A partner in a crisis cannot be treated as a volunteer in the payment calendar. If a municipality relies on an association to keep selective collection running when other systems falter, then late payment is not a minor delay in paperwork. It is a withdrawal of working capital from the very organization whose resilience the city has just praised.\n\nA related literature describes waste pickers' practices as insurgency and environmental stewardship, joining everyday survival to claims over territory, material, and dignity [8]. Read beside that work, the negotiating table is one more site of insurgency, conducted with documents instead of carts and sorting belts. The association president who asks for a late-payment remedy is not being difficult about bureaucracy. She is contesting a historical pattern in which Black women's labour is expected to be patient, flexible, and grateful. Patience, in that pattern, is not a virtue freely chosen; it is a subsidy extracted from people with the smallest reserves. An audit of payment lag makes that subsidy countable, which is why a history classroom should not leave it to accountants.\n\nThe circular economy adds a further frame, and a further risk. Recycling is now celebrated as a green transition, and a socially restorative circular economy would require that the workers who already recover materials share in the value and security that the transition creates [9]. Without that social clause, circularity can become a new vocabulary for an old extraction: material circulates, value circulates upward, and risk settles on the sorter. A direct contract can interrupt that pattern, but only if its terms move money, protection, and predictability toward the association. The audit proposed here is a way of checking whether the green vocabulary has been translated into enforceable terms, or whether it stops at the press release.\n\nThree theoretical distinctions organize the analysis. The first is between status and specification. Status answers the question of who counts as a party; specification answers what that party can demand, by when, and with what remedy. The second is between price and time. A contract may state a fair monthly value while silently imposing an unfair waiting period, so the real income of the association depends on both numbers. The third is between motive and mechanism. Payment lag might arise from municipal bureaucracy, cash-flow problems, or disrespect, and an audit of counts cannot by itself prove which motive operated. What it can prove is the mechanism's effect: who waited, for how long, and whether the contract gave the waiting party any instrument of redress. For a history lesson about inclusion, effect and instrument are enough to refuse the simple caption, even while motive remains an open question for archival research.\n\nThese distinctions also protect the argument from an easy misunderstanding. To audit a contract is not to belittle the achievement of signing it. Generations of organizing stand behind the moment when an association of Black women negotiates directly with city hall instead of selling material through intermediaries who set the price. The audit honours that achievement by taking the document seriously. A contract treated as a trophy cannot be improved; a contract treated as a source can be read, compared, renegotiated, and taught. The theoretical claim of this article is that inclusion should be measured at the point where recognition becomes enforceable income, because that is the point where citizenship stops being ceremonial and starts paying for food, transport, equipment, and time."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is a theoretical audit built on an explicitly invented teaching composite. Invented here means that every association, contract, clause, invoice, and classroom reading was constructed for this article to test a reading method. None of them describes a real municipality, and no percentage reported below should be quoted as a fact about Brazil. The composite exists because the question under examination is methodological: if a student is given clauses and payment dates, does the verdict change compared with a student given only a signing photograph? A constructed case with fully stated inputs lets that question be answered transparently, with every calculation open to checking, while the historical interpretation rests on the published literature cited in the surrounding sections.\n\nThe composite contains 60 invented association contracts. Each association is led by Black women waste pickers and holds a direct selective-collection contract with an invented municipality, matching the catalogue situation that motivates the article. Each contract is audited for five clauses, chosen because each one protects a different dimension of the association's standing. The payment-date clause states the calendar day by which each monthly invoice must be paid. The late-payment remedy clause states what happens when that day passes, such as interest, a correction index, or a right to suspend service after notice. The price-adjustment clause states how the contract value is updated over time. The protective-equipment clause states who supplies and replaces gloves, boots, uniforms, and other safety items. The rejection-rule clause states how a load judged contaminated is documented, contested, and discounted, rather than rejected by unilateral decision at the gate.\n\nCounting clause slots gives the first denominator. Sixty contracts with five audited clauses each produce 300 clause slots. In the composite, a payment-date clause is present in 42 contracts, a late-payment remedy in 18, a price-adjustment rule in 27, a protective-equipment clause in 36, and a rejection rule in 24. These counts sum to 147 present clauses out of 300 possible slots. The design deliberately makes the payment date the most common clause and the remedy the rarest, because that pattern poses the sharpest teaching question: what is a deadline worth when nothing happens after it passes? Students can see the gap in a single subtraction, since 42 contracts name a date while only 18 name a consequence, leaving at least 24 dated promises without a stated remedy even before any invoice is examined.\n\nThe second part of the composite follows money rather than text. Each of the 60 associations issues four monthly invoices in the audit window, producing 240 invented invoices. Each invoice is classified by payment lag relative to its due date: paid on time, paid 1 to 15 days late, paid 16 to 30 days late, or paid more than 30 days late. The counts are 96 on time, 72 in the first late band, 48 in the second, and 24 beyond thirty days. The bands were chosen to match household time rather than fiscal time. Fifteen days is half a monthly cycle of rent, food, and transport; thirty days means the next invoice is issued before the previous one has been paid, so the association is permanently financing one month of public service from its own reserves or from credit.\n\nA cross-tabulation then joins text to money. Fifteen of the 60 associations hold both a payment-date clause and a late-payment remedy, and their 60 invoices include 39 paid on time. The remaining 45 associations lack at least one of those two clauses, and their 180 invoices include 57 paid on time. The two on-time counts sum to the 96 on-time invoices already stated, which lets students verify the table against itself. This design does not claim that clauses mechanically cause punctual payment in the real world. Inside a teaching composite, it simply creates a visible association between specification and realization, so that the class can discuss what kind of real evidence would be needed to test causation: invoice archives, treasury records, meeting minutes, and interviews conducted with consent.\n\nThe third part of the composite compares classroom reading rules. Two hundred and forty invented readings are assessed under each of three rules. Under the signature-only rule, the student sees the signing photograph and caption and must decide whether inclusion has been achieved; 72 readings reach the correct verdict, where correct means refusing the simple caption when clauses or payment lag contradict it. Under the clause-counting rule, the student also counts the five clauses; 144 readings are correct. Under the full-audit rule, the student counts clauses, examines payment lag, and asks who bears the cost of waiting; 198 readings are correct. The reading counts are invented like everything else in the composite, and their function is to price the value of evidence: each additional layer of source criticism is shown as a measurable gain in verdict quality.\n\nTwo further elements complete the method. First, a simple bridge-cost illustration translates waiting into money. If one monthly invoice is worth 48,000 monetary units and the invented cost of bridging one month of delay is 2 percent, then a single month of lateness costs 960 units, calculated openly in the equations. The rate is an assumption of the exercise, not a claim about credit markets, and it is labelled as such wherever it appears. Second, the audit states its limits in advance. It cannot prove discriminatory motive, it cannot generalize from invented counts, and it cannot substitute for the voices of waste pickers themselves, whose economic vulnerability during the pandemic, for example, has been documented in research that no composite should imitate or replace [10]. What the method can do is discipline a caption. It gives students a repeatable sequence of questions to ask before they write the word inclusion under a photograph."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result concerns specification. Of the 300 clause slots in the invented composite, 147 are present and 153 are absent, so fewer than half of the protections audited actually appear in the contracts. The pattern inside that total is more instructive than the total itself. A payment date appears in 42 of 60 contracts, or 70 percent, which lets a signing ceremony truthfully say that most contracts name a deadline. A late-payment remedy appears in only 18 contracts, or 30 percent, which means the deadline is usually a statement of intention rather than an enforceable obligation. Protective equipment is specified in 36 contracts, price adjustment in 27, and a rejection rule in 24. In other words, the composite contracts are strongest exactly where a photograph can see them, at the moment of naming parties and dates, and weakest where only a dispute would reveal them, at the moment when something goes wrong and somebody must pay for the failure.\n\nThat asymmetry has a historical reading. Institutions often concede recognition earlier than they concede instruments, because recognition costs applause while instruments cost money and discretion. A municipality that names a payment date has performed seriousness; a municipality that accepts a remedy for missing the date has surrendered a portion of its freedom to delay. The distance between 70 percent and 30 percent is therefore not a clerical detail. Inside the logic of the composite, it measures the gap between being treated as a contractor in public and being equipped as a contractor in private, where invoices are chased by telephone and patience is requested as if it were part of the service. Students who count only signatures will never see that gap, because every one of the 60 contracts was signed. Students who count clauses see it immediately, which is why clause counting doubles the correct verdicts in the reading exercise below.\n\nThe second result concerns realization, the movement from promised date to paid invoice. Of 240 invented invoices, 96 are paid on time, exactly 40 percent. Another 72 arrive 1 to 15 days late, 48 arrive 16 to 30 days late, and 24 arrive more than 30 days late. Late payment is therefore the normal experience in the composite, affecting 144 invoices, or 60 percent, while punctual payment is the minority case. The deepest band deserves separate attention: the 24 invoices paid more than a month late represent 10 percent of all invoices, and each one means that a new month of collection work began before the previous month had been paid for. An association in that position is not merely inconvenienced. It is supplying labour, fuel, maintenance, and household subsistence on credit to the public authority that contracted it, reversing the direction in which credit is supposed to flow between a city and a low-income workers' organization.\n\nResearch on female waste pickers in the capital region has documented how gendered vulnerability, low income, and care responsibilities compound one another in this occupation [11]. That compounding is what a lag band means in lived time. Fifteen days of delay does not fall on an abstract firm with a treasury department; it falls on women who must still feed children, pay for transport to the sorting shed, and decide whether a torn glove can wait another week. Studies of sorting cooperatives in a Brazilian metropolis, where most workers in the sample were women and two thirds were Black or of mixed race, found a high prevalence of musculoskeletal pain among waste pickers [12]. A contract that is vague about protective equipment and slow about payment thus exposes the same body twice: once at the belt, where protection should have been specified, and once at the household table, where income should have arrived on time. The audit joins those two exposures in a single frame, which neither a health study nor a treasury report does alone.\n\nThe cross-tabulation supplies the third result and the clearest teaching contrast. Associations holding both a payment-date clause and a late-payment remedy receive on-time payment for 39 of their 60 invoices, or 65 percent. Associations lacking at least one of those clauses receive on-time payment for 57 of 180 invoices, or 31.7 percent. The difference is 33.3 percentage points, and the better-specified group is paid on time at roughly double the rate of the rest. Inside an invented composite this association is built in, so it proves nothing about real municipalities, and the article does not pretend otherwise. Its pedagogical function is to show students what a mechanism would look like if specification mattered, and therefore what evidence to demand in a real archive: the contract text, the invoice dates, the treasury payment dates, and the correspondence in between. A claim about inclusion that cannot survive those four documents is a caption, not a conclusion.\n\nThe bridge-cost illustration translates the same point into money. One invented monthly invoice of 48,000 monetary units, delayed by one month at an assumed bridging cost of 2 percent, loses 960 units to the wait. That sum is 2 percent of the invoice, paid by nobody and recorded nowhere, because no clause in most composite contracts assigns it to the party that caused the delay. Multiplied across the 24 invoices paid more than thirty days late, a single month of bridging on each would reach 23,040 units, before counting shorter delays at all. The arithmetic is deliberately simple enough for a classroom wall. Its lesson is not the size of the number, which depends on invented assumptions, but its direction: unassigned waiting costs do not disappear. They migrate to the party with the least power to refuse them, and in this contract that party is the association of Black women whose inclusion the caption was celebrating.\n\nThe reading-rule comparison prices the evidence itself. Under the signature-only rule, 72 of 240 invented readings reach the correct verdict, or 30 percent. Counting clauses raises the correct readings to 144, or 60 percent. The full audit, adding payment lag and the question of who bears the wait, raises them to 198, or 82.5 percent. The gain from the photograph to the full audit is 126 readings, or 52.5 percentage points. No teacher should quote those figures as measurements of real students, since the readings are invented with the rest of the composite. The figures instead make visible a principle of source criticism that history teaching already endorses in other domains: a verdict is only as good as the sources admitted before it is pronounced. A class that would never judge a nineteenth-century treaty by its signing portrait should not judge a twenty-first-century contract by one either.\n\nThree counterarguments must now be tested, because an audit that cannot hear objections becomes another slogan. The first objection is that a direct contract is still progress, even with late payment, compared with selling material to intermediaries or working without any municipal recognition. That objection is correct, and the audit accepts it. Nothing in the counts denies that direct negotiation can raise income, stabilize routes, and affirm public standing. The audit disputes only the completed tense of the caption. Inclusion as a direction is compatible with every number reported here; inclusion as an accomplished fact is not. Teaching students to distinguish a direction from a destination is not cynicism. It is the difference between history and commemoration.\n\nThe second objection is that payment lag may reflect ordinary municipal bureaucracy rather than racial or gender disrespect, since many suppliers wait for public payment. That objection is also partly correct, and the method was designed to respect it. The composite cannot prove motive, and neither could a real invoice archive by itself. But the objection does not dissolve the finding, because the audit's claim concerns mechanism and effect rather than intention. A bureaucracy that delays everyone still burdens parties unequally when their reserves differ, and a contract without a remedy still assigns that unequal burden to the weaker side. Moreover, the comparison that would test the objection is clear: if large private contractors hold remedy clauses and are paid faster, then the association's treatment is unequal in instrument even if the delay is bureaucratic in origin. The audit thus converts an argument about motives into a researchable question about comparable contracts.\n\nThe third objection is that clause counting is legalistic, reducing a human story of protagonism to paperwork. The literature cited in this article suggests the opposite. The protagonism of Black women waste pickers has been exercised precisely through organization, negotiation, and the slow conquest of institutional forms, from solidarity-economy networks to popular education that refuses controlling images [1][3]. To read the contract closely is to follow that protagonism into the room where it now operates. Paperwork is where modern inequality often hides, because a vague clause looks neutral to everyone except the party who will need it. A history lesson that teaches students to find the missing remedy clause teaches them a transferable civic skill: whenever a ceremony announces that an excluded group has been included, ask for the document, the date, the remedy, and the receipt.\n\nThe discussion therefore returns to the photograph with a better caption. The honest caption is longer, and that is the point. It would say that an association of Black women waste pickers, after generations of invisible labour, negotiated a direct selective-collection contract with city hall. The contract's clauses specify some protections and omit others. Payment in the audited composite arrived on time in only a minority of months. The distance between signature and payment is where inclusion will be won or lost next. Such a caption does not diminish the women in the photograph. It refuses to use their achievement as an excuse to stop asking questions on their behalf."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This article set out to audit a caption, and the audit can now be summarized as a rule. When an association of Black women waste pickers signs a direct selective-collection contract, the signature proves recognition, the clauses prove specification, and the payment calendar proves realization. Only the third moment justifies the past tense in the word inclusion. In the invented teaching composite built to test that rule, 147 of 300 clause slots were present, 96 of 240 invoices were paid on time, associations holding both a payment date and a remedy were paid on time in 65 percent of cases against 31.7 percent for the rest, and a full audit raised correct classroom verdicts from 30 percent to 82.5 percent. Those numbers describe a constructed exercise, not a real city, and they should never be detached from that declaration. What they demonstrate is the behaviour of a reading method when evidence is admitted in layers.\n\nThe contribution to history teaching is the sequence of questions the method leaves behind. Who is named as a party, and who did the organizing that forced the naming [1][2]? What does the document specify about dates, remedies, adjustment, equipment, and rejection, and what does it leave to bargaining power? When did the money actually arrive, who financed the interval, and what would a comparable private contractor have been able to demand? Those questions honour the protagonism documented in the literature, from solidarity-economy leadership to resistance against controlling images [3], far better than applause that asks nothing further. They also connect a local contract to the wider claim of inclusive recycling, in which waste picker organizations act as public partners and democratic actors rather than as grateful beneficiaries [5][7].\n\nFuture work should replace the composite with archives assembled ethically and with consent: real contract texts, invoice and treasury dates, minutes of negotiation meetings, and the testimony of association members who chased late payments or invoked remedy clauses. Such research could test whether specification truly predicts punctuality, whether comparable suppliers are treated differently, and how associations themselves judge the distance between signing and being paid. Until then, the theoretical verdict stands on the distinction this article has defended. Signed is not the same as paid. A classroom that learns to check the clauses and the calendar before writing its caption has learned something essential about how citizenship is actually built: not in the photograph, but in the enforceable details that follow it.\n\nThe rule also travels beyond selective collection. Whenever a public ceremony announces that a historically excluded group has been included, whether in a school, a clinic, a market, or a cultural programme, the same three questions apply. Recognition asks whose name entered the document and whose organizing made that entry possible. Specification asks what the document guarantees when conditions deteriorate, budgets tighten, or officials change. Realization asks whether the promised money, place, equipment, or service arrived on the promised date, and who carried the cost of any interval. Students who learn to ask those questions in one case carry them to every later caption they meet. That transfer is the deepest purpose of the exercise. A single contract, read carefully, becomes training in democratic attention: respect for the people who won the signature, suspicion of the ceremony that would end the story there, and insistence that inclusion be proved where it is lived, in clauses that bind and payments that arrive."
+    }
+  ],
+  "slug": "black-women-waste-pickers-direct-contract-payment-lag-clause-audit-history",
+  "tables": [
+    {
+      "caption": "Invented teaching composite of five audited clauses in 60 direct selective-collection contracts held by associations of Black women waste pickers.",
+      "rows": [
+        [
+          "Clause",
+          "Contracts with clause",
+          "Contracts audited",
+          "Share present"
+        ],
+        [
+          "Payment date",
+          "42",
+          "60",
+          "70 percent"
+        ],
+        [
+          "Late-payment remedy",
+          "18",
+          "60",
+          "30 percent"
+        ],
+        [
+          "Price adjustment",
+          "27",
+          "60",
+          "45 percent"
+        ],
+        [
+          "Protective equipment",
+          "36",
+          "60",
+          "60 percent"
+        ],
+        [
+          "Rejection rule",
+          "24",
+          "60",
+          "40 percent"
+        ],
+        [
+          "All clause slots",
+          "147",
+          "300 slots",
+          "49 percent"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; the counts illustrate audit logic and are not evidence about real contracts."
+    },
+    {
+      "caption": "Invented teaching composite of payment lag for 240 monthly invoices under direct selective-collection contracts.",
+      "rows": [
+        [
+          "Payment lag",
+          "Invoices",
+          "Share of invoices",
+          "Reading"
+        ],
+        [
+          "Paid on time",
+          "96",
+          "40 percent",
+          "Promise realized"
+        ],
+        [
+          "1 to 15 days late",
+          "72",
+          "30 percent",
+          "Half a monthly cycle"
+        ],
+        [
+          "16 to 30 days late",
+          "48",
+          "20 percent",
+          "Nearly a full cycle"
+        ],
+        [
+          "More than 30 days late",
+          "24",
+          "10 percent",
+          "Next invoice issued unpaid"
+        ],
+        [
+          "All invoices",
+          "240",
+          "100 percent",
+          "144 late in total"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; shares are calculated only from the counts stated in the approach."
+    },
+    {
+      "caption": "Invented teaching composite of on-time payment by clause protection and of correct classroom verdicts by reading rule.",
+      "rows": [
+        [
+          "Group or reading rule",
+          "Cases",
+          "Favourable outcomes",
+          "Share"
+        ],
+        [
+          "Both payment date and remedy",
+          "60 invoices",
+          "39 on time",
+          "65 percent"
+        ],
+        [
+          "Missing at least one of the two",
+          "180 invoices",
+          "57 on time",
+          "31.7 percent"
+        ],
+        [
+          "Signature-only classroom rule",
+          "240 readings",
+          "72 correct",
+          "30 percent"
+        ],
+        [
+          "Clause-counting classroom rule",
+          "240 readings",
+          "144 correct",
+          "60 percent"
+        ],
+        [
+          "Full-audit classroom rule",
+          "240 readings",
+          "198 correct",
+          "82.5 percent"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; the counts illustrate audit logic and are not evidence about real associations or students."
+    }
+  ],
+  "title": "Signed Is Not the Same as Paid: Auditing Payment Lag in a Direct Selective-Collection Contract"
+}
