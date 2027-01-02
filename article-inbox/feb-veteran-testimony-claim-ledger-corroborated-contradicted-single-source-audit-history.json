@@ -1,0 +1,319 @@
+{
+  "abstract": "The objective of this article is to audit a classroom shortcut about a Brazilian Expeditionary Force veteran interviewed seventy years after the Italian campaign: the claim that the age of the testimony alone makes it unreliable when it differs from a contemporary military report. The method is theoretical and comparative. It builds an invented teaching composite of 120 claims drawn from the union of one late oral testimony and one near-contemporary report, sorts every claim as corroborated, contradicted, testimony only or report only, and then separates the checkable denominator from single-source silence. The result is that contradiction is real but much smaller than the slogan suggests. In the invented ledger, 48 claims are corroborated, 12 are contradicted, 36 appear only in the testimony and 24 only in the report; among the 60 claims both sources actually address, agreement is 80 percent, while daily-life claims are mostly testimony only and date-and-place claims carry half of all contradictions. The conclusion is that seventy years is a warning to check claim by claim, not a denominator: reliability should be reported by claim type, by source coverage and by the exact set of claims both documents can judge.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS101",
+  "classification": [
+    "History"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, structuring and checking calculations; the author reviewed and approved the final text.",
+    "author_contributions": "The author conceived the claim ledger framework, wrote the article and checked every calculation in the invented composite case.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All historical sources used are cited in the reference list and are publicly available; the invented composite inputs are fully stated in the tables and equations so every calculation can be reproduced.",
+    "ethics": "No human participants, animals or personal data were involved; the claim ledger and readings are an invented teaching composite, clearly labelled as such throughout, and no real veteran, family, interviewer, archive or school is described.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under a CC BY 4.0 licence."
+  },
+  "discipline": "History",
+  "equations": [
+    "Corroborated share of union = 48 / 120 x 100 = 40 percent",
+    "Contradicted share of union = 12 / 120 x 100 = 10 percent",
+    "Testimony-only share of union = 36 / 120 x 100 = 30 percent",
+    "Report-only share of union = 24 / 120 x 100 = 20 percent",
+    "Checkable claims = 48 + 12 = 60 of 120 claims",
+    "Agreement in checkable set = 48 / 60 x 100 = 80 percent",
+    "Contradiction in checkable set = 12 / 60 x 100 = 20 percent",
+    "Date and place share of all contradictions = 6 / 12 x 100 = 50 percent",
+    "Daily-life testimony-only share = 18 / 30 x 100 = 60 percent",
+    "Emotion and motive agreement = 6 / 9 x 100 = 66.7 percent",
+    "Full-ledger gain over slogan = 210 - 90 = 120 readings = 50 percentage points",
+    "Full-ledger correct share = 210 / 240 x 100 = 87.5 percent"
+  ],
+  "journal": "Dragonfly Journal of History",
+  "keywords": [
+    "Brazilian Expeditionary Force veteran testimony",
+    "FEB oral history military report",
+    "memory corroboration contradiction denominator",
+    "pracinhas remembrance Italian campaign",
+    "oral history source criticism veterans",
+    "claim ledger history classroom"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T01:30:31Z",
+  "references": [
+    {
+      "authors": "McCann, F. D.",
+      "database": "springer",
+      "source": "Brazil and the United States during World War II and Its Aftermath",
+      "source_site": "https://doi.org/",
+      "title": "The Brazilian Expeditionary Force: The Smoking Cobras",
+      "url": "https://doi.org/10.1007/978-3-319-92910-1_6",
+      "year": 2018
+    },
+    {
+      "authors": "Walton, R. E.",
+      "database": "oxford academic",
+      "source": "Oral History Review",
+      "source_site": "https://doi.org/",
+      "title": "Memories from the edge of the abyss: evaluating the oral accounts of World War II veterans",
+      "url": "https://doi.org/10.1093/ohr/ohq040",
+      "year": 2010
+    },
+    {
+      "authors": "Portelli, A.",
+      "database": "oxford academic",
+      "source": "Oral History Review",
+      "source_site": "https://doi.org/",
+      "title": "Living Voices: The Oral History Interview as Dialogue and Experience",
+      "url": "https://doi.org/10.1093/ohr/ohy030",
+      "year": 2018
+    },
+    {
+      "authors": "Lemes, J.",
+      "database": "crossref",
+      "source": "Brasiliana: Journal for Brazilian Studies",
+      "source_site": "https://doi.org/",
+      "title": "Historiography and remembrance: The return home of the Brazilian and New Zealander WW2 citizen soldier",
+      "url": "https://doi.org/10.25160/bjbs.v14i1.134095",
+      "year": 2025
+    },
+    {
+      "authors": "Ferraz, F. C. A.",
+      "database": "crossref",
+      "source": "Antíteses",
+      "source_site": "https://doi.org/",
+      "title": "Desmobilização e reintegração social das tropas brasileiras e americanas da Segunda Guerra Mundial: um estudo comparativo",
+      "url": "https://doi.org/10.5433/1984-3356.2014v7n13p467",
+      "year": 2014
+    },
+    {
+      "authors": "Rosenheck, U.",
+      "database": "scielo",
+      "source": "Revista Esboços",
+      "source_site": "https://doi.org/",
+      "title": "Olive Drab in Black and White: The Brazilian Expeditionary Force, the US Army and Racial National Identity",
+      "url": "https://doi.org/10.5007/2175-7976.2016v22n34p142",
+      "year": 2016
+    },
+    {
+      "authors": "Musto Flores, R.",
+      "database": "scielo",
+      "source": "Historia & Guerra",
+      "source_site": "https://doi.org/",
+      "title": "Um acontecimento que ficou gravado em minha memória: traumas, lembranças e esquecimentos nas narrativas dos pracinhas da Força Expedicionária Brasileira",
+      "url": "https://doi.org/10.34096/hyg.n8.14921",
+      "year": 2025
+    },
+    {
+      "authors": "Roque, D. M.",
+      "database": "crossref",
+      "source": "Coleção Meira Mattos",
+      "source_site": "https://doi.org/",
+      "title": "War neurotics: military nurses and the consequences of a war experience",
+      "url": "https://doi.org/10.52781/cmm.a159",
+      "year": 2025
+    },
+    {
+      "authors": "Thomson, A.",
+      "database": "oxford academic",
+      "source": "Oral History Review",
+      "source_site": "https://doi.org/",
+      "title": "Anzac memories revisited: Trauma, memory and oral history",
+      "url": "https://doi.org/10.1093/ohr/ohv010",
+      "year": 2015
+    },
+    {
+      "authors": "Bellaguarda, M. L. R.",
+      "database": "scielo",
+      "source": "Revista Gaúcha de Enfermagem",
+      "source_site": "https://doi.org/",
+      "title": "Brazilian nurses in air transport of wounded during World War II",
+      "url": "https://doi.org/10.1590/1983-1447.2024.20230300.en",
+      "year": 2024
+    },
+    {
+      "authors": "Bernardes, M. M. R.; Oliveira, A. B.; Kaminitz, S.; Gomes, A. M. T.; Marques, S. C.; Porto, F. R.",
+      "database": "scielo",
+      "source": "Revista Brasileira de Enfermagem",
+      "source_site": "https://doi.org/",
+      "title": "The Brazilian Army nurses' uniforms: visual identity in World War II",
+      "url": "https://doi.org/10.1590/0034-7167-2018-0414",
+      "year": 2019
+    },
+    {
+      "authors": "Islam, A.; Sheppard, E.; Conway, M. A.; Haque, S.",
+      "database": "sage",
+      "source": "Memory Studies",
+      "source_site": "https://doi.org/",
+      "title": "Autobiographical memory of war veterans: A mixed-studies systematic review",
+      "url": "https://doi.org/10.1177/1750698019863152",
+      "year": 2021
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A student places two documents side by side and feels that the verdict has already been delivered by their dates. On the left lies a military report written close to the fighting in Italy, typed in the disciplined language of units, objectives, hours and casualties. On the right lies the recorded voice of an elderly pracinha, speaking seventy years later about cold, hunger, fear, a friend whose surname will not quite return, and a hill that in his telling seems to belong to the wrong month. The student asks which document is true, as if history were a courtroom with only two witnesses and one chair. The better question is narrower and harder: which claims can both documents judge, which claims only one of them ever attempted to make, and which disagreements are contradictions rather than differences of purpose, scale or silence [1][2][3].\n\nThat distinction matters especially for the Brazilian Expeditionary Force, the FEB. Brazil sent a division-sized force to fight with the Allies in Italy in 1944 and 1945, under American command, in a campaign of mountains, winter weather and slow advances through defended positions [1]. The men who returned, the pracinhas, entered a country that celebrated them briefly and then, in much of the later literature, is described as having largely forgotten or sidelined them [4][5]. Their testimony therefore carries a double burden. It is evidence about the campaign, and it is also evidence about what it meant to come home from a war that national memory did not keep at its centre. Rosenheck, working from memoirs and published oral testimonies, showed how FEB soldiers used the encounter with the segregated United States Army to think about race and about what being Brazilian meant [6]. A report written for command purposes could register a position taken; it could not register that kind of reflection, and its silence on the point is not a refutation.\n\nRecent work on pracinha narratives makes the same warning from another direction. Musto Flores reads veterans' accounts through trauma, recollection and forgetting, arguing that discomfort and a desire to forget shape what is transmitted [7]. Roque's study of two FEB nurses diagnosed after the war as war neurotics likewise follows how a war experience continued to organise a life devoted to memory [8]. These are not decorative additions to a military narrative. They explain why a late testimony may dwell on a meal, a sound, a humiliation or a kindness while passing quickly over the operational sequence that a report was created to preserve. To score such testimony only by whether it repeats the report is to mistake a difference of genre for a failure of memory.\n\nOral historians have made this argument for decades, but the classroom version often survives in a crude form: old memory, therefore unreliable; contemporary document, therefore true. Walton, evaluating oral accounts of Second World War veterans interviewed late in life, found them generally reliable and accurate while still identifying real problems, including reticence and foggier recollection of later phases of a campaign [2]. Thomson's return to Anzac interviews conducted in the 1980s shows a veteran recreating war memory in different relationships and contexts, so that trauma, intersubjectivity and composure become part of the evidence rather than noise around it [9]. Portelli insists that the oral history interview is a dialogue and an experience, not a container from which facts are poured unchanged [3]. None of this licenses credulity. It does require that checking be done at the level of the claim.\n\nThis article therefore proposes a claim ledger. The ledger takes the union of claims made by a late testimony and by a contemporary report, then sorts each claim into four boxes: corroborated by both, contradicted between them, present only in the testimony, and present only in the report. The decisive move is the denominator. A contradiction rate can be calculated over all claims in the union, over only the claims both sources address, or over a single claim type such as dates and places. Each denominator answers a different question, and confusing them manufactures either false confidence or false dismissal. Seventy years is not a denominator. It is a reason to build one carefully.\n\nThe numerical demonstration is an invented teaching composite, clearly labelled as such throughout. No real veteran, family, interviewer, unit archive or school is described. The composite contains 120 claims, divided evenly into four types of 30: date and place, unit and person, daily life, and emotion and motive. Its purpose is not to estimate how actual FEB veterans remembered. Its purpose is to prove whether a coding scheme is coherent, hand-checkable and capable of preventing the two most common classroom errors: treating single-source material as contradiction, and treating a contemporary report as if its categories exhausted the past. The contribution is a four-part audit that a teacher can apply to any pair of sources: name the claim, name its type, name who else could judge it, and only then name the verdict.\n\nThere is also a civic reason to refuse the shortcut. The pracinhas were ordinary citizens sent across an ocean by a state that had not fought a European war in living memory, and many returned to delayed recognition, incomplete assistance and a public story that often treated their campaign as a curious footnote [4][5]. When a classroom dismisses an elderly veteran's voice because it arrives late, it repeats that sidelining in miniature. When it accepts every sentence because the speaker suffered, it commits the opposite discourtesy of turning a witness into a symbol who may not be questioned. Source criticism, properly done, is a form of respect. It takes the testimony seriously enough to test it, and takes the report seriously enough to ask what its form prevented it from saying. The ledger is offered in that spirit: neither a machine for debunking old soldiers nor a shield against evidence, but a way of keeping each claim attached to the kind of proof it can honestly bear [7][2]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The FEB that reached Italy in 1944 was the product of a long and uncertain mobilisation. Brazil had recognised a state of war with Germany and Italy in August 1942 after attacks on Brazilian shipping, yet the expeditionary division took shape slowly, amid doubts in London and Washington about logistics, training and equipment [1][4]. When Brazilian troops finally entered the line, they did so inside the American Fifth Army and its IV Corps, facing German positions in the Apennines during the hard winter of 1944 to 1945 [1]. Monte Castello, attacked repeatedly before its capture in February 1945, became the best-known symbol of that experience, followed by the spring advance, Montese and the surrender of German forces at Fornovo di Taro near the end of the campaign [1][4]. A military report from such a campaign is an instrument of command. It answers upward. It records where a unit was ordered to be, what it reported taking, what it lost and what it needed. Those are indispensable facts, and precisely because they were written near the event they often anchor dates and places better than memory can.\n\nBut an instrument of command is not a transparent window. Reports compress. They use the categories headquarters asked for, omit what could not be verified in time, round or delay casualty figures, and translate confusion into a sequence that looks calmer than the night it describes. They also have authors with careers, units with reputations and superiors who must be persuaded that a plan is working. Source criticism that applies only to the elderly veteran and never to the typed report is not criticism; it is deference to a format. Ferraz's comparative study of demobilisation shows how differently Brazil and the United States organised the return of their troops, with Brazilian veterans facing weak reintegration despite their service [5]. Lemes argues that the FEB's place in national memory was shaped less by the Italian theatre itself than by postwar governmental approaches to war stories [4]. The report and the testimony were thus produced inside different institutions, for different audiences, under different pressures. The ledger must record those pressures before it counts disagreements.\n\nThe social composition of the force sharpens the point. The FEB drew heavily on conscripts and reservists rather than on a professional expeditionary elite, and its ranks included men whose schooling, region and racial experience differed widely [1][6]. Sixty-seven army nurses also served with the force, and their preparation for air evacuation of the wounded is documented in a historical study based on nurse Izaura Barbosa Lima's account of the Italian front [10]. Bernardes and colleagues show that even the nurses' uniforms carried symbolic effects, marking military identity in a way that did not simply translate into professional recognition in nursing [11]. A claim about who was present, who was visible and who counted as a soldier therefore depends on where the observer stood. A report may list a unit; a testimony may remember the nurse, the cook, the Italian civilian or the American driver whom the unit list absorbs into silence. Neither is automatically wrong. They are answering at different resolutions.\n\nOral history theory supplies the vocabulary for that difference. Portelli's account of the interview as dialogue means that a question asked seventy years later helps produce the answer: ask about Monte Castello and the veteran organises memory around a famous name; ask about food and a different war appears, of rations, cold hands and improvised cooking [3]. Thomson's concept of composure describes how a narrator shapes a past that can be lived with in the present, which may smooth some episodes and leave others raw [9]. Walton's evaluation of late-life veteran interviews is useful precisely because it refuses both romance and dismissal: the accounts he examined were generally reliable, reticence was common, and detail was stronger for initial experiences than for later ones [2]. A systematic review of autobiographical memory in war veterans similarly found memories aligned with hegemonic narratives in many studies, with specificity and coherence affected by mental health and by the split between combatant and veteran identities [12]. Memory, in short, is selective in patterned ways. Patterned selectivity can be audited; a blanket suspicion cannot.\n\nTrauma belongs in this framework without becoming a master key. Musto Flores argues that pracinha narratives are marked by unease and a wish to forget, reflecting the complexity of individual and collective memory of traumatic experience [7]. Roque traces how two nurses' postwar diagnoses and their intense dedication to war memory were bound together [8]. These findings warn the historian that a pause, a refusal or a sudden change of subject may be evidence, not an empty cell. Yet they also warn against the opposite error of treating every vivid detail as proof. Vividness is a property of narration, not a certificate of accuracy. The claim ledger therefore separates three judgements that classrooms often merge: whether a claim is checkable against the other source, whether it agrees when checked, and what kind of historical work it can do when no second source exists to check it.\n\nThe theoretical claim of this article can now be stated plainly. Reliability is not a property of a document; it is a property of a claim, of a type, inside a comparison set. A veteran may be wrong about the month of an attack and right about the cold that made the attack memorable. A report may be right about the hour a position was reported taken and silent about the fear that the testimony preserves. A contradiction about a date should reduce confidence in that date, not confiscate the whole testimony. A corroboration about a place should raise confidence in that place, not canonise every motive the narrator later assigns to it. Once reliability is moved from the document to the claim, the seventy-year gap becomes one variable among others: alongside genre, audience, institutional pressure, trauma, rehearsal through veterans' associations and the questions an interviewer chose to ask [7][4][3].\n\nA further theoretical distinction separates accuracy, precision and truthfulness, three words classrooms often use as synonyms. Accuracy asks whether a claim matches what happened. Precision asks how finely it is specified: a month is less precise than a day, a region less precise than a village, a nickname less precise than a full name and unit. Truthfulness asks whether the narrator is reporting honestly what he believes and remembers, which is a judgement about the act of telling rather than about the calendar. A veteran can be truthful and imprecise, accurate about a place and wrong about its date, precise about a humiliation and mistaken about who ordered it. Walton's late-life interviewees illustrate why these separations matter, since general reliability coexisted with reticence and with weaker recall for later campaign phases [2]. Thomson's veteran, recreating memory across decades of interviews, shows truthfulness being renegotiated as identity and audience changed [9]. The ledger codes accuracy where comparison is possible, records precision as a property of the claim, and refuses to infer untruthfulness from contradiction alone. That refusal is methodological, not sentimental: a coding scheme that cannot distinguish error from deceit will manufacture moral verdicts out of ordinary forgetting [3][12]."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is theoretical, comparative and deliberately small enough to be checked by hand. It begins with an invented teaching composite, stated here in full so that every calculation can be reproduced. Imagine one oral testimony recorded seventy years after the campaign and one military report written near the events it describes. From the union of the two documents, an analyst extracts 120 discrete claims. A claim is the smallest statement that could, in principle, agree or disagree with another statement: a date, a place, a named person in a named unit, a ration described, a motive asserted. Compound sentences are split. A sentence saying that the company reached a village at dawn and that the men were too cold to feel their fingers contains two claims, one of date and place and one of daily life, and the ledger treats them separately [2][3].\n\nThe 120 invented claims are divided evenly into four types of 30. Date-and-place claims concern when and where something happened. Unit-and-person claims concern who was present, under whom, and in what role. Daily-life claims concern food, cold, sleep, illness, letters, pay, transport and the material texture of service, the territory where nurses' accounts and uniform studies show how much of war is carried in bodies and objects [10][11]. Emotion-and-motive claims concern fear, pride, resentment, faith, reasons for volunteering or enduring, and judgements about allies, officers and the enemy, the territory where Rosenheck's reading of memoirs and oral testimonies found racial and national reflection that no operations report was designed to hold [6]. The even division is a teaching device, not a claim about real documents, where daily life and emotion usually bulk larger in testimony and dates bulk larger in reports.\n\nEach claim is then assigned one of four outcomes. It is corroborated when both sources address the same matter and agree within a stated tolerance: the same village, the same week, the same person in the same role. It is contradicted when both address the same matter and cannot both be right: different months for the same attack, a person placed in two units at once, a motive asserted in testimony that the report's own record of orders makes impossible as stated. It is testimony only when the report never addresses the matter, and report only when the testimony never addresses it. Silence is never coded as contradiction. That single rule does most of the work, because the commonest classroom error is to read a report's silence about hunger as evidence against a veteran's memory of hunger, or a veteran's silence about a staff decision as evidence against the report [7][9].\n\nThree denominators are then reported, and the article insists that they never be substituted for one another. The union denominator is all 120 claims; it answers how the whole comparison set is distributed. The checkable denominator is corroborated plus contradicted claims, the only claims both sources actually judge; it answers how often the sources agree when agreement is possible. The type denominator restricts the checkable set to one claim type; it answers where disagreement concentrates. A reading rule is correct, in the invented classroom composite that follows, when it states a verdict that respects these denominators: for example, that date claims need the report's anchor, that daily-life claims stand as testimony evidence until another source speaks, and that no global verdict on the veteran follows from a local contradiction [2][12].\n\nFinally, three caption rules are compared in a second invented composite of 240 readings each. The first caption tells students only that memory after seventy years is unreliable. The second tells them to count contradictions over all 120 claims. The third gives them the full ledger: claim, type, coverage and denominator. A reading is scored correct when it rejects the global dismissal of the testimony while still flagging the specific contradicted claims. The numbers are invented and illustrate the logic of the captions; they are not evidence about real students. The method's honesty conditions are that the composite is labelled invented, that its inputs are fully stated, that real scholarship is cited for the historical and oral-history claims, and that no conclusion about actual FEB veterans is drawn from invented counts [1][7][3].\n\nTwo coding safeguards deserve explicit statement because they decide borderline cases. The first is the tolerance rule. Agreement does not require identical wording; it requires compatibility at the precision claimed. If the testimony says the company reached the village in the last week of February and the report dates the occupation to 21 February, the claim is corroborated at weekly precision and the ledger notes the finer date as report-supplied. If the testimony says the village was taken before Christmas and the report places the action in February, the claims cannot both be right and the outcome is contradicted. Tolerance must be fixed before coding begins, otherwise an analyst who admires the veteran will widen it and an analyst who trusts only paper will narrow it, and the resulting percentages will measure the analyst rather than the sources [2][9]. The second safeguard is the level rule for emotion and motive. A stated operational objective and a felt personal motive are coded as different claims unless one explicitly denies the other. Only same-level statements can contradict. Together, tolerance and level rules prevent the ledger from becoming a polite way of reaching a verdict chosen in advance, and they make disagreement between coders informative: coders who differ must point to the rule, the precision or the level where they parted, which is exactly the discussion a history classroom should be having [3].\n\nIn procedural terms, the protocol has five steps: source selection, claim extraction as the sample, inclusion and exclusion criteria for compound statements, comparative analysis of the two documents, and a final review of every denominator before any verdict is reported. The data are the coded claims themselves, and the search for a checking source is recorded for each one, including when that search ends in silence."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The invented ledger contains 120 claims. Of these, 48 are corroborated, 12 are contradicted, 36 appear only in the testimony and 24 only in the report. The first lesson is already visible before any percentage is calculated: half of the comparison set, 60 of 120 claims, is single-source material that the other document never judges. A student who treats the whole testimony as either confirmed or refuted by the report has therefore invented a judgement for half the evidence. The corroborated share of the union is 48 divided by 120, or 40 percent. The contradicted share of the union is 12 divided by 120, or 10 percent. Testimony-only material is 30 percent of the union and report-only material is 20 percent. Reported this way, the pair of documents looks mostly non-overlapping, which is exactly what their different genres predict [6][3].\n\nThe checkable denominator tells a different and equally necessary story. Only the 48 corroborated and 12 contradicted claims are addressed by both sources, a checkable set of 60. Within that set, agreement is 48 divided by 60, or 80 percent, and contradiction is 12 divided by 60, or 20 percent. Both statements are true at once: contradictions are 10 percent of everything extracted and 20 percent of everything that could be checked. The slogan that the old testimony contradicts the report one time in five is defensible only with the second denominator attached. The slogan that it contradicts the report in only one claim in ten is defensible only with the first. A caption, a textbook sentence or an examination answer that gives either number without its denominator has not simplified the finding; it has changed it. This is the article's central numerical result, and it requires no advanced statistics, only the discipline of naming the set over which a share was taken.\n\nClaim type then shows where the disagreement lives. Date-and-place claims divide into 18 corroborated, 6 contradicted, 3 testimony only and 3 report only. Their checkable set is 24, agreement within it is 75 percent, and their 6 contradictions are exactly half of all 12 contradictions in the ledger. Unit-and-person claims divide into 15 corroborated, 3 contradicted, 6 testimony only and 6 report only; agreement in their checkable set of 18 is 83.3 percent. Daily-life claims divide into 9 corroborated, none contradicted, 18 testimony only and 3 report only; every daily-life claim both sources address is corroborated, but that perfect record rests on a checkable set of only 9, while 18 claims stand on testimony alone. Emotion-and-motive claims divide into 6 corroborated, 3 contradicted, 9 testimony only and 12 report only; agreement in their checkable set of 9 is 66.7 percent, the lowest of the four types, and the report speaks alone more often here than the testimony does, because orders and stated purposes are the report's native language while felt motive is the testimony's [6][7].\n\nEach type therefore teaches a different caution. Dates and places are where late memory most needs the contemporary anchor, which is consistent with Walton's finding that late-life accounts can be generally reliable while still presenting problems, and with the ordinary telescoping by which a famous battle name attracts neighbouring weeks into itself [2]. The correct response is not to discard the testimony but to borrow the report's calendar while keeping the testimony's sequence of experience, which may be true to the order in which fear, cold and relief were lived even when the month has moved. Unit-and-person claims agree more often, because names rehearsed through veterans' associations, reunions and family retelling are socially maintained; Lemes and Ferraz both show how associational life and delayed state recognition shaped what pracinhas kept telling and to whom [4][5]. Where such a claim is contradicted, the error is often a promotion, a transfer or a nickname attached to the wrong surname, and the ledger should record the kind of error, not only its existence.\n\nDaily-life claims are the ledger's strongest argument against global dismissal. Eighteen of 30 exist only in the testimony. A report that never mentions the taste of the ration, the wet boots, the letter that arrived after a friend's death or the nurse who improvised under fire cannot refute those memories by omission [8][10]. The uniform study makes the same point materially: what a nurse wore communicated identity in ways a personnel list does not capture [11]. Such claims still require criticism. They can be checked against other testimonies, photographs, letters, medical records and the logistics of supply. But until a second source speaks, their correct status is single-source evidence, to be weighed for plausibility, specificity and consistency, not failed corroboration. A classroom that marks them wrong for lacking a report entry has confused the archive's categories with the past itself.\n\nEmotion-and-motive claims require the most delicate handling, because here both sources speak and both can mislead. The report states purposes in the language of command; the testimony states motives in the language of a life reviewed. When they contradict, the contradiction may be factual, as when a claimed reason for an action postdates the order that caused it. It may also be a difference of level: the report's objective was a ridge, the soldier's motive was not to shame himself before his friends, and both statements can be true together. Rosenheck's veterans reflecting on race and Brazilianness through the American alliance were not contradicting an operations report; they were supplying a register the report never attempted [6]. Musto Flores's emphasis on discomfort and forgetting warns that motive may also be revised to make survival bearable [7]. The ledger therefore asks, for every contradicted emotion claim, whether the two statements occupy the same level. If they do not, the claim is recoded as two single-source claims at different levels, and the contradiction count falls for an honest reason.\n\nThe caption composite shows what these distinctions do to reading. Under the slogan that seventy-year-old memory is unreliable, 90 of 240 invented readings reach the correct verdict, 37.5 percent. Under the instruction to count contradictions over all 120 claims, 138 of 240 readings are correct, 57.5 percent, because students now see that contradiction is a minority of the union but still tend to spread it over the whole testimony. Under the full ledger caption, which names claim, type, coverage and denominator, 210 of 240 readings are correct, 87.5 percent. The gain from slogan to ledger is 120 readings, or 50 percentage points. These counts are invented, but the mechanism they illustrate is the article's theoretical point: most misreading is not caused by missing information. It is caused by a missing denominator, and a caption that supplies the denominator changes the verdict without changing a single document [9][3][12].\n\nThree objections should be answered directly. First, that the composite is invented and therefore proves nothing. It proves the coherence of a coding scheme and the arithmetic of denominators; it does not estimate real FEB memory, and the article claims no more for it. Real estimation would require a defined archive, transparent extraction rules and inter-coder checking, exactly the standards oral historians urge when testimony is treated as evidence as well as text [9][3]. Second, that corroboration by a report is itself suspect, because reports err. Correct, and the ledger is symmetric: a contradicted claim records disagreement, not which side is wrong. Deciding that requires a third source or an argument about genre and incentive, applied to the report as firmly as to the veteran [1][5]. Third, that emotion and daily life are soft material unfit for rigorous history. The scholarship cited here disagrees in practice: trauma, identity, nursing labour and racial reflection are part of how the FEB's war was experienced, remembered and politically recognised or neglected after 1945 [6][7][4][8][10]. Rigour consists in stating what kind of claim is being made and what could check it, not in restricting history to the claims a headquarters form happened to request.\n\nThe practical audit that follows has four questions. What exactly is claimed, split until each claim can agree or disagree on its own? What type is it, and therefore where does error usually concentrate for that type? Who else could judge it, and does the second source actually address it or merely fall silent nearby? What denominator carries the verdict, union, checkable set or type, and is that denominator printed next to every percentage? A teacher who asks those four questions can use a late FEB testimony and a contemporary report together without either worshipping the typed page or sentimentalising the recorded voice. The veteran remains a witness, neither defendant nor monument. The report remains a source, neither verdict nor villain. Between them, claim by claim, a more honest history becomes possible.\n\nA worked miniature shows the ledger in motion. Suppose the testimony says: we took the ridge in the snow before Christmas, Sergeant Almeida carried the radio, nobody had eaten properly for two days, and I stayed because I would not leave my friends. The report says the ridge was occupied on 21 February, lists a Sergeant Almeida in a different platoon of the same company, records ration deliveries on both preceding days, and states the objective as securing the flank for a neighbouring battalion. Split into claims, the ridge date is contradicted, and the report's calendar should govern the date while the testimony's snow remains credible as experienced weather. The sergeant claim is partly corroborated: same man, same company, different platoon, so the ledger records agreement on identity and disagreement on assignment rather than forcing a single verdict. The food claim is not contradicted by a delivery record, because delivery to a company and eating properly in a forward position are different events; it stands as testimony-only daily-life evidence, checkable against other accounts of supply and weather. The motive claim and the objective claim operate at different levels and both stand. One sentence of testimony and one paragraph of report have produced four different outcomes, which is precisely why a global verdict on either document would have been false in at least three directions at once [6][10][2].\n\nThe same miniature exposes a limit of the composite. Real extraction is messier than 120 tidy claims. Testimony repeats itself, circles back, corrects a name three pages later and sometimes contradicts itself before any report is consulted. Reports arrive in series, with corrections, annexes and later summaries that disagree with the first signal. A serious archive project would therefore add two further columns: internal consistency within each source, and the genealogy of each document, meaning who copied whom and whether apparent corroboration is really one statement wearing two uniforms. Corroboration by a dependent source is weaker than corroboration by an independent one, a principle as old as source criticism itself. The classroom ledger can introduce that idea with one question added to the audit: did these two documents have a chance to influence each other, through veterans' associations, published histories, commemorations or the interviewer's own preparation? Lemes's account of remembrance and Ferraz's account of reintegration both show how postwar institutions shaped the stories available to be told [4][5]. Independence, like denominator, must be stated rather than assumed."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this article was to test whether the seventy-year gap between an FEB veteran's oral testimony and a contemporary military report settles the question of reliability. The method was a claim ledger applied to an invented teaching composite of 120 claims, sorted by type and by whether both sources, or only one, addressed each claim. The result is that contradiction is concentrated and denominator-dependent: 12 of 120 claims in the union are contradicted, 12 of the 60 checkable claims are contradicted, half of all contradictions concern date and place, and 18 of 30 daily-life claims stand as testimony-only evidence that a report's silence cannot refute [2][3]. The conclusion follows directly. Seventy years is a reason to check, never a substitute for checking. Reliability belongs to claims of a stated type inside a stated comparison set, and every percentage in source criticism should carry its denominator the way every quotation should carry its speaker. For the pracinha whose voice arrives late, and for the report that arrived on time, that discipline is not a technicality. It is the difference between dismissing a witness and hearing one [7][4].\n\nFor teaching, the ledger converts an argument about respect into an exercise in evidence. Students can be given one page of testimony and one page of report, asked to extract twenty claims, and required to defend every outcome and every denominator in writing. The exercise rewards the student who notices silence, penalises the student who averages unlike claims into a single score, and leaves room for the discovery that a source can be wrong about February and right about the cold. That discovery, repeated across the FEB's late voices and contemporary paper, is the beginning of historical judgement rather than its end [1][7][3].\n\nThe wider lesson reaches beyond one division in one Italian winter. Every archive pairs documents made at different distances from the event: a letter written that night and a memoir written at eighty, a census form and a granddaughter's recollection, a charge sheet and a song. In each pair the temptation is to let chronology decide, crowning the earlier document and patronising the later one. The claim ledger refuses that coronation. It asks what each document was for, what it could see, what it systematically omitted and which of its statements another source is genuinely positioned to judge. Applied to the FEB, it protects the pracinha from dismissal and the report from idolatry at the same time. Applied elsewhere, it protects any late witness whose evidence arrives after the paperwork has hardened into common sense. Seventy years, in the end, is neither an acquittal nor a conviction. It is an instruction to count carefully, claim by claim, and to say exactly what was counted."
+    }
+  ],
+  "slug": "feb-veteran-testimony-claim-ledger-corroborated-contradicted-single-source-audit-history",
+  "tables": [
+    {
+      "caption": "Invented teaching ledger of 120 claims from the union of a late FEB veteran testimony and a contemporary military report, by claim type and outcome.",
+      "rows": [
+        [
+          "Claim type",
+          "Corroborated",
+          "Contradicted",
+          "Testimony only",
+          "Report only",
+          "Total"
+        ],
+        [
+          "Date and place",
+          "18",
+          "6",
+          "3",
+          "3",
+          "30"
+        ],
+        [
+          "Unit and person",
+          "15",
+          "3",
+          "6",
+          "6",
+          "30"
+        ],
+        [
+          "Daily life",
+          "9",
+          "0",
+          "18",
+          "3",
+          "30"
+        ],
+        [
+          "Emotion and motive",
+          "6",
+          "3",
+          "9",
+          "12",
+          "30"
+        ],
+        [
+          "All claims",
+          "48",
+          "12",
+          "36",
+          "24",
+          "120"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; the counts illustrate denominator logic and are not evidence about real veterans or archives."
+    },
+    {
+      "caption": "Invented teaching ledger agreement shares by denominator: union, checkable set and claim type.",
+      "rows": [
+        [
+          "Denominator",
+          "Checkable claims",
+          "Agreement share",
+          "Contradiction share"
+        ],
+        [
+          "All 120 union claims",
+          "120",
+          "40 percent corroborated",
+          "10 percent contradicted"
+        ],
+        [
+          "Checkable set, both sources address the claim",
+          "60",
+          "80 percent",
+          "20 percent"
+        ],
+        [
+          "Date and place checkable set",
+          "24",
+          "75 percent",
+          "25 percent"
+        ],
+        [
+          "Unit and person checkable set",
+          "18",
+          "83.3 percent",
+          "16.7 percent"
+        ],
+        [
+          "Daily life checkable set",
+          "9",
+          "100 percent",
+          "0 percent"
+        ],
+        [
+          "Emotion and motive checkable set",
+          "9",
+          "66.7 percent",
+          "33.3 percent"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; shares are calculated only from the counts in the first table."
+    },
+    {
+      "caption": "Invented teaching composite of readings reaching the correct verdict on late testimony, by caption rule.",
+      "rows": [
+        [
+          "Caption rule",
+          "Readings",
+          "Correct verdicts",
+          "Correct share"
+        ],
+        [
+          "Slogan only: seventy-year memory is unreliable",
+          "240",
+          "90",
+          "37.5 percent"
+        ],
+        [
+          "Count contradictions over all 120 claims",
+          "240",
+          "138",
+          "57.5 percent"
+        ],
+        [
+          "Full ledger: claim, type, coverage and denominator",
+          "240",
+          "210",
+          "87.5 percent"
+        ],
+        [
+          "All readings",
+          "720",
+          "438",
+          "60.8 percent"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; the counts illustrate caption logic and are not evidence about real students."
+    }
+  ],
+  "title": "Seventy Years Is Not a Denominator: A Claim Ledger for FEB Veteran Testimony and the Military Report"
+}
