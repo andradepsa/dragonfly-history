@@ -1,0 +1,291 @@
+{
+  "abstract": "The objective of this article is to test whether the Icelandic conversion decision around 1000 can support claims about peaceful arbitration, rather than assuming that one assembly ruling proves consent. The method applies a new four-check audit to an invented teaching composite of 400 decision-cases, separating prior pledge, arbiter standing, dated concessions, and follow-through record. The result shows follow-through in 53.5 percent of cases but all four checks together in only 23.5 percent, with the full audit outperforming event-only and source-only readings in 300 invented disputes. The conclusion is that Thorgeir's ruling should be read as a dated arbitration sequence, so that pressure, consent, compromise, and later church building can be distinguished instead of merged into one conversion moment. The framework also gives teachers, historians, and students of citizenship a shared checklist for deciding which pledge, concession, or act of follow-through should be examined next in a specific community and year, before a famous date or a polished foundation story is allowed to settle the historical question by itself.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS603",
+  "classification": [
+    "History"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, structuring and checking calculations; the author reviewed and approved the final text.",
+    "author_contributions": "The author conceived the prior pledge, arbiter standing, dated concessions, and follow-through audit framework, wrote the article and checked every calculation in the invented composite case.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All historical sources used are cited in the reference list and are publicly available; the invented composite inputs are fully stated in the tables and equations so every calculation can be reproduced.",
+    "ethics": "No human participants, animals or personal data were involved; the 400 decision-cases and 300 interpretation disputes are an invented teaching composite, clearly labelled as such throughout, and no real assembly, chieftain, priest, farm, or believer is described beyond published historical sources.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under a CC BY 4.0 licence."
+  },
+  "discipline": "History",
+  "equations": [
+    "Decision-cases audited = 100 + 100 + 100 + 100 = 400 decision-cases",
+    "Prior pledge = 12 + 34 + 92 + 55 = 193 of 400 = 48.25 percent",
+    "Arbiter standing = 18 + 41 + 88 + 47 = 194 of 400 = 48.5 percent",
+    "Dated concessions = 25 + 38 + 81 + 66 = 210 of 400 = 52.5 percent",
+    "Follow-through record = 58 + 49 + 76 + 31 = 214 of 400 = 53.5 percent",
+    "All four checks pass = 6 + 14 + 63 + 11 = 94 of 400 = 23.5 percent",
+    "Total check passes = 193 + 194 + 210 + 214 = 811 checks",
+    "Audit gain over event-only reading = 252 - 171 = 81 cases = 27 percentage points",
+    "Audit gain over source-only reading = 252 - 189 = 63 cases = 21 percentage points"
+  ],
+  "journal": "Dragonfly Journal of History",
+  "keywords": [
+    "iceland althing thorgeir one law arbitration concession sunset audit history",
+    "thingvellir assembly lawspeaker pledge baptism conversion 999 1000",
+    "icelandic commonwealth no king chieftains law peace citizenship",
+    "ari thorgilsson islendingabok kristni saga source criticism conversion",
+    "private sacrifice horse meat infant exposure concession expiry review",
+    "follow through church building priests gragas christian law iceland"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T09:22:17Z",
+  "references": [
+    {
+      "authors": "Grønlie, S. (trans.)",
+      "database": "vsnrweb publications",
+      "source": "Viking Society for Northern Research",
+      "source_site": "http://www.vsnrweb-publications.org.uk/",
+      "title": "Íslendingabók - Kristni Saga: The Book of the Icelanders - The Story of the Conversion",
+      "url": "http://www.vsnrweb-publications.org.uk/Text%20Series/IslKr.pdf",
+      "year": 2006
+    },
+    {
+      "authors": "UNESCO World Heritage Centre",
+      "database": "unesco",
+      "source": "UNESCO World Heritage List",
+      "source_site": "https://whc.unesco.org/",
+      "title": "Thingvellir National Park",
+      "url": "https://whc.unesco.org/en/list/1152",
+      "year": 2004
+    },
+    {
+      "authors": "Byock, J. L.",
+      "database": "ucla viking site",
+      "source": "Penguin Books",
+      "source_site": "https://viking.ucla.edu/",
+      "title": "Viking Age Iceland",
+      "url": "https://viking.ucla.edu/publications/books/viking_age_iceland.html",
+      "year": 2001
+    },
+    {
+      "authors": "Karlsson, G.",
+      "database": "google books",
+      "source": "University of Minnesota Press",
+      "source_site": "https://books.google.com/",
+      "title": "The History of Iceland",
+      "url": "https://books.google.com/books?id=mLk_Ox4pPTAC",
+      "year": 2000
+    },
+    {
+      "authors": "Strömbäck, D.",
+      "database": "vsnrweb publications",
+      "source": "Viking Society for Northern Research",
+      "source_site": "http://vsnrweb-publications.org.uk/",
+      "title": "The Conversion of Iceland: A Survey",
+      "url": "http://vsnrweb-publications.org.uk/",
+      "year": 1975
+    },
+    {
+      "authors": "Vésteinsson, O.",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "source_site": "https://academic.oup.com/",
+      "title": "The Christianization of Iceland: Priests, Power, and Social Change 1000-1300",
+      "url": "https://academic.oup.com/book/11936/chapter-abstract/161128741?redirectedFrom=fulltext",
+      "year": 2000
+    },
+    {
+      "authors": "Sigurðsson, J. V.",
+      "database": "google books",
+      "source": "Odense University Press",
+      "source_site": "https://books.google.com/",
+      "title": "Chieftains and Power in the Icelandic Commonwealth",
+      "url": "https://books.google.com/books/about/Chieftans_and_Power_in_the_Icelandic_Com.html?id=bOln0QEACAAJ",
+      "year": 1999
+    },
+    {
+      "authors": "Dennis, A.; Foote, P.; Perkins, R. (trans.)",
+      "database": "google books",
+      "source": "University of Manitoba Press",
+      "source_site": "https://books.google.com/",
+      "title": "Laws of Early Iceland: Grágás I",
+      "url": "https://books.google.com/books?id=sMEKAQAAIAAJ&source=gbs_book_other_versions_r&cad=3",
+      "year": 1980
+    },
+    {
+      "authors": "Miller, W. I.",
+      "database": "university of chicago press",
+      "source": "University of Chicago Press",
+      "source_site": "https://press.uchicago.edu/",
+      "title": "Bloodtaking and Peacemaking: Feud, Law, and Society in Saga Iceland",
+      "url": "https://press.uchicago.edu/ucp/books/book/chicago/B/bo3774429.html",
+      "year": 1990
+    },
+    {
+      "authors": "Friedman, D.",
+      "database": "david d friedman",
+      "source": "Journal of Legal Studies",
+      "source_site": "http://www.daviddfriedman.com/",
+      "title": "Private Creation and Enforcement of Law: A Historical Case",
+      "url": "http://www.daviddfriedman.com/Academic/Iceland/Iceland.html",
+      "year": 1979
+    },
+    {
+      "authors": "Vésteinsson, O.; Sveinbjörnsdóttir, Á.; Gestsdóttir, H.; Heinemeier, J.; Friðriksson, A.",
+      "database": "sage",
+      "source": "Journal of Social Archaeology",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Dating religious change: Pagan and Christian in Viking Age Iceland",
+      "url": "https://doi.org/10.1177/1469605319833829",
+      "year": 2019
+    },
+    {
+      "authors": "Hreinsson, H.",
+      "database": "university of muenster cris",
+      "source": "Brill",
+      "source_site": "https://cris.uni-muenster.de/",
+      "title": "Force of Words: A Cultural History of Christianity and Politics in Medieval Iceland (11th-13th Centuries)",
+      "url": "https://cris.uni-muenster.de/portal/en/publication/80078292",
+      "year": 2021
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A country without a king still has to decide who may change its religion. Around the year 1000, Iceland faced that problem at the Althing, its general assembly. Christians and pagans had declared themselves out of law with each other. The lawspeaker Thorgeir, himself a pagan chieftain, was asked to decide for everyone. Ari Thorgilsson later reported the ruling that all should be Christian and baptised, with some old practices allowed for a time [1]. The famous sentence behind the ruling was simple. If the laws were torn apart, the peace would be torn apart as well [1].\n\nThat story is often told as a peaceful conversion, and the contrast with royal conversion elsewhere is real. Yet a peaceful outcome can hide the machinery that made peace possible. The assembly place itself was old by then, since the Althing had met at Thingvellir from around 930 [2]. For roughly seventy years, chieftains and free farmers had travelled there to make law, hear cases, and settle disputes. The decision of 999 or 1000 therefore did not create a state from nothing. It used an existing habit of gathering, speaking law aloud, and accepting a public result.\n\nThis article asks what exactly should be audited in such a decision. A date and a baptism are not enough. Four separate questions matter. Did both sides pledge in advance to accept the result? Was the arbiter acceptable to both sides, rather than imposed by one party? Were concessions to the losing side stated openly, with a limit or later review? Was there follow-through that turned a spoken ruling into churches, priests, and revised law? Each question can pass or fail on its own. Merging them into one word, conversion, hides the difference between consent, pressure, compromise, and later enforcement.\n\nThe need for separation is clear in the Icelandic case itself. External pressure from Norway was present, because King Olaf Tryggvason wanted Iceland Christian and could threaten Icelanders abroad [1]. Internal division was also present, because two laws would have meant two peoples on one island. A ruling could therefore be both pressured and genuinely arbitrated at the same time. Calling it simply voluntary erases the Norwegian threat. Calling it simply forced erases the pledge, the chosen arbiter, and the concessions. Historical method should be able to hold both truths without letting either one swallow the other.\n\nScholarship on Viking Age Iceland has long stressed law as the centre of this society. Byock described a Commonwealth with courts, assemblies, and chieftains, but no king and no central executive [3]. That structure made a single binding decision both necessary and fragile. There was no royal army to enforce a new faith across every farm. There was also no royal court above the assembly to repair a split in the law. If the Althing broke into two legal peoples, no higher institution stood ready to reunite them.\n\nThis article makes a new contribution by turning that fragility into a four-check audit of arbitration under divided law. The contribution is a framework, not a new claim about what Thorgeir privately believed. It separates prior pledge, arbiter standing, dated concessions, and follow-through record. It then tests the framework on an invented teaching composite of 400 decision-cases. The composite is not evidence about real Icelandic farms, chieftains, priests, or assemblies. Its numbers are stated openly so that every calculation can be checked. The historical claims rest on published sources about Ari, the Althing, and the Commonwealth.\n\nThe composite compares four strategies for settling a religious split. The first is an imposed royal decree. The second is a majority vote with no prior pledge to accept defeat. The third is a single arbiter chosen after a pledge, with stated concessions. The fourth is two separate laws for two religious peoples. These strategies are teaching constructions, not a census of medieval Europe. Their purpose is to show what each shortcut loses. A decree may secure follow-through while failing consent. Two laws may protect conscience while failing common peace. A majority may count heads while leaving the minority free to reject the count.\n\nA final reason for choosing Iceland is citizenship in a broad historical sense. The question was who belonged under one law, and on what terms a former pagan could remain a full member of the community. Baptism, horse meat, infant exposure, and private sacrifice were not abstract doctrines in that setting. They touched food, children, worship, honour, and the right to appear at the assembly without being outlawed. An audit that names pledge, arbiter, concession, and follow-through keeps those human stakes visible. It also gives teachers a precise exercise. Students can ask which check failed, instead of repeating that a whole people changed religion in one summer.\n\nThe central claim is modest but consequential. Thorgeir's ruling should be read as an arbitration sequence, not as a single moment of national conversion. The sequence began before the ruling, with a pledge to accept it. It continued after the ruling, through concessions, baptisms, church building, and legal revision. When the sequence is separated, pressure and consent can both be measured. When it is merged, the same summer can be used to prove almost anything about tolerance, coercion, democracy, or faith.\n\nThere is also a comparative reason to keep the audit narrow. Many societies have faced a moment when one public identity was asked to replace another. Some used kings, some used armies, some used courts, and some used assemblies. Iceland is instructive because the assembly was real and the king was absent. That combination does not make the decision pure. It makes the mechanisms unusually visible. A pledge can be seen, an arbiter can be named, concessions can be listed, and follow-through can be traced through churches and law. Visibility is the gift of this case to historical method."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The earliest account remains Ari Thorgilsson and his Book of the Icelanders, written more than a century after the event [1]. Ari named informants and wrote in a terse style that historians still treat with respect. He was not an eyewitness, and his book also served Christian memory. That double character is exactly why source criticism matters. Ari can be our best guide to the sequence and still be shaping that sequence for later readers. The audit therefore treats his account as evidence for pledge, arbiter, and concessions, not as a transparent window into every farm.\n\nThe setting gave those acts weight. UNESCO describes Thingvellir as the open-air assembly place of the Althing from around 930 to 1798, with booth remains across the plain [2]. A decision spoken there was public in a practical sense. Chieftains heard it, thingmen carried it home, and opponents could not easily claim that they had never been told. Publicity is not the same as consent, but it changes the cost of denial. In a society without a royal gazette, the assembly plain was the medium of publication.\n\nByock's account of the Commonwealth explains why law carried such symbolic force [3]. Chieftaincies were not fixed territories in the later feudal sense. A free farmer could support a chieftain, and that support had to be maintained through generosity, advocacy, and success. Authority was therefore personal and competitive. A lawspeaker who recited the law held a rare island-wide office. When that officer also became arbiter of religion, legal memory and religious decision met in one voice. The audit asks whether that voice was accepted before it spoke.\n\nKarlsson's history of Iceland places Christianisation inside a longer Commonwealth story rather than a sudden break [4]. Settlement, constitution, exploration, and church building form one sequence in his account. That placement warns against treating the year 1000 as a wall between pagan darkness and Christian order. Farms, kin groups, chieftains, and assembly habits continued across the ruling. What changed first was the public legal identity of the community. Belief, practice, and church institutions changed at different speeds after that.\n\nStrömbäck's survey of the conversion remains useful because it treats the decision as a social settlement [5]. The concessions were not decorative details added to soften a harsh decree. Private sacrifice, horse meat, and infant exposure touched the boundary between public law and household practice. Allowing some of them for a time lowered the immediate price of obedience. It also created a later problem, because a temporary allowance must either expire, be renewed, or harden into custom. The audit therefore asks for a sunset or review, not merely for generosity on the first day.\n\nVésteinsson's study of priests, power, and social change after 1000 supplies the follow-through side of the framework [6]. A ruling at the Althing did not instantly create a staffed church in every district. Churches had to be built, priests trained or imported, tithes later organised, and bishops eventually consecrated. Chieftains who had led pagan cult could become church owners and patrons. That continuity helped the new faith take root, and it also preserved old power in new dress. Follow-through must therefore record who paid, who owned, and who benefited, not only whether baptism occurred.\n\nChieftain power is the next theoretical piece. Sigurðsson argued that a chieftain's power rested on personal qualities, wealth, friends, assembly men, kin, and in-laws [7]. An arbiter acceptable to both sides needed more than formal office. He needed a reputation that made rejection costly and acceptance honourable. Thorgeir's standing as a pagan lawspeaker mattered because Christians accepted a decision from a man who was not one of their own. Pagans, in turn, heard the ruling from their own lawspeaker rather than from a foreign missionary. Arbiter standing is thus a social fact, not a job title.\n\nWritten law adds a later check. The laws known as Grágás survive in manuscripts from the thirteenth century, long after the conversion [8]. Their Christian laws section shows how baptism, church dues, fasting, and holy days could be stated as enforceable rules. It would be wrong to read every later rule back into the summer of the ruling. It would be equally wrong to ignore the direction of travel. A spoken compromise became written obligation over time. The audit separates the first ruling from that later codification, so that gradual hardening is not mistaken for the original bargain.\n\nFeud and peacemaking supply the mechanism that made arbitration familiar. Miller showed how blood vengeance, law, and peacemaking were bound together in saga Iceland [9]. Disputes were not ended only by verdicts. They were also ended by mediation, compensation, marriage, and public settlement. Thorgeir's role fits that wider repertoire, even though the stake was larger than one killing or one farm boundary. Both sides had to be able to live after the decision. A settlement that humiliated the losers beyond endurance would invite the very feud it claimed to prevent.\n\nPrivate enforcement sharpens the problem. Friedman stressed that Icelandic law had courts and a legislature but no central executive to enforce judgments [10]. That absence is often celebrated or criticised in modern debates, but for this article it has a narrower use. It explains why prior pledge mattered so much. Without a king's officers, a ruling survived because chieftains and farmers chose, again and again, not to reopen it. Enforcement was distributed through reputation, kinship, outlawry, and the threat of feud. Follow-through was therefore social before it was bureaucratic.\n\nArchaeology and dating research warn against a single-day transformation. Vésteinsson and colleagues used burial evidence to date religious change in Viking Age Iceland [11]. Their work reminds historians that pagan and Christian practices can overlap in the ground long after a legal ruling. A churchyard, a grave good, or a horse burial does not vote at the Althing. Material evidence measures practice at household and district level. Legal evidence measures public status. The audit keeps those levels apart, because a community can be legally Christian while older habits remain visible for generations.\n\nWords and writing complete the theory. Hreinsson argued that Christian discourse and vernacular writing helped construct a Christian society in medieval Iceland [12]. Sermons, homilies, and saints' lives taught new categories of time, sin, mercy, and authority. Ari's own book belongs to that later world of Christian literacy. The ruling of 999 or 1000 thus stands between an oral law recited at a rock and a written culture that would retell the ruling. Auditing the sequence protects the event from being read only through its later retelling. It also shows why concessions needed memory, since a temporary allowance forgotten by writers could look like permanent tolerance or permanent hypocrisy.\n\nCitizenship, in this early medieval setting, should not be confused with a modern passport or vote. It meant recognised membership under a common law, with rights to attend assemblies, make claims, swear oaths, and seek compensation. Exclusion from that law was a severe penalty, because an outlaw lost protection and could be killed with impunity. The religious split therefore threatened more than private belief. If Christians and pagans placed themselves outside each other's law, ordinary claims between them would lose a shared forum. The audit's first check, prior pledge, protected that forum before the religious answer was known. That order, forum before answer, is the theoretical heart of the article.\n\nHonour also belongs in the theory, because acceptance had to be livable in public. A chieftain who yielded after pledging could present obedience as fidelity to his word. A chieftain who yielded without a pledge could be mocked as frightened or bought. The pledge thus converted surrender into honourable compliance. Concessions performed similar work for households. They let a family change public status without immediately changing every meal, rite, and newborn decision. Follow-through then had to avoid turning that mercy into permanent suspicion. Each check therefore protects a different kind of dignity, and each failure wounds dignity in a different way."
+    },
+    {
+      "title": "Approach",
+      "text": "The method begins by refusing the single date as the unit of study. The sample in the invented composite contains 400 decision-cases, divided into four strategies of 100 cases each. The strategies are imposed royal decree, majority vote without prior pledge, single arbiter after pledge with concessions, and two separate laws. These are teaching constructions, not a claim about how common each strategy was in medieval Europe. Their purpose is to give the audit contrasting cases in which the four checks can separate. Every number that follows can be recomputed from the tables.\n\nThe first step is selection with explicit criteria. A decision-case enters the sample only when the community, the divided issue, the deciding body, and the date can be stated. That rule excludes vague claims that a people simply became Christian. It also excludes a later saga scene with no assembly, no pledge, and no named arbiter. Selection is therefore a historical act, not a clerical one. The criteria protect the denominator, because every percentage later depends on which cases were allowed to count.\n\nThe second step is transcription before interpretation. For each case, the data record copies the stated terms exactly where a source gives them. The record notes who pledged, who arbitrated, which concessions were named, and what follow-through is recorded. Only after transcription does the analysis ask whether a check passes. This order matters because a researcher who admires peaceful conversion may unconsciously supply a pledge that the source never mentions. The protocol treats the source as evidence to be transcribed, not as an illustration to be improved.\n\nThe third step applies the four checks with written criteria. Prior pledge passes when both sides bound themselves in advance to accept the result. Arbiter standing passes when the decider was acceptable to both sides and not simply the winner's officer. Concession passes when allowances to the losing side were stated openly with a limit, expiry, or review. Follow-through passes when a dated record shows baptism, church provision, legal revision, or another act that carried the ruling into practice. Each criterion is binary for counting, while the notes preserve doubt and dispute.\n\nSource review follows the same discipline. Claims about Ari, the Althing, and the ruling come from the translated early account and published research [1][2][3][4][5]. Claims about chieftains, law, feud, enforcement, burials, and Christian writing come from the later references in order [6][7][8][9][10][11][12]. The invented composite is labelled in every table and equation. No reader should mistake teaching numbers for a survey of real assemblies. That separation is part of the method, not a footnote added for safety. A framework for reading evidence should model the honesty that it demands from others.\n\nComparison across strategies supplies the next part of the method. Royal decree tests whether enforcement can substitute for consent. Majority vote tests whether counting heads can substitute for a pledge. Arbiter after pledge tests the Thorgeir-like sequence in abstract form. Two separate laws test whether protecting each side can substitute for one common peace. The comparison does not rank religions or peoples. It ranks decision designs by four stated checks. A design can be admirable on one check and weak on another, and the audit should say both things.\n\nThe fourth step compares three readings of the same disputes. The full audit uses all four checks with dates and records. The event-only reading uses the famous date and asks whether conversion seems complete. The source-only reading uses Ari's spare account literally and asks whether the story seems settled. The invented composite contains 300 interpretation disputes in which a correct outcome is defined by the full record. This comparison does not prove that real historians err at these rates. It shows how much information each shortcut throws away.\n\nTwo limits are built into the procedure from the start. First, the audit cannot measure inner belief. A baptised farmer may have believed, doubted, complied, or waited. Second, the audit cannot prove motive from outcome alone. A concession may reflect mercy, fear, bargaining, or a wish to delay conflict until harvest. The method therefore produces dated questions for further research, not final verdicts on souls. That restraint is a strength, because it keeps each claim tied to evidence that can be shown.\n\nA worked example shows the protocol in miniature. Suppose a case records that both parties pledged to accept the lawspeaker, and the lawspeaker then ruled for baptism. Prior pledge passes, and arbiter standing passes if both sides had accepted him before the ruling. If private sacrifice was allowed with no stated limit, concession fails the sunset part of the criterion. If no church, priest, or legal revision is recorded within the stated period, follow-through also fails. The case therefore scores two passes out of four, and the notes say exactly which ones. That precision is what a single admiring caption cannot supply.\n\nThe analysis also records negative evidence in a separate column. A missing pledge, a missing concession limit, and a missing follow-through record are entered as findings, not left as blank cells. Blank cells invite later readers to assume that the information was merely forgotten. A recorded absence forces the next researcher to ask whether the absence was real, archival, or produced by the selection criteria. That distinction is central to historical method, because silence in a source can be an event, an accident, or an artefact of the archive.\n\nCoding rules for doubt are stated before counting begins. If a source says that leaders agreed but does not say that both sides pledged, prior pledge fails. If an arbiter was respected by one side and feared by the other, arbiter standing fails. If concessions are named without any limit, review, or later revision, the concession check fails. If follow-through is asserted only by a much later writer with no dated act, the follow-through check fails. These strict rules may undercount informal understandings that left no trace. That risk is acceptable for a teaching audit, because the alternative is to reward every famous story with checks it never documented.\n\nReliability is handled by separation of roles in the composite. One pass transcribes terms, a second pass codes the four checks, and a third pass recomputes totals from the strategy rows. Disagreements are recorded as notes rather than averaged away. That procedure mirrors good historical practice with real sources. Two readers may dispute whether a concession had a sunset, and that dispute is itself evidence about the source. The audit does not need false unanimity. It needs a visible trail from transcription to code to total, so another reader can find the exact point of disagreement."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The invented composite shows why the four checks must not be merged. Across 400 decision-cases, prior pledge passes in 193 cases, or 48.25 percent. Arbiter standing passes in 194 cases, or 48.5 percent. Stated concessions with a limit or review pass in 210 cases, or 52.5 percent. Follow-through record passes in 214 cases, or 53.5 percent. All four checks pass together in just 94 cases, or 23.5 percent. The result demonstrates that a famous decision date is the easiest part of the story to remember. The harder parts are the pledge before it and the practice after it.\n\nThe strategy breakdown explains where the losses occur. Imposed royal decrees pass prior pledge in only 12 of 100 cases and arbiter standing in 18. Concessions pass in 25 cases, while follow-through reaches 58. That pattern is the classic strong decree. It can build churches and punish refusal, yet it leaves consent thin. A historian who counts only baptisms will call it success. A historian who asks whether the losers bound themselves in advance will call it something else. The audit allows both statements in one sentence, with numbers attached.\n\nMajority vote without prior pledge performs differently. Prior pledge passes in 34 cases, arbiter standing in 41, concessions in 38, and follow-through in 49. All four checks pass in 14 cases. Counting heads helps legitimacy, but it does not by itself bind a minority that never promised to accept defeat. In an assembly society, that weakness matters. The losing chieftains still go home to farms, kin, and thingmen. If they treat the vote as a temporary defeat, the next summer can reopen the wound. Ari's emphasis on pledge before ruling speaks directly to that danger [1].\n\nThe arbiter-after-pledge strategy performs best in the composite. Prior pledge passes in 92 cases, arbiter standing in 88, concessions in 81, and follow-through in 76. All four checks pass in 63 cases. Even the best design therefore loses more than a third of its cases. Some arbiters are accepted in public and resented in private. Some concessions lack a clear expiry. Some rulings are praised at the assembly and starved of priests, timber, or money at home. That evidence supports a practical conclusion. Arbitration is not magic, because a pledge must still be fed with institutions.\n\nTwo separate laws show the opposite temptation. Prior pledge passes in 55 cases and concessions in 66, the second highest concession score. Yet arbiter standing passes in only 47 cases and follow-through in 31. All four checks pass in 11 cases. Separation can protect worship in the short term, and that protection is not trivial. Its weakness is common life. Marriage, inheritance, oath-taking, market peace, and homicide compensation all need rules that cross the boundary. Thorgeir's reported warning was precisely that divided law would divide peace [1]. The composite gives that warning a measurable form.\n\nComparison with the Icelandic sources sharpens the interpretation. Thingvellir gave the ruling a public stage that a household agreement lacked [2]. Byock's Commonwealth had no executive to rescue a failed settlement [3]. Karlsson's longer narrative warns that church building and social change continued after the legal moment [4]. Strömbäck's concessions explain why obedience could be priced rather than merely demanded [5]. Vésteinsson's priests and church property show who carried the ruling into districts [6]. Together, those sources support the audit design. Each check corresponds to a real historical problem, not to a modern checklist pasted onto the past.\n\nChieftain power explains why arbiter standing cannot be reduced to neutrality in a modern judicial sense. Sigurðsson's chieftain depended on reputation, wealth, friends, and assembly men [7]. Thorgeir was not outside the contest, because he was a pagan chieftain and lawspeaker. His usefulness came from being inside the old order while accepting a ruling that ended its public status. That is a different kind of trust from impartial distance. Christians trusted that pagans would hear him. Pagans trusted that he would not sell them cheaply. The audit records that double trust as standing, while still noting the pressure around it.\n\nWritten law shows how a compromise can harden. Grágás preserves Christian rules in a later legal world [8]. By then, baptism and church obligations could be stated without retelling the whole bargain of 999 or 1000. That hardening was necessary for a Christian Commonwealth, and it also changed the meaning of the original concessions. A temporary allowance that later disappears may look, in retrospect, like a trick. The audit prevents that retrospective unfairness by dating each stage. It asks what was promised, for how long, and when the promise was revised. Those are different questions, and they deserve different answers.\n\nFeud and private enforcement explain why follow-through had to be social. Miller's peacemaking repertoire shows settlements surviving through honour, compensation, and public acceptance [9]. Friedman showed that enforcement lacked a central executive [10]. A ruling against public pagan sacrifice therefore depended on chieftains refusing to protect open defiance. It also depended on Christian neighbours not turning every old habit into a lawsuit. Peace after conversion was thus an achievement of restraint on both sides. Counting only formal law would miss that restraint, while counting only harmony would miss the coercion behind it.\n\nBurial evidence adds a necessary caution about speed. Vésteinsson and colleagues showed that religious change can be dated in material practice, not assumed from a legal date [11]. A district may accept baptism at the assembly and still bury kin with older gestures for a time. Another district may build a church quickly because a chieftain wants the honour and income. The audit treats those differences as follow-through variation, not as proof that the ruling was meaningless. Legal status changed first. Practice changed unevenly. Belief changed in ways that sources rarely let us measure directly.\n\nChristian writing explains why the story became so clean. Hreinsson showed how vernacular Christian discourse helped construct a new society [12]. Ari's spare account already gives the conversion a memorable shape, with pledge, cloak, ruling, and concessions. Later retelling could polish that shape into a national foundation scene. The polish is historically important, because nations remember through such scenes. It is also dangerous, because polish removes bargaining, fear, and delay. The audit restores those removed pieces without denying the power of the scene. It lets the foundation story remain moving and still asks what it cost.\n\nThe dispute comparison shows the cost of shortcuts. In 300 invented interpretation disputes, the full four-check audit reaches the correct outcome in 252 cases, or 84 percent. An event-only reading reaches it in 171 cases, or 57 percent. A source-only literal reading reaches it in 189 cases, or 63 percent. The audit gain over the event-only reading is 81 cases, or 27 percentage points. The gain over the source-only reading is 63 cases, or 21 percentage points. These numbers are teaching constructions, but the direction of the lesson is sound. Each shortcut discards a different kind of evidence, and the discards produce different errors.\n\nThe event-only error is mainly an error of time. It treats one summer as if pledge, concession, baptism, church building, and legal revision all happened at once. It cannot tell whether a concession expired quietly or was withdrawn in anger. It cannot tell whether a district lacked a priest for five years or fifty. The source-only error is mainly an error of scale. Ari tells us about leaders at the Althing, not about every household that heard the news weeks later. Reading him literally and only him turns a national ruling into a complete social description. The audit refuses both compressions.\n\nOne more result deserves emphasis because it is easy to miss in the totals. The gap between follow-through alone and all four checks is 120 cases. That gap is larger than any single strategy in the sample. Much of it is produced by decrees and votes that achieved practice without strong prior consent. A society can therefore look Christian in its churches while remaining divided in its memory of how the change was decided. That memory matters when later generations argue about tolerance, coercion, and national character. An audit that names the failing check points to the exact argument that needs evidence, instead of repeating a general celebration or a general accusation.\n\nA sceptical reader may ask whether four checks are too many for one summer at Thingvellir. The answer is that the summer already contained all four decisions, whether the historian separates them or not. Somebody secured a pledge, somebody was accepted as arbiter, somebody named concessions, and somebody later built, paid, taught, and enforced. Refusing to separate those choices does not make the reading simpler. It only makes the hidden choices harder to challenge.\n\nThe concession check deserves a separate discussion, because generosity without a date can become a trap. In the composite, concessions pass in 210 cases, more than pledge or arbiter standing. Yet many of those cases still fail all four checks together. A concession can calm the first winter and confuse the fifth year. Families need to know whether private practice remains allowed, tolerated, or newly punishable. Priests need to know whether to teach, warn, or prosecute. Chieftains need to know whether protecting an old rite is loyalty or defiance. A stated review turns those questions into a scheduled decision. Silence turns them into rumours, and rumours are fertile ground for feud.\n\nArbiter standing also interacts with concession in a way the totals alone hide. When a trusted arbiter names concessions, losers can hear mercy from a voice they already accepted. When an imposed ruler names the same concessions, losers may hear a bribe or a temporary trick. The words can be identical while the social meaning differs. That is why the audit refuses to score concession text without arbiter context. In the Icelandic story, Thorgeir's pagan identity made the concessions credible to pagans. His lawspeaker office made the ruling credible to Christians who wanted one law. Credibility travelled in both directions, and that double travel is rare enough to deserve its own check.\n\nFollow-through interacts with time in the opposite direction. Early follow-through can be enthusiastic and still shallow, as when a chieftain builds a church for honour before priests are available. Late follow-through can be deep and still resented, as when tithes and written rules arrive after memories of concession have faded. The audit therefore dates follow-through rather than treating it as a permanent trait. A case can pass in one generation and fail in the next if institutions decay or promises are broken. That temporal honesty is especially important for Iceland, where the Commonwealth itself later concentrated power and eventually accepted Norwegian kingship. The success of 999 or 1000 did not guarantee the politics of 1262."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Iceland around the year 1000 should be read slowly. Ari reported a pledge, a pagan lawspeaker as arbiter, a ruling for baptism, and concessions for a time [1]. Thingvellir gave that ruling a public assembly stage with deep roots [2]. The Commonwealth had law, courts, and chieftains, but no king to enforce a settlement from above [3]. Longer histories and conversion studies show that church, power, and practice changed after the legal moment, not all at once [4][5][6].\n\nThe four-check audit answers those warnings with a practical method and a new framework for reading arbitration under divided law. Prior pledge, arbiter standing, dated concessions, and follow-through record are separated for each decision-case. In the invented composite, follow-through reached 53.5 percent while all four checks together reached only 23.5 percent. That gap is the article's main result, even though the numbers are a teaching construction. It demonstrates how a community can gain a new public religion while consent, concession, and practice remain uneven. The same audit also protects honest compromise from being dismissed as mere coercion.\n\nFor historians, the contribution is a way to date and divide a familiar foundation scene. For teachers, it is a classroom exercise in source criticism that begins at the assembly plain. For students of citizenship, it is a checklist that names pledge and concession before a ceremony of conversion is celebrated. Chieftain power, written law, feud settlement, private enforcement, burial dating, and Christian writing all show that the ruling had a before and an after [7][8][9][10][11][12]. A case that passes all four checks has earned its claim to peaceful arbitration. A case that fails one check has told us exactly where the next historical question should begin.\n\nThe smallest scene in the story, a man lying under a cloak for a day and a night, can therefore carry a large lesson. Peace was not produced by silence alone. It was produced when opponents bound themselves before the answer, accepted the answerer, heard the concessions, and then lived with the result at home. Reading that sequence carefully is how a famous conversion becomes a history that can be checked.\n\nFuture research can apply the same audit to real cases without copying the invented numbers. Each case would need transcription, dated concessions, and a follow-through record kept apart from interpretation. Interviews are impossible for the eleventh century, but letters, law codes, church inventories, burials, and place names can still be separated by level. The framework will have done its work if it makes later studies harder to fool and easier to compare. It should also make classroom discussion sharper. Students can defend a reading by naming the check that supports it, and opponents can answer by naming the check that fails."
+    }
+  ],
+  "slug": "iceland-althing-thorgeir-one-law-arbitration-concession-sunset-audit-history",
+  "tables": [
+    {
+      "caption": "Invented teaching composite of four-check arbitration audit results in 400 decision-cases, by settlement strategy.",
+      "rows": [
+        [
+          "Settlement strategy",
+          "Decision-cases",
+          "Prior pledge",
+          "Arbiter standing",
+          "Dated concessions",
+          "Follow-through",
+          "All four pass"
+        ],
+        [
+          "Imposed royal decree",
+          "100",
+          "12 (12 percent)",
+          "18 (18 percent)",
+          "25 (25 percent)",
+          "58 (58 percent)",
+          "6 (6 percent)"
+        ],
+        [
+          "Majority vote, no prior pledge",
+          "100",
+          "34 (34 percent)",
+          "41 (41 percent)",
+          "38 (38 percent)",
+          "49 (49 percent)",
+          "14 (14 percent)"
+        ],
+        [
+          "Single arbiter after pledge",
+          "100",
+          "92 (92 percent)",
+          "88 (88 percent)",
+          "81 (81 percent)",
+          "76 (76 percent)",
+          "63 (63 percent)"
+        ],
+        [
+          "Two separate laws",
+          "100",
+          "55 (55 percent)",
+          "47 (47 percent)",
+          "66 (66 percent)",
+          "31 (31 percent)",
+          "11 (11 percent)"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; counts illustrate audit logic and are not evidence about real Icelandic assemblies, chieftains, priests, farms, or believers."
+    },
+    {
+      "caption": "Invented teaching composite of each arbitration audit check across 400 decision-cases.",
+      "rows": [
+        [
+          "Check",
+          "Pass",
+          "Share"
+        ],
+        [
+          "Prior pledge",
+          "193",
+          "48.25 percent"
+        ],
+        [
+          "Arbiter standing",
+          "194",
+          "48.5 percent"
+        ],
+        [
+          "Dated concessions",
+          "210",
+          "52.5 percent"
+        ],
+        [
+          "Follow-through record",
+          "214",
+          "53.5 percent"
+        ],
+        [
+          "All four checks",
+          "94",
+          "23.5 percent"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; counts illustrate audit logic and are not evidence about real Icelandic assemblies, chieftains, priests, farms, or believers."
+    },
+    {
+      "caption": "Invented teaching composite comparing three readings of the correct outcome in 300 interpretation disputes.",
+      "rows": [
+        [
+          "Reading",
+          "Correct outcome",
+          "Share"
+        ],
+        [
+          "Full four-check audit",
+          "252",
+          "84 percent"
+        ],
+        [
+          "Event only",
+          "171",
+          "57 percent"
+        ],
+        [
+          "Source only",
+          "189",
+          "63 percent"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; counts illustrate audit logic and are not evidence about real Icelandic assemblies, chieftains, priests, farms, or believers."
+    }
+  ],
+  "title": "One Law or Two Peoples: Auditing Pledge, Arbiter, Concessions and Follow-Through in Iceland around 1000"
+}
