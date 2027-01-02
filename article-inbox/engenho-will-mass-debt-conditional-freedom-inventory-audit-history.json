@@ -1,0 +1,287 @@
+{
+  "abstract": "The objective of this article is to audit an eighteenth-century engenho will as a source on family, faith and slavery in eighteenth-century colonial Brazil. The method codes an invented teaching composite of 400 will clauses about enslaved people by principal material trap, then compares reading the will alone against cross-checking it with a probate inventory and parish entries. The results show deferred freedom, priced freedom and separated kin dominating the composite, with 372 of 400 clauses carrying a material trap. Cross-checking raises freedom credited as immediate from 31 percent to 74 percent and identity resolved from 35 percent to 82 percent. The conclusion is that a planter's testament records devotion and domination in the same hand, so no clause should be read alone. Therefore the novel contribution is a four-question audit of timing, price, kinship and custody of proof for conditional freedom, Catholic masses, estate debts and probate inventory evidence.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS101",
+  "classification": [
+    "History"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, structuring and checking calculations; the author reviewed and approved the final text.",
+    "author_contributions": "The author conceived the engenho will audit framework, wrote the article and checked every calculation in the invented composite case.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All historical sources used are cited in the reference list and are publicly available; the invented composite inputs are fully stated in the tables and equations so every calculation can be reproduced.",
+    "ethics": "No human participants, animals or personal data were involved; the will clauses are an invented teaching composite, clearly labelled as such throughout, and no real planter, estate or enslaved person is described.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under a CC BY 4.0 licence."
+  },
+  "discipline": "History",
+  "equations": [
+    "Any material trap clauses = 400 - 28 = 372 clauses",
+    "Any material trap share = 372 / 400 x 100 = 93 percent",
+    "Deferred freedom share = 76 / 400 x 100 = 19 percent",
+    "Priced freedom share = 64 / 400 x 100 = 16 percent",
+    "Kin separation share = 56 / 400 x 100 = 14 percent",
+    "Mass debt priority share = 52 / 400 x 100 = 13 percent",
+    "Principal trap total = 76 + 64 + 56 + 52 + 48 + 40 + 36 + 28 = 400 clauses",
+    "Freedom immediate gain = 74 - 31 = 43 percentage points",
+    "Family together gain = 68 - 29 = 39 percentage points",
+    "Mass debt detection gain = 79 - 22 = 57 percentage points",
+    "Identity resolved gain = 82 - 35 = 47 percentage points"
+  ],
+  "journal": "Dragonfly Journal of History",
+  "keywords": [
+    "engenho will testament",
+    "conditional manumission freedom",
+    "enslaved family kinship",
+    "Catholic masses faith",
+    "probate inventory debts",
+    "slavery Brazil"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T20:27:49Z",
+  "references": [
+    {
+      "authors": "Schwartz, S. B.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Sugar Plantations in the Formation of Brazilian Society: Bahia, 1550-1835",
+      "url": "https://www.cambridge.org/",
+      "year": 1985
+    },
+    {
+      "authors": "Reis, J. J.",
+      "database": "university of north carolina press",
+      "source": "University of North Carolina Press",
+      "source_site": "https://uncpress.org/",
+      "title": "Death Is a Festival: Funeral Rites and Rebellion in Nineteenth-Century Brazil",
+      "url": "https://uncpress.org/",
+      "year": 2003
+    },
+    {
+      "authors": "Chalhoub, S.",
+      "database": "cambridge university press",
+      "source": "International Review of Social History",
+      "source_site": "https://www.cambridge.org/",
+      "title": "The Politics of Ambiguity: Conditional Manumission, Labor Contracts, and Slave Emancipation in Brazil (1850s-1888)",
+      "url": "https://doi.org/10.1017/S0020859015000176",
+      "year": 2015
+    },
+    {
+      "authors": "Lima, H. E.",
+      "database": "project muse",
+      "source": "Radical History Review",
+      "source_site": "https://muse.jhu.edu/",
+      "title": "Until the Day of His Death: Aging, Slavery, and Dependency in Nineteenth-Century Brazil",
+      "url": "https://doi.org/10.1215/01636545-8822602",
+      "year": 2021
+    },
+    {
+      "authors": "Schwartz, S. B.",
+      "database": "project muse",
+      "source": "Hispanic American Historical Review",
+      "source_site": "https://muse.jhu.edu/",
+      "title": "The Manumission of Slaves in Colonial Brazil: Bahia, 1684-1745",
+      "url": "https://doi.org/10.1215/00182168-54.4.603",
+      "year": 1974
+    },
+    {
+      "authors": "Higgins, K. J.",
+      "database": "taylor francis",
+      "source": "Slavery and Abolition",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Gender and the Manumission of Slaves in Colonial Brazil: The Prospects for Freedom in Sabara, Minas Gerais, 1710-1809",
+      "url": "https://doi.org/10.1080/01440399708575208",
+      "year": 1997
+    },
+    {
+      "authors": "Dantas, M. L. R.; Libby, D. C.",
+      "database": "cambridge university press",
+      "source": "International Review of Social History",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Families, Manumission, and Freed People in Urban Minas Gerais in the Era of Atlantic Abolitionism",
+      "url": "https://doi.org/10.1017/S0020859020000152",
+      "year": 2020
+    },
+    {
+      "authors": "Freire, J.",
+      "database": "scielo",
+      "source": "Varia Historia",
+      "source_site": "https://www.scielo.br/",
+      "title": "Manumission and Size of the Slave Stocks: Possibilities of Freedom in Small, Medium and Large Southeast Slave Farms (19th Century)",
+      "url": "https://doi.org/10.1590/S0104-87752011000100010",
+      "year": 2011
+    },
+    {
+      "authors": "Dantas, M. L. R.",
+      "database": "scielo",
+      "source": "Almanack",
+      "source_site": "https://www.scielo.br/",
+      "title": "Black Women and Mothers: Social Mobility and Inheritance Strategies in Minas Gerais During the Second Half of the Eighteenth Century",
+      "url": "https://doi.org/10.1590/2236-463320161206",
+      "year": 2016
+    },
+    {
+      "authors": "Berktay, A.",
+      "database": "doaj",
+      "source": "Religions",
+      "source_site": "https://doaj.org/",
+      "title": "Building Community through Death: Freed African Religiosity and Faith-Based Social Networks in Nineteenth-Century Salvador da Bahia, Brazil",
+      "url": "https://doi.org/10.3390/rel14030316",
+      "year": 2023
+    },
+    {
+      "authors": "Furtado, J. F.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Chica da Silva: A Brazilian Slave of the Eighteenth Century",
+      "url": "https://www.cambridge.org/",
+      "year": 2009
+    },
+    {
+      "authors": "Reis, J. J.",
+      "database": "mecila",
+      "source": "Mecila Working Paper Series",
+      "source_site": "https://mecila.net/",
+      "title": "Slaves Who Owned Slaves in Nineteenth-Century Bahia, Brazil",
+      "url": "https://doi.org/10.46877/reis.2021.36",
+      "year": 2021
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A sugar planter's will can sound like a prayer. It opens by commending a soul to God. It names a church, a shroud and a burial place. It orders masses for the dead man's salvation. Then, a few lines later, it lists enslaved people among his goods. The same hand that asks for mercy prices human beings. That double movement is the subject of this article. The problem is how to read such a document without mistaking its piety for kindness, or its cruelty for the whole story [1].\n\nBy the eighteenth century, Bahian engenhos joined land, mills, cane fields and enslaved labour in one enterprise. Schwartz showed how sugar plantations shaped Brazilian society over three centuries, with notarial and ecclesiastical records among the surviving evidence [1]. A planter's death therefore triggered several writings at once. The will stated his wishes. The probate inventory valued his estate for heirs and creditors. Parish books recorded baptisms, marriages and burials. Each document answered a different question, and none was neutral.\n\nFaith was not decoration on that paperwork. Reis showed that funeral rites, brotherhoods and masses structured how Bahians understood a good death [2]. A wealthy testator could order many masses, choose burial inside a church and fund prayers for years. Those orders cost money, and the money came from the estate. Enslaved people could be sold, valued or kept working to pay for them. Devotion and domination thus shared one budget, and the will is where the sharing becomes visible.\n\nFreedom also entered the will, but rarely as a simple gift. Chalhoub showed that conditional manumission made the boundary between slavery and freedom ambiguous, because liberty could depend on a death, a marriage or years of further service [3]. A clause might free a woman after the widow died. It might free a child while keeping the mother enslaved. It might demand payment equal to an inventory valuation. The word freedom appears, yet the obligation continues under another name.\n\nLima read testaments and postmortem inventories as contractual arrangements linking care, dependency and promised manumission [4]. That reading matters for an engenho will. The testator no longer needed labour himself, because he was dying. His heirs still needed workers, income and status. A deferred freedom clause protected the heirs while easing the testator's conscience. The gap between those two interests is exactly where an audit should look, clause by clause.\n\nThis article therefore asks a precise question. What material traps hide inside apparently generous clauses of an eighteenth-century engenho will? A trap here means a condition that delays, prices, divides or revokes the freedom a clause seems to grant. The question is historical, not moralising. It asks what the document did, not only what it said. It also asks what other records must be checked before a reader believes the will's own account of itself.\n\nThe novel contribution is a four-question audit that any reader can apply. When does the promised freedom actually start? Who pays for it, and in what currency of money, service or kin? Who stays together, and who is separated by the clause? Who holds the proof, and who can dispute identity or obedience later? Those questions turn a moving deathbed text into checkable evidence about family, faith and slavery.\n\nTo make the audit concrete, the article uses an invented teaching composite. It contains 400 clauses modelled on documented patterns, and it describes no real planter, estate or enslaved person. The composite lets readers recount every category by hand. Real research would then apply the same questions to surviving wills, inventories and parish books. The framework is new in its explicit coding, even though the historiography behind it is long established [3][4].\n\nA will also has a theatrical quality that can mislead. Witnesses gather around a bed or a notary's table. The testator speaks in formulas older than himself. He asks forgiveness, names executors and distributes alms. Enslaved listeners, if present, hear their futures decided in sacred language. Later readers meet only the polished text. The audit restores the room around the text by asking who gained time, money, labour or obedience from each apparently pious sentence [2].\n\nNames in such documents deserve special suspicion. A planter appears with surname, title, property and kin. An enslaved woman may appear as a first name plus an age. Her children may be listed as increase, like calves or cane stools. That asymmetry is itself evidence about the regime. It also creates practical danger for descendants and historians alike. Recovering a household from fragments requires patience, cross-checking and a refusal to treat the planter's categories as natural descriptions of people [1].\n\nThe audit proposed here is deliberately modest. It does not claim to recover intentions hidden in a dying man's heart. It does not turn percentages from a teaching composite into archival facts. It offers a disciplined way to describe what clauses did and what evidence would confirm them. Modesty is a strength in source criticism. A reader who can state timing, price, kinship and proof for every clause already knows more than a reader moved only by the will's opening prayer."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Sugar came first in the document's world. Schwartz traced Bahian plantation society from 1550 to 1835, using plantation accounts, notarial records and ecclesiastical registers [1]. An engenho was not only a farm. It was a mill, a village, a chapel, a credit network and a coercive labour regime. When its owner died, succession threatened every part of that order. The will tried to freeze the order in writing, distributing people, land, debts and prayers as if they were comparable items.\n\nCatholic death culture supplied the will's opening language. Reis reconstructed brotherhoods, baroque Catholicism and the means of dying well in Bahia [2]. Testators chose burial places, shrouds, processions and numbers of masses. They also settled debts and sometimes freed enslaved people as part of redeeming their consciences. That sequence matters. Freedom granted near death could be sincere devotion, reputation management and estate strategy at the same time, and the document rarely separates those motives.\n\nManumission itself had a long Bahian history before any single will. Schwartz analysed manumission in colonial Bahia between 1684 and 1745 and found patterned preferences by gender, birthplace and age [5]. Women, Brazilian-born people and children were freed disproportionately. Those patterns warn against reading one generous clause as typical. A will that frees a young Brazilian-born woman may follow a recognised strategy, not a sudden conversion. Pattern recognition is therefore part of source criticism, not an optional extra.\n\nGender sharpened those strategies. Higgins examined gender and manumission in Sabará, Minas Gerais, between 1710 and 1809, showing different prospects for freedom for enslaved women and men [6]. A clause freeing a mother but retaining her children, or freeing children while retaining the mother, exploited that gendered landscape. Kinship was both a route to freedom and a lever of control. Any audit that counts freed individuals without asking about their relatives will miss the lever entirely.\n\nFamilies, however, were not passive objects of clauses. Dantas and Libby showed how African-descendant families in urban Minas Gerais negotiated manumissions through kin ties and social networks [7]. Their evidence comes from a mining region, not a sugar engenho, yet the mechanism travels. Relatives pooled money, found godparents, petitioned executors and remembered promises. A will clause was thus the start of a negotiation, not always its end. Reading it alone freezes a process that families kept moving.\n\nThe size of a slaveholding also shaped what a will could do. Freire compared manumission possibilities in small, medium and large holdings in the nineteenth-century southeast and found testamentary and inventory manumissions important beyond letters of freedom [8]. Large estates could free proportionally more people while retaining a workforce. That finding cautions against praising a rich planter's many clauses without a denominator. Twelve freedoms from two hundred enslaved people is a different fact from twelve freedoms from twenty.\n\nInheritance strategies could also run in the opposite direction. Dantas studied Black women and mothers in eighteenth-century Minas Gerais who used wills, inventories and deeds to transmit property to their children [9]. Those testators were not engenho planters, and their documents served family survival under racial constraint. The contrast is instructive. The same legal forms that let a planter divide enslaved kin let a freed mother protect her descendants. Form alone proves nothing; position and purpose decide the meaning.\n\nTestaments by formerly enslaved women reveal yet another use of the genre. Berktay analysed four post-mortem testaments by freed African women in nineteenth-century Salvador, finding baptisms, funerary arrangements and brotherhood membership at their centre [10]. Faith there built community and asserted dignity after enslavement. That evidence prevents a lazy equation of Catholic language with planter hypocrisy. In a planter's will, the question is narrower: whose freedom, burial or kinship paid for the testator's own good death?\n\nIndividual lives show how much documents can hide and reveal. Furtado reconstructed Chica da Silva, an eighteenth-century Brazilian woman born into slavery who became free and wealthy, largely through estate and court records [11]. Her trajectory warns against treating any single status label as permanent. It also shows why names, kin identifiers and property links must be tracked across records. A person called only by a first name in a will may reappear with a surname, children and assets elsewhere.\n\nFinally, property in people could be held from below as well as above. Reis documented enslaved people in nineteenth-century Bahia who owned enslaved people and used substitution to obtain freedom [12]. That complexity matters for priced clauses. Payment for freedom might come from savings, kin, a brotherhood or another person's enslavement. The will usually records only the price, not the sacrifice behind it. An audit must therefore mark price as a question, not as a neutral number.\n\nBrotherhoods complicate the picture further. Enslaved and freed people joined lay brotherhoods that buried members, funded masses and organised festivals. Reis placed those institutions at the centre of Bahian funerary culture [2]. Berktay found brotherhood membership woven through freed African women's testaments [10]. A planter might fund a chapel while enslaved members funded their own dignity nearby. The same Catholic vocabulary therefore carried rival projects. An audit must ask whose brotherhood, whose burial and whose money each clause actually served.\n\nCredit bound the engenho to merchants and to the sugar market. Debts could survive the planter and claim his estate before heirs or freed people received anything. Schwartz showed plantation society resting on such interlocking obligations [1]. A freedom clause that waited for debts to clear was hostage to prices in distant ports. A bad harvest could postpone liberty for years. Economic history thus belongs inside testamentary reading, because the inventory's creditor list could silently override the will's most generous sentence.\n\nAge and life course also shaped clauses. Lima showed aging slaveholders bargaining care against promised freedom and property [4]. A planter might free a trusted domestic worker who nursed him, while retaining younger field workers for his heirs. Such selectivity can look like gratitude and still function as labour management. The audit therefore records who is freed, at what age, after what service and with which relatives. Biography and political economy meet in those details, and neither alone explains the clause.\n\nSuccession law framed every one of those choices. Forced heirs had claims that a testator could not simply erase. A freely disposable portion gave room for alms, masses and manumissions. Creditors, dowries and minor children competed inside that room. A generous clause might therefore consume the disposable portion and leave nothing for the next promise. Reading clauses in sequence matters, because early bequests can quietly starve later ones. The audit preserves clause order instead of treating the will as a bag of independent gifts."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a document audit applied to a composite. The composite is invented for teaching and checking, and it is labelled as such throughout. It is not an archive, and it proves nothing about any real engenho. Its purpose is to make coding criteria explicit before anyone touches fragile originals. Readers can recount each category, dispute each definition and improve the protocol. That transparency is part of the method, because hidden judgement is how generous readings of wills usually begin.\n\nThe composite contains 400 clauses about enslaved people. Each clause comes from an imagined eighteenth-century engenho will in a sugar region. Clauses concern freedom, service, residence, payment, kin separation, masses, debts and identity. Each clause is coded once, by its principal material trap only. Principal means the first condition that materially delays, prices, divides or revokes the apparent benefit. This selection rule prevents double counting, even when a clause contains several smaller conditions.\n\nThe sample design follows the historiography rather than fantasy. Deferred and conditional freedom reflects the ambiguity Chalhoub described [3]. Care, dependency and promised manumission reflect the testamentary contracts Lima analysed [4]. Gendered and kin-based patterns reflect the findings of Higgins and of Dantas and Libby [6][7]. The composite is therefore a teaching model built from documented mechanisms. Its proportions are illustrative inputs, not estimates of historical frequency in any archive.\n\nEight categories organise the coding. Freedom deferred until an heir dies forms the first category. Freedom priced against an inventory valuation forms the second. Mother and child separated by the clause forms the third. Masses or estate debts paid before freedom takes effect forms the fourth. The remaining categories cover residence or service on the engenho, ambiguous identity without kin identifiers, executor discretion to revoke, and clauses with nothing material attached.\n\nData sources for a real application would be specified in advance. The will supplies the clause and its stated intention. The probate inventory supplies valuations, debts, heirs and the order of payment. Parish baptism, marriage and burial entries supply kin links and ages. Brotherhood records can show who paid for funerals and masses. Manumission letters and court petitions can show whether a promise was later honoured, bought out or contested by relatives.\n\nInclusion and exclusion criteria keep the audit honest. A clause enters the count only if it names or clearly identifies an enslaved person. General prayers for unnamed souls are excluded from the clause count. Pure land or cattle bequests are also excluded, unless they fund a freedom condition. A clause freeing several people counts once if one shared condition governs them all. Separate conditions for separate people count as separate clauses, because their material effects differ.\n\nThe comparison step contrasts two readings of the same clauses. In the first reading, a coder sees the will alone and credits what it appears to grant. In the second reading, the coder cross-checks inventory and parish evidence before crediting anything. Each reading covers 200 matched clause scenarios. Outcomes recorded are freedom credited as immediate, family kept together, debt or mass priority detected, and identity resolved. The comparison measures what corroboration changes, not what the past contained.\n\nAnalysis then proceeds by simple, hand-checkable arithmetic. Category shares use 400 as the denominator. Comparison rates use 200 for each reading group. Differences are reported in percentage points, never as vague improvements. Reliability is protected by written decision rules: ignore tone, follow the first material condition, and treat missing dates, prices or kin links as unresolved. A second coder applying those rules should reach the same categories, or expose exactly where the definitions need repair.\n\nCoding decisions are recorded in a short audit sheet for each clause. The sheet lists the person named, the benefit promised and the first material condition. It also lists the evidence used: will only, inventory, parish entry or another record. A final column states what remains unresolved. That sheet makes disagreement productive. Two readers can compare sheets line by line instead of exchanging impressions about whether a planter seems kind, cruel, sincere or hypocritical in the abstract.\n\nSensitivity checks protect the comparison from cherry-picking. The coder repeats the count after removing clauses with ambiguous identity. The coder then repeats it counting only clauses that mention kin explicitly. If the ranking of traps survives those exclusions, the pattern is robust within the composite. If it collapses, the fragility must be reported. Teaching composites are useful precisely because students can break them safely and learn which definitions carry the result.\n\nEthical rules govern any later archival application. Enslaved people named in wills should be described as people, never as assets, even when quoting the document's logic. Violent or racial labels from the source should be marked as source language, not repeated as analysis. Descendant communities, where identifiable, deserve care in how family separations are narrated. Accuracy and dignity are compatible. Indeed, the audit exists because the original document denied that dignity while recording the evidence needed to restore it.\n\nA worked example shows the rules in motion. Suppose a clause frees a woman after the widow dies, provided she serves the chapel and pays a stated sum. The principal trap is deferred freedom, because delay comes first materially. Price and service are recorded as secondary conditions on the audit sheet. If parish evidence later shows her children baptised with named godparents, kinship becomes visible. The category stays stable, while the interpretation grows richer. That separation between coding and interpretation is deliberate."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is the weight of delay. Seventy-six clauses defer freedom until an heir dies, which is 19 percent of the composite. The testator gains the reputation of generosity at his funeral. The heir keeps the worker for years or decades. The enslaved person receives a promise whose date depends on someone else's lifespan. Chalhoub's account of conditional manumission predicts exactly this ambiguity between nominal and effective freedom [3]. Timing is therefore the audit's first question, before any praise is allowed.\n\nPriced freedom adds another 64 clauses, or 16 percent. Here the will names a sum, often tied to the inventory valuation. Freedom becomes a purchase that the enslaved person, kin or patrons must finance. Reis showed that payment could involve substitution and complex property strategies in Bahia [12]. The clause records the price but hides the payer. A reader who counts such clauses as gifts repeats the will's own framing. The audit instead records a debt-like obligation attached to liberation.\n\nKin separation accounts for 56 clauses, or 14 percent. A child is freed while the mother remains enslaved, or a mother is freed while her children stay as estate assets. Higgins showed that gender structured prospects for freedom in colonial Minas Gerais [6]. Dantas and Libby showed families negotiating against such divisions [7]. Counting individuals alone would call these clauses successes. Counting households reveals the cost: freedom for one person, purchased with continued captivity for the closest relative.\n\nMasses and debts paid first account for 52 clauses, or 13 percent. The will orders burial, prayers and creditors settled before a promised freedom takes effect. Reis showed how central masses and funerary spending were to a good death in Bahia [2]. In these clauses, the testator's salvation and the estate's solvency outrank the living person's liberty. If the estate falls short, the freedom waits or vanishes. Faith here is not background colour; it is a senior claim on the same assets.\n\nResidence and service conditions add 48 clauses, or 12 percent. The freed person must live on the engenho, work for the widow, or serve the chapel. Legal status changes, but place and labour barely move. Lima's reading of testamentary arrangements as contracts of care and dependency helps explain why such clauses were attractive to testators and heirs [4]. The audit treats continued compulsory residence as material, because exit is the practical test of whether freedom can be used.\n\nAmbiguous identity accounts for 40 clauses, or 10 percent. The will gives a first name, perhaps an age or a nation, but no kin identifier. Several enslaved people on a large engenho could share that name. Executors then decide which person the clause meant, if they decide at all. Furtado's reconstruction of Chica da Silva shows how much tracking a life across records requires [11]. A vague name is not a clerical detail; it is a point where a promise can be redirected or lost.\n\nExecutor discretion to revoke adds 36 clauses, or 9 percent. Freedom lasts only while the freed person remains obedient, grateful or resident, as judged by the executor. Such clauses convert liberty into a probationary status. The threat need not be used often to work. Knowing that a complaint, a marriage choice or a departure could trigger revocation disciplines behaviour in advance. Chalhoub documented revocation as part of freedom's structural precariousness in Brazil [3], and the composite mirrors that mechanism.\n\nOnly 28 clauses, or 7 percent, carry nothing material. These grant immediate, unconditional freedom with a clear identity and no payment, delay, separation or revocation clause. Their rarity in the composite is the point of the exercise, not a historical estimate. They show what a clean clause would have to look like. Every other category fails at least one of the four audit questions. Together, 372 of 400 clauses, or 93 percent, carry a material trap.\n\nThe comparison reading shows why corroboration matters. With the will alone, freedom is credited as immediate in 62 of 200 scenarios, or 31 percent. After cross-checking inventory and parish evidence, that figure rises to 148 of 200, or 74 percent, a gain of 43 percentage points. The rise does not mean the past became kinder. It means many apparently vague clauses gain dates, valuations and kin links from other records. Evidence found elsewhere converts suspicion into a checkable chronology.\n\nFamily outcomes change just as sharply. The will alone credits a family kept together in 58 of 200 scenarios, or 29 percent. Cross-checking raises that to 136 of 200, or 68 percent, a gain of 39 percentage points. Parish baptisms and marriages reveal siblings, parents and godparents whom the will never mentions. Dantas showed how inheritance documents could protect or endanger descendants depending on who wrote them [9]. Without kin evidence, a coder cannot even see the household that a clause divides.\n\nDetection of debt and mass priority rises most of all. The will alone detects that priority in 44 of 200 scenarios, or 22 percent. Cross-checking detects it in 158 of 200, or 79 percent, a gain of 57 percentage points. Inventories list creditors, valuations and payment order that the will only implies. Freire found testamentary and inventory manumissions intertwined in large holdings [8]. Reading one document without the other therefore understates how often salvation and solvency were paid before liberty.\n\nIdentity resolution completes the pattern. The will alone resolves identity in 70 of 200 scenarios, or 35 percent. Cross-checking resolves it in 164 of 200, or 82 percent, a gain of 47 percentage points. Ages, mothers' names, godparents and burial entries distinguish people who share a first name. Berktay's testamentary evidence shows how faith networks also created identifying ties [10]. A name becomes a person again when several records converge, and a promise becomes enforceable only then.\n\nThese results carry limits that must be stated plainly. The composite is invented, so its percentages describe the teaching model, not eighteenth-century Brazil. Real archives survive unevenly, favouring wealthy testators and contested estates. Parish registers can be missing, damaged or biased toward the planter's household. Cross-checking can also create false matches between people with similar names. The audit reduces those risks by demanding convergence, but it cannot abolish them, and honest reporting must keep the uncertainty visible.\n\nFor teaching, the exercise has a clear civic value. Students learn that a source can be sincere, formulaic and coercive at once. They practise separating a document's voice from its effects. They also learn to ask for the denominator, the date, the price and the relatives. Those habits transfer to any narrative source, from a chronicle to a photograph caption. The engenho will is an extreme case, which is why it teaches the method so well: every trap is written down, in the testator's own hand.\n\nDelay deserves a closer look because it disguises itself as certainty. A clause promising freedom after the widow's death sounds precise. Yet widows could live for decades, remarry or transfer rights to children. The promised person could be hired out, punished or sold in the meantime, unless the clause forbade it. Heirs could also dispute whether the condition had been met. The audit therefore asks for interim protections, not only for a final date. A promise without protection is a hope managed by other people.\n\nPriced clauses raise a parallel problem about valuation. Inventory appraisers worked for heirs and creditors, not for the person seeking freedom. A high valuation enriched the estate and raised the price of liberty together. A low valuation could speed freedom while cheating minor heirs, inviting later litigation. Freire's work on holding size reminds readers that valuations sat inside family strategies [8]. The number in the clause is thus a negotiated artefact, and the audit treats it as such.\n\nKin separation also echoes beyond the two people named. Grandparents, godparents, siblings and partners all lose daily contact when a household is split by status. Dantas and Libby showed kin networks sustaining negotiations over years [7]. A clause that frees a child may therefore create a free relative who later petitions for the mother. Separation is a trap, but it can also generate new leverage. The audit records the immediate division while leaving room for the family's later counter-moves.\n\nMass obligations require the same double reading. Prayers for the testator could employ priests, singers, wax, cloth and church fees. Those payments displayed status to the whole parish. They also competed directly with manumission funds inside a finite estate. Reis showed funerary spending as both devotion and social statement [2]. When a will orders hundreds of masses before a freedom clause, the sequence is an argument about priorities. The audit simply refuses to let that argument pass unnoticed.\n\nResidence conditions reveal how freedom could be geographically contained. Remaining on the engenho kept the freed person under the heir's eye and near former overseers. Leaving might be treated as ingratitude or breach. Yet staying could also preserve access to kin, gardens, a chapel and a burial ground. The clause is material either way, because choice is constrained. A careful coder records the constraint without assuming that every freed person wanted the same future or judged staying in the same way.\n\nAmbiguous identity also interacts with age. A child listed without a mother may be impossible to trace after sale or transfer. An older worker with a distinctive skill may be easier to identify across inventories. Skills, scars, nations and godparents all become identifying evidence. Furtado had to reconstruct a life from such fragments [11]. The audit therefore treats identification as historical labour, not as a clerical afterthought. Every resolved name returns a measure of personhood that the will withheld.\n\nRevocation clauses deserve attention even when never invoked. A freed person who knows liberty can be withdrawn will calculate every dispute with an executor. Marriage, migration, wage demands and complaints all carry extra risk. Chalhoub treated such precariousness as structural, not anecdotal [3]. The composite counts the clause once, but its chilling effect could last a lifetime. Numbers open the analysis; they do not finish it. The audit sheet therefore notes duration and judge, not only the presence of a threat."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The engenho will audited here speaks of heaven while disposing of people. In the invented composite, most clauses carried a material trap: freedom deferred, priced, divided from kin, subordinated to masses and debts, tied to residence, blurred by vague identity or exposed to revocation. Only a small remainder granted immediate and unconditional liberty. Those categories, rather than any single headline rate, form the contribution that readers can reuse on real documents.\n\nCross-checking changed every outcome in the comparison. Freedom credited as immediate rose from 31 percent to 74 percent. Families credited as kept together rose from 29 percent to 68 percent. Detection of mass and debt priority rose from 22 percent to 79 percent, and identity resolved rose from 35 percent to 82 percent. The will alone was therefore not merely incomplete; it was misleading in predictable directions that inventory and parish evidence could correct.\n\nTherefore the novel contribution is the four-question audit itself: timing, price, kinship and custody of proof. It extends the historiography of conditional manumission and testamentary dependency into a hand-checkable coding protocol [3][4]. It also respects what testaments meant to freed people, for whom faith and funerary arrangements could build community rather than merely dominate [10]. The same genre served different masters, and the audit keeps that difference in view.\n\nReal research should now apply the protocol to surviving engenho wills with their inventories. Each clause should be coded before the testator's reputation is discussed. Denominators should be reported beside every count of freed people. Mothers, children and godparents should be tracked as households, not as isolated names. Where records conflict, the conflict itself should be published as evidence, because executors and heirs also read those conflicts and acted on them.\n\nFor students, the lesson reaches beyond colonial Brazil. A generous sentence is not yet a generous act. Dates, prices, relatives and proof decide what a promise was worth. The planter's will teaches that distinction with unusual clarity, because prayer and property share its pages. Reading it well means honouring neither its piety nor its cruelty alone, but following each clause until it reaches a named person, a household and a date.\n\nThe composite also warns against a familiar classroom shortcut. Counting freed people is not the same as understanding freedom. A clause can raise the count while delaying liberty, charging for it, splitting a family or keeping the freed person under threat. Students who learn to ask the four questions will read other sources more carefully too. They will look for dates in speeches, prices in promises, relatives in biographies and custody in every archive that claims to speak for the powerless.\n\nNone of this makes the will useless as a source. On the contrary, its very partiality is informative. It shows how a planter wanted death, family, faith and property arranged when he could no longer enforce them himself. Inventories show what creditors and heirs could actually claim. Parish books show households that the will tried to divide. Together, those records let historians write about enslaved people as historical actors, not as entries in someone else's salvation account [7][10].\n\nThe four questions also travel beyond sugar. Coffee estates, mining households and urban slaveholders all left wills with similar clauses. Regional differences matter, and no composite should flatten them. Still, timing, price, kinship and proof are portable questions. They help readers compare documents without assuming that one region, crop or testator explains the whole system. Comparison built on explicit criteria is stronger than comparison built on memorable quotations alone."
+    }
+  ],
+  "slug": "engenho-will-mass-debt-conditional-freedom-inventory-audit-history",
+  "tables": [
+    {
+      "caption": "Invented teaching composite of 400 engenho will clauses by principal material trap.",
+      "rows": [
+        [
+          "Principal trap",
+          "Clauses",
+          "Share of 400"
+        ],
+        [
+          "Freedom deferred until heir dies",
+          "76",
+          "19 percent"
+        ],
+        [
+          "Freedom priced against inventory value",
+          "64",
+          "16 percent"
+        ],
+        [
+          "Mother and child separated by clause",
+          "56",
+          "14 percent"
+        ],
+        [
+          "Masses or debts paid before freedom",
+          "52",
+          "13 percent"
+        ],
+        [
+          "Freedom tied to residence or service",
+          "48",
+          "12 percent"
+        ],
+        [
+          "Identity ambiguous without kin identifier",
+          "40",
+          "10 percent"
+        ],
+        [
+          "Executor may revoke for disobedience",
+          "36",
+          "9 percent"
+        ],
+        [
+          "Nothing material",
+          "28",
+          "7 percent"
+        ],
+        [
+          "Any material trap",
+          "372",
+          "93 percent"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; no real planter, estate or enslaved person is described."
+    },
+    {
+      "caption": "Invented teaching composite by will alone against will cross-checked with inventory and parish entries.",
+      "rows": [
+        [
+          "Group",
+          "Cases",
+          "Rate"
+        ],
+        [
+          "Will alone freedom immediate",
+          "62 of 200",
+          "31 percent"
+        ],
+        [
+          "Cross-checked freedom immediate",
+          "148 of 200",
+          "74 percent"
+        ],
+        [
+          "Will alone family kept together",
+          "58 of 200",
+          "29 percent"
+        ],
+        [
+          "Cross-checked family kept together",
+          "136 of 200",
+          "68 percent"
+        ],
+        [
+          "Will alone mass debt priority detected",
+          "44 of 200",
+          "22 percent"
+        ],
+        [
+          "Cross-checked mass debt priority detected",
+          "158 of 200",
+          "79 percent"
+        ],
+        [
+          "Will alone identity resolved",
+          "70 of 200",
+          "35 percent"
+        ],
+        [
+          "Cross-checked identity resolved",
+          "164 of 200",
+          "82 percent"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; counts are inputs for hand checking, not archival data."
+    }
+  ],
+  "title": "The Prayer That Priced People: An Engenho Will, Catholic Masses, Estate Debts and Conditional Freedom"
+}
