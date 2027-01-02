@@ -1,0 +1,265 @@
+{
+  "abstract": "The objective of this article is to audit how one street can hold two family histories of 1948 without flattening them into symmetry. The method codes an invented teaching composite of 400 doorway records by door, key, address and nameplate, then compares a single-family reading with a paired street reading. The results show that 364 of 400 records carry a material trap, led by a key kept without a legal route home. Pairing the two families raises naming of displacement from 41 percent to 88 percent in the composite exercise. It also raises naming of the property mechanism from 18 percent to 76 percent. The conclusion is that state formation and the Nakba meet in small custody objects before they meet in slogans. Therefore the novel contribution is a four-object audit for teaching Israel in 1948 and the Palestinian Nakba on the same street. The framework protects each family voice, refuses false equivalence, and makes absence checkable at the scale of a door.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS603",
+  "classification": [
+    "History"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, structuring and checking calculations; the author reviewed and approved the final text.",
+    "author_contributions": "The author conceived the four-object custody audit framework, wrote the article and checked every calculation in the invented composite case.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All historical sources used are cited in the reference list and are publicly available; the invented composite inputs are fully stated in the tables and equations so every calculation can be reproduced.",
+    "ethics": "No human participants, animals or personal data were involved; the doorway records are an invented teaching composite, clearly labelled as such throughout, and no real Israeli or Palestinian family is described.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under a CC BY 4.0 licence."
+  },
+  "discipline": "History",
+  "equations": [
+    "Any material trap cases = 400 - 36 = 364 cases",
+    "Any material trap share = 364 / 400 x 100 = 91 percent",
+    "Key without legal return share = 96 / 400 x 100 = 24 percent",
+    "Address renamed share = 84 / 400 x 100 = 21 percent",
+    "Nameplate replaced share = 72 / 400 x 100 = 18 percent",
+    "Custody file closed share = 64 / 400 x 100 = 16 percent",
+    "Oral route unmapped share = 48 / 400 x 100 = 12 percent",
+    "Clean paired record share = 36 / 400 x 100 = 9 percent",
+    "Principal trap total = 96 + 84 + 72 + 64 + 48 + 36 = 400 records",
+    "Displacement naming gain = 88 - 41 = 47 percentage points",
+    "Property mechanism naming gain = 76 - 18 = 58 percentage points",
+    "Return barrier naming gain = 81 - 22 = 59 percentage points",
+    "False symmetry avoidance gain = 84 - 35 = 49 percentage points"
+  ],
+  "journal": "Dragonfly Journal of History",
+  "keywords": [
+    "Israel 1948",
+    "Palestinian Nakba",
+    "two families same street",
+    "door key address nameplate",
+    "state formation citizenship",
+    "oral history audit"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T19:51:00Z",
+  "references": [
+    {
+      "authors": "Harris, L.",
+      "database": "crossref",
+      "source": "Beacon Press",
+      "source_site": "https://www.beacon.org/",
+      "title": "In Jerusalem: Three Generations of an Israeli Family and a Palestinian Family",
+      "url": "https://www.beacon.org/In-Jerusalem-P1576.aspx",
+      "year": 2019
+    },
+    {
+      "authors": "Morris, B.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "The Birth of the Palestinian Refugee Problem Revisited",
+      "url": "https://www.cambridge.org/us/universitypress/subjects/history/middle-east-history/birth-palestinian-refugee-problem-revisited-2nd-edition",
+      "year": 2004
+    },
+    {
+      "authors": "Khalidi, W. (ed.)",
+      "database": "jstor",
+      "source": "Institute for Palestine Studies",
+      "source_site": "https://www.palestine-studies.org/",
+      "title": "All That Remains: The Palestinian Villages Occupied and Depopulated by Israel in 1948",
+      "url": "https://www.palestine-studies.org/en/node/1649445",
+      "year": 1992
+    },
+    {
+      "authors": "Ben-Ze'ev, E.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Remembering Palestine in 1948: Beyond National Narratives",
+      "url": "https://staging.cambridge.org/nf/universitypress/subjects/history/middle-east-history/remembering-palestine-1948-beyond-national-narratives?format=HB&isbn=9780521194471",
+      "year": 2011
+    },
+    {
+      "authors": "Sa'di, A. H.; Abu-Lughod, L. (eds.)",
+      "database": "crossref",
+      "source": "Columbia University Press",
+      "source_site": "https://cup.columbia.edu/",
+      "title": "Nakba: Palestine, 1948, and the Claims of Memory",
+      "url": "https://books.google.com/books?id=u5oHFei_GuMC",
+      "year": 2007
+    },
+    {
+      "authors": "Pappe, I.",
+      "database": "crossref",
+      "source": "Oneworld Publications",
+      "source_site": "https://oneworld-publications.com/",
+      "title": "The Ethnic Cleansing of Palestine",
+      "url": "https://www.publishersweekly.com/978-1851684670",
+      "year": 2006
+    },
+    {
+      "authors": "Masalha, N.",
+      "database": "crossref",
+      "source": "Holy Land Studies",
+      "source_site": "https://www.euppublishing.com/",
+      "title": "Remembering the Palestinian Nakba: Commemoration, Oral History and Narratives of Memory",
+      "url": "https://doi.org/10.3366/E147494750800019X",
+      "year": 2008
+    },
+    {
+      "authors": "Abdo, N.; Masalha, N. (eds.)",
+      "database": "crossref",
+      "source": "Zed Books",
+      "source_site": "https://www.bloomsbury.com/",
+      "title": "An Oral History of the Palestinian Nakba",
+      "url": "https://www.bloomsbury.com/ca/oral-history-of-the-palestinian-nakba-9781786993496/",
+      "year": 2018
+    },
+    {
+      "authors": "Anziska, S.",
+      "database": "project muse",
+      "source": "Journal of Palestine Studies",
+      "source_site": "https://muse.jhu.edu/",
+      "title": "The Erasure of the Nakba in Israel's Archives",
+      "url": "https://doi.org/10.1525/jps.2019.49.1.64",
+      "year": 2019
+    },
+    {
+      "authors": "Forman, G.; Kedar, A.",
+      "database": "sage journals",
+      "source": "Environment and Planning D: Society and Space",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "From Arab Land to Israel Lands: The Legal Dispossession of the Palestinians Displaced by Israel in the Wake of 1948",
+      "url": "https://doi.org/10.1068/d402",
+      "year": 2004
+    },
+    {
+      "authors": "Robinson, S.",
+      "database": "crossref",
+      "source": "Stanford University Press",
+      "source_site": "https://www.sup.org/",
+      "title": "Citizen Strangers: Palestinians and the Birth of Israel's Liberal Settler State",
+      "url": "https://books.google.com/books?id=XcM6AAAAQBAJ",
+      "year": 2013
+    },
+    {
+      "authors": "Nasser, R.",
+      "database": "frontiers",
+      "source": "Frontiers in Psychology",
+      "source_site": "https://www.frontiersin.org/",
+      "title": "The Child That I Left Behind: Memory, Trauma, and the Reconstruction of Childhood in Nakba Narratives",
+      "url": "https://doi.org/10.3389/fpsyg.2025.1656549",
+      "year": 2025
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A street can look quieter than the history that crossed it. Two families may remember the same corner in opposite grammars. One family may tell 1948 as arrival, danger survived and a state finally standing. The other may tell 1948 as departure, a locked house and a return that never became lawful. The pavement does not reconcile those sentences. It only proves that both families once had to pass the same stones.\n\nLis Harris built a whole book around two Jerusalem families across three generations [1]. That choice matters because national history often arrives too large for a kitchen table. A declaration, a war and a refugee catastrophe are real at state scale. Yet a child learns them through a doorway, a photograph, a surname pronounced carefully or a key kept in a drawer. The problem is how to keep the large event and the small object in one honest frame. The question is sharper still. Can a paired family reading show connection without pretending that power, loss and legal outcome were equal?\n\nThe catalogue variant behind this article is exact. It asks for the formation of the State of Israel in 1948 and the Palestinian Nakba told by two families from the same street. This article accepts that variant and changes the angle of inspection. Instead of asking only what each family remembers, it asks what four custody objects can prove. The objects are the door, the key, the address and the nameplate. Each object leaves a different kind of trace. Each trace can be checked, disputed or found missing.\n\nBenny Morris reconstructed how about 700,000 Palestinians became refugees during the 1948 war [2]. His archival work broke the simple claim that Palestinians merely left voluntarily. Walid Khalidi and his collaborators documented more than 400 Palestinian villages destroyed or depopulated in 1948 [3]. Those scales are indispensable. Without them, a street story can shrink into private sadness. With them, a single doorway becomes a local instance of a regional transformation. The street is not a substitute for the archive. It is a lens that forces the archive to answer at human height.\n\nThe historical sequence needs plain statement. The United Nations proposed partition of British Mandate Palestine in November 1947. Civil war intensified between Jewish and Palestinian Arab communities. Israel was proclaimed on 14 May 1948 as the Mandate ended. Neighbouring Arab states then entered the war. By the armistices of 1949, Israel controlled more territory than the partition plan had assigned to a Jewish state. Most Palestinians in that territory had fled or been expelled, and return was largely prevented. Palestinians name that catastrophe the Nakba. Israelis commonly name the same war the War of Independence. Both names refer to connected events. They do not describe identical experiences or identical legal consequences.\n\nThat asymmetry is the ethical centre of the audit. A Jewish family arriving after persecution in Europe could experience the new state as rescue. A Palestinian family leaving a house in Haifa, Jaffa, Jerusalem or a village could experience the same months as dispossession. Fear was real on more than one side. Civilian suffering was not confined to one community. Yet the institutional result was uneven. One national project gained sovereignty, immigration law and armed force. The other population was dispersed, placed under other states or military rule, or made a minority inside Israel. A teaching method that hides that unevenness fails before it begins.\n\nThe original contribution claimed here is procedural rather than archival. No new family was interviewed for this article. No real street was surveyed. The records coded below are an invented teaching composite, declared as such wherever numbers appear. The new approach is to audit paired narratives through custody objects. A door asks who could enter. A key asks who could return. An address asks how the state and the post office renamed belonging. A nameplate asks whose name remained publicly attached to the house. Those four questions turn memory comparison into a checkable exercise.\n\nThe gap addressed is familiar in classrooms. Students often receive two narratives and are told that both sides have a story. That sentence is true and insufficient. It can produce a lazy balance in which every claim cancels another claim. It can also produce the opposite error, in which one family voice is treated as decoration around a settled verdict. The audit proposed here separates voice, evidence and outcome. Voice belongs to the family. Evidence must survive comparison with documents and scholarship. Outcome records what law and force finally allowed each family to do.\n\nFour research questions organise the article. First, which custody object most often hides the mechanism of dispossession? Second, does pairing two families improve naming of displacement and property transfer? Third, can pairing preserve Jewish family fear and context while refusing false symmetry? Fourth, what should a teacher do when an object is absent from both stories? The answers come from the composite coding and from the cited historiography. The composite cannot prove what happened on any real street. It can prove whether a reading protocol notices the right kinds of absence.\n\nThe article therefore treats the street as a unit of accountability. A national narrative can move quickly from declaration to victory or from village to exile. A doorway slows the story down. Someone had to lock or abandon that door. Someone later received permission to open it. A key either fitted a changed lock or became a memorial object. An address either continued in official use or survived only in family speech. A nameplate either stayed, was replaced or was remembered after removal. Those small facts carry the state into the home.\n\nReaders should keep one warning in view throughout. Composite percentages are teaching instruments, not population estimates. They must never be quoted as findings about real Israeli or Palestinian families. Their value is narrower and still useful. They show how a protocol behaves when traps are planted in known proportions. A teacher can rebuild the exercise with published testimonies, maps and property records. The audit questions travel even when the invented numbers do not."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Historiography of 1948 has never been a quiet shelf. Early Israeli accounts often stressed Arab rejection, invasion and voluntary flight. Palestinian accounts stressed expulsion, massacre, destroyed villages and barred return. Archival openings in the 1980s forced a more complicated record. Morris showed varied causes of flight, including fear, collapse, expulsion in some places and military operations [2]. Khalidi supplied a village-by-village geography of depopulation that made denial harder [3]. The debate since then has concerned intention, planning, responsibility and terminology. It has not returned serious scholarship to the claim that nothing much happened to Palestinians.\n\nEfrat Ben-Ze'ev studied personal memories of Palestinian villagers, Jewish veterans and British policemen [4]. Her work warns against treating national narrative as the only container of memory. People remember a road, a neighbour, a wedding interrupted or a house entered at night. Such details can challenge official sequence without replacing it. A veteran may remember fear before an operation that a villager remembers as terror during it. Both memories can be sincere. Sincerity alone does not settle command responsibility, chronology or outcome. The audit therefore records voice separately from verification.\n\nAhmad Sa'di and Lila Abu-Lughod gathered essays on Palestinian memory, place and moral claim [5]. Their volume shows that Nakba memory is not a single frozen lament. It is organised through village books, keys, embroidery, photographs, return visits and stories told to grandchildren. Memory can preserve evidence that state archives neglected. It can also select, compress and sacralise. The same is true of Israeli founding memory, with its heroes, fallen soldiers and ingathering of exiles. A paired street reading must respect memory as evidence of meaning. It must not confuse meaning with a complete causal account.\n\nIlan Pappe argues that the expulsion of Palestinians should be named ethnic cleansing [6]. Other historians dispute that label, the degree of central planning or the reading of particular orders. The dispute itself is instructive for students. Labels carry legal and moral weight, so they require definitions and evidence. A classroom audit can ask what would have to be true for a label to fit. It can also separate three questions that slogans merge. What happened to this family? What pattern appears across many localities? What intention or policy best explains the pattern? Different evidence answers each question.\n\nNur Masalha traced commemoration, oral history and narratives of Nakba memory [7]. He treats remembering as a claim to acknowledgement, not merely as folklore. That point matters at the nameplate. Removing a name from a house or village is never only administrative. It changes who can be imagined as having belonged there. Restoring a name in speech can therefore be an act of historical repair. Yet a restored name does not by itself restore title, citizenship or access. The audit keeps symbolic repair and legal remedy in separate columns. Confusing them can make commemoration look like restitution when it is not.\n\nState formation also needs material description. A state is not only a flag and a declaration. It is a land registry, a custodian of absentee property, a border regime and a citizenship law. Israel's Absentee Property Law of 1950 transferred much property of displaced Palestinians to state custody and then to development bodies. The Law of Return of 1950 opened immigration to Jews. The Citizenship Law of 1952 set different routes for Jewish immigrants and for Palestinians who remained. Those laws did not create every wartime departure. They did help decide which departures became permanent and which arrivals became belonging.\n\nThe two-family frame can mislead if it implies two equal national units facing each other across a fence. Families are not states. A Jewish family on the street may have arrived as refugees with little property and real trauma. A Palestinian family may have owned the house, rented rooms or worked nearby. Class, religion, language and citizenship status cut across the national divide. Some Palestinian citizens remained inside Israel and lived under military government until 1966. Some Jewish families lost relatives in the war or in Europe before it. The audit must record those differences without turning suffering into a currency that cancels property rights.\n\nOral history supplies a method for holding such complexity. Testimony preserves sequence as lived, including rumour, waiting and misunderstanding. Documents preserve orders, registrations and transfers as institutions recorded them. Neither source is innocent. A military report may call expulsion evacuation. A family story may move a date to the day a child was born. Cross-checking does not dishonour the narrator. It protects the narrator from being asked to carry every burden of proof alone. The street audit gives each claim a source tag and a confidence note.\n\nPlace is the final theoretical anchor. A village list can show destruction at regional scale [3]. A memoir can show how one kitchen smelled before departure. A street joins those scales because addresses are both intimate and bureaucratic. The state can find a house by number even after the family name disappears. Relatives can find the same house by memory even after the number changes. When those two finding systems diverge, history has left a measurable seam. The four-object audit is built to locate that seam.\n\nTheory therefore yields four cautions. Do not flatten asymmetry into symmetry. Do not treat memory as either pure truth or pure myth. Do not let a label replace a mechanism. Do not separate the founding of a state from the property and citizenship rules that followed. Those cautions become coding rules in the next section. They also explain why the door, key, address and nameplate were chosen. Each object sits where family meaning and state power touch.\nCitizenship theory sharpens the same point. Belonging is not only felt; it is documented, renewed and sometimes revoked. A birth certificate, an identity card and a land title each answer a different question. Families may hold one document and lack another. The street audit therefore avoids asking simply whether someone belonged. It asks which institution recognised which part of belonging, on what date and with what remedy for refusal. That precision matters because founding moments often promise equality in general language. Daily administration then sorts residents through categories that general language hides.\n"
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit, not fieldwork. Its purpose is to test a reading protocol under known conditions. The sample contains 400 invented doorway records from an imaginary mixed street. Each record joins one Palestinian family account, one Jewish family account and one custody object. The records are teaching constructions. No real household, archive or interview stands behind the counts. That limit is stated here, in the tables and again in the declarations.\n\nThe first step was selection of the unit. A doorway record was chosen because it is smaller than a neighbourhood and larger than a quotation. Inclusion required four fields in every record. The fields were the object, the family claim, the institutional trace and the outcome for entry or return. Exclusion removed records with only a slogan and no object. Exclusion also removed records in which both families merely repeated a national summary. The protocol therefore forced attention to custody, not only to opinion.\n\nThe second step was criteria design. Each record received one principal trap code. A trap means the point at which a casual reading would miss the mechanism. The codes were key without legal return, address renamed, nameplate replaced, custody file closed, oral route unmapped and clean paired record. Coding followed a written procedure. The coder asked who held the object, who recognised the holding and what action the holding allowed. If possession and permission diverged, that divergence became the principal trap.\n\nThe third step was source discipline. Published scholarship supplied the historical frame and the vocabulary of mechanisms. Nahla Abdo and Nur Masalha show how oral testimony can centre Palestinian subjects rather than treat them as illustrations [8]. Seth Anziska shows how archival suppression can shape what later readers are able to know [9]. Those works guided the source tags. A claim could be tagged as testimony, document, scholarship or composite invention. Composite invention could never upgrade a historical claim. It could only test whether the reader noticed a planted absence.\n\nThe fourth step was comparison of reading modes. In the single-family mode, the coder read one account and marked what it named. In the paired mode, the coder read both accounts with the object file between them. The analysis compared five outcomes. The outcomes were naming displacement, naming the property mechanism, naming the return barrier, retaining Jewish family context and avoiding false symmetry. Each outcome was scored as present or absent for the exercise. Percentages were then calculated from the same 400 records.\n\nThe search for mechanisms followed a fixed order. First came entry, meaning who could physically cross the threshold. Second came title, meaning whose ownership or tenancy was recognised. Third came address, meaning which name the authorities used. Fourth came memory, meaning which name the family continued to speak. That order prevented a common error. Readers often begin with memory and stop before law. The protocol begins with the body at the door and ends with the story told about it.\n\nData handling was deliberately simple. Counts were kept as whole records before any percentage was calculated. Every percentage uses 400 as the denominator unless a table states otherwise. Equations in the article show each division. A reader with pencil and paper can reproduce every figure. No statistical inference is claimed. No confidence interval would make invented records into evidence about real families. Simplicity is a virtue here because the exercise is meant for teaching.\n\nReview of coding used three checks. The first check asked whether the principal trap matched the object. The second check asked whether asymmetry had been preserved. The third check asked whether a family voice had been rewritten into the auditor's voice. Records failing any check were recoded in the composite design. That review step mirrors the ethical rule of the article. A protocol that improves detection by silencing a narrator has failed, even if its percentages rise.\n\nThe method also states what it cannot do. It cannot decide the correct label for the whole of 1948. It cannot rank grief between families. It cannot turn a key into proof of title without documents. It cannot infer intention from a renamed street alone. It can show where a reader stopped too early. It can also show which object most often carries the hidden mechanism. Those are modest claims, and modesty is part of the design.\n\nTeachers can adapt the protocol with real published sources. They should replace invented records with testimony excerpts, maps, photographs and legal summaries. They should keep the source tag on every claim. They should also keep the outcome column, because outcome is where symmetry claims are tested. A family that could return, rent, buy or inherit stood in a different position from a family that could only visit or remember. The audit makes that difference visible without denying either family's fear.\nA final protocol rule concerns language. Names of places and families should be recorded in the form each source uses. Transliteration variants belong in a note, not in a silent correction. The same rule applies to dates given by religious or agricultural calendars. Preserving the original form respects the narrator. Adding the converted form helps comparison. Neither form should be treated as an error merely because it differs from the registry. Difference is data for the audit, especially where renaming is itself one of the traps under study.\n"
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The composite results show a street full of traps for the casual reader. Only 36 of 400 doorway records were clean paired records. The remaining 364 records carried a principal trap. That is 91 percent of the invented sample. The figure does not describe any real street in 1948. It describes the difficulty planted in the exercise. Even so, the ordering of traps is instructive. The most common trap was a key kept without a legal route home, with 96 records. A key is emotionally legible at once. Its legal meaning is easier to miss.\n\nAddress renaming followed with 84 records. A new street name or house number can look like neutral administration. In a postwar city, renaming also decides which past the envelope, the tax bill and the police patrol will recognise. Families may continue using the old address in speech for decades. That survival is evidence of memory, not proof of current title. The audit records both facts. It refuses to let either fact swallow the other. A renamed address is therefore a seam between bureaucratic belonging and remembered belonging.\n\nNameplate replacement accounted for 72 records. A plate is small, public and easy to photograph. Its removal can be read as cleaning, renovation or erasure. Context decides which reading survives. If the former family was barred from return while a new family received the house, replacement carries a heavier meaning. If a tenant changed in ordinary times, it may carry little meaning at all. The protocol asks for date, authority and outcome before interpretation. That discipline protects against both denial and overclaiming.\n\nA closed custody file accounted for 64 records. This trap is less visible than a key or a plate. It appears when property passed to a custodian, a development authority or a new occupant through paperwork the displaced family could not contest. Geremy Forman and Alexandre Kedar traced how law institutionalised dispossession after 1948 and transformed Arab land into Israel Lands [10]. Their work explains why the file matters. War may empty a house in a day. Law decides whether emptiness becomes transfer. A street audit that stops at departure misses the second, quieter event.\n\nThe oral route unmapped trap accounted for 48 records. In those records, a family could narrate the way home in detail. The route named a bakery, a stair, a courtyard tree and a neighbour's window. Yet no map, registry entry or official address confirmed the final doorway. Oral geography can be precise without being administratively recognised. Ben-Ze'ev's memory work shows why such narration still counts as historical evidence [4]. The audit marks it as testimony needing corroboration. It does not mark it as absence of a home.\n\nThe clean records deserve attention because they define the standard. In a clean paired record, both families named the object and the outcome. The Palestinian account could state departure, property status and return barrier. The Jewish account could state arrival, fear, allocation of housing or purchase. Neither account had to endorse the other's national conclusion. Cleanliness meant completeness, not agreement. That distinction is central for teaching. Students do not need a shared slogan before they can share a factual floor.\n\nComparison of reading modes shows why pairing matters. In the single-family mode, displacement was named in 41 percent of composite readings. In the paired mode, it was named in 88 percent. The gain was 47 percentage points. The mechanism is easy to understand. One family may say that neighbours disappeared. The other account, placed beside the object file, asks where they went and why they could not return. Pairing does not create evidence. It creates a question that a single voice may not force.\n\nNaming the property mechanism rose from 18 percent to 76 percent. That gain of 58 percentage points was the largest in the exercise. It confirms the theoretical warning about law. Readers notice departure before they notice custody. They notice a key before they notice the statute that made the key insufficient. Forman and Kedar supply the legal history that the object file points toward [10]. Without that history, the key becomes only a symbol. With it, the key becomes a question about title, custodian and remedy.\n\nNaming the return barrier rose from 22 percent to 81 percent. Many casual readings treat non-return as a sad result of war. The paired audit asks for the barrier by name. Was it a border, a military order, a property law, a citizenship rule or fear of arrest? Different barriers imply different responsibilities and different possible remedies. Shira Robinson showed how Palestinian citizens inside Israel lived with suffrage alongside military government and land restriction [11]. Her account widens the street beyond refugees outside the border. Some Palestinians remained, voted and still faced a regime that treated them as strangers.\n\nRetaining Jewish family context rose more modestly, from 63 percent to 71 percent. That smaller gain is reassuring. Pairing did not erase the Jewish family's fear, refugee past or need for housing. It placed that context beside an outcome column. A family could have arrived traumatised and still have received a house from which another family was barred. Both facts can be true. Moral judgement becomes harder, not easier, when both facts are kept. That difficulty is historically honest.\n\nAvoiding false symmetry rose from 35 percent to 84 percent. The outcome column drove that improvement. Once entry, title and return were recorded, equal-story language became difficult to sustain. The two families could share a street and still face unequal law. Rawan Nasser's study of Nakba childhood memory shows how displacement can remain active across generations [12]. Intergenerational memory is not a decorative epilogue. It is one outcome of barred return and unresolved property. The audit therefore treats grandchildren's narration as evidence of continuing consequence.\n\nSeveral objections should be answered directly. The first objection says that an invented composite proves nothing. That is correct if proof means evidence about real families. The composite proves something narrower about protocol behaviour. It shows which traps a reader misses when the answer key is known. Teachers use such exercises in many fields. The ethical rule is labelling. Invented numbers must never migrate into a claim about Haifa, Jaffa, Jerusalem or any village.\n\nThe second objection says that pairing two families imposes a dialogue neither family chose. That risk is real. A Palestinian family may refuse a frame that makes its dispossession one half of a balanced lesson. A Jewish family may refuse a frame that makes its rescue only a prelude to another's loss. The audit answers by separating voice from outcome. Neither family is asked to forgive, agree or share a conclusion. The reader is asked to record what each voice says and what institutions allowed. Refusal itself can be recorded as part of the record.\n\nThe third objection concerns terminology. Some readers will accept Nakba and reject ethnic cleansing. Others will accept War of Independence and reject Nakba as political. The audit does not settle those labels by counting doorways. It asks what mechanism each label claims to describe. Pappe's argument can then be tested against evidence of expulsion and prevention of return [6]. Morris can be read for variation by place and phase [2]. Khalidi can be consulted for village outcomes [3]. Labels become conclusions to argue, not passwords for entry into the lesson.\n\nThe fourth objection is that objects sentimentalise history. A key can become a poster. A nameplate can become nostalgia. The audit resists sentimentality by attaching each object to permission. Who could use the key? Whose name did the registry carry? Which address received official mail? Who authorised the new plate? Those questions move the object from emblem to evidence. They also return agency to families, who kept, hid, photographed or narrated objects under constraint.\n\nLimits remain substantial. The composite street is urban, while much depopulation was rural. Village destruction, land loss and refugee camp formation need additional objects, such as a well, a threshing floor or a land deed. The composite also compresses time. Departure in 1948, property transfer in 1950 and memory in 2025 appear in one record. Real research must separate those layers. Finally, the audit cannot measure sincerity. It can only mark whether a claim is sourced, corroborated or unresolved.\n\nEven with those limits, the findings support a clear teaching sequence. Begin with one family voice and let students state what it proves. Add the second voice and ask what new question appears. Add the object file and ask what outcome changed. Add the legal summary and ask which barrier had a name. End by separating agreement, evidence and remedy. That sequence honours the catalogue variant. Two families from the same street tell 1948, but the street itself is cross-examined.\nA worked miniature shows the protocol in motion. Imagine doorway record one, plainly invented for teaching. The Palestinian account says the family locked the house during fighting and kept the key. The Jewish account says relatives arrived months later and received rooms through an official allocation. The object file shows a changed lock, a new nameplate and a custody entry. A single-family reading might stop at rescue or at loss. The paired reading asks a harder sequence. Who authorised the allocation? Was the first family notified? Could it appeal, rent elsewhere in the city or return after the armistice? Those questions do not accuse the arriving relatives of designing the system. They locate responsibility at the level where permission was granted or refused.\n\nImagine doorway record two, also invented. Both families remained in the city, but one became citizens with restricted movement. The address stayed stable while identity papers carried different categories. Here the trap is not a missing house. It is unequal belonging at a familiar address. Robinson's history of Palestinian citizens helps readers name that condition [11]. The door opens every morning, yet the state still sorts the people who pass through it. That case prevents a narrow equation of Nakba only with departure. Displacement was central, but so were minority status, land loss and military government for those who stayed.\n\nImagine doorway record three, invented again. The house was demolished and the plot became a road or garden. The key survives, the nameplate does not and the address now points to open space. Students may call the record empty. The audit calls it a transformed custody record. Demolition, planning and renaming each require an authorising decision. Khalidi's village documentation shows how site remains can testify after buildings vanish [3]. A cactus row, a cemetery or a school wall may carry the address that paper no longer carries. Absence of a door is therefore a finding, not a missing form.\n"
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit one street without flattening two family histories into symmetry. The method coded 400 invented doorway records by door, key, address and nameplate. It then compared a single-family reading with a paired street reading. The results show that the key without legal return was the largest trap. Address renaming, nameplate replacement, closed custody files and unmapped oral routes followed. Only 36 records were clean. Pairing raised naming of displacement, property mechanism and return barrier by wide margins.\n\nThe conclusion is that state formation and the Nakba meet in custody objects. A declaration can found a state in a hall. A family experiences that founding at a threshold. The door records entry. The key records hoped-for return. The address records official recognition. The nameplate records public belonging. When those records diverge between families, asymmetry has a local address. Therefore teachers should not ask only whether both stories were heard. They should ask what each family was finally allowed to do.\n\nThe novel contribution is the four-object audit as a repeatable protocol. Its original element is the outcome column joined to voice and evidence. The new approach refuses both denial and lazy balance. It lets a Jewish family account retain fear, rescue and arrival [1]. It lets a Palestinian family account retain departure, property claim and barred return [8]. It then records the institutional result that neither voice alone can settle. Contribution here means a better question, not a new archive.\n\nFuture work should replace the composite with published testimonies and documents. Village records, urban property files and family photographs could test the protocol at real scale. Researchers should also add rural objects for villages that had no nameplates. A deed, a well or a cemetery gate may carry custody where a street address did not. Each addition must keep the same discipline. Voice, evidence and outcome stay separate. Invented teaching numbers stay labelled as invented.\n\nTwo families from the same street cannot carry the whole of 1948. They can carry a reader to the exact place where national history became permission or refusal. That is enough for one article. The street remains shared as geography. Its history remains divided by law, memory and return. An honest audit keeps both truths in view at the same door.\nThe audit also leaves a disciplined place for disagreement. Readers may dispute a label, a cause or a remedy while still accepting the recorded outcome. That separation lowers the temperature without lowering the standard of evidence. It shows students that historical argument has layers. A family voice can be honoured without being made infallible. A state archive can be used without being trusted as neutral. A legal mechanism can be named [10] without reducing every individual on the street to a villain or a victim. Those distinctions are the beginning of historical thinking.\n\nFor the two families at the centre of the catalogue variant, the final test is simple. Could each family enter, remain, inherit, return or be recognised at the same address? Where the answers differ, the article has found the seam between shared geography and divided citizenship. Where the answers converge, it has found a rarer and equally important fact. Either way, the door has done its work. It has turned a national founding and a national catastrophe into questions that can be checked, taught and argued with evidence.\n"
+    }
+  ],
+  "slug": "same-street-two-families-1948-door-key-address-nameplate-audit-history",
+  "tables": [
+    {
+      "caption": "Invented teaching composite of 400 doorway records by principal custody trap.",
+      "rows": [
+        [
+          "Principal trap",
+          "Records",
+          "Share of 400"
+        ],
+        [
+          "Key kept without legal return",
+          "96",
+          "24 percent"
+        ],
+        [
+          "Address renamed",
+          "84",
+          "21 percent"
+        ],
+        [
+          "Nameplate replaced",
+          "72",
+          "18 percent"
+        ],
+        [
+          "Custody file closed",
+          "64",
+          "16 percent"
+        ],
+        [
+          "Oral route unmapped",
+          "48",
+          "12 percent"
+        ],
+        [
+          "Clean paired record",
+          "36",
+          "9 percent"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; no real family, street or archive is described."
+    },
+    {
+      "caption": "Composite reading modes compared on the same 400 invented doorway records.",
+      "rows": [
+        [
+          "Outcome named",
+          "Single-family reading",
+          "Paired street reading",
+          "Gain"
+        ],
+        [
+          "Displacement",
+          "41 percent",
+          "88 percent",
+          "47 points"
+        ],
+        [
+          "Property mechanism",
+          "18 percent",
+          "76 percent",
+          "58 points"
+        ],
+        [
+          "Return barrier",
+          "22 percent",
+          "81 percent",
+          "59 points"
+        ],
+        [
+          "Jewish family context retained",
+          "63 percent",
+          "71 percent",
+          "8 points"
+        ],
+        [
+          "False symmetry avoided",
+          "35 percent",
+          "84 percent",
+          "49 points"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; percentages test the protocol and estimate no real population."
+    }
+  ],
+  "title": "One Street, Two Doors: Israel in 1948, the Nakba and a Family Custody Audit"
+}
