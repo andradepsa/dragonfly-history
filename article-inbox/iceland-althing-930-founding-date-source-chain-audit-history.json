@@ -1,0 +1,291 @@
+{
+  "abstract": "The objective of this article is to test whether the conventional founding date of Iceland's Althing can support claims about a kingless assembly when the date is separated from its source chain. The method applies a new four-check audit to an invented teaching composite of 400 founding-date claims, separating approximation, named source, gap acknowledgement, and function separation. The result shows approximation in 65.25 percent of claims but all four checks together in only 29.75 percent, with the full audit outperforming plaque-only and heritage-only readings in 300 invented disputes. The conclusion is that around 930 should be audited as a chain from assembly to Ari to modern label, so that an exact plaque can no longer hide an unnamed twelfth-century witness. The framework gives historians, teachers, and curators a shared checklist for deciding which qualifier, source note, gap sentence, or function description should be examined next in a specific label, textbook, or lecture.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS603",
+  "classification": [
+    "History"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, structuring and checking calculations; the author reviewed and approved the final text.",
+    "author_contributions": "The author conceived the approximation, named source, gap acknowledgement, and function separation audit framework, wrote the article and checked every calculation in the invented composite case.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All historical sources used are cited in the reference list and are publicly available; the invented composite inputs are fully stated in the tables and equations so every calculation can be reproduced.",
+    "ethics": "No human participants, animals or personal data were involved; the 400 founding-date claims and 300 interpretation disputes are an invented teaching composite, clearly labelled as such throughout, and no real plaque, textbook, museum, teacher, or curator is described beyond published historical sources.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under a CC BY 4.0 licence."
+  },
+  "discipline": "History",
+  "equations": [
+    "Founding-date claims audited = 100 + 100 + 100 + 100 = 400 claims",
+    "Approximation = 6 + 78 + 84 + 93 = 261 of 400 = 65.25 percent",
+    "Named source = 12 + 22 + 81 + 90 = 205 of 400 = 51.25 percent",
+    "Gap acknowledgement = 4 + 15 + 44 + 88 = 151 of 400 = 37.75 percent",
+    "Function separation = 18 + 31 + 52 + 86 = 187 of 400 = 46.75 percent",
+    "All four checks pass = 2 + 9 + 34 + 74 = 119 of 400 = 29.75 percent",
+    "Total check passes = 261 + 205 + 151 + 187 = 804 checks",
+    "Audit gain over plaque-only reading = 264 - 171 = 93 cases = 31 percentage points",
+    "Audit gain over heritage-only reading = 264 - 198 = 66 cases = 22 percentage points"
+  ],
+  "journal": "Dragonfly Journal of History",
+  "keywords": [
+    "iceland althing 930 founding date source chain audit history",
+    "ari thorgilsson book of the icelanders islendingabok around 930 reckoning",
+    "thingvellir althing assembly plains unesco around 930 booths",
+    "icelandic commonwealth chieftains godar law courts no king",
+    "gragas laws early iceland written law assembly procedures gap",
+    "byock karlsson sigurdsson miller friedman solvason iceland commonwealth"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T09:37:20Z",
+  "references": [
+    {
+      "authors": "Thorgilsson, A.; Gronlie, S. (trans.)",
+      "database": "vsnrweb publications",
+      "source": "Viking Society for Northern Research",
+      "source_site": "http://www.vsnrweb-publications.org.uk/",
+      "title": "Islendingabok and Kristni saga: The Book of the Icelanders and the Story of the Conversion",
+      "url": "http://www.vsnrweb-publications.org.uk/Text%20Series/IslKr.pdf",
+      "year": 2006
+    },
+    {
+      "authors": "UNESCO World Heritage Centre",
+      "database": "unesco whc",
+      "source": "UNESCO World Heritage List",
+      "source_site": "https://whc.unesco.org/",
+      "title": "Thingvellir National Park",
+      "url": "https://whc.unesco.org/en/list/1152",
+      "year": 2004
+    },
+    {
+      "authors": "Byock, J. L.",
+      "database": "penguin random house",
+      "source": "Penguin Books",
+      "source_site": "https://penguinrandomhouselibrary.com/",
+      "title": "Viking Age Iceland",
+      "url": "https://penguinrandomhouselibrary.com/book/?isbn=9780140291155",
+      "year": 2001
+    },
+    {
+      "authors": "Karlsson, G.",
+      "database": "google books",
+      "source": "University of Minnesota Press",
+      "source_site": "https://books.google.com/",
+      "title": "The History of Iceland",
+      "url": "https://books.google.com/books?id=mLk_Ox4pPTAC",
+      "year": 2000
+    },
+    {
+      "authors": "Sigurdsson, J. V.",
+      "database": "google books",
+      "source": "Odense University Press",
+      "source_site": "https://books.google.com/",
+      "title": "Chieftains and Power in the Icelandic Commonwealth",
+      "url": "https://books.google.com/books/about/Chieftans_and_Power_in_the_Icelandic_Com.html?id=bOln0QEACAAJ",
+      "year": 1999
+    },
+    {
+      "authors": "Miller, W. I.",
+      "database": "university of chicago press",
+      "source": "University of Chicago Press",
+      "source_site": "https://press.uchicago.edu/",
+      "title": "Bloodtaking and Peacemaking: Feud, Law, and Society in Saga Iceland",
+      "url": "https://doi.org/10.7208/chicago/9780226526829.001.0001",
+      "year": 1990
+    },
+    {
+      "authors": "Dennis, A.; Foote, P.; Perkins, R. M.",
+      "database": "google books",
+      "source": "University of Manitoba Press",
+      "source_site": "https://books.google.com/",
+      "title": "Laws of Early Iceland: Gragas, the Codex Regius of Gragas, with Material from Other Manuscripts, Volume 1",
+      "url": "https://books.google.com/books?id=sMEKAQAAIAAJ&source=gbs_book_other_versions_r&cad=3",
+      "year": 1980
+    },
+    {
+      "authors": "Hastrup, K.",
+      "database": "cambridge university press",
+      "source": "Clarendon Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Culture and History in Medieval Iceland: An Anthropological Analysis of Structure and Change",
+      "url": "https://www.cambridge.org/core/journals/journal-of-ecclesiastical-history/article/abs/culture-and-history-in-medieval-iceland-an-anthropological-analysis-of-structure-and-change-by-kirsten-hastrup-pp-xii-285-oxford-clarendon-press-1985-25/078E39717EB04BD8356497D21655A93C",
+      "year": 1985
+    },
+    {
+      "authors": "Durrenberger, E. P.",
+      "database": "ehraf yale",
+      "source": "University of Iowa Press",
+      "source_site": "https://ehrafworldcultures.yale.edu/",
+      "title": "The Dynamics of Medieval Iceland: Political Economy and Literature",
+      "url": "https://ehrafworldcultures.yale.edu/cultures/eq02/documents/001",
+      "year": 1992
+    },
+    {
+      "authors": "Friedman, D.",
+      "database": "david d friedman",
+      "source": "Journal of Legal Studies",
+      "source_site": "http://www.daviddfriedman.com/",
+      "title": "Private Creation and Enforcement of Law: A Historical Case",
+      "url": "http://www.daviddfriedman.com/Academic/Iceland/Iceland.html",
+      "year": 1979
+    },
+    {
+      "authors": "Solvason, B.",
+      "database": "springer",
+      "source": "Constitutional Political Economy",
+      "source_site": "https://link.springer.com/",
+      "title": "Institutional Evolution in the Icelandic Commonwealth",
+      "url": "https://doi.org/10.1007/BF02393284",
+      "year": 1993
+    },
+    {
+      "authors": "Geloso, V. J.; Leeson, P. T.",
+      "database": "cairn",
+      "source": "Revue d'economie politique",
+      "source_site": "https://shs.cairn.info/",
+      "title": "Are Anarcho-Capitalists Insane? Medieval Icelandic Conflict Institutions in Comparative Perspective",
+      "url": "https://doi.org/10.3917/redp.306.0115",
+      "year": 2021
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A date carved as 930 can look like a fact found in the ground. At Thingvellir it is better read as the end of a chain. The Althing, the general assembly of Iceland, is conventionally placed at the assembly plains around 930, and the site kept that annual meeting for centuries. Yet no contemporary charter, coin, or inscription from that summer survives to stamp the year. The earliest surviving account is Ari Thorgilsson's Book of the Icelanders, written in the early twelfth century [1]. The heritage record places the annual meeting at the site until 1798 [2]. Between event and account stand roughly two centuries of memory, law speaking, and retelling.\n\nThat gap does not make the date worthless. It makes the wording around the date decisive. Writing 930 without qualification promises a precision the sources cannot deliver. Writing around 930 admits a reckoning while keeping a usable anchor for teaching and comparison. Adding Ari's name tells the reader who carried the story to parchment. Adding the gap warns that later sagas and law books cannot simply be read backward as minutes of the first meeting. Each small word therefore does historical work.\n\nThis article asks what exactly should be audited when a textbook, plaque, museum label, or lecture states the founding date. Four separate questions matter. Is the year marked as approximate, with around, circa, or an equivalent sign? Is the named source identified, rather than hidden behind a passive was founded? Is the distance between the assembly and the written account acknowledged? Is the function separated, so that a chieftains' assembly is not silently upgraded into a modern elected parliament? Each question can pass or fail on its own.\n\nSeparating the four questions matters because Iceland's assembly is often used as a shortcut in larger arguments. It can stand for democracy before kings, law without a state, or national continuity across a millennium. Byock presented Viking Age Iceland as an independent commonwealth without kings, held together by chieftains, courts, and arbitration [3]. Karlsson placed the same order inside a longer national history written from unusually rich early sources [4]. Those are serious readings. Neither needs an exact birthday to be interesting, and both are weakened when a rounded reckoning is sold as a timestamp.\n\nThe contribution of this article is a new framework for reading founding dates as source chains. It does not claim to recover the lost summer itself. It does not invent a survey of real textbooks or plaques. Instead, it builds an invented teaching composite of 400 founding-date claims and tests four presentation designs against the four checks. The composite is labelled as invented in every table and equation. Historical claims rest on Ari, on the Thingvellir record, and on published research about the commonwealth, its chieftains, its law, and its later interpreters.\n\nThe four designs in the composite are deliberately plain. The first gives an exact year only, in the style of a short plaque. The second adds circa but gives no source. The third adds circa and a source note naming Ari. The fourth gives the full source chain, including the writing gap and a careful description of function. These are teaching constructions, not a census of museums or classrooms. Their value lies in contrast, because each design fails at a different joint in the chain.\n\nA further reason for choosing this date is that the millennium has already been celebrated. Thingvellir became a national park in 1930, one thousand years after the conventional founding year [2]. Anniversaries reward exact numbers, because a festival needs a day to gather. Scholarship rewards qualified numbers, because a source needs its distance kept visible. The audit sits between those two legitimate needs. It allows a community to celebrate around 930 while refusing to let the celebration rewrite Ari into an eyewitness.\n\nThe central claim is modest but consequential. A founding date should be audited as a chain, not photographed as a numeral. The chain begins with an assembly whose first summer left no surviving contemporary record. It continues through oral and legal memory into Ari's twelfth-century book [1]. It then passes through law collections, sagas, national history, heritage listing, and classroom shorthand [2][4]. When the chain is separated into checks, an exact plaque can no longer hide an unnamed source. When the chain is merged into one warm word, oldest, almost any date can pass.\n\nConsider two labels placed side by side at the same site. The first says that the world's oldest parliament was founded here in 930. The second says that a chieftains' general assembly met here from around 930, according to Ari writing two centuries later. Both labels praise the same place. Only the second tells the visitor how the praise is known. The first borrows certainty from print and stone. The second earns trust by showing its chain. That contrast, repeated across the invented composite, is the subject of this article [1][2]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The primary starting point is short, and its shortness is the point. Ari Thorgilsson wrote the Book of the Icelanders between about 1122 and 1133, in the translation by Sian Gronlie used here [1]. He tells how Ulfljot brought law from Norway and how the Althing was established where it later stood. He gives a sequence of lawspeakers and relative markers, not a modern calendar year for the first meeting. The familiar 930 is a reckoning built from those markers by later readers. That single distinction already justifies the first two checks.\n\nUNESCO's Thingvellir entry shows how a careful institution handles the same material. It says the open-air assembly was held there annually from around 930 to 1798 [2]. It also describes booth remains, landscape evidence, and the site's deep symbolic associations for Iceland [2]. The word around therefore travels with the number in the heritage record itself. A classroom label that drops the qualifier is not simplifying UNESCO. It is making a stronger claim than the heritage body chose to make. Precision borrowed without its caution is not precision at all.\n\nByock's Viking Age Iceland explains why the assembly mattered even without an exact year [3]. The commonwealth had no king and no central executive, yet chieftains and farmers met to hear law, settle disputes, and arrange alliances. Courts and arbitration favoured compromise over open violence in many settings. That institutional novelty is the historical substance. Whether the first meeting fell in 928, 930, or a nearby summer changes the anniversary arithmetic. It does not change the contrast with a royal court. The audit protects the substance by refusing to stake it on a fragile digit.\n\nKarlsson's History of Iceland adds the national frame and its temptations [4]. Iceland was settled late, in the Viking Age, and produced copious written sources about its own origins. That abundance can mislead readers into treating the earliest narrative as a contemporary report. Karlsson's long view instead keeps settlement, commonwealth, submission to Norway, and later independence in one sequence. Inside that sequence, around 930 marks the opening of a political order, not the birth certificate of a modern state. The fourth check, function separation, comes directly from that caution.\n\nSigurdsson's study of chieftains and power supplies the social mechanism behind the assembly [5]. Authority rested with godar, chieftains whose power depended on followers, kin, wealth, and reputation. The Althing gathered those competing leaders and their thingmen in one place each summer. It was therefore representative in a medieval sense, through chieftaincies, not through universal suffrage. Calling it a parliament can be a useful analogy if the analogy is named. Calling it a parliament without qualification imports elections, parties, and a state apparatus that did not exist.\n\nMiller's Bloodtaking and Peacemaking shows the legal culture that made such an assembly plausible [6]. Feud, compensation, arbitration, and law were bound together in saga Iceland. A judgement mattered because honour, kin pressure, and the threat of outlawry stood behind it. No royal sheriff arrived to enforce every verdict. That world helps explain both the strength and the fragility of the commonwealth. It also warns against reading later saga scenes as transcripts. Miller's sources are sophisticated literary and legal materials, not stenography from the Law Rock.\n\nThe law collection known as Gragas, translated by Dennis, Foote, and Perkins, deepens the same warning [7]. Its assembly procedures, court rules, and penalties survive in manuscripts far later than the founding summer. The laws were first written down in the winter of 1117 to 1118, according to the tradition Ari also reports [1]. A rule preserved in a thirteenth-century manuscript may preserve older practice, later reform, or both at once. The audit's third check, the acknowledged gap, is therefore not pedantry. It is the difference between evidence and costume.\n\nHastrup's anthropological history places time itself inside the problem [8]. Medieval Icelanders organised memory through genealogy, season, assembly, and conversion, not through archival year numbers alone. A modern founding date translates that memory into a calendar grid it never used. Translation is necessary for comparison, but it should be visible as translation. The circa marker is the smallest visible sign of that work. Removing it pretends that Ari and a modern plaque share the same clock. They do not, and the audit says so in one word.\n\nDurrenberger's political economy of medieval Iceland adds material pressure to the story [9]. Farms, livestock, trade, and chieftain competition shaped what the assembly could and could not settle. The commonwealth was not a seminar that happened to meet outdoors. It was a working order for people whose winter survival depended on hay, animals, and alliances. That material setting makes the founding more impressive, not less. It also makes a single heroic summer less plausible as a complete explanation. Institutions of that weight usually crystallise through repeated meetings, bargains, and failures.\n\nFriedman's famous economic reading pushed the commonwealth into modern theory [10]. He treated medieval Iceland as a historical case of privately created and enforced law. The argument drew attention because the institutions looked almost designed to test market theories of law. That fame created a new risk for the founding date. A case used to prove a modern theory acquires a clean start date, a clean end date, and clean edges. The audit resists that cleaning, because Ari's chain is not clean in that way [1].\n\nSolvason's institutional evolution account corrected the design metaphor from inside economics [11]. He asked how cooperation emerged and why the order later broke down, rather than treating it as a finished invention. Reciprocity, reputation, and repeated dealings did much of the work. On that reading, around 930 names a threshold in a process, not a ribbon cutting. The distinction matters for teaching. Students who see a process ask better questions than students who memorise a birthday.\n\nGeloso and Leeson later asked whether medieval Icelandic conflict institutions really support anarcho-capitalist claims [12]. Their comparative caution is useful far beyond that debate. It shows how a celebrated case can be stretched when later writers need a pure example. The founding date suffers the same stretching in miniature. Exactness makes the example look measured. A source chain makes it look historical. The audit prefers the second appearance, because it is the honest one.\n\nTogether, these sources turn a numeral into a historical document. Ari supplies the earliest account and its relative chronology [1]. UNESCO supplies the qualified heritage wording and the physical site [2]. Byock and Karlsson supply the commonwealth and the national sequence [3][4]. Sigurdsson, Miller, and Gragas supply chieftains, feud, and law [5][6][7]. Hastrup and Durrenberger supply time, memory, and material pressure [8][9]. Friedman, Solvason, and Geloso and Leeson supply the modern theoretical afterlife [10][11][12]. The four checks are simply those lessons made countable at one date.\n\nThe booth remains at Thingvellir add a physical temptation that texts alone do not create. UNESCO notes fragments of around fifty booths built from turf and stone for those who attended [2]. A visitor can stand inside a low outline and feel close to the first assembly. That feeling is real as an experience and unreliable as a date. Booths were rebuilt, reused, and reinterpreted across centuries of meetings. Their survival proves repeated gathering at the site, not the calendar year of the first gathering. The audit therefore treats landscape as evidence of persistence. It refuses to let a stone outline certify a summer that Ari himself never numbered [1][2].\n\nThe lawspeaker sequence gives the reckoning its spine and its limits at once. Ari names early lawspeakers and places them against wider events known to his readers [1]. Later readers convert those relative positions into a year near 930. Each conversion step carries a small uncertainty about reigns, deaths, and counted winters. Adding those uncertainties honestly produces a neighbourhood, not a point. That is why around is the mathematically truthful word here. It reports the width of the neighbourhood without pretending the width is zero. A plaque that removes the word has not improved the arithmetic. It has hidden the error bars that the arithmetic requires."
+    },
+    {
+      "title": "Approach",
+      "text": "The method begins by refusing the numeral as the unit of study. The sample in the invented composite contains 400 founding-date claims, divided into four designs of 100 claims each. The designs are an exact year only, circa only, circa with a source note, and a full source chain. These are teaching constructions, not a claim about how common each design is in real classrooms. Their purpose is to give the audit contrasting cases in which the four checks can separate. Every number that follows can be recomputed from the tables.\n\nThe first step is selection with explicit criteria. A claim enters the sample only when its wording, its stated year, its source note if any, and its description of the assembly can be transcribed. That rule excludes vague praise that Iceland is simply ancient or democratic. It also excludes a photograph of Thingvellir with no date claim behind it. Selection is therefore a historical act, not a clerical one. The criteria protect the denominator, because every percentage later depends on which claims were allowed to count.\n\nThe second step is transcription before interpretation. For each claim, the data record copies the date wording exactly where the design gives it. The record notes whether approximation is marked, whether Ari or another source is named, whether the writing gap is stated, and how the assembly's function is described. Only after transcription does the analysis ask whether a check passes. This order matters because a researcher who admires the commonwealth may unconsciously supply a circa that the plaque never contained. The protocol treats the wording as evidence, not as an illustration to be improved.\n\nThe third step applies the four checks with written criteria. Approximation passes when around, circa, about, or an equivalent marker qualifies the year. Named source passes when Ari, the Book of the Icelanders, or a clearly identified later reckoning is stated. Gap acknowledgement passes when the claim notes that the earliest account was written roughly two centuries later. Function separation passes when the assembly is described as a chieftains' general assembly, or when parliament is explicitly marked as an analogy. Each criterion is binary for counting, while the notes preserve doubt and dispute.\n\nSource review follows the same discipline. Claims about the earliest account come from Ari in Gronlie's translation [1]. Claims about the site, booths, and qualified heritage date come from UNESCO [2]. Claims about the commonwealth, national sequence, chieftains, and legal culture come from Byock, Karlsson, Sigurdsson, and Miller in order [3][4][5][6]. Claims about written law, time, and material pressure come from Gragas, Hastrup, and Durrenberger [7][8][9]. Claims about modern theoretical use come from Friedman, Solvason, and Geloso and Leeson [10][11][12]. The invented composite is labelled in every table and equation.\n\nComparison across designs supplies the next part of the method. The exact-year plaque tests whether brevity can substitute for evidence. The circa-only label tests whether one cautious word can substitute for a source. The circa-plus-source note tests whether naming Ari can substitute for explaining the gap. The full source chain tests the complete route from assembly to account to modern claim. The comparison does not rank nations or peoples. It ranks presentation designs by four stated checks. A design can be elegant on one check and weak on another, and the audit should say both things.\n\nThe fourth step compares three readings of the same disputes. The full audit uses all four checks with wording and records. The plaque-only reading uses the displayed year and asks whether the date seems settled. The heritage-only reading uses the UNESCO listing and asks whether the claim seems authorised. The invented composite contains 300 interpretation disputes in which a correct outcome is defined by the full record. This comparison does not prove that real teachers or curators err at these rates. It shows how much information each shortcut throws away.\n\nTwo limits are built into the procedure from the start. First, the audit cannot recover the true first summer of the Althing. That would require evidence that does not survive, and no counting exercise can manufacture it. Second, the audit cannot prove motive from a label alone. An exact year may reflect space, celebration, habit, or a genuine belief in precision. The method therefore produces dated questions for further research, not final verdicts on intentions. That restraint is a strength, because it keeps each claim tied to evidence that can be shown.\n\nA worked example shows the protocol in miniature. Suppose a label reads that the Althing was founded around 930, according to Ari writing two centuries later. Approximation passes, named source passes, and gap acknowledgement passes. If the same label then calls it the world's first elected parliament, function separation fails. The claim therefore scores three passes out of four, and the notes say exactly which one failed. That precision is what a photograph of the Law Rock cannot supply.\n\nThe analysis also records negative evidence in a separate column. A missing circa, a missing source name, and a missing gap note are entered as findings, not left as blank cells. Blank cells invite later readers to assume that the information was merely forgotten. A recorded absence forces the next researcher to ask whether the absence was real, editorial, or produced by the selection criteria. That distinction is central to historical method, because silence in a label can be a policy, an accident, or an artefact of space.\n\nCoding rules for doubt are stated before counting begins. If a claim gives a year range with no source, approximation passes and named source fails. If it names the sagas generally but not Ari or a reckoning, named source fails. If it says medieval sources report the founding, gap acknowledgement fails unless the distance is stated. If it says parliament of chieftains, function separation passes, because the qualifier does the work. These strict rules may undercount elegant short labels. That risk is acceptable for a teaching audit, because the alternative is to reward every warm intention with checks it never documented.\n\nReliability is handled by separation of roles in the composite. One pass transcribes the claim, a second pass codes the four checks, and a third pass recomputes totals from the design rows. Disagreements are recorded as notes rather than averaged away. That procedure mirrors good historical practice with real sources. Two readers may dispute whether about is a real qualifier, and that dispute is itself evidence about the wording. The audit does not need false unanimity. It needs a visible trail from transcription to code to total, so another reader can find the exact point of disagreement."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The invented composite shows why the four checks must not be merged. Across 400 founding-date claims, approximation passes in 261 cases, or 65.25 percent. Named source passes in 205 cases, or 51.25 percent. Gap acknowledgement passes in 151 cases, or 37.75 percent. Function separation passes in 187 cases, or 46.75 percent. All four checks pass together in just 119 cases, or 29.75 percent. The result demonstrates that adding circa is the easiest part of the chain to adopt. The harder parts are naming Ari, admitting the gap, and resisting the modern parliament upgrade.\n\nThe design breakdown explains where the losses occur. Exact-year plaques pass approximation in only 6 of 100 claims and named source in 12. Gap acknowledgement reaches 4 cases, and function separation reaches 18. All four checks pass in 2 cases. That pattern is the classic birthday plaque. It can be handsome, memorable, and useful for a festival, yet it leaves the source chain outside. A historian who counts only visitor recall will call it success. A historian who asks where Ari went will call it something else [1].\n\nThe circa-only design performs better on honesty and still fails where it matters. Approximation passes in 78 cases, because the cautious word at least signals a reckoning. Named source passes in only 22 cases, gap acknowledgement in 15, and function separation in 31. All four checks pass in 9 cases. One cautious word helps, but it does not tell a student who reckoned the year or when. UNESCO's own wording keeps around attached to a fuller site account [2]. The audit refuses to let the single word stand in for that account.\n\nCirca with a source note performs much better in the composite. Approximation passes in 84 cases, named source in 81, gap acknowledgement in 44, and function separation in 52. All four checks pass in 34 cases. Naming Ari, in other words, carries the chain halfway and then drops it. Readers learn whose book preserved the story, yet many still never hear that he wrote two centuries later. Byock's commonwealth and Karlsson's national sequence both need that distance kept visible [3][4]. Without it, a twelfth-century author quietly becomes a tenth-century witness.\n\nThe full source-chain design performs best, and still not perfectly. Approximation passes in 93 cases, named source in 90, gap acknowledgement in 88, and function separation in 86. All four checks pass in 74 cases. Even the best design therefore loses a quarter of its claims. Some labels run out of space before the function qualifier. Some editors keep Ari but cut the gap sentence. Some writers add elected from habit. That evidence supports a practical conclusion. A source chain is not a slogan, because each link must still be fed with words, space, and editorial discipline.\n\nComparison with the Icelandic sources sharpens the interpretation. Ari supplies the relative chronology from which 930 is reckoned [1]. UNESCO supplies the qualified public wording and the booth landscape [2]. Sigurdsson and Miller explain why chieftains and feud, not voters and parties, structured the assembly [5][6]. Gragas shows how much later the surviving law manuscripts are [7]. Together, those sources support the audit design. Each check corresponds to a real historical problem, not to a modern checklist pasted onto the past.\n\nThe gap between approximation and all four checks deserves separate emphasis. That gap is 142 claims, more than a full design row in the sample. Much of it is produced by circa-only and source-note designs that signal caution without completing it. A label can therefore look scholarly in its date while remaining silent about its witness. That memory matters when later generations argue about whether the commonwealth was democratic. An audit that names the failing check points to the exact sentence that needs evidence, instead of repeating a general celebration or a general accusation.\n\nNamed source interacts with gap acknowledgement in a way the totals alone hide. When Ari is named with his century, a reader can ask what he could know and how. When Ari is named without his century, the name becomes a seal rather than a source. Authority then replaces inquiry, which is the opposite of source criticism. That is why the audit refuses to score a name without a distance. Hastrup's account of memory and time explains the risk [8]. A name carried across centuries changes its meaning unless the carrying is shown.\n\nFunction separation interacts with celebration in the opposite direction. A millennium festival needs a clear story, and oldest parliament is clearer than chieftains' assembly reckoned from Ari. Clarity purchased by upgrading the institution is expensive clarity. It teaches visitors to expect elections where there were chieftaincies. It also hides the genuinely interesting fact that law and courts operated without a king [3][6]. The audit therefore protects wonder by keeping it accurate. A kingless assembly is remarkable enough without borrowed ballot boxes.\n\nMaterial history exposes another version of the problem. Durrenberger showed a commonwealth pressed by farms, trade, and competition, not floating above subsistence [9]. A founding label that mentions only democracy and a year strips out that pressure. The assembly then looks like an idea that descended complete in one summer. Solvason's evolutionary account gives the better picture of cooperation built through repeated dealings [11]. Around 930 can name a threshold in that process. It cannot honestly name the morning the process finished.\n\nModern theory shows why the stretching keeps happening. Friedman's private-law case needed a legible historical example, and legibility favours clean dates [10]. Geloso and Leeson showed how easily that example is then overclaimed in later debate [12]. The classroom plaque and the theory article are distant cousins. Both prefer a founding that can be cited in one line. The audit slows that citation down by four checks. Slowness here is not obstruction, because the four checks fit in two honest sentences.\n\nThe dispute comparison shows the cost of shortcuts. In 300 invented interpretation disputes, the full four-check audit reaches the correct outcome in 264 cases, or 88 percent. A plaque-only reading reaches it in 171 cases, or 57 percent. A heritage-only reading reaches it in 198 cases, or 66 percent. The audit gain over the plaque-only reading is 93 cases, or 31 percentage points. The gain over the heritage-only reading is 66 cases, or 22 percentage points. These numbers are teaching constructions, but the direction of the lesson is sound. Each shortcut discards a different kind of evidence, and the discards produce different errors.\n\nThe plaque-only error is mainly an error of surface. It treats an exact year as if approximation, source, gap, and function had also been settled. It cannot tell whether Ari was named or silently used. It cannot tell whether parliament meant chieftains or voters. The heritage-only error is mainly an error of level. UNESCO tells us the site is of outstanding value and the assembly met from around 930 [2]. Reading that listing as a verdict on every label turns a careful qualifier into a completed fact. The audit refuses both compressions.\n\nA sceptical reader may ask whether four checks are too many for one date. The answer is that the date already contains all four decisions, whether the historian separates them or not. Somebody chose the year, somebody chose the qualifier, somebody named or hid the source, and somebody described the institution. Refusing to separate those choices does not make the reading simpler. It only makes the hidden choices harder to challenge. Readers meet the chain in order, and method should follow the reader.\n\nOne more finding concerns the order of failure. In the composite, gap acknowledgement is the weakest check overall, at 37.75 percent. Approximation is the strongest, at 65.25 percent. Writers therefore find it easier to soften a number than to date their witness. That pattern fits the wider history traced by the sources. Anniversaries and heritage listings arrive with ceremony, while source criticism changes slowly [2][4]. A reform programme guided by the audit would start at the witness. It would add Ari's century before printing another exact year.\n\nThe audit also gives teachers a precise classroom exercise. Students can take one plaque text, one textbook paragraph, and one heritage page, then code the four checks by wording. They must transcribe before they judge, and they must record absences as findings. That exercise teaches source criticism through a date that may already be on their wall. It also teaches commonwealth history without reducing 930 to a fact to memorise. Ari becomes a question that can be asked of a label. Few civics lessons survive contact with a real anniversary as well as that one does.\n\nRegional comparison should be handled with the same care as the counts. Iceland had no standing royal army and no king in the commonwealth period, yet it sustained law, courts, and an annual general assembly [3][5]. That combination is rare enough to deserve exact language about its parts. When a label keeps circa, source, gap, and function together, a distant assembly becomes checkable rather than merely admirable. The audit can register that achievement without claiming that one summer completed a nation. It asks a narrower question, and the narrowness is what makes the answer checkable by the next researcher who reads the same label.\n\nThe composite also shows why editors, not only authors, belong inside the audit. A writer may submit a full source chain and watch it shrink in layout. The circa survives because it is short. Ari survives because a name looks authoritative. The gap sentence dies because it needs a clause. The function qualifier dies because oldest parliament fits a headline. By the final proof, three of four checks can vanish without any single person deciding to falsify history. Karlsson's long national sequence suffers the same compression in miniature [4]. The audit gives editors a defence, because each check is named before space is allocated.\n\nStudents meet the compressed version first, and that order shapes their questions. A child who memorises 930 as a birthday asks what happened on that day. A child who reads around 930, according to Ari two centuries later, asks how anyone knows. The second question is the beginning of historical method. It leads to lawspeakers, manuscripts, booths, and chieftains rather than to a ceremony. Byock and Sigurdsson both reward that second question with a richer commonwealth [3][5]. The audit's classroom value is therefore not extra caution for its own sake. It is a better first question, asked at the exact point where a numeral usually stops inquiry."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The Althing met at Thingvellir from around 930 to 1798, in the qualified wording of the heritage record [2]. Ari Thorgilsson preserved the earliest account roughly two centuries after the conventional founding summer [1]. Byock and Karlsson show the kingless commonwealth inside a longer Icelandic history [3][4]. Sigurdsson, Miller, and Gragas show chieftains, feud, and later written law behind the assembly [5][6][7]. Hastrup and Durrenberger add memory, time, and material pressure [8][9]. Friedman, Solvason, and Geloso and Leeson show the modern theoretical afterlife that keeps stretching the case [10][11][12].\n\nThe four-check audit answers those warnings with a practical method and a new framework for reading founding dates. Approximation, named source, gap acknowledgement, and function separation are separated for each date claim. In the invented composite, approximation reached 65.25 percent while all four checks together reached only 29.75 percent. That gap is the article's main result, even though the numbers are a teaching construction. It demonstrates how a society can honour an assembly while its date chain breaks at the witness or the institution. The same audit also protects honest celebration from being dismissed as mere myth.\n\nFor historians, the contribution is a way to date and divide a familiar founding scene. For teachers, it is a classroom exercise in source criticism that begins with a plaque. For students of citizenship, it is a checklist that names qualifier, source, gap, and function before oldest parliament is celebrated. A claim that passes all four checks has earned its founding date. A claim that fails one check has told us exactly where the next historical question should begin. That precision is the difference between praising a numeral and auditing a source chain.\n\nThe smallest text in the story, a date read in passing, can therefore carry a large lesson. The assembly was not produced by a year alone. It is known through a chain that runs from a summer meeting to Ari's book and onward to heritage and classroom wording. Reading that chain carefully is how a famous founding becomes a history that can be checked. Future research can apply the same audit to real labels and textbooks without copying the invented numbers. Each case would need transcription by wording, dated sources, and a function description kept apart from interpretation. The framework will have done its work if it makes later studies harder to fool and easier to compare.\n\nNone of this requires abandoning the year 930 in public life. It requires keeping the year in its honest grammatical company. Around 930, according to Ari writing two centuries later, at a chieftains' general assembly, is one sentence. That sentence fits a plaque, a textbook margin, and a lecture slide. It also fits the evidence from Ari, UNESCO, and the commonwealth scholarship [1][2][3]. Celebration can keep its gathering day. Scholarship can keep its qualifier. The audit shows that the two needs were never truly opposed. They were only separated by a missing clause."
+    }
+  ],
+  "slug": "iceland-althing-930-founding-date-source-chain-audit-history",
+  "tables": [
+    {
+      "caption": "Invented teaching composite of four-check source-chain audit results in 400 Althing founding-date claims, by presentation design.",
+      "rows": [
+        [
+          "Presentation design",
+          "Date claims",
+          "Approximation",
+          "Named source",
+          "Gap acknowledged",
+          "Function separated",
+          "All four pass"
+        ],
+        [
+          "Exact year only",
+          "100",
+          "6 (6 percent)",
+          "12 (12 percent)",
+          "4 (4 percent)",
+          "18 (18 percent)",
+          "2 (2 percent)"
+        ],
+        [
+          "Circa only",
+          "100",
+          "78 (78 percent)",
+          "22 (22 percent)",
+          "15 (15 percent)",
+          "31 (31 percent)",
+          "9 (9 percent)"
+        ],
+        [
+          "Circa with source note",
+          "100",
+          "84 (84 percent)",
+          "81 (81 percent)",
+          "44 (44 percent)",
+          "52 (52 percent)",
+          "34 (34 percent)"
+        ],
+        [
+          "Full source chain",
+          "100",
+          "93 (93 percent)",
+          "90 (90 percent)",
+          "88 (88 percent)",
+          "86 (86 percent)",
+          "74 (74 percent)"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; counts illustrate audit logic and are not evidence about real plaques, textbooks, museums, teachers, or curators."
+    },
+    {
+      "caption": "Invented teaching composite of each source-chain audit check across 400 founding-date claims.",
+      "rows": [
+        [
+          "Check",
+          "Pass",
+          "Share"
+        ],
+        [
+          "Approximation",
+          "261",
+          "65.25 percent"
+        ],
+        [
+          "Named source",
+          "205",
+          "51.25 percent"
+        ],
+        [
+          "Gap acknowledgement",
+          "151",
+          "37.75 percent"
+        ],
+        [
+          "Function separation",
+          "187",
+          "46.75 percent"
+        ],
+        [
+          "All four checks",
+          "119",
+          "29.75 percent"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; counts illustrate audit logic and are not evidence about real plaques, textbooks, museums, teachers, or curators."
+    },
+    {
+      "caption": "Invented teaching composite comparing three readings of the correct outcome in 300 interpretation disputes.",
+      "rows": [
+        [
+          "Reading",
+          "Correct outcome",
+          "Share"
+        ],
+        [
+          "Full four-check audit",
+          "264",
+          "88 percent"
+        ],
+        [
+          "Plaque only",
+          "171",
+          "57 percent"
+        ],
+        [
+          "Heritage only",
+          "198",
+          "66 percent"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; counts illustrate audit logic and are not evidence about real plaques, textbooks, museums, teachers, or curators."
+    }
+  ],
+  "title": "Around 930, According to Ari: Auditing the Source Chain Behind Iceland's Althing Founding Date"
+}
