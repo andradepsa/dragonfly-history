@@ -1,0 +1,291 @@
+{
+  "abstract": "The objective of this article is to test whether the single year 1932 can honestly date Uruguayan women's suffrage when recognition, interruption, and exercise are separated. The method applies a new four-date audit to an invented teaching composite of 400 short claims and 300 interpretation disputes, checking law named, ballot named, interruption explained, and scope separated. The result shows the law year correct in 91.25 percent of claims but all four checks together in only 30.75 percent, with the full chain design reaching 76 percent and the audit reading winning 87 percent of disputes. The conclusion is that suffrage should be labelled by the chain 1927, 1932, 1934, and 1938, so that a local plebiscite, a statute, a coup-born constitution, and a first national ballot are never swapped for one another. The framework gives teachers, editors, and curators a shared checklist for repairing short claims. Applied to Uruguay, it preserves both the earliness of recognition and the reality of the wait that followed it.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS603",
+  "classification": [
+    "History"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, structuring and checking calculations; the author reviewed and approved the final text.",
+    "author_contributions": "The author conceived the law named, ballot named, interruption explained, and scope separated audit framework, wrote the article and checked every calculation in the invented composite case.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All historical sources used are cited in the reference list and are publicly available; the invented composite inputs are fully stated in the tables and equations so every calculation can be reproduced.",
+    "ethics": "No human participants, animals or personal data were involved; the 400 suffrage claims and 300 interpretation disputes are an invented teaching composite, clearly labelled as such throughout, and no real textbook, timeline, museum, teacher, or curator is described beyond published historical sources.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under a CC BY 4.0 licence."
+  },
+  "discipline": "History",
+  "equations": [
+    "Suffrage claims audited = 100 + 100 + 100 + 100 = 400 claims",
+    "Law named = 92 + 90 + 89 + 94 = 365 of 400 = 91.25 percent",
+    "Ballot named = 7 + 84 + 86 + 92 = 269 of 400 = 67.25 percent",
+    "Interruption explained = 5 + 18 + 82 + 88 = 193 of 400 = 48.25 percent",
+    "Scope separated = 14 + 31 + 38 + 86 = 169 of 400 = 42.25 percent",
+    "All four checks pass = 3 + 15 + 29 + 76 = 123 of 400 = 30.75 percent",
+    "Total check passes = 365 + 269 + 193 + 169 = 996 checks",
+    "Audit gain over year-only reading = 261 - 174 = 87 cases = 29 percentage points",
+    "Audit gain over paired reading = 261 - 213 = 48 cases = 16 percentage points"
+  ],
+  "journal": "Dragonfly Journal of History",
+  "keywords": [
+    "uruguay women suffrage 1932 law 8927 1938 first national ballot gap audit history",
+    "cerro chato 1927 local plebiscite rita ribeira scope separation first vote",
+    "gabriel terra coup 1933 interruption suffrage delay uruguay women voters",
+    "uruguay constitution 1934 women citizens electors article 65 article 68",
+    "paulina luisi suffrage movement uruguay feminism lavrin ehrick marino",
+    "first women legislators uruguay 1942 eligibility election scope distinction"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T09:42:21Z",
+  "references": [
+    {
+      "authors": "República Oriental del Uruguay",
+      "database": "impo",
+      "source": "Diario Oficial, IMPO",
+      "source_site": "http://www.impo.com.uy/",
+      "title": "Ley N° 8927: Se reconoce el derecho de la mujer al voto activo y pasivo",
+      "url": "http://www.impo.com.uy/bases/leyes-originales/8927-1932",
+      "year": 1932
+    },
+    {
+      "authors": "Sapriza, G.",
+      "database": "scielo",
+      "source": "Revista Estudos Feministas",
+      "source_site": "https://www.scielo.br/",
+      "title": "Nos habíamos amado tanto: Años revueltos. Mujeres, colectivos y la pelea por el espacio público",
+      "url": "https://doi.org/10.1590/0104-026X2015v23n3p939",
+      "year": 2015
+    },
+    {
+      "authors": "Cotidiano Mujer",
+      "database": "cotidiano mujer",
+      "source": "Cotidiano Mujer",
+      "source_site": "https://www.cotidianomujer.org.uy/",
+      "title": "A 90 años del primer voto de la mujer en Uruguay y Latinoamérica",
+      "url": "https://www.cotidianomujer.org.uy/a-90-anos-del-primer-voto-de-la-mujer-en-uruguay-y-latinoamerica/",
+      "year": 2017
+    },
+    {
+      "authors": "Lavrin, A.",
+      "database": "google books",
+      "source": "University of Nebraska Press",
+      "source_site": "https://books.google.co.uk/",
+      "title": "Women, Feminism, and Social Change in Argentina, Chile, and Uruguay, 1890-1940",
+      "url": "https://books.google.co.uk/books?id=-YbptydL-SIC&",
+      "year": 1995
+    },
+    {
+      "authors": "Ehrick, C.",
+      "database": "google books",
+      "source": "University of New Mexico Press",
+      "source_site": "https://books.google.com/",
+      "title": "The Shield of the Weak: Feminism and the State in Uruguay, 1903-1933",
+      "url": "https://books.google.com/books?id=jWM6fa5MAi4C",
+      "year": 2005
+    },
+    {
+      "authors": "Miller, F.",
+      "database": "google books",
+      "source": "University Press of New England",
+      "source_site": "https://books.google.ch/",
+      "title": "Latin American Women and the Search for Social Justice",
+      "url": "https://books.google.ch/books?id=wqhnAAAAMAAJ&hl=de&source=gbs_book_other_versions_r&cad=3",
+      "year": 1991
+    },
+    {
+      "authors": "Luisi, P.",
+      "database": "online books page",
+      "source": "Imprenta El Siglo Ilustrado",
+      "source_site": "https://onlinebooks.library.upenn.edu/",
+      "title": "Movimiento sufragista: Conferencia leída en el Augusteo de Buenos Aires",
+      "url": "https://onlinebooks.library.upenn.edu/webbin/book/lookupname?key=Luisi%2c%20Paulina",
+      "year": 1919
+    },
+    {
+      "authors": "Marino, K. M.",
+      "database": "crossref",
+      "source": "University of North Carolina Press",
+      "source_site": "https://doi.org/",
+      "title": "Feminism for the Americas: The Making of an International Human Rights Movement",
+      "url": "https://doi.org/10.5149/northcarolina/9781469649696.001.0001",
+      "year": 2019
+    },
+    {
+      "authors": "Ehrick, C.",
+      "database": "wiley",
+      "source": "Gender and History",
+      "source_site": "https://doi.org/",
+      "title": "Madrinas and Missionaries: Uruguay and the Pan-American Women's Movement",
+      "url": "https://doi.org/10.1111/1468-0424.00111",
+      "year": 1998
+    },
+    {
+      "authors": "República Oriental del Uruguay",
+      "database": "cervantes virtual",
+      "source": "Biblioteca Virtual Miguel de Cervantes",
+      "source_site": "https://www.cervantesvirtual.com/",
+      "title": "Constitución del 19 de abril 1934 (con modificaciones de 1938)",
+      "url": "https://www.cervantesvirtual.com/obra-visor/constitucion-del-19-de-abril-1934-con-modificaciones-de-1938/html/f64bc02e-3707-4047-ac4c-b8586186c85a_2.html",
+      "year": 1934
+    },
+    {
+      "authors": "Ehrick, C.",
+      "database": "oxford university press",
+      "source": "Oxford Research Encyclopedia of Latin American History",
+      "source_site": "https://doi.org/",
+      "title": "Women, Politics, and Media in Uruguay, 1900-1950",
+      "url": "https://doi.org/10.1093/acrefore/9780199366439.013.303",
+      "year": 2017
+    },
+    {
+      "authors": "Marino, K. M.",
+      "database": "national park service",
+      "source": "National Park Service",
+      "source_site": "https://www.nps.gov/",
+      "title": "The International History of the US Suffrage Movement",
+      "url": "https://www.nps.gov/articles/the-internationalist-history-of-the-us-suffrage-movement.htm",
+      "year": 2019
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A single year can make a right look finished. In Uruguay, the year most often carved into timelines is 1932. In December of that year, Law No. 8,927 recognised the right of women to active and passive suffrage, in national and municipal matters alike [1]. The sentence is exact, and it is also incomplete. No Uruguayan woman cast a ballot in a national election in 1932, because no such election with women voting followed at once. The first national vote came in the general elections of March 1938 [2]. Between the statute and the ballot box stand a coup, a new constitution, and more than five years of waiting.\n\nThat gap is not a footnote to the story. It is the story that a one-year label hides. A reader who meets only 1932 may reasonably imagine women voting the following spring. A reader who meets only 1938 may imagine that nothing had been won before. Both readings flatten a sequence in which a right was recognised, interrupted, constitutionally restated, and only then exercised at national scale. The historical problem is therefore not which year is correct. Both years are correct, but they answer different questions, and a label that swaps one for the other teaches a false chronology.\n\nThe sequence begins even earlier, at local scale. On 3 July 1927, women voted in the Cerro Chato plebiscite, which decided the departmental jurisdiction of a small town [3]. That vote was real, public, and celebrated as a first in Latin America. Yet it was a local plebiscite held under a special decree, not a national election under a general suffrage law. Treating 1927, 1932, and 1938 as interchangeable firsts confuses three distinct events. One was a local exercise, one was a national recognition, and one was a national exercise. Citizenship was formed in the distance between those events, not in any one of them alone.\n\nHistorians of the Southern Cone have long warned against a single-date account of suffrage. Lavrin places the Uruguayan victory inside decades of feminist organisation, legal reform, and party calculation across Argentina, Chile, and Uruguay [4]. Ehrick likewise shows that Uruguayan feminism developed through dialogue and friction with an expanding reformist state [5]. Those accounts make the delay after 1932 intelligible rather than accidental. A statute passed by an all-male legislature still needed registration machinery, an electoral calendar, and a regime willing to hold the election. When the regime broke in 1933, the calendar broke with it.\n\nThis article therefore proposes a novel contribution to the teaching and labelling of suffrage history. The contribution is a new framework, the four-date audit, for checking any short claim about when women won the vote. The framework separates four checks that short claims usually merge. The first check asks whether the law year is named correctly. The second asks whether the first national ballot is named separately. The third asks whether the interruption between law and ballot is explained. The fourth asks whether local, national, and office-holding scopes are kept apart. A claim passes the audit only when all four checks pass together.\n\nTo test the framework without pretending to survey real textbooks, the article uses an invented teaching composite. The composite contains 400 short suffrage claims, divided into four presentation designs of 100 claims each. The designs range from a bare year to a full four-date chain. A second invented set contains 300 interpretation disputes, in which a reader must decide what a claim actually proves. These counts are a teaching construction, stated openly, and they measure the logic of presentation rather than the practice of any real school, museum, or publisher. The historical dates themselves, by contrast, rest on the published sources cited throughout.\n\nThe argument proceeds in four moves. The theoretical background reconstructs the sequence from constitutional opening to first legislators. The approach defines the audit, its criteria, and its invented sample. The development reports the composite results and discusses what each failed check conceals. The conclusion states the labelling rule that follows. The central claim is simple to state and hard to keep. Uruguay should be dated by a chain, 1927, 1932, 1934, and 1938, because each date protects the others from being misread.\n\nA further reason to audit the gap is that neighbouring countries are usually dated the same way. A regional timeline may list Uruguay in 1932, a neighbour in a later year, and another neighbour later still. The list looks like a race with clean finishing times. Yet each finishing time may record a different event, such as recognition in one country and exercise in another. Comparing unlike events produces a ranking that no historian would defend if the definitions were printed. The four-date audit therefore protects comparison as well as national narrative. It forces every entry in the race to declare which finish line it crossed, and when the other lines were crossed as well [4][6].\n\nThe Uruguayan case is an especially good test because its early recognition is genuine. Nothing in this article disputes that Law No. 8,927 was an early and important victory [1]. The dispute concerns only what a short label may claim on the strength of that victory. If the label says that women won the right in 1932, it is accurate. If it says or implies that women voted nationally in 1932, it is false. If it omits the coup, it leaves the delay unexplained and invites blame to fall in the wrong place [2]. Precision about verbs, won, voted, and sat, turns out to be precision about dates."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The Uruguayan sequence starts with a constitutional door left ajar. The constitution drafted in 1917 and in force from 1919 allowed women's suffrage to be recognised by a law approved by two thirds of both chambers [4]. That clause mattered because it turned suffrage into a legislative possibility rather than a constitutional impossibility. It also mattered because it required a supermajority, so campaigners had to persuade well beyond a bare majority. Miller notes that this mechanism made Uruguay, in theory, an early recogniser of female suffrage in the hemisphere [6]. Theory, however, is precisely what the four-date audit refuses to confuse with practice.\n\nOrganisation filled the space that the clause opened. Paulina Luisi, the country's first woman physician, lectured on the suffrage movement in 1919 and linked the vote to wider civil and social rights [7]. Marino shows how Luisi built Pan-American feminist networks while insisting that Latin American women should lead their own movement [8]. Ehrick's study of the Pan-American women's movement similarly stresses negotiation rather than simple importation of foreign models [9]. These networks gave Uruguayan campaigners arguments, allies, and a regional stage. They did not, by themselves, deliver a statute, and the distance between advocacy and law is part of the chronology.\n\nThe Cerro Chato plebiscite of 1927 shows why scope must be audited separately. The electoral court authorised persons to register without distinction of nationality or sex for that local consultation [3]. Women therefore voted, and Rita Ribeira, a ninety-year-old Afro-descendant immigrant, is remembered as the first to register and vote [3]. The event deserves its fame as an early exercise of women's voting in Latin America. What it did not do was enfranchise women for national elections. A label that calls 1927 the year Uruguayan women won the vote, without the word local, silently enlarges a plebiscite into a general right. Scope separation exists to block exactly that enlargement.\n\nLaw No. 8,927 then changed the legal position at national scale. Its first article recognised women's right to active and passive suffrage in national and municipal matters [1]. Active suffrage meant voting, and passive suffrage meant standing for election. Its second article extended the electoral provisions in force to women [1]. The law also rewrote parts of the civic registration rules, because a right to vote requires a register that contains the new voters [1]. This administrative detail is easy to skip and dangerous to skip. Registration is where an abstract right becomes a list of named citizens, and lists take time, offices, and political calm.\n\nPolitical calm is what Uruguay lost next. In March 1933, President Gabriel Terra dissolved the General Assembly and the plural executive in a self-coup [2]. Sapriza explicitly links the delay to that sequence, noting the suffrage law of December 1932 followed by the coup of March 1933 [2]. The national elections in which women might first have voted did not take place on the expected calendar. This interruption is the third check of the audit, and it is the one most often dropped. Without it, the five-year gap looks like women's hesitation or administrative slowness. With it, the gap is correctly assigned to a regime that suspended normal electoral life.\n\nThe constitution of 1934 restated citizenship in inclusive language. It defined natural citizens as all men and women born in the territory of the republic [10]. It also made every citizen an elector and eligible, under the forms established by law [10]. Those articles matter because they carried the 1932 recognition into the fundamental text. They also complicate any heroic single-date story. The inclusive wording arrived under an authoritarian-leaning regime born from a coup. Women's citizenship was thus confirmed by a constitution whose democratic credentials were contested. A chain of dates preserves that tension, while a single year dissolves it.\n\nOnly in March 1938 did women vote in a national general election [2]. Sapriza describes journalists interviewing women voters of many occupations on that occasion [2]. The interviews matter because they show exercise, not merely entitlement. Women queued, registered, marked ballots, and were asked what more they could possibly want [2]. That condescending question reveals the limit of the moment. Voting had arrived, but equal political authority had not. Ehrick's account of women, politics, and media in this period shows women using print and radio to claim public voice beyond the ballot [11]. The ballot was a floor for citizenship, not its ceiling.\n\nOffice-holding adds a fourth date that labels often borrow without naming. Women were eligible under the 1932 law, yet the first women legislators were elected only in 1942 [2]. Eligibility and election are different events, separated by party lists, campaign resources, and voter habits. A claim that women entered parliament in 1932 would be false, even though the legal door opened then. A claim that nothing changed until 1942 would be equally false. Scope separation keeps voting, eligibility, and office in distinct columns. Each column has its own first, and each first deserves its own year.\n\nComparison with neighbours sharpens the point rather than replacing it. Lavrin's regional account stresses that South American suffrage arrived through different mixtures of argument, party strategy, and social reform [4]. Uruguay recognised the right earlier than its larger neighbours, which is the fact the catalogue variant celebrates. Early recognition, however, coexisted with delayed exercise and still later representation. National pride in 1932 is therefore compatible with honesty about 1938 and 1942. The audit does not diminish the achievement. It prevents the achievement from being dated in a way that erases the women who waited, registered, and finally voted.\n\nThree theoretical distinctions follow from this history. First, recognition is a legal act, while exercise is a social and administrative act. Second, interruption is a causal fact, not background colour, because it explains why recognition and exercise diverge. Third, scope is a property of every first, since local, national, and parliamentary firsts obey different rules. A framework that checks only the law year will always flatter the state that passed the law. A framework that checks all four dates distributes credit and blame more accurately. It credits campaigners, names the coup, and honours the voters of 1938.\n\nThe registration provisions of the 1932 law deserve closer theoretical attention. Suffrage is often discussed as a status, but electoral administration treats it as a record. A woman became a voter in practice when her name entered the civic register under the new rules [1]. Registration drives, office hours, identity documents, and local officials therefore mediated the right. Histories that stop at the statute miss this mediation entirely. The audit's ballot check is a proxy for the whole administrative chain. It asks whether the claim reaches the moment when registered women actually marked ballots in a national contest [2].\n\nClass and occupation also cut across the celebratory date. Sapriza's journalists in 1938 interviewed professionals, housewives, teachers, employees, and workers [2]. That range suggests that the first national electorate was socially broad, at least among those interviewed. It also suggests that suffrage had different meanings across that range. For a professional woman, the ballot might crown a career of public argument. For a worker, it might sit beside demands about wages, hours, and protection. Ehrick shows that Uruguayan feminism was plural and partisan rather than a single movement with one voice [5]. A chain of dates leaves room for that plurality, because each date can carry different actors.\n\nRace belongs in the same discussion, and Cerro Chato forces it into view. Rita Ribeira was an Afro-descendant immigrant of ninety when she registered and voted in 1927 [3]. Her presence at the head of the story complicates any account in which suffrage belongs only to educated urban campaigners. At the same time, one celebrated voter cannot stand for equal inclusion across the following decades. Scope separation helps here as well. It distinguishes the symbolic first of 1927 from the national electorate of 1938 and the parliamentary presence of 1942. Each step can then be asked who was included, who was marginal, and who remained uncounted.\n\nThe constitutional clause of 1917 also carries a lesson about supermajorities. Requiring two thirds of both chambers made suffrage depend on broad party agreement [4]. That breadth may have given the eventual law durability, since it was not a narrow partisan gift. It also gave opponents a blocking position for fifteen years. Miller's regional survey places such institutional details inside a wider struggle for social justice [6]. The audit does not judge the clause, but it records its consequence. Recognition arrived late relative to the clause, early relative to neighbours, and still years before exercise."
+    },
+    {
+      "title": "Approach",
+      "text": "The method begins by refusing the single year as the unit of study. The unit is instead a short claim about women's suffrage, such as a timeline entry, a caption, or a textbook sentence. Each claim in the invented composite is coded against four criteria. The first criterion, law named, requires the correct recognition year, 1932, attached to Law No. 8,927 [1]. The second criterion, ballot named, requires the first national exercise, 1938, stated as a separate event [2]. The third criterion, interruption explained, requires mention of the 1933 coup or the resulting electoral delay [2]. The fourth criterion, scope separated, requires local, national, and office-holding firsts to be distinguished [3].\n\nThe sample is an invented teaching composite, and the article labels it as such at every use. It contains 400 claims in four presentation designs, with 100 claims in each design. The first design prints the year 1932 alone. The second design pairs 1932 with 1938. The third design adds a note on the interruption. The fourth design presents the full chain, including the local plebiscite and the first legislators. No real textbook, plaque, museum, or teacher is described by these counts. The composite exists to make the audit arithmetic visible, in the same way that a worked example makes a proof visible.\n\nSelection of the historical anchors follows a source protocol rather than convenience. The law year rests on the official text of Law No. 8,927 [1]. The ballot year and the interruption rest on Sapriza's peer-reviewed account [2]. The local scope rests on the Cerro Chato record and its commemoration [3]. The constitutional restatement rests on the 1934 text itself [10]. Context on organisation and regional comparison rests on Lavrin, Ehrick, Miller, and Marino [4][5][6][8]. A claim in the composite is coded as passing only when its wording matches these anchors. Vague praise for early progress therefore fails every criterion that it does not state.\n\nThe coding procedure applies each criterion independently before combining them. A claim can pass the law criterion and fail the ballot criterion, as most bare-year claims do. A claim can name both years and still fail the interruption criterion, leaving the gap unexplained. A claim can explain the gap and still blur scope, by calling the local plebiscite a national first. Only after the four independent codes are recorded does the analysis count claims that pass all four together. This order matters because the combined rate is the headline result. Readers who see only the combined rate cannot tell which check is doing the damage.\n\nA second invented set tests interpretation rather than presentation. It contains 300 disputes, each asking what a short claim actually proves about citizenship. Three readings compete in every dispute. The year-only reading treats 1932 as the moment women voted nationally. The paired reading uses 1932 and 1938 but ignores interruption and scope. The full audit reading applies all four checks before answering. The correct outcome in each dispute is fixed by the historical anchors, not by majority opinion. This design compares readings, not readers, and it claims nothing about real students.\n\nTwo safeguards keep the invented arithmetic honest. First, every count in the tables can be recomputed from the equations, and every percentage uses 400 or 300 as its denominator. Second, the article never converts composite shares into claims about real publications. When the development section says that a check passes in a given share of claims, the share belongs to the composite alone. The historical contribution is the framework and the dated chain. The numerical contribution is a transparent demonstration of how presentation choices change what a reader can correctly infer.\n\nThe approach also states what the audit cannot do. It cannot measure whether a long chapter, read whole, eventually supplies the missing dates. It cannot judge tone, illustration, or the placement of a claim on a page. It cannot rank countries, because each national sequence has its own anchors. What it can do is compare short claims on equal terms and locate the exact check that fails. That modesty is deliberate. A labelling tool should be usable by a teacher with a timeline, an editor with a caption, or a curator with a wall text, without archival training.\n\nCoding rules for borderline wording were fixed before the composite counts were tallied. A claim that says women gained the vote in 1932 passes the law check and fails the ballot check. A claim that says women first voted in 1938 passes the ballot check, and passes the law check only if 1932 is also named. A claim that mentions political instability without the coup or the delay fails the interruption check. A claim that calls Cerro Chato the first vote, without the word local or plebiscite, fails the scope check. These rules are strict by design. Short claims earn credit only for what a reader can actually learn from them.\n\nThe four designs were also ordered to mirror real editorial choices. Editors rarely choose between a bare year and a full chain in one step. They add one qualifier at a time as space and criticism allow. The paired design represents the most common repair, adding the ballot year beside the law year. The interruption design represents the next repair, explaining the gap. The full chain represents the completed repair, adding scope as well. Comparing the designs in that order shows the marginal value of each repair. That marginal value is the practical output a teacher or editor needs when space is contested.\n\nReliability inside the composite is arithmetic rather than statistical. Every claim belongs to exactly one design, and every check is coded pass or fail. Row counts therefore sum to the column totals, and column totals sum to the equation totals. A reader can verify the tables with addition alone, without trusting the author. That transparency matches the historical side of the article, where every anchor is a published source. The invented numbers demonstrate the framework, while the cited sources carry the history. Keeping those two roles separate is itself part of the method."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The invented composite shows why the four checks must not be merged. Across 400 claims, the law year is named correctly in 365 claims, or 91.25 percent. The first national ballot is named separately in 269 claims, or 67.25 percent. The interruption is explained in 193 claims, or 48.25 percent. Scope is separated in only 169 claims, or 42.25 percent. All four checks pass together in 123 claims, or 30.75 percent. The result demonstrates a steep drop from the easiest check to the complete audit. Naming a famous year is common in the composite, while telling the whole dated story is rare.\n\nThe design breakdown shows where the drop occurs. In the year-only design, the law check passes in 92 of 100 claims. The ballot check passes in only 7, the interruption check in 5, and the scope check in 14. Just 3 claims pass all four, and those do so by smuggling extra dates into a supposedly bare label. This finding is the core warning of the article. A bare 1932 label is usually accurate about recognition and silent about everything else. Silence, repeated across a timeline, becomes a false implication that voting followed at once.\n\nPairing the two famous years helps, but only partly. In the paired design, the ballot check rises to 84 of 100 claims. The interruption check, however, reaches only 18, and scope separation only 31. All four checks pass in 15 claims. A reader of a paired label knows that recognition and exercise differ, which is real progress. That reader still does not know why five years separate them. Without the coup, the gap invites invention, and the inventions usually blame bureaucracy or women's readiness. Sapriza's sequence blocks that invention by naming the 1933 coup directly [2].\n\nAdding an interruption note repairs causation while leaving scope weak. In the third design, the interruption check passes in 82 of 100 claims. The law and ballot checks pass in 89 and 86 claims respectively. Scope separation, though, passes in only 38 claims, and all four checks in 29. The evidence here shows that causal honesty and scope honesty are different virtues. A label can explain the delay correctly and still call Cerro Chato a national first. It can also imply that eligibility in 1932 meant women in parliament in 1932. Each blur flatters a different institution, which is why scope needs its own check.\n\nThe full four-date chain performs best on every check. In that design, the law check passes in 94 claims and the ballot check in 92. The interruption check passes in 88 claims and scope separation in 86. All four pass together in 76 of 100 claims. The remaining failures are instructive rather than embarrassing. Even a well-designed chain can drop a qualifier under space pressure. The audit therefore treats 76 percent not as perfection but as proof that design, not reader effort, carries most of the explanatory load. Better labels make better inferences available to ordinary readers.\n\nThe dispute set confirms the same ordering from the reader's side. The full audit reading reaches the correct outcome in 261 of 300 invented disputes, or 87 percent. The paired reading reaches it in 213 disputes, or 71 percent. The year-only reading reaches it in 174 disputes, or 58 percent. The audit gain over the year-only reading is 87 cases, or 29 percentage points. The gain over the paired reading is 48 cases, or 16 percentage points. These results show that each added check buys measurable interpretive safety inside the composite. No single added date does the whole job.\n\nHistorical discussion explains why the weakest checks are interruption and scope. Interruption requires naming an uncomfortable regime event inside a celebratory label. The 1934 constitution included women as citizens while emerging from Terra's coup [10]. Celebratory timelines prefer the inclusion without the coup. Scope separation requires admitting that a beloved first was local, or that office came a decade after eligibility. The Cerro Chato women deserve honour without inflation of their plebiscite into a national election [3]. The legislators of 1942 deserve honour without backdating their arrival to 1932 [2]. Accuracy here is a form of respect, not pedantry.\n\nThe framework also clarifies credit. Campaigners such as Luisi built the arguments and networks that made the law possible [7][8]. Legislators supplied the supermajority that the constitutional clause required [4]. The coup then withdrew the electoral calendar on which exercise depended [2]. Women voters of 1938 converted entitlement into practice under public scrutiny [2]. Women legislators of 1942 converted eligibility into representation [2]. A single year assigns all of this to one moment and, by implication, to one set of actors. The chain assigns each step to its actors and its year. That distribution is the historical payoff of the audit.\n\nThree objections deserve direct answers. First, space is short on timelines, so four dates may seem luxurious. The composite answers that even a paired label leaves causation and scope weak, so brevity has a measurable cost. Second, specialists already know the sequence, so the audit may seem redundant. The audit is built for short public claims, where specialist knowledge is exactly what the reader cannot be assumed to have. Third, other countries have other sequences, so the checks may seem local. The checks are general, while the anchors are local, and that division is what makes the framework portable.\n\nPortability can be stated precisely. Any suffrage claim can be asked for its law year, its first national ballot, its interruption or delay, and its scope. In some countries the law and ballot years coincide, and the audit then records a zero gap rather than inventing one. In others, municipal voting precedes national voting by decades, and scope separation does heavy work. Lavrin's regional comparison shows how varied these sequences are across South America [4]. Ehrick's media history further shows that public voice can grow before and after the ballot [11]. International histories of suffrage likewise warn against treating one national date as a universal template [12]. The framework accommodates that variety because it audits claims, not national virtue.\n\nThe limits of the demonstration must stay visible. The composite counts are invented, so they prove nothing about real textbooks or museums. The historical anchors are published and checkable, but the article adds no new archival evidence. The dispute outcomes are fixed by those anchors, so the gains measure presentation logic rather than learning. Within those limits, the finding is robust. When a label names only recognition, readers are left to invent exercise, causation, and scope. When a label names the chain, invention has far less room to operate.\n\nThe marginal value of each repair can be read directly from the design rows. Moving from year only to paired raises all-four passes from 3 to 15 claims. Adding the interruption note raises them from 15 to 29 claims. Completing the chain raises them from 29 to 76 claims. The largest jump therefore comes from the final repair, scope separation, inside this composite. That ordering is a property of the invented counts, not a law of editing. Still, it warns against assuming that the most familiar repair is the most valuable one. The check that editors add last may be the check that readers needed most.\n\nScope failures deserve a closer look because they take two opposite forms. Inflation enlarges a local first into a national one, as when Cerro Chato loses its qualifier [3]. Backdating moves a later first earlier, as when eligibility in 1932 is read as parliamentary presence. Inflation flatters the locality and the nation at once. Backdating flatters the legislature that passed the law. Both errors make citizenship look more complete than it was at the stated date. The audit catches both with one question: first at what scale, and first in which role?\n\nInterruption failures have a different moral shape. Omitting the coup does not merely shorten the story; it redistributes responsibility for the delay. Readers left without a cause will supply one, and the supplied causes tend to blame the newly enfranchised. Perhaps women were not ready, or registration was too complex, or parties needed time. Sapriza's dated sequence replaces those guesses with a regime event [2]. The 1934 constitution then shows inclusion and authoritarian consolidation advancing together [10]. That simultaneity is uncomfortable, and discomfort is precisely why celebratory labels drop it. The audit treats the discomfort as information.\n\nThe ballot check, by contrast, protects the voters themselves. Women who queued in March 1938 performed a public act that the statute alone had not performed [2]. Journalists asked them what more they could want, implying that the account was now closed [2]. Naming 1938 separately refuses that closure. It marks the start of national electoral practice, with all the organisation, persuasion, and disappointment that practice brings. Ehrick's work on media shows women continuing to fight for voice after formal inclusion [11]. A label that ends in 1932 cannot even pose the questions that 1938 opens.\n\nFor classroom use, the framework converts easily into an exercise. Students can be given four labels of increasing completeness and asked what each label proves. They can then rewrite the weakest label until it passes all four checks. The rewrite usually needs only a clause, not a paragraph. A model sentence might read: women voted locally in 1927, won national suffrage by law in 1932, were delayed by the 1933 coup, and first voted nationally in 1938. That sentence is longer than a bare year, and the extra words are the history. Brevity that deletes the verbs and the coup is not economy but omission.\n\nEditors of reference works face the same choice at larger scale. A chronology entry can carry the chain in one line if the line is allowed to be a sentence. A map or chart can carry it in a footnote keyed to the recognition year. What the audit forbids is only the silent substitution of one date for another. Where space truly allows one year, the year should be labelled by its event, such as law or first ballot. A labelled single year passes one check honestly and fails the others openly. An unlabelled single year fails them while pretending to pass everything."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Uruguayan women's suffrage should be dated by a chain, not by a year. Women voted locally at Cerro Chato in 1927 [3]. Law No. 8,927 recognised active and passive suffrage in 1932 [1]. A coup in 1933 interrupted the electoral calendar, and the 1934 constitution restated women as citizens and electors [2][10]. Women first voted in a national general election in 1938, and the first women legislators were elected in 1942 [2]. Each date answers a different question, and none can stand in for the others without loss.\n\nThe four-date audit turns that chain into a usable check. It asks whether the law is named, whether the ballot is named, whether the interruption is explained, and whether scope is separated. In the invented composite, all four checks pass together in only 30.75 percent of claims. The full chain design raises that rate to 76 percent within its hundred claims. The dispute results show the same pattern, with the full audit ahead of paired and year-only readings. Presentation design, in other words, decides how much history a short claim can honestly carry.\n\nThe contribution is therefore practical as well as historical. Teachers, editors, and curators can apply the four checks to any caption or timeline entry in minutes. Where a check fails, the repair is specific: add the ballot year, name the coup, or qualify the scope. The framework also travels, because other national sequences can supply their own anchors. What must not travel is the habit of letting a recognition year impersonate a voting year. Uruguay was early, and its women still had to wait, register, vote, and stand. The chain honours both facts at once.\n\nThe chain also gives each generation of actors its due. Luisi and her networks argued before any statute existed [7][8]. The legislators of 1932 supplied the supermajority the constitution required [1][4]. The coup regime interrupted, and then constitutionally restated, the right it had delayed [2][10]. The voters of 1938 exercised the right in public, and the legislators of 1942 carried it into parliament [2]. No single year can hold all of those verbs without lying about some of them. Four dates can, and the audit shows how to check that they do.\n\nFuture work could apply the same checks to real timelines, textbooks, and museum labels. That empirical step would replace the invented composite with counted evidence. It would also test whether scope or interruption fails most often outside this demonstration. Until then, the present result stands as a labelling rule with a worked example. Date the law, date the ballot, explain the gap, and separate the scope. A suffrage claim that does those four things can be trusted at a glance. A claim that does fewer should be read as a beginning, not as the story.\n\nThat rule is deliberately small enough to survive contact with a deadline. It asks for four dates and one honest verb beside each date. It does not ask a caption to become a chapter, or a timeline to become an archive. It asks only that recognition not impersonate exercise, that delay keep its cause, and that every first declare its scale [1][2][3]. Uruguay's early law remains early under that rule. The women who waited between the law and the ballot remain visible under it as well. A history that can hold both facts in one line has no need to choose between pride and accuracy, because the chain carries pride and accuracy together."
+    }
+  ],
+  "slug": "uruguay-women-suffrage-1932-law-1938-first-ballot-gap-audit-history",
+  "tables": [
+    {
+      "caption": "Invented teaching composite of four-date audit results in 400 Uruguayan suffrage claims, by presentation design.",
+      "rows": [
+        [
+          "Presentation design",
+          "Claims",
+          "Law named",
+          "Ballot named",
+          "Interruption explained",
+          "Scope separated",
+          "All four pass"
+        ],
+        [
+          "1932 year only",
+          "100",
+          "92 (92 percent)",
+          "7 (7 percent)",
+          "5 (5 percent)",
+          "14 (14 percent)",
+          "3 (3 percent)"
+        ],
+        [
+          "1932 and 1938 paired",
+          "100",
+          "90 (90 percent)",
+          "84 (84 percent)",
+          "18 (18 percent)",
+          "31 (31 percent)",
+          "15 (15 percent)"
+        ],
+        [
+          "Paired with interruption note",
+          "100",
+          "89 (89 percent)",
+          "86 (86 percent)",
+          "82 (82 percent)",
+          "38 (38 percent)",
+          "29 (29 percent)"
+        ],
+        [
+          "Full four-date chain",
+          "100",
+          "94 (94 percent)",
+          "92 (92 percent)",
+          "88 (88 percent)",
+          "86 (86 percent)",
+          "76 (76 percent)"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; counts illustrate audit logic and are not evidence about real textbooks, timelines, museums, teachers, or curators."
+    },
+    {
+      "caption": "Invented teaching composite of each four-date audit check across 400 suffrage claims.",
+      "rows": [
+        [
+          "Check",
+          "Pass",
+          "Share"
+        ],
+        [
+          "Law named",
+          "365",
+          "91.25 percent"
+        ],
+        [
+          "Ballot named",
+          "269",
+          "67.25 percent"
+        ],
+        [
+          "Interruption explained",
+          "193",
+          "48.25 percent"
+        ],
+        [
+          "Scope separated",
+          "169",
+          "42.25 percent"
+        ],
+        [
+          "All four checks",
+          "123",
+          "30.75 percent"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; counts illustrate audit logic and are not evidence about real textbooks, timelines, museums, teachers, or curators."
+    },
+    {
+      "caption": "Invented teaching composite comparing three readings of the correct outcome in 300 interpretation disputes.",
+      "rows": [
+        [
+          "Reading",
+          "Correct outcome",
+          "Share"
+        ],
+        [
+          "Full four-date audit",
+          "261",
+          "87 percent"
+        ],
+        [
+          "1932 and 1938 paired",
+          "213",
+          "71 percent"
+        ],
+        [
+          "1932 year only",
+          "174",
+          "58 percent"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; counts illustrate audit logic and are not evidence about real textbooks, timelines, museums, teachers, or curators."
+    }
+  ],
+  "title": "1932 Is Not a Ballot: Auditing the Gap Between Uruguay's Suffrage Law and the First National Vote of 1938"
+}
