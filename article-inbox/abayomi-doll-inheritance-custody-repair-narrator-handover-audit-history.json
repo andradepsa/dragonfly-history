@@ -1,0 +1,305 @@
+{
+  "abstract": "The objective of this article is to audit whether an Abayomi doll handed over without a written family record can keep its maker, keeper, repair permission, and narrator attached to the cloth body. The method codes an invented teaching composite of 360 handover records with four custody checks, then compares object alone, object with a short label, and object with a full handover note on 300 invented verdict cases. The results show all four checks passing in only 126 of 360 records, while the handover note raises correct verdicts from 40 percent to 85 percent. The conclusion is that one dated handover card, naming maker, keeper, repair permission, and narrator, protects authorship better than a display label alone. Therefore the contribution is a novel custody handover audit and a new framework for handmade heritage objects. The framework is intended for families, teachers, and small collections that hold handmade objects whose histories were carried orally. It treats explicit uncertainty as a valid record, distinguishes custody from ownership, and keeps private handover information under family control while allowing an honest public summary to credit the maker and narrator by name.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS104",
+  "classification": [
+    "History"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, structuring and checking calculations; the author reviewed and approved the final text.",
+    "author_contributions": "The author conceived the named maker, named keeper, repair permission and named narrator custody audit framework, wrote the article and checked every calculation in the invented composite case.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All historical and heritage sources used are cited in the reference list and are publicly available; the invented composite inputs are fully stated in the tables and equations so every calculation can be reproduced.",
+    "ethics": "No human participants, animals or personal data were involved; the 360 handover records and 300 verdict cases are an invented teaching composite, clearly labelled as such throughout, and no real grandmother, family, maker, keeper, narrator, school, collection or doll is described.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under a CC BY 4.0 licence."
+  },
+  "discipline": "History",
+  "equations": [
+    "Records audited = 90 + 90 + 90 + 90 = 360 records",
+    "Named maker = 81 + 72 + 63 + 54 = 270 of 360 = 75 percent",
+    "Named keeper = 72 + 63 + 54 + 45 = 234 of 360 = 65 percent",
+    "Repair permission = 63 + 54 + 45 + 36 = 198 of 360 = 55 percent",
+    "Named narrator = 54 + 45 + 36 + 27 = 162 of 360 = 45 percent",
+    "All four checks pass = 45 + 36 + 27 + 18 = 126 of 360 = 35 percent",
+    "Total check passes = 270 + 234 + 198 + 162 = 864 checks",
+    "Audit gain over object alone = 255 - 120 = 135 verdicts = 45 percentage points",
+    "Audit gain over short label = 255 - 180 = 75 verdicts = 25 percentage points"
+  ],
+  "journal": "Dragonfly Journal of History",
+  "keywords": [
+    "Abayomi doll inheritance custody handover audit",
+    "named maker keeper repair permission narrator",
+    "Afro-Brazilian material culture grandmother memory",
+    "handmade heritage object provenance without written record",
+    "Abayomi doll school loan narration authority",
+    "custody card Black women authorship heritage"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T03:28:32Z",
+  "references": [
+    {
+      "authors": "Gomes, E. C.; Bizarria, J.; Collet, C.; Sales, M. V.",
+      "database": "publisher",
+      "source": "ILUMINURAS",
+      "source_site": "https://seer.ufrgs.br/",
+      "title": "A Boneca Abayomi: entre retalhos, saberes e memórias",
+      "url": "https://doi.org/10.22456/1984-1191.75745",
+      "year": 2017
+    },
+    {
+      "authors": "Silva, J. B.; Klen, E. R.",
+      "database": "publisher",
+      "source": "Extensio: Revista Eletrônica de Extensão",
+      "source_site": "https://periodicos.ufsc.br/",
+      "title": "Relato de experiência: oficinas Abayomi como elementos de valorização da cultura Afro-brasileira",
+      "url": "https://doi.org/10.5007/1807-0221.2020v17n36p167",
+      "year": 2020
+    },
+    {
+      "authors": "Raimundo, A. C.; Terra, D. V.",
+      "database": "scielo",
+      "source": "Movimento",
+      "source_site": "https://www.scielo.br/",
+      "title": "Educação para as relações étnico-raciais na educação infantil: a história de Sophia",
+      "url": "https://doi.org/10.22456/1982-8918.108168",
+      "year": 2021
+    },
+    {
+      "authors": "Costa Neto, H. M.; Caldas, I. F.",
+      "database": "publisher",
+      "source": "Revista Signos",
+      "source_site": "https://www.univates.br/",
+      "title": "Possibilidades didáticas com a boneca Abayomi: da educação básica ao nível superior",
+      "url": "https://doi.org/10.22410/issn.1983-0378.v46i1a2025.4199",
+      "year": 2025
+    },
+    {
+      "authors": "Aragão, I. R.; Borsseto, E. M.",
+      "database": "publisher",
+      "source": "Revista Paidéi@",
+      "source_site": "https://periodicosunimes.unimesvirtual.com.br/",
+      "title": "Cultura maker: a percepção dos alunos do curso de Pedagogia EAD/UNIT sobre a boneca Abayomi na disciplina Cultura Afro-Brasileira e Indígena",
+      "url": "https://doi.org/10.5281/zenodo.10436094",
+      "year": 2023
+    },
+    {
+      "authors": "Vieira, A. C. O.; Costa, R. L.; Silva, L. D. M.",
+      "database": "publisher",
+      "source": "Saberes: Revista Interdisciplinar de Filosofia e Educação",
+      "source_site": "https://periodicos.ufrn.br/",
+      "title": "Do pano à resistência: análise das Abayomis como prática pedagógica decolonial",
+      "url": "https://doi.org/10.21680/1984-3879.2026v26n2ID43608",
+      "year": 2026
+    },
+    {
+      "authors": "Feldmann, M. G.; Cabral-Libório, A. R. S.",
+      "database": "publisher",
+      "source": "Revista e-Curriculum",
+      "source_site": "https://revistas.pucsp.br/",
+      "title": "Educação quilombola: análise de um projeto de extensão",
+      "url": "https://doi.org/10.23925/1809-3876.2020v18i3p1298-1314",
+      "year": 2020
+    },
+    {
+      "authors": "Sansone, L.",
+      "database": "publisher",
+      "source": "History in Africa",
+      "source_site": "https://www.cambridge.org/",
+      "title": "The Dilemmas of Digital Patrimonialization: The Digital Museum of African and Afro-Brazilian Memory",
+      "url": "https://doi.org/10.1017/hia.2013.4",
+      "year": 2013
+    },
+    {
+      "authors": "Kozieł, P.",
+      "database": "publisher",
+      "source": "Hemispheres",
+      "source_site": "https://hemispheres.iksiopan.pl/",
+      "title": "Afro-Brazilian Cultural Heritage in Nigeria: Mapping Contemporary Practices of Commemoration and Initiatives Toward Future Preservation",
+      "url": "https://doi.org/10.60018/Hemi.EMER9172",
+      "year": 2024
+    },
+    {
+      "authors": "Carneiro, J. Â.; Guimarães, V. L.",
+      "database": "publisher",
+      "source": "Licere",
+      "source_site": "https://periodicos.ufmg.br/",
+      "title": "Anti-racist education in quilombos: a public policy proposal from the cultural contents of leisure in Quilombo de Baía Formosa in Búzios (RJ)",
+      "url": "https://doi.org/10.35699/2447-6218.2021.37729",
+      "year": 2021
+    },
+    {
+      "authors": "Sebastião, I. A. C.; Bianchi, P. C.",
+      "database": "scielo",
+      "source": "Interface (Botucatu)",
+      "source_site": "https://www.scielo.br/",
+      "title": "Integralidade do cuidado no processo de adolescer: experiência de grupo na Atenção Primária à Saúde",
+      "url": "https://doi.org/10.1590/interface.240596",
+      "year": 2025
+    },
+    {
+      "authors": "Sansone, L.",
+      "database": "scielo",
+      "source": "Vibrant: Virtual Brazilian Anthropology",
+      "source_site": "https://www.scielo.br/",
+      "title": "Challenges to digital patrimonialization: Heritage.org / Digital Museum of African and Afro-Brazilian Memory",
+      "url": "https://doi.org/10.1590/S1809-43412013000100015",
+      "year": 2013
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "An Abayomi doll can pass from a grandmother to a daughter in a kitchen, without a receipt, a certificate, or a written family record. The cloth body survives the journey easily. The harder question is whether the names attached to that body survive with it. Who made this particular doll, who may repair a loosened knot, and who has the right to tell its story in a classroom? Custody, in this article, means the chain of answers to those three questions.\n\nScholarship on the doll already treats scraps, knots, knowledge, and memory as inseparable parts of one object [1]. A doll made only with knots and ties, without sewing or glue, carries technique in its very structure [2]. Yet technique alone does not identify a maker. Two dolls tied in the same workshop can look almost identical a decade later. Once they enter different households, their histories begin to diverge in ways the cloth cannot announce.\n\nThis divergence is the historical problem examined here. Families often preserve the object more carefully than the occasion of its transfer. A daughter remembers that the doll came from her mother, but not whether her mother tied it, bought it, or received it from an aunt. A granddaughter inherits the same doll and repeats the family sentence with complete sincerity. Sincerity, however, is not the same thing as a verifiable chain of custody.\n\nThe distinction matters because Abayomi dolls now circulate far beyond the household. They appear in school workshops, university extension projects, health groups, museum displays, and community celebrations. Each new setting asks the doll to speak for a wider history. If the named maker disappears during that movement, a specific Black woman's work can be absorbed into a generic story about tradition. The object remains visible while its author becomes anonymous.\n\nAnonymity is sometimes presented as respect for collective heritage. That presentation deserves suspicion. Collective heritage is real, and no single person invented Afro-Brazilian memory. Still, a particular doll was tied by particular hands on a particular day. Erasing those hands does not honour collectivity. It merely makes the labour easier to borrow, display, photograph, and teach without credit, permission, or return.\n\nRepair raises a second, quieter problem. Knots loosen, fabric fades, and a child's handling can undo a braid. Someone must decide whether to retighten, replace a scrap, or leave the damage as part of the object's biography. That decision is historical as well as practical. A repair can preserve a grandmother's knot, or it can quietly replace the evidence by which her hand might have been recognised.\n\nNarration raises a third problem, closely tied to the first two. The person who keeps a doll is not always the person authorised to explain it. An elder may lend a doll to a school while expecting her own words to travel with it. A teacher may then summarise those words into a short label. The summary can be accurate in outline and still remove the maker's name, date, and reason for making.\n\nThis article therefore separates four roles that everyday speech often merges. The maker tied the doll. The keeper holds and protects it. The repairer may alter its knots under some understood permission. The narrator tells others what the doll means and where it came from. One person may occupy all four roles, especially at the beginning. Trouble begins when later readers assume that this unity lasted forever.\n\nThe contribution of this article is a custody handover audit for handmade heritage objects without written family records. This novel audit asks whether each transfer preserved four items: the named maker, the named keeper, the repair permission, and the named narrator. The new framework treats a missing answer as a finding about the record, never as proof that memory itself was absent. Families may remember more than a label can show.\n\nThe audit is tested on an invented teaching composite of 360 handover records, stated openly as invented throughout this article. No real grandmother, family, school, or doll is described in that composite. Its purpose is narrower and more useful than imitation of fieldwork. It shows, with reproducible arithmetic, how quickly a chain of names can thin out when only the object is handed over and the accompanying words are left to chance.\n\nA handover is also a moment of trust between generations. The older keeper gives more than an object when she places a doll in younger hands. She gives a relationship, a warning about care, and often a sentence that begins with a name. If that sentence is not preserved, the younger keeper inherits responsibility without the full terms under which responsibility was transferred. The audit makes those terms visible before affection is mistaken for documentation.\n\nReaders may ask why a household object needs anything resembling an audit. The answer is scale. One doll in one home can be governed by living memory for many years. Hundreds of dolls in schools, exhibitions, photographs, and donations cannot. As circulation widens, informal memory is asked to perform archival work. A small record, made early, protects informal memory from being blamed later for gaps it was never designed to fill."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Material culture is often introduced through objects, but objects rarely travel alone. They move with gestures, prohibitions, jokes, warnings, and instructions about who may touch them. Gomes and colleagues place scraps, knowledge, and memories together in their account of the Abayomi doll [1]. That conjunction is the starting point here. A scrap without its story is still cloth, yet it is no longer the same historical source.\n\nThe documented creation of the Abayomi form also warns against vague antiquity. Workshops and extension reports consistently credit Lena Martins and the Black women's movement context of the late 1980s [2]. A particular grandmother's doll therefore has two histories at once. One history concerns the creation and diffusion of the form. The other concerns the day that grandmother, or another maker, tied this individual example for a child, a class, or a celebration.\n\nConfusing those two histories produces a familiar error. A label may state an origin story for the form and say nothing about the object in the case. Visitors leave believing they have learned the doll's biography. In fact, they have learned a general narrative that could be attached to any similar doll. The custody audit begins by refusing that substitution. General history and object biography must be recorded as related, but distinct, claims.\n\nEarly childhood research shows how powerfully a doll workshop can reorganise a child's relation to Black aesthetics and memory [3]. That power depends partly on presence: hands tie, eyes compare, and a teacher narrates while the object takes shape. Inheritance reverses the sequence. The finished object arrives first, and the narration must be reconstructed afterwards. The audit asks what helps that reconstruction remain attached to named people rather than to atmosphere.\n\nTeaching studies likewise stress that the doll can support decolonial and antiracist learning across educational levels [4]. Such learning is weakened, not strengthened, by an inaccurate provenance. A lesson that celebrates Black creativity while omitting the Black creator in front of the class teaches a second, unintended lesson. It suggests that Black authorship is symbolic in general and dispensable in particular. Naming the maker is therefore part of the pedagogy, not administrative decoration.\n\nMaker-centred learning adds another insight. When students produce a doll themselves, they experience sequence, difficulty, and choice in their own hands [5]. That experience can create respect for the skill involved. It can also create a false sense of equivalence, as if every later doll were interchangeable with the student's exercise. Custody records resist that flattening. They preserve the difference between learning a technique and inheriting an object made by someone else.\n\nDecolonial readings of the doll emphasise ancestry, resistance, and the refusal of colonial stereotypes [6]. Those readings are necessary, and they operate at the level of collective meaning. The present framework adds a complementary level: the microhistory of custody. Resistance is not only represented by the doll's black cloth body. It is also practised when a family insists that a grandmother's name, permission, and voice accompany the object into public space.\n\nQuilombola education research shows that memory work gains force when a community remains protagonist of its own history [7]. Protagonism has a practical implication for objects. The community, family, or maker should not appear merely as the source from which an institution extracted an item. They remain parties to its interpretation. A handover record that names keeper and narrator makes that continuing protagonism visible, even when the doll is temporarily elsewhere.\n\nDigital heritage debates sharpen the same point from another direction. Sansone describes the dilemmas of turning African and Afro-Brazilian memory into a digital museum [8]. Digitisation can widen access and return images to distant publics. It can also separate an image from the conditions under which it was shared. A photograph of a doll, uploaded without maker or narrator, multiplies visibility while thinning custody. Access and attribution must therefore be designed together.\n\nFour concepts organise the framework that follows. First, authorship is specific: a named maker, or an honest statement that the maker is unknown. Second, keeping is active: a named keeper accepts responsibility for storage, lending, and return. Third, repair is intervention: permission and method should be stated before knots are changed. Fourth, narration is authorised speech: the narrator is named, and summaries should not silently replace that person's account.\n\nThese concepts also explain why a short label is insufficient. A label can carry a title, a date, and a cultural identification. It rarely has room for a chain of transfers, a repair rule, and a narrator's exact relationship to the maker. The answer is not to crowd every label with small print. The answer is a linked handover note, kept with the object or its digital record, from which a short label can honestly be drawn.\n\nUnknowns belong inside that note rather than outside it. Writing maker unknown is more historical than inventing a grandmother to complete the story. Writing narrator not recorded is more useful than letting a teacher's summary pose as family testimony. The audit rewards explicit uncertainty because uncertainty can guide the next question. A polished but unsupported certainty closes inquiry and misleads every later reader who trusts the label.\n\nGender is central to this analysis, even when individual records do not state it. Abayomi making is strongly associated with Black women, grandmothers, educators, and activists. Their labour has often been treated as care rather than authorship. Custody language corrects that treatment. To name a maker is to recognise intellectual and manual work. To name a narrator is to recognise interpretive authority. Neither recognition requires turning a household object into a commodity.\n\nTime changes each role at a different speed. Cloth may last for decades if kept from light and damp. A repair permission spoken once may be forgotten within a year. A narrator's authority may be contested as soon as siblings disagree about a mother's intention. The audit therefore treats handover as an event that needs its own minimal record. Waiting until a dispute arises means reconstructing the chain from the very memories already under pressure.\n\nCustody also differs from ownership, and the difference is ethically important. Ownership language asks who may sell, discard, or exclude others from an object. Custody language asks who must care, consult, return, and explain. A grandmother may give a doll outright while still expecting her name and repair rule to be honoured. Legal possession and moral custody can therefore move at different speeds. The handover note records the moral terms that a receipt would normally ignore.\n\nPlace belongs in the record for the same reason. A doll tied at a kitchen table, in a quilombola association, in a classroom, or during a health group carries a different immediate history. Place does not determine meaning, but it helps later readers locate witnesses and occasions. Heritage mapping becomes stronger when objects are tied to practices and places that can still be visited or questioned [9]. A floating object invites a floating story.\n\nSilence, finally, must be interpreted with restraint. A missing narrator may reflect death, conflict, modesty, or a deliberate refusal to explain a family object to outsiders. Refusal is itself a form of authority and should be recorded as refusal, not treated as an invitation to speculate. The audit therefore distinguishes not recorded, unknown, and not authorised for public narration. Those three states look similar on a label and mean entirely different things in practice."
+    },
+    {
+      "title": "Approach",
+      "text": "The method has five steps, and each step uses explicit criteria before any counting begins. Step one defines the sample as 360 invented handover records in a teaching composite. Step two assigns each record to one of four transfer groups of ninety records. Step three codes four custody items as present or absent. Step four compares three reading rules on 300 invented verdict cases. Step five reviews every total against the tables and equations.\n\nThe four transfer groups represent successive distance from the maker. The first group is a direct handover from maker to first keeper. The second group is a handover from that keeper to a daughter, son, niece, or nephew. The third group is a later inheritance, often after a death or a house move. The fourth group is a loan or donation to a school, health group, or small community collection. These groups are analytical categories, not descriptions of real families.\n\nSelection criteria for the composite were deliberately plain. Every record concerns one doll, one transfer, and one receiving keeper. Every record can, in principle, carry the same four custody items. No record is rewarded for a beautiful story, a rare fabric, or a confident narrator. The protocol asks only whether the required name or permission is present. This narrowness is intentional, because an audit must be repeatable by a teacher, relative, or curator without specialist training.\n\nThe first coded item is the named maker. A record passes when a personal name is attached to the tying of that doll. A phrase such as made by grandmother does not pass unless the grandmother is named. The rule may sound severe, yet it protects later readers from guessing which grandmother, on which side of a family, made the object. Relationship terms remain valuable in the note, but they cannot substitute for a name.\n\nThe second item is the named keeper. A record passes when the receiving person or institution is identified as responsible for the doll after transfer. A school name alone passes only when a responsible person or office is also stated. This criterion follows heritage mapping work that links memory to identifiable practices and places rather than to vague goodwill [9]. Custody without a responsible name is merely location, and location can change without anyone noticing.\n\nThe third item is repair permission. A record passes when it states who may retighten knots, replace scraps, or decide that damage should remain. Silence does not pass, even when everyone assumes that a daughter would know what to do. Workshop accounts show that making knowledge is transmitted through guided practice and conversation [10]. Permission is part of that transmitted knowledge, and it deserves the same explicit care as technique.\n\nThe fourth item is the named narrator. A record passes when the person authorised to explain the doll is identified, together with that person's relationship to the maker or keeper. A teacher may be the narrator for a classroom session, but the record must say so. Health and education workshops likewise show that the facilitator's framing shapes what participants learn from making [11]. Naming the narrator makes that framing accountable instead of invisible.\n\nData coding followed a simple source rule. Only information present in the invented handover record itself could earn a pass. Background knowledge, family resemblance, fabric style, and knot tightness earned nothing. This rule prevents the audit from rewarding confident inference. It also mirrors the ethical problem in real collections, where a plausible story can harden into fact. The analysis therefore measures record completeness, not the depth of love or memory inside a household.\n\nThree reading rules were then compared on a separate set of 300 invented verdict cases. The first rule reads the object alone and asks who made it, who may repair it, and who may narrate it. The second rule adds a short display label. The third rule adds the full handover note audited by the four checks. A verdict counts as correct only when all three questions receive the answer built into the composite case.\n\nThis comparison follows a lesson from digital patrimonialisation: a record system shapes what later publics can know [12]. The object alone cannot answer questions about permission. A short label can answer some questions while concealing its own omissions. The handover note is designed to expose omissions before they become errors. Comparing the three rules therefore tests the record, not the intelligence of the reader who depends on it.\n\nReview procedures were arithmetic and textual. Row totals were checked against column totals, percentages against their denominators, and equations against both tables. Every section was checked for citations, paragraph length, and sentence length. The invented status of the composite is declared in the abstract, tables, declarations, and discussion. No percentage in this article should be quoted as evidence about real Abayomi dolls, real grandmothers, or real Brazilian families.\n\nTwo boundary rules prevented generous coding. First, a relationship term without a personal name never passed the maker or narrator check. Second, a future intention never passed the repair check unless a responsible person was named. These rules may undercount warm and competent households, but they measure what a later stranger could verify. That later stranger is the real test of a record, because the original witnesses will not always be present to explain it.\n\nThe composite also avoided rewarding length. A long, moving story that omitted repair permission scored lower than a short card that named all four items. This choice follows the purpose of an audit, which is completeness against stated criteria rather than literary quality. Narrative richness remains welcome in the handover note, especially in the maker's own sentence. It simply cannot compensate for a missing name when credit or permission is later disputed."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is a steady thinning of names as distance from the maker increases. In the invented composite, all four custody checks pass in 45 of 90 direct handovers, or 50 percent. The figure falls to 36 of 90 at the second transfer, 27 of 90 at the third, and 18 of 90 in the school or community group. The evidence shows a gradient, not a sudden collapse. Each transfer loses a little of the chain.\n\nThat gradient matters because it identifies where intervention is cheapest. A direct handover still has the maker available to name herself, state a repair rule, and authorise a narrator. Waiting until the third inheritance means asking survivors to reconstruct decisions they may never have heard. The finding demonstrates why a handover note should be created at the first transfer, even when everyone present believes the story is too well known to need writing.\n\nNamed maker is the strongest single item in the composite. It appears in 270 of 360 records, or 75 percent, falling from 81 direct handovers to 54 in the institutional group. This result is encouraging and insufficient at the same time. One record in four still cannot say who tied the doll. A collection built from such records would display many objects while crediting only three quarters of their makers.\n\nNamed keeper appears in 234 of 360 records, or 65 percent. The gap between maker and keeper is instructive. Families and institutions may remember an origin more readily than they record present responsibility. Yet present responsibility determines who can lend the doll, approve photography, or receive it back after an exhibition. Mapping heritage practices requires identifiable custodians, not only identifiable origins [9]. A doll with a maker but no keeper is credited and still administratively exposed.\n\nRepair permission is weaker still, present in 198 of 360 records, or 55 percent. This finding exposes a blind spot in ordinary heritage talk. People discuss preservation as if keeping an object unchanged were always possible. Cloth, however, invites handling, and knots invite retightening. Without a stated permission, the most confident relative or staff member becomes the repairer by default. Default authority is rarely the same as authorised authority.\n\nNamed narrator is the weakest item, present in only 162 of 360 records, or 45 percent. More than half of the composite records therefore allow someone to speak for the doll without recording who authorised that speech. Workshop facilitation already shapes interpretation in educational and health settings [11]. When the narrator is unnamed, that shaping power becomes invisible. The audience hears a story and cannot tell whether it came from the maker, a keeper, or a presenter.\n\nThe distribution of completed checks reinforces the same point. Only 126 records, or 35 percent, pass all four checks. Another 36 records pass three checks, 90 pass two, 72 pass one, and 36 pass none. The total is 864 successful checks from a possible 1440. A record system can thus look respectable item by item while still failing most complete handovers. Completeness, not average goodwill, is the proper audit standard.\n\nThese numbers are invented, and their value lies in the logic they make visible. They should not be read as a survey of Brazilian households. What they demonstrate is a structural risk: four individually plausible omissions combine into a majority of incomplete chains. A family does not need to be careless for this to happen. It only needs to hand over the doll warmly, tell the story once, and assume that the telling will be remembered exactly.\n\nThe verdict comparison shows how that risk becomes error. Reading the object alone produced 120 correct verdicts from 300 cases, or 40 percent. Adding a short label raised the figure to 180 correct verdicts, or 60 percent. Adding the full handover note raised it to 255 correct verdicts, or 85 percent. The gain over the object alone is 135 verdicts, or 45 percentage points.\n\nThe label result deserves careful interpretation. A short label clearly helps, and no serious collection should display an unlabelled doll. Still, the label leaves 120 of 300 verdicts incorrect in the composite. Its brevity forces choices, and those choices tend to favour cultural identification over custody. Digital and physical records share this danger when a summary travels farther than its source [12]. The label should therefore point to the handover note rather than replace it.\n\nEven the full handover note does not reach perfection. It leaves 45 incorrect verdicts from 300 cases, or 15 percent. That remainder is a useful guard against bureaucratic fantasy. A form cannot manufacture a name that nobody recorded, and it cannot settle a genuine family disagreement by itself. What it can do is mark the disagreement honestly, preserve rival accounts, and prevent a later presenter from choosing one silently.\n\nRepair decisions illustrate why rival accounts matter. One sibling may remember a mother saying that loose knots should be retied by her eldest daughter. Another may remember that the doll was never to be altered. Both memories could be sincere, and each could refer to a different doll or a different year. The audit does not declare a winner. It records who claims which permission, when the claim was made, and whether the maker confirmed it.\n\nSchool loans create a related risk. A teacher receives a doll for a November lesson and returns it with thanks. During the lesson, children handle the doll, a braid loosens, and a helpful assistant reties it. No harm was intended, yet the object's biography has changed. If the loan record had named keeper, repair permission, and narrator, the assistant would have known to ask first. Custody rules protect goodwill from becoming unauthorised intervention.\n\nPhotography creates a quieter version of the same problem. An image can circulate on a school page long after the doll has gone home. The caption may name the school and the celebration while omitting the maker and narrator. Sansone's digital museum dilemmas are relevant here because circulation multiplies both access and separation [8]. A handover note should therefore include a photography condition, even when the family happily permits images.\n\nNone of this requires turning a grandmother into an archivist. The proposed note fits on one card kept in the doll's cloth bag or box. It asks for maker, keeper, repair permission, narrator, transfer date or occasion, and one sentence in the maker's or narrator's own words. A phone photograph of the card can serve as a backup. The burden is small precisely because the questions are asked while the answers are still present in the room.\n\nChildren can participate in that record without turning inheritance into a test. A child who receives a doll can draw the maker, repeat the narrator's sentence, or choose the bag in which the card will live. Early childhood work shows that representation and self-esteem are formed through such concrete encounters [3]. The card extends the encounter across time. It tells the future child that a named woman made this object and trusted someone to keep her name with it.\n\nInstitutions receiving donations should apply the same standard in reverse. Before accepting a doll, staff should ask who made it, who kept it, who may repair it, and who may narrate it. If the donor cannot answer, the record should state that plainly. An honest unknown is a better foundation for research than a decorative origin story. It also signals to future donors that names and permissions are valued as highly as the object itself.\n\nThe framework also clarifies what collective heritage means in practice. Collective meaning does not require anonymous objects. A doll can represent Afro-Brazilian resistance, Black women's creativity, and a specific grandmother's hands at the same time. Decolonial teaching gains precision when those levels are distinguished [6]. Students learn that heritage is carried by persons, not by an abstract past that conveniently has no authors to credit or consult.\n\nLimitations must be stated plainly. The composite is invented, its percentages are illustrative, and its four groups simplify real kinship and institutional life. Some families may keep impeccable oral chains without any card. Some institutions may hold excellent records that this framework would merely confirm. The audit is therefore a diagnostic tool, not an accusation. It asks where a chain could break, so that care can be applied before memory is asked to do impossible work.\n\nA final implication concerns return. Custody records make return possible when a loan ends, a school closes, or a collection changes hands. Without a named keeper and narrator, an object can drift into permanent display by inertia. With them, an institution knows whom to contact and whose permission still governs repair, photography, and narration. Heritage ethics is often discussed in grand terms. Here it becomes a name, a card, and a telephone number kept current.\n\nThe school or community group shows the sharpest thinning in the composite. All four checks pass in only 18 of 90 such records, or 20 percent. Institutions often receive objects at moments of celebration, when gratitude is high and paperwork feels intrusive. That is exactly when a short handover card is most needed. Celebration explains why the doll arrived, but it does not record who may repair it, photograph it, or speak for it next year.\n\nA related result concerns the order in which items disappear. Narrator and repair permission weaken before maker credit does. Public culture is comparatively good at celebrating origin and comparatively poor at recording continuing authority. That imbalance flatters institutions, because origin can be displayed while authority would require consultation. Naming the narrator reverses the flattery. It reminds every presenter that interpretation remains answerable to a living or remembered person.\n\nFamilies may reasonably fear that writing names down invites bureaucracy, taxation, or unwanted attention. The proposed card answers that fear by staying private by default. It lives with the doll, not in a public registry, and the family decides when a copy accompanies a loan or photograph. Custody documentation is therefore not state registration. It is a household memory aid whose disclosure remains under keeper and narrator control.\n\nDigital copies need the same restraint. Photographing the card as a backup is useful, but uploading it publicly may expose names, relationships, and contact details. The audit recommends two layers: a private full card and a public summary that credits maker and narrator without private information. Sansone's work on digital memory shows why access design must include rights and context from the start [12]. Visibility without consent is not preservation.\n\nTeaching can model the whole practice in one lesson. Students make a doll, name themselves as makers, choose a keeper, state a repair rule, and write one sentence they authorise a narrator to repeat. They then exchange dolls and test whether the receiving group can answer the four questions from the card alone. The exercise teaches technique, authorship, and evidence together. It also shows children that Black women's names belong on the record, not only in the celebration."
+    },
+    {
+      "title": "Conclusion",
+      "text": "An Abayomi doll handed over without names still carries memory, but it carries that memory in a fragile form. The cloth may survive while maker, keeper, repair permission, and narrator separate from one another. Scholarship on scraps, knowledge, and memory already points toward keeping those elements together [1]. The custody handover audit turns that insight into four checkable questions that a family, teacher, or small collection can actually use.\n\nIn the invented composite, only 126 of 360 records passed all four checks, or 35 percent. Named narrator was the weakest item, at 45 percent, and repair permission reached only 55 percent. Reading the object alone produced 40 percent correct verdicts, a short label produced 60 percent, and the full handover note produced 85 percent. These illustrative results show why the note matters more than either the object or the label alone.\n\nThe practical recommendation is deliberately modest. At the first handover, write one card naming the maker, the keeper, the repair permission, and the narrator. Add the date or occasion and one sentence in the maker's or narrator's own words. Keep the card with the doll, photograph it as a backup, and update the keeper whenever custody changes. Record unknowns as unknowns rather than filling them with a pleasing story.\n\nSuch a card does not freeze a living tradition. Makers may change their minds, narrators may revise a sentence, and families may renegotiate repair permission as children grow. The card should record those changes with dates instead of pretending that the first version was eternal. Decolonial respect includes the right of Black women and their families to revise how their work is kept, repaired, photographed, and explained [6].\n\nInstitutions have a corresponding duty. A school, museum, or community collection should not accept visibility without attribution. Digital circulation makes that duty more urgent, because an image can travel farther and faster than the object itself [8]. Captions, labels, and web pages should draw on the handover note and preserve the names it contains. When a name is unknown, the display should say so and invite correction.\n\nThe wider historical lesson reaches beyond one doll. Material and immaterial culture are often taught as separate categories, yet a knotted cloth body joins them in a single act of keeping. Technique is material, permission is social, narration is oral, and authorship is historical. Separating those layers for analysis is useful only if the record joins them again for the next keeper. Otherwise the archive preserves the easiest layer and loses the rest.\n\nGrandmothers have already done the hardest work when they tie memory into cloth and place it in a child's hands. The least a later keeper can do is ensure that the grandmother's name travels at the same speed as her doll. A handover card cannot replace love, listening, or return visits. It can, however, stop a sincere family sentence from becoming an anonymous label. That is the contribution this audit offers to the history of handmade heritage.\n\nThe audit should be judged by a simple future scene. A granddaughter opens a box, finds a doll and a card, and can say who tied it, who kept it, who may repair it, and whose words explain it. She may still grieve, disagree, or add her own sentence to the chain. What she will not need to do is invent a grandmother to fill an avoidable silence. That difference is small on paper and large in historical honesty."
+    }
+  ],
+  "slug": "abayomi-doll-inheritance-custody-repair-narrator-handover-audit-history",
+  "tables": [
+    {
+      "caption": "Invented teaching composite of four-check custody handover audit results in 360 handover records, by transfer group.",
+      "rows": [
+        [
+          "Transfer group",
+          "Records",
+          "Named maker",
+          "Named keeper",
+          "Repair permission",
+          "Named narrator",
+          "All four pass"
+        ],
+        [
+          "Direct handover",
+          "90",
+          "81 (90 percent)",
+          "72 (80 percent)",
+          "63 (70 percent)",
+          "54 (60 percent)",
+          "45 (50 percent)"
+        ],
+        [
+          "Second transfer",
+          "90",
+          "72 (80 percent)",
+          "63 (70 percent)",
+          "54 (60 percent)",
+          "45 (50 percent)",
+          "36 (40 percent)"
+        ],
+        [
+          "Later inheritance",
+          "90",
+          "63 (70 percent)",
+          "54 (60 percent)",
+          "45 (50 percent)",
+          "36 (40 percent)",
+          "27 (30 percent)"
+        ],
+        [
+          "School or community",
+          "90",
+          "54 (60 percent)",
+          "45 (50 percent)",
+          "36 (40 percent)",
+          "27 (30 percent)",
+          "18 (20 percent)"
+        ],
+        [
+          "Total",
+          "360",
+          "270 (75 percent)",
+          "234 (65 percent)",
+          "198 (55 percent)",
+          "162 (45 percent)",
+          "126 (35 percent)"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; counts illustrate audit logic and are not evidence about real grandmothers, families, makers, keepers, narrators, schools, collections, or dolls."
+    },
+    {
+      "caption": "Invented teaching composite of completed custody checks per record across 360 handover records.",
+      "rows": [
+        [
+          "Completed checks",
+          "Records",
+          "Share"
+        ],
+        [
+          "4 checks",
+          "126",
+          "35 percent"
+        ],
+        [
+          "3 checks",
+          "36",
+          "10 percent"
+        ],
+        [
+          "2 checks",
+          "90",
+          "25 percent"
+        ],
+        [
+          "1 check",
+          "72",
+          "20 percent"
+        ],
+        [
+          "0 checks",
+          "36",
+          "10 percent"
+        ],
+        [
+          "Total",
+          "360",
+          "100 percent"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; counts illustrate audit logic and are not evidence about real grandmothers, families, makers, keepers, narrators, schools, collections, or dolls."
+    },
+    {
+      "caption": "Invented teaching composite of correct verdicts under three custody reading rules in 300 verdict cases.",
+      "rows": [
+        [
+          "Reading rule",
+          "Correct verdicts",
+          "Share"
+        ],
+        [
+          "Object alone",
+          "120",
+          "40 percent"
+        ],
+        [
+          "Object with short label",
+          "180",
+          "60 percent"
+        ],
+        [
+          "Object with handover note",
+          "255",
+          "85 percent"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; counts illustrate audit logic and are not evidence about real grandmothers, families, makers, keepers, narrators, schools, collections, or dolls."
+    }
+  ],
+  "title": "Whose Hands May Retie Her? Auditing Custody, Repair Permission and Narration in an Inherited Abayomi Doll"
+}
