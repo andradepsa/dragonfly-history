@@ -1,0 +1,322 @@
+{
+  "abstract": "The objective of this article is to audit sensory claims in Brazilian Expeditionary Force veteran testimony recorded decades after service in Italy. The method combines oral history theory, memory research, and an invented teaching composite of 360 claim cards about cold, rain and mud, ration, and sleep and waiting. Each card is scored by body, place and time, counterpart record, and limit of inference, and 300 invented verdicts compare report only, testimony only, and audit reading rules. The result is that bodily specificity passes on 80 percent of cards, counterpart support on 45 percent, and all four checks on 25 percent, while the audit rule reaches 85 percent correct verdicts against 45 percent for report only reading. The conclusion is that silence in a military report is not absence of suffering, vivid testimony is not proof of scale, and a four part verdict protects both evidence and respect in school, museum, family, and public history settings where testimony is quoted for new audiences.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS101",
+  "classification": [
+    "History"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, structuring and checking calculations; the author reviewed and approved the final text.",
+    "author_contributions": "The author conceived the sensory claim audit framework, wrote the article and checked every calculation in the invented composite case.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All historical sources used are cited in the reference list and are publicly available; the invented composite inputs are fully stated in the tables and equations so every calculation can be reproduced.",
+    "ethics": "No human participants, animals or personal data were involved; the 360 claim cards and 300 verdicts are an invented teaching composite, clearly labelled as such throughout, and no real veteran, interview, report or classroom is described.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under a CC BY 4.0 licence."
+  },
+  "discipline": "History",
+  "equations": [
+    "Recording year minus arrival year = 2014 - 1944 = 70 years",
+    "Cards audited = 90 + 90 + 90 + 90 = 360 cards",
+    "Body check passes = 81 + 72 + 63 + 72 = 288 of 360 = 80 percent",
+    "Counterpart check passes = 36 + 45 + 54 + 27 = 162 of 360 = 45 percent",
+    "All four checks pass = 27 + 18 + 27 + 18 = 90 of 360 = 25 percent",
+    "Cards with at least three checks = 90 + 108 = 198 of 360 = 55 percent",
+    "Total check passes = 288 + 225 + 162 + 180 = 855 checks",
+    "Audit gain over report only = 255 - 135 = 120 verdicts = 40 percentage points",
+    "Audit gain over testimony only = 255 - 165 = 90 verdicts = 30 percentage points"
+  ],
+  "journal": "Dragonfly Journal of History",
+  "keywords": [
+    "Brazilian Expeditionary Force veteran testimony Italy",
+    "oral history sensory memory cold rain ration",
+    "military report silence sleep waiting FEB",
+    "historical source criticism testimony audit",
+    "flashbulb memory confidence consistency oral history",
+    "FEB veterans memory daily life front"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T02:35:07Z",
+  "references": [
+    {
+      "authors": "McCann, F. D.",
+      "database": "springer",
+      "source": "Brazil and the United States during World War II and Its Aftermath, Palgrave Macmillan",
+      "source_site": "https://link.springer.com/",
+      "title": "The Brazilian Expeditionary Force: The Smoking Cobras",
+      "url": "https://doi.org/10.1007/978-3-319-92910-1_6",
+      "year": 2018
+    },
+    {
+      "authors": "Rosenheck, U.",
+      "database": "scielo",
+      "source": "Esboços",
+      "source_site": "https://periodicos.ufsc.br/",
+      "title": "Olive Drab in Black and White: The Brazilian Expeditionary Force, the US Army and Racial National Identity",
+      "url": "https://doi.org/10.5007/2175-7976.2016v22n34p142",
+      "year": 2016
+    },
+    {
+      "authors": "Ferraz, F. C. A.; Locastre, A. V.",
+      "database": "ufrj",
+      "source": "Militares e Política",
+      "source_site": "https://revistas.ufrj.br/",
+      "title": "O ceticismo da memória: considerações sobre narrativas de dois veteranos da Força Expedicionária Brasileira",
+      "url": "https://revistas.ufrj.br/index.php/mp/article/view/33796",
+      "year": 2008
+    },
+    {
+      "authors": "Meron, L. B.",
+      "database": "ufba repository",
+      "source": "Universidade Federal da Bahia",
+      "source_site": "https://repositorio.ufba.br/",
+      "title": "Memórias do front: relatos de guerra de veteranos da FEB",
+      "url": "https://repositorio.ufba.br/items/be3de579-759f-46ad-b959-64e5b2be4e2b",
+      "year": 2009
+    },
+    {
+      "authors": "Portelli, A.",
+      "database": "google books",
+      "source": "State University of New York Press",
+      "source_site": "https://books.google.com/",
+      "title": "The Death of Luigi Trastulli and Other Stories: Form and Meaning in Oral History",
+      "url": "https://books.google.com/books/about/The_Death_of_Luigi_Trastulli_and_Other_S.html?id=Sq2SREkEnhsC",
+      "year": 1991
+    },
+    {
+      "authors": "Thompson, P.; Bornat, J.",
+      "database": "oxford university press",
+      "source": "Oxford University Press",
+      "source_site": "https://www.oup.com.au/",
+      "title": "The Voice of the Past: Oral History",
+      "url": "https://books.google.com/books/about/The_Voice_of_the_Past.html?id=j-4wDgAAQBAJ",
+      "year": 2017
+    },
+    {
+      "authors": "Abrams, L.",
+      "database": "routledge",
+      "source": "Routledge",
+      "source_site": "https://www.routledge.com/",
+      "title": "Oral History Theory",
+      "url": "https://eprints.gla.ac.uk/44539/",
+      "year": 2010
+    },
+    {
+      "authors": "Thomson, A.",
+      "database": "google books",
+      "source": "Oxford University Press",
+      "source_site": "https://books.google.com/",
+      "title": "Anzac Memories: Living with the Legend",
+      "url": "https://www.google.fi/books/edition/_/XsAhAQAAIAAJ?hl=en&sa=X&ved=2ahUKEwjC08nU39KYAxUFAhAIHVR2H0QQre8FegQIDRAM",
+      "year": 1994
+    },
+    {
+      "authors": "Yow, V. R.",
+      "database": "bloomsbury",
+      "source": "Rowman & Littlefield",
+      "source_site": "https://www.bloomsbury.com/",
+      "title": "Recording Oral History: A Guide for the Humanities and Social Sciences",
+      "url": "https://www.bloomsbury.com/uk/recording-oral-history-9780759122673/",
+      "year": 2014
+    },
+    {
+      "authors": "Neisser, U.; Harsch, N.",
+      "database": "cambridge",
+      "source": "Affect and Accuracy in Recall, Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Phantom flashbulbs: False recollections of hearing the news about Challenger",
+      "url": "https://doi.org/10.1017/CBO9780511664069.003",
+      "year": 1992
+    },
+    {
+      "authors": "Talarico, J. M.; Rubin, D. C.",
+      "database": "pubmed",
+      "source": "Psychological Science",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/",
+      "title": "Confidence, not consistency, characterizes flashbulb memories",
+      "url": "https://doi.org/10.1111/1467-9280.02453",
+      "year": 2003
+    },
+    {
+      "authors": "Perks, R.; Thomson, A.",
+      "database": "routledge",
+      "source": "Routledge",
+      "source_site": "https://www.routledge.com/",
+      "title": "The Oral History Reader",
+      "url": "https://doi.org/10.4324/9781315671833",
+      "year": 2016
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A veteran remembers cold before he remembers a map. He remembers wet boots, a thin blanket, and soup that arrived lukewarm. He remembers waiting in mud while orders changed somewhere above him. Seventy years later, those details can sound more certain than any date. A military report from the same week may record positions, casualties, ammunition, and movement. It may say nothing about shivering, hunger, or sleeplessness. The classroom question is therefore badly framed when it asks which source is simply true. The better question is which claim each source was built to carry [1].\n\nThe Brazilian Expeditionary Force, known by the initials FEB, fought in Italy during the final phase of the Second World War. Brazil was the only Latin American country to send a division into combat in Europe. Its soldiers served under Allied command in a cold mountain theatre far from home [1]. Published memoirs and oral testimonies later became central evidence for how those soldiers understood the war. Rosenheck used memoirs, published oral testimonies, newspapers, and comics to study racial national identity [2]. That choice already shows that testimony is not a decorative supplement to operations. It records social meanings that operational paperwork rarely attempted to preserve [2].\n\nYet sensory testimony creates a specific evidentiary problem. Cold can be remembered as a bodily fact, a moral judgement, and a symbol of abandonment at once. Rain can mean weather on one night, or it can condense a whole winter into one image. A ration can be a menu, a measure of fairness, or proof that officers ate better. Sleep can be a number of hours, a broken rhythm, or a memory of fear. Each sentence may contain several claims with different standards of proof. Treating the sentence as one claim invites either credulity or dismissal [3].\n\nBrazilian scholarship on FEB memory has long resisted a triumphal single story. Ferraz and Locastre examined two veterans whose published narratives were sceptical about recruitment, conduct, return, and civilian reintegration [3]. Their scepticism matters here because discomfort was not incidental colour in those accounts. It was part of an argument about how ordinary soldiers were sent, used, and received back. Meron likewise used oral history interviews covering formation, training, embarkation, combat, daily life, return, and demobilisation [4]. Daily life was therefore an explicit research object, not background filler between battles [4].\n\nThis article offers a novel contribution for reading such material in history teaching. It proposes a sensory claim audit with four checks: body, place and time, counterpart record, and limit of inference. The body check asks what sensation or bodily state is actually claimed. The place and time check asks where and when the sensation is anchored. The counterpart check asks which contemporary record could confirm, qualify, or remain silent. The limit check asks what broader conclusion the claim cannot support by itself. This new framework separates a credible memory of feeling cold from an unsupported claim about temperature, supply failure, or command intent.\n\nThe argument is theoretical and uses an invented teaching composite. No real veteran, interview, report, or classroom is described in the numerical exercise. The composite contains 360 sensory claim cards, divided equally among cold, rain and mud, ration, and sleep and waiting. It also contains 300 verdicts produced under three reading rules. These invented counts test the logic of the audit, not the prevalence of any memory. Their value lies in making hidden reading habits visible and countable. A teacher can replace the invented cards with published testimony later, provided that consent, provenance, and context are respected.\n\nThe Italian winter gives this problem a concrete setting. Brazilian soldiers who had trained in a warmer climate met snow, altitude, and unfamiliar food. Their later accounts often return to the body because the body registered the foreignness first. A headquarters report could place a battalion on a ridge with great precision. It could still leave the historian ignorant about wet socks, frozen hands, and fear of sleeping. McCann shows how the division was created, trained, led, and demobilised within a larger alliance [1]. Sensory testimony asks how that alliance felt at ground level.\n\nThat ground level is not a smaller version of the same history. It is a different scale of evidence with its own rules. At division scale, a ration is tonnage, transport, and timing. At body scale, a ration is taste, temperature, fairness, and the wait in a queue. At division scale, rain is a condition affecting roads and artillery observation. At body scale, rain is a shirt that never dries and a boot that fills again. Confusing these scales produces false contradictions and false confirmations [2][4].\n\nThe article therefore treats every sensory sentence as a bundle. One part may describe a sensation, another may locate it, and another may explain it. A fourth part may judge the institution that allowed it. Those parts can have different truth values within the same breath. A narrator can be right about hunger and wrong about the date. He can be right about the date and wrong about the reason for a delay. He can be right about both and still overstate how widely the experience was shared [3]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Oral history theory begins with a refusal to treat memory as a faulty photocopy. Portelli argued that oral sources reveal meanings, desires, and interpretations as well as events [5]. A mistaken date or merged episode can therefore remain historically informative. It may show how a narrator organises blame, pride, shame, or belonging. That insight does not make every factual detail immune from checking. It changes the object of analysis from a single verdict to a layered claim. Sensory memories are especially layered because the body is both witness and metaphor [5].\n\nThe classic defence of oral evidence also insists on comparison with other sources. Thompson presented oral history as a way to recover experiences neglected by written records [6]. He also treated reliability as a problem to examine, not a defect to lament. A report and a testimony can disagree because they answer different institutional questions. The report asks what a unit did and what a commander needed to know. The testimony asks what service felt like and what it later meant. Silence in one genre is not automatically contradiction of the other [6].\n\nAbrams systematised the peculiarities that follow from that difference. Oral history is created in an encounter between narrator and interviewer [7]. Subjectivity, intersubjectivity, memory, narrative, performance, and power all shape the result. A veteran speaking to a grandchild, a journalist, a historian, or an official commission may select different details. The same cold night can become comedy, accusation, or proof of endurance. The audit therefore records the speaking situation as part of the evidence. It does not strip the sentence from its audience and occasion [7].\n\nWar memory adds public legend to private recollection. Thomson showed how Australian veterans composed memories in dialogue with the Anzac legend [8]. Some memories fitted the legend and gained public recognition. Others were harder to tell because they suggested fear, breakdown, resentment, or futility. A similar pressure can shape FEB narratives around heroism, sacrifice, and national recognition. Sensory details may survive precisely because they do not challenge the heroic frame directly. Cold, mud, hunger, and waiting can be admitted while cowardice or anger remains unsaid [8].\n\nPractical oral history guidance reinforces the need for provenance. Yow treated interviewing, ethics, legality, preservation, and presentation as connected stages [9]. A quotation without interview date, question, narrator position, and editing history is incomplete evidence. The problem grows when a vivid sentence is copied into textbooks and slides. Each copying can remove hesitation, laughter, correction, and the interviewer prompt. What remains looks like a direct window onto 1944 or 1945. The audit restores custody by asking who spoke, who asked, who edited, and who reused [9].\n\nMemory research warns that vividness is not a certificate of accuracy. Neisser and Harsch found major inconsistencies in recollections of hearing about the Challenger explosion [10]. Many participants remained confident even when later accounts differed from their first reports. Talarico and Rubin found that flashbulb memories were distinguished by confidence rather than superior consistency [11]. Those studies do not prove that veteran testimony is unreliable in general. They prove a narrower point with direct classroom value. Emotional intensity, sensory detail, and certainty must be scored separately from corroboration [10][11].\n\nThe wider oral history field now treats emotion, senses, trauma, and digital circulation as central topics. Perks and Thomson placed interpreting memories alongside interviewing, making histories, advocacy, and empowerment [12]. That arrangement is useful because sensory claims sit at the crossing of those activities. A narrator interprets a body, an interviewer elicits a scene, and a teacher makes a public history from both. Advocacy can honour neglected soldiers while still overstating what one memory proves. Respect and verification are therefore partners, not enemies [12].\n\nFour distinctions organise the theory used in this article. First, sensation differs from measurement: feeling frozen is not a thermometer reading. Second, episode differs from pattern: one missed meal is not a supply system. Third, silence differs from absence: a report may omit what its form never requested. Fourth, meaning differs from mechanism: hunger can signify neglect without proving who caused it. These distinctions protect testimony from two opposite errors. The first error worships vivid detail as unmediated truth. The second error discards lived experience whenever paperwork is silent.\n\nSubjectivity is often misunderstood as contamination. In oral history, subjectivity is also data about how a life was understood. Abrams placed self, memory, narrative, performance, and power inside the method rather than outside it [7]. A veteran who jokes about cold may be managing fear for an audience. A veteran who repeats a ration complaint may be claiming recognition long after demobilisation. The historian should ask why this detail survived when other details faded. Survival in memory is itself a historical process [7].\n\nIntersubjectivity adds the interviewer to that process. A question about battles produces a different archive from a question about food. A grandchild may receive humour where a commission receives grievance. A historian may receive dates where a journalist receives scenes. Yow warned that design, ethics, preservation, and presentation shape the final source [9]. The audit therefore treats the prompt as part of the claim card. Without the prompt, a polished answer can look spontaneous when it was carefully elicited [9].\n\nPublic memory can reward some sensations and punish others. Thomson showed veterans negotiating between private recollection and a national legend [8]. Heroic endurance is easier to commemorate than resentment, panic, or disgust. Cold and mud can signify endurance without naming fear. Hunger can signify sacrifice without naming anger at officers. Sleep loss can signify vigilance without naming confusion. Sensory language may thus be a safe carrier for unsafe emotions. The historian should listen for what the sensation allows the narrator to say [8].\n\nMemory science adds a necessary caution about confidence. Neisser and Harsch showed that later recollection can diverge sharply from an early record [10]. Talarico and Rubin showed that confidence can remain high while consistency declines [11]. Those findings do not license contempt for elderly narrators. They license separation of certainty, vividness, consistency, and corroboration. A calm narrator can be wrong and a hesitant narrator can be right. The audit scores the claim, never the worth of the person [10][11]."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a structured source review combined with an invented composite exercise. The first step defines the sample as sensory claims rather than whole interviews. A claim card contains one principal sensation, one anchor, and one proposed inference. This selection rule prevents a long narrative from receiving one global credibility score. Cold, rain and mud, ration, and sleep and waiting form four equal groups. Each group contains 90 invented cards, giving a sample of 360 cards. The equal design is a teaching device, not a claim about real testimony frequency [9][12].\n\nThe second step applies four criteria to every card. The body criterion passes when the sensation is specific enough to distinguish cold from fear or hunger from disgust. The place and time criterion passes when a village, ridge, month, operation, or routine anchors the claim. The counterpart criterion passes when a plausible contemporary record type is named for comparison. The limit criterion passes when the card states what the claim cannot prove alone. A card can pass the body criterion and fail every other criterion. That partial pattern is the main diagnostic output [5][6].\n\nThe third step specifies counterpart sources by claim type. Cold claims invite weather observations, clothing issue records, medical admissions, and unit location data. Rain and mud claims invite rainfall records, road reports, vehicle logs, and operation diaries. Ration claims invite supply tables, quartermaster returns, kitchen records, and complaints. Sleep and waiting claims invite guard rosters, movement orders, relief schedules, and casualty timing. Naming a record type is not the same as finding the record. The protocol therefore separates a searchable counterpart from a silent or missing one [1][4].\n\nThe fourth step compares three reading rules on 300 invented verdicts. The report only rule accepts a sensory claim only when contemporary paperwork states it. The testimony only rule accepts a claim when the narrator states it vividly and confidently. The sensory audit rule accepts, qualifies, or rejects each layer separately. Correctness in the composite means matching the hidden teaching key for that card. The key is invented, so the percentages illustrate procedure rather than empirical performance. This limitation is declared before any result is interpreted [10][11].\n\nThe analysis uses simple counts, shares, and differences. No statistical inference is drawn from invented data. Percentages are calculated from the stated denominators of 90, 300, or 360. Equations show the arithmetic so that a student can reproduce every figure by hand. Tables separate claim type, completed checks, and reading rule. This separation matters because a single total can hide opposite weaknesses. Ration claims, for example, may have stronger paperwork than sleep claims. Cold claims may have stronger bodily specificity than either group [3][7].\n\nThe review also applies three exclusion criteria. Claims about named real individuals are excluded from the composite. Claims requiring medical diagnosis are excluded because testimony alone cannot establish a condition. Claims about enemy intention are excluded because sensation cannot reveal another mind. These exclusions keep the exercise inside historical source criticism. They also model ethical restraint when students meet painful testimony. A narrator can be believed about suffering without being turned into a clinician, meteorologist, or intelligence officer [7][9].\n\nFinally, the protocol requires a written verdict in four parts. The verdict states the sensation, the anchor, the counterpart status, and the permitted inference. A model verdict might read: cold is credible as experience, the ridge and month are anchored, clothing records are silent, and command neglect is not proved. That sentence is longer than true or false, but it is more honest. It also gives the next researcher a clear task. Each unresolved layer points to a source that could be sought [6][12].\n\nThe coding procedure begins by copying the claim without its surrounding praise or blame. The coder then marks the sensation word, the anchor words, and the inference words. This step makes hidden leaps visible on the page. A sentence about frozen soup may contain no anchor at all. A sentence about officers may contain an inference disguised as description. Separating those elements prevents the most vivid word from carrying the whole verdict. The method is deliberately slow at the level of the sentence [5][9].\n\nEach card then receives a counterpart search plan. The plan names the record type, the likely custodian, and the question that record can answer. Weather data can answer exposure, not suffering. Supply data can answer quantity, not dignity. Guard rosters can answer scheduled rest, not actual sleep. Operation diaries can answer movement, not the feeling of waiting. This discipline stops a counterpart from being asked the wrong question. Silence is recorded as silence, not converted into denial [1][6].\n\nThe final coding step writes the permitted inference in plain language. Permitted inferences are graded as personal, unit level, campaign level, or institutional. A personal inference needs a credible narrator and a coherent anchor. A unit level inference needs comparison across narrators or records. A campaign level inference needs pattern, scale, and mechanism. An institutional inference needs policy, resources, and decision evidence. Most sensory cards in the composite support personal inferences best. That grading is the heart of the audit [3][12]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is that bodily specificity is the strongest layer in the composite. The body check passes on 288 of 360 cards, or 80 percent. Cold claims pass most often, at 81 of 90 cards. Rain and mud and sleep and waiting each pass on 72 of 90 cards. Ration claims pass on 63 of 90 cards. This finding shows why sensory testimony feels persuasive in a classroom. The narrator often gives the reader a body before giving a verifiable setting. Evidence of feeling, however, is not yet evidence of cause [5][11].\n\nPlace and time anchoring is weaker than bodily specificity. The anchor check passes on 225 of 360 cards, or 62.5 percent. Cold and rain claims anchor best, each passing on 63 of 90 cards. Ration claims pass on 54 of 90 cards. Sleep and waiting claims pass on only 45 of 90 cards. The result demonstrates a familiar oral history pattern without claiming real prevalence. Waiting stretches time, and broken sleep dissolves sequence. A narrator may remember exhaustion precisely while placing it in the wrong week [4][8].\n\nThe counterpart check is the weakest layer overall. It passes on 162 of 360 cards, or 45 percent. Ration claims perform best because supply systems generate lists, quantities, and returns. Rain and mud claims follow because weather and movement leave operational traces. Cold claims pass less often because feeling cold depends on clothing, wind, shelter, illness, and exhaustion. Sleep and waiting claims pass least often because rest is rarely an operational headline. The evidence therefore warns against one hierarchy for all sources [1][6].\n\nThe limit check passes on exactly half of the composite cards. Students and editors often move too quickly from sensation to system. A cold night becomes proof that uniforms were inadequate for the whole division. A missed ration becomes proof that supply collapsed everywhere. A sleepless week becomes proof that commanders never planned relief. Each inference may be investigated, but none follows from one card alone. The audit slows that movement by requiring scale, comparison, and mechanism. It asks how many, where else, for how long, and through what process [3][7].\n\nOnly 90 of 360 cards pass all four checks. That is 25 percent of the invented composite. Cold and ration claims each contribute 27 fully qualified cards. Rain and mud and sleep and waiting each contribute 18 fully qualified cards. The finding should not be read as a failure of veterans. It is a measure of how much work a responsible historical claim requires. A card that fails one check can still support a narrower claim. Qualification is therefore a gain in precision, not a loss of respect [5][12].\n\nThe distribution of completed checks sharpens that point. Ninety cards pass four checks and 108 pass three checks. Together, 198 cards are fully qualified or one correction away. Fifty four cards pass two checks, 63 pass one check, and 45 pass none. The result shows a middle zone where teaching can do real work. Many claims do not need rejection; they need an anchor, a counterpart, or a narrower inference. Source criticism becomes revision rather than a courtroom verdict [6][9].\n\nCold claims illustrate the difference between sensation and measurement. A soldier from a warm region could feel severe cold at a temperature another soldier called mild. Wet clothing, wind on a ridge, hunger, and immobility can intensify the same air temperature. A weather record can establish conditions without establishing suffering. A testimony can establish suffering without establishing degrees. The strongest historical sentence keeps both statements visible. It might say that recorded conditions were harsh and that this narrator remembered them as unbearable. Neither clause should swallow the other [10][11].\n\nRain and mud claims raise a different problem of condensation. One storm can become the emblem of an entire season in later memory. Mud also changes what soldiers could do, not only what they felt. It slows boots, vehicles, stretchers, food carriers, and relief parties. A report may record delayed movement without naming the mud that caused it. Testimony may name the mud without proving the operational delay. The audit joins those partial statements without pretending that either source said everything. That joining is an inference and must be labelled as one [1][4].\n\nRation claims are the most documentable and the most morally charged. Food quantities can be compared with authorised scales and delivery records. Taste, fairness, and humiliation cannot be read from quantities alone. A full ration can still be remembered as insulting if it arrived cold or late. A short ration can be remembered with gratitude if civilians shared bread. Ferraz and Locastre showed that sceptical veterans judged the institution through such everyday treatment [3]. The audit therefore separates calories, timing, distribution, and dignity [3].\n\nSleep and waiting claims expose the limits of operational paperwork most clearly. Armies record attacks, reliefs, casualties, and orders more readily than broken rest. Yet waiting is not empty time for the person who endures it. It contains cold, rumours, prayer, jokes, fear, and repeated false alarms. Meron treated daily life at the front as part of the veteran narrative arc [4]. A report silent about waiting does not prove that waiting was brief or restful. It proves only that the report had other priorities [4][6].\n\nThe reading rule comparison shows the cost of single source habits. In the invented verdict set, the report only rule is correct on 135 of 300 verdicts, or 45 percent. The testimony only rule is correct on 165 of 300, or 55 percent. The sensory audit is correct on 255 of 300, or 85 percent. The gain over the report only rule is 120 verdicts, or 40 percentage points. The gain over the testimony only rule is 90 verdicts, or 30 percentage points. These are teaching numbers, but the direction of the lesson is clear [10][12].\n\nThe report only rule fails mainly by converting silence into absence. It treats unrecorded cold, hunger, and sleeplessness as if they did not happen. That error is especially serious for ordinary soldiers whose bodies were not administrative categories. It also privileges the viewpoint of headquarters over the viewpoint of the line. Thompson warned that written records reflect the institutions that produced them [6]. A history built only from those records can reproduce their blindness. The audit corrects that blindness without abandoning documents [6].\n\nThe testimony only rule fails mainly by converting vividness into scale. It treats a confident scene as representative of a unit, a month, or a campaign. Memory research shows why confidence cannot carry that burden alone [10][11]. Public legend can also polish a scene until it fits an expected story [8]. None of this makes the narrator dishonest. It means that narration has form, audience, and purpose. Portelli and Abrams both require the historian to analyse that form rather than quote through it [5][7].\n\nA classroom exercise can make the audit tangible in one lesson. Students receive four invented cards, one for each sensation group. They underline the bodily claim in one colour and the inference in another. They circle every anchor of place, time, unit, and routine. They then name one counterpart record and one forbidden inference. Finally, they rewrite the card as a four part verdict. The exercise teaches historical thinking without asking students to judge a real veteran. It also shows that qualification can strengthen a sentence [9][12].\n\nThe framework has limits that should be stated plainly. It cannot recover a missing interview recording or repair a broken chain of custody. It cannot decide whether a particular real memory is accurate without real sources. It cannot turn invented percentages into findings about FEB veterans. It also cannot settle moral questions about recognition, pensions, or public honour. Those questions need law, policy, and social history beyond a claim card. The contribution is narrower and therefore more usable. It gives teachers a repeatable way to separate experience, anchor, counterpart, and inference [2][3].\n\nFuture work could apply the audit to published testimony with full provenance. Researchers would need interview dates, questions, narrator roles, and editorial histories. They would compare sensory claims with weather, supply, medical, and operational records where available. They would also record when counterparts are missing rather than treating silence as failure. Such a study could test whether ration claims really leave stronger paperwork than sleep claims. Until then, that pattern remains a hypothesis generated by the teaching composite. The hypothesis is useful because it directs archive work instead of replacing it [4][12].\n\nThe body check result deserves careful interpretation. Eighty percent passing does not mean that eighty percent of memories are accurate. It means that most invented cards name a sensation clearly enough to analyse. Clarity is a starting point, not a conclusion. A clear claim can still be misplaced, merged, or overgeneralised. The audit begins with clarity because vague claims cannot be tested. It then refuses to let clarity impersonate proof. That refusal is where historical method earns its keep [5][11].\n\nAnchoring failures are equally instructive. Sleep and waiting cards anchor worst in the composite, passing only half of the time. That pattern is plausible because waiting lacks the landmarks that battle provides. A named hill, a feast day, or a casualty can fix a combat memory. A night of broken rest may blend with ten similar nights. The historian should therefore expect sequence error without doubting exhaustion. Meron included daily life and return in the narrative arc for good reason [4]. Ordinary time is harder to date than dramatic time.\n\nCounterpart weakness is not a defect of testimony alone. It also reflects what institutions chose to record and preserve. Armies preserve orders, maps, casualties, and supply because those papers serve command. They preserve shivering, disgust, and sleeplessness only indirectly. Thompson and Bornat placed such neglected experience at the centre of oral history [6]. The archive is therefore uneven before the historian arrives. A fair audit names that unevenness instead of blaming the narrator for it [6].\n\nRation claims show the opposite archival pattern. Food generates scales, requisitions, transport, kitchens, and complaints. That paper trail makes comparison easier than for sleep. Yet the paper trail still cannot settle fairness or humiliation. A correct quantity delivered late to exhausted men may be remembered as neglect. A short quantity shared by an officer may be remembered as solidarity. Ferraz and Locastre found scepticism rooted in treatment as much as outcome [3]. Quantity and dignity must remain separate columns.\n\nCold claims sit between weather record and bodily memory. Temperature, altitude, wind, clothing, shelter, food, and movement interact. Two soldiers in the same position can honestly report different cold. One may have dry socks and a sheltered hollow. Another may have wet boots and an exposed sentry post. A single weather figure cannot adjudicate between them. The audit asks for micro location and bodily condition before comparison. That detail turns a contradiction into a research question [1][10].\n\nRain and mud claims connect sensation to operations. Mud is felt in boots and also measured in delayed carriers. Rain is felt on skin and also recorded in road conditions. The same event can therefore appear in both genres with different verbs. A report may say that relief was delayed by two hours. Testimony may say that men waited soaked until dawn. Together, those statements support a stronger account than either alone. The join must still be argued, not assumed [4][12].\n\nThe verdict comparison should be read as a warning about habits. Report only reading protects against fantasy but manufactures absence. Testimony only reading honours voice but manufactures scale. The audit accepts slower verdicts in exchange for bounded claims. Its eighty five percent score is invented, yet the procedural lesson is transferable. Students learn to ask what would change their mind. That question is the beginning of source criticism in any period [9][12].\n\nA final discussion point concerns language in translation. Sensory words carry local and generational meanings that translation can flatten. A term for cold may imply exposure, illness, fear, or abandonment. A term for hunger may imply appetite, shortage, or shame. The audit should preserve the original word beside any translation. That practice slows quotation and protects nuance. It also reminds students that testimony reaches them through language, editing, and selection. No quotation is a transparent window, even when it is sincere [5][7]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The conclusion is that sensory testimony should be neither worshipped nor discarded. Cold, rain, ration, and sleep claims carry evidence that operational reports often omit. They also carry condensation, confidence, audience, and later meaning. A four check audit separates body, anchor, counterpart, and limit so that each layer can be judged fairly. In the invented composite, only 25 percent of cards pass all four checks. Yet 55 percent pass at least three checks and can be qualified productively [5][6].\n\nThat result changes the classroom question. Instead of asking whether the veteran or the report is true, students ask what each source can prove. A report can prove movement while remaining silent about shivering. A testimony can prove remembered suffering while failing to prove temperature or intent. A ration record can prove quantity while missing dignity. A waiting memory can prove endurance while misplacing the week. Historical truth becomes a set of bounded statements rather than a trophy awarded to one genre [1][3].\n\nThe novel contribution is therefore procedural as well as interpretive. It turns respect for FEB veterans into a visible method of reading. It protects ordinary soldiers from archival silence and from sentimental overclaiming at the same time. It also gives students a sentence form they can reuse with other testimonies. Sensation, anchor, counterpart, and permitted inference can travel beyond this case. The framework should be tested on real published sources before any empirical claim is made [4][12].\n\nA veteran who remembers cold is telling the historian something important. The task is to discover exactly what that something is. Sometimes it is weather, sometimes clothing, sometimes hunger, and sometimes abandonment. Sometimes it is all four, compressed into one unforgettable night. The audit does not warm the boots or dry the blanket. It prevents the historian from mistaking a powerful memory for a complete explanation. That restraint is a form of respect [7][8].\n\nTeachers can use the audit without turning veterans into suspects. The first move is gratitude for testimony that preserves ordinary experience. The second move is separation of sensation, anchor, counterpart, and inference. The third move is a verdict that states exactly what remains unknown. Those moves honour the narrator and the evidence together. They also show students why historians write qualified sentences. Qualification is not timidity; it is precision under uncertainty [6][9].\n\nMuseums and families can use the same discipline. A caption beside a photograph should not turn one memory into a whole campaign. A family story should not be corrected into oblivion by a silent report. Each setting can state who remembered, when they spoke, and what record was checked. That small provenance line changes the status of the quotation. It invites trust because it shows the work behind the claim [2][12].\n\nThe FEB case matters beyond one division in Italy. Many wars leave abundant operational paper and scarce bodily evidence. Many veterans speak late, after public legends have hardened. Many students meet testimony first as a vivid quotation on a slide. The sensory audit gives that quotation a fair trial. It asks what the body knew, where the body was, what paper can say, and how far the claim can travel [5][8].\n\nCold in the bones is evidence, but it is not self interpreting evidence. Silence in the report is evidence too, but only about the report. Between those two statements lies the historian craft. The audit proposed here keeps that space open and workable. It lets suffering count without letting vividness rule. It lets documents count without letting silence erase. That balance is the contribution offered to history teaching [3][7].\n\nThe method also changes how disagreement is handled in class. Two narrators who remember the same night differently need not be ranked as liar and truth teller. They may have occupied different posts, eaten at different times, or slept in different shelters. They may also have told the story to different audiences over seventy years. The audit turns disagreement into a map of position, body, and occasion. That map is often more instructive than a forced consensus. It teaches students to explain difference before judging it [7][8].\n\nFor that reason, the strongest verdict is often a sentence with commas. It can affirm sensation, qualify date, note silent paperwork, and limit inference in one breath. Such a sentence may look less dramatic than a slogan. It will survive new evidence better than a slogan can. It also leaves the door open for the next archive, interview, or correction. Historical knowledge grows by bounded claims that can be revised. The sensory audit is a small tool for that larger discipline [6][12]."
+    }
+  ],
+  "slug": "feb-veteran-cold-rain-ration-sensory-claim-report-silence-audit-history",
+  "tables": [
+    {
+      "caption": "Invented teaching composite of four-check audit results in 360 FEB sensory claim cards, by claim type.",
+      "rows": [
+        [
+          "Claim type",
+          "Cards",
+          "Body check passes",
+          "Place and time passes",
+          "Counterpart passes",
+          "Limit passes",
+          "All four pass"
+        ],
+        [
+          "Cold",
+          "90",
+          "81 (90 percent)",
+          "63 (70 percent)",
+          "36 (40 percent)",
+          "45 (50 percent)",
+          "27 (30 percent)"
+        ],
+        [
+          "Rain and mud",
+          "90",
+          "72 (80 percent)",
+          "63 (70 percent)",
+          "45 (50 percent)",
+          "36 (40 percent)",
+          "18 (20 percent)"
+        ],
+        [
+          "Ration",
+          "90",
+          "63 (70 percent)",
+          "54 (60 percent)",
+          "54 (60 percent)",
+          "45 (50 percent)",
+          "27 (30 percent)"
+        ],
+        [
+          "Sleep and waiting",
+          "90",
+          "72 (80 percent)",
+          "45 (50 percent)",
+          "27 (30 percent)",
+          "54 (60 percent)",
+          "18 (20 percent)"
+        ],
+        [
+          "All cards",
+          "360",
+          "288 (80 percent)",
+          "225 (62.5 percent)",
+          "162 (45 percent)",
+          "180 (50 percent)",
+          "90 (25 percent)"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; counts illustrate audit logic and are not evidence about real veterans or interviews."
+    },
+    {
+      "caption": "Invented teaching composite of completed audit checks per card across 360 FEB sensory claim cards.",
+      "rows": [
+        [
+          "Checks completed",
+          "Cards",
+          "Share",
+          "Reading"
+        ],
+        [
+          "Four checks",
+          "90",
+          "25 percent",
+          "Fully qualified"
+        ],
+        [
+          "Three checks",
+          "108",
+          "30 percent",
+          "One correction away"
+        ],
+        [
+          "Two checks",
+          "54",
+          "15 percent",
+          "Half specified"
+        ],
+        [
+          "One check",
+          "63",
+          "17.5 percent",
+          "Mostly sensation"
+        ],
+        [
+          "No checks",
+          "45",
+          "12.5 percent",
+          "Procedure needed"
+        ],
+        [
+          "All cards",
+          "360",
+          "100 percent",
+          "Audit total"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; counts are calculated only from the counts stated in the approach."
+    },
+    {
+      "caption": "Invented teaching composite of correct verdicts under three reading rules for FEB sensory testimony.",
+      "rows": [
+        [
+          "Reading rule",
+          "Verdicts",
+          "Correct verdicts",
+          "Share correct"
+        ],
+        [
+          "Report only rule",
+          "300",
+          "135",
+          "45 percent"
+        ],
+        [
+          "Testimony only rule",
+          "300",
+          "165",
+          "55 percent"
+        ],
+        [
+          "Sensory claim audit",
+          "300",
+          "255",
+          "85 percent"
+        ],
+        [
+          "Audit gain over report only",
+          "300",
+          "120 more",
+          "40 percentage points"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; counts illustrate reading discipline and are not evidence about real students or veterans."
+    }
+  ],
+  "title": "Cold in the Bones, Silence in the Report: Auditing Sensory Claims in FEB Veteran Testimony"
+}
