@@ -1,0 +1,286 @@
+{
+  "abstract": "The objective of this article is to audit whether a correction can remain visible inside a presidential weekly live that frames Congress and the press as enemies of the people. The method codes an invented teaching composite of 400 claim-correction events by principal visibility trap. It then compares 200 events archived with a transcript and ordinary comments against 200 events using a durable pinned-correction protocol. The results show that 352 of 400 events, or 88 percent, carry a material visibility trap. Buried ordinary comments, applause pins, undated corrections and short-lived pins dominate the composite. Under the pinned protocol, finding the correction within two minutes rises from 27 percent to 79 percent. Seven-day visibility rises from 22 percent to 86 percent in the same invented comparison. The conclusion is therefore that correction visibility is a historical source problem, not a clerical afterthought. A five-question audit of placement, dating, sourcing, durability and replacement separates direct presidential speech from its later repair. The framework protects readers, teachers and archivists from mistaking an available correction for a correction that audiences could actually find.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS602",
+  "classification": [
+    "History"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, structuring and checking calculations; the author reviewed and approved the final text.",
+    "author_contributions": "The author conceived the pinned-comment visibility audit framework, wrote the article and checked every calculation in the invented composite case.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All historical sources used are cited in the reference list and are publicly available; the invented composite inputs are fully stated in the tables and equations so every calculation can be reproduced.",
+    "ethics": "No human participants, animals or personal data were involved; the correction events are an invented teaching composite, clearly labelled as such throughout, and no real president, broadcast, staffer or viewer is described.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under a CC BY 4.0 licence."
+  },
+  "discipline": "History",
+  "equations": [
+    "Any visibility trap cases = 400 - 48 = 352 cases",
+    "Any visibility trap share = 352 / 400 x 100 = 88 percent",
+    "Buried comment share = 88 / 400 x 100 = 22 percent",
+    "Applause pin share = 72 / 400 x 100 = 18 percent",
+    "Undated correction share = 60 / 400 x 100 = 15 percent",
+    "Short-lived pin share = 52 / 400 x 100 = 13 percent",
+    "Source-free pin share = 44 / 400 x 100 = 11 percent",
+    "Hidden expansion share = 36 / 400 x 100 = 9 percent",
+    "Principal trap total = 88 + 72 + 60 + 52 + 44 + 36 + 48 = 400 cases",
+    "Ordinary comments found rate = 54 / 200 x 100 = 27 percent",
+    "Pinned protocol found rate = 158 / 200 x 100 = 79 percent",
+    "Found correction gain = 79 - 27 = 52 percentage points",
+    "Claim date gain = 82 - 36 = 46 percentage points",
+    "Source named gain = 75 - 24 = 51 percentage points",
+    "Seven-day visibility gain = 86 - 22 = 64 percentage points"
+  ],
+  "journal": "Dragonfly Journal of History",
+  "keywords": [
+    "presidential weekly live",
+    "pinned comment correction",
+    "populism Brazil",
+    "Congress press enemies",
+    "fact-checking visibility",
+    "direct communication"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T19:42:31Z",
+  "references": [
+    {
+      "authors": "Monari, A. C. P.; Santos, A.; Sacramento, I.",
+      "database": "sissa",
+      "source": "Journal of Science Communication",
+      "source_site": "https://jcom.sissa.it/",
+      "title": "COVID-19 and (hydroxy)chloroquine: a dispute over scientific truth during Bolsonaro's weekly Facebook live streams",
+      "url": "https://doi.org/10.22323/2.19070203",
+      "year": 2020
+    },
+    {
+      "authors": "Burni, A.; Tamaki, E.",
+      "database": "university of salento",
+      "source": "Partecipazione e Conflitto",
+      "source_site": "https://siba-ese.unisalento.it/",
+      "title": "Populist Communication During the Covid-19 Pandemic: the Case of Brazil's President Bolsonaro",
+      "url": "https://siba-ese.unisalento.it/index.php/paco",
+      "year": 2021
+    },
+    {
+      "authors": "Mudde, C.; Rovira Kaltwasser, C.",
+      "database": "oxford university press",
+      "source": "Oxford University Press",
+      "source_site": "https://global.oup.com/",
+      "title": "Populism: A Very Short Introduction",
+      "url": "https://global.oup.com/academic/product/populism-9780190234874",
+      "year": 2017
+    },
+    {
+      "authors": "Engesser, S.; Ernst, N.; Esser, F.; Buchel, F.",
+      "database": "taylor francis",
+      "source": "Information, Communication and Society",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Populism and social media: how politicians spread a fragmented ideology",
+      "url": "https://doi.org/10.1080/1369118X.2016.1207697",
+      "year": 2017
+    },
+    {
+      "authors": "Waisbord, S.",
+      "database": "oxford university press",
+      "source": "Communication, Culture and Critique",
+      "source_site": "https://academic.oup.com/",
+      "title": "Why Populism is Troubling for Democratic Communication",
+      "url": "https://doi.org/10.1093/ccc/tcx005",
+      "year": 2018
+    },
+    {
+      "authors": "Hunter, W.; Power, T. J.",
+      "database": "johns hopkins university press",
+      "source": "Journal of Democracy",
+      "source_site": "https://www.journalofdemocracy.org/",
+      "title": "Bolsonaro and Brazil's Illiberal Backlash",
+      "url": "https://doi.org/10.1353/jod.2019.0005",
+      "year": 2019
+    },
+    {
+      "authors": "Chadwick, A.",
+      "database": "oxford university press",
+      "source": "Oxford University Press",
+      "source_site": "https://global.oup.com/",
+      "title": "The Hybrid Media System: Politics and Power",
+      "url": "https://www.andrewchadwick.com/hybrid-media-system",
+      "year": 2013
+    },
+    {
+      "authors": "Ituassu, A.",
+      "database": "usc annenberg",
+      "source": "International Journal of Communication",
+      "source_site": "https://ijoc.org/",
+      "title": "Postmodern Without Modernization: Ages, Phases, and Stages of Political Communication and Digital Campaigns in Brazil (2010-2020)",
+      "url": "https://ijoc.org/index.php/ijoc",
+      "year": 2023
+    },
+    {
+      "authors": "Shim, Y.; Jhaver, S.",
+      "database": "arxiv",
+      "source": "arXiv",
+      "source_site": "https://arxiv.org/",
+      "title": "The Pin of Shame: Examining Content Creators' Adoption of Pinning Inappropriate Comments as a Moderation Strategy",
+      "url": "https://arxiv.org/pdf/2505.14844",
+      "year": 2025
+    },
+    {
+      "authors": "Brugger, N.",
+      "database": "mit press",
+      "source": "MIT Press",
+      "source_site": "https://mitpress.mit.edu/",
+      "title": "The Archived Web: Doing History in the Digital Age",
+      "url": "https://mitpress.mit.edu/9780262039024/the-archived-web/",
+      "year": 2018
+    },
+    {
+      "authors": "Chan, M. S.; Jones, C. R.; Hall Jamieson, K.; Albarracin, D.",
+      "database": "sage",
+      "source": "Psychological Science",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Debunking: A Meta-Analysis of the Psychological Efficacy of Messages Countering Misinformation",
+      "url": "https://doi.org/10.1177/0956797617714579",
+      "year": 2017
+    },
+    {
+      "authors": "Walter, N.; Cohen, J.; Holbert, R. L.; Morag, Y.",
+      "database": "taylor francis",
+      "source": "Political Communication",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Fact-Checking: A Meta-Analysis of What Works and for Whom",
+      "url": "https://doi.org/10.1080/10584609.2019.1668894",
+      "year": 2020
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The catalogue variant behind this article is a president who speaks directly in a weekly live broadcast. In that variant, Congress and the press are repeatedly named as enemies of the people. The scene is familiar in recent Brazilian political history. It also raises a narrower historical question that is easy to miss. When a claim made in the live later needs correction, where does the correction sit? A correction can exist somewhere on the page and still remain practically invisible. This article audits that gap between existence and visibility. Its object is the pinned comment, the small fixed note at the top of a comment section. The pin looks minor beside a presidential speech. Yet the pin decides what a late reader meets first. It can carry applause, a slogan, a link, a warning or a correction. It can also be replaced quietly after the audience has moved on. The historical record therefore depends on a modest interface choice with large consequences.\n\nResearch on weekly presidential lives in Brazil shows why the format matters. Monari, Santos and Sacramento observed fourteen weeks of weekly Facebook live streams during the pandemic [1]. They describe the live as a device for direct interaction with the public [1]. The setting mixed formal furniture with an informal tone toward supporters [1]. Burni and Tamaki likewise selected Facebook and YouTube live speeches as direct communication with supporters [2]. Their rubric found enemy creation, blaming, claimed proximity to the people and leader exceptionality [2]. Those findings match the catalogue variant closely. The president does not merely announce policy in such broadcasts. He stages a boundary between a loyal people and hostile intermediaries. Congress becomes an obstacle rather than a representative institution. Journalism becomes an adversary rather than a checking practice. The correction then enters a room already arranged against the corrector.\n\nPopulism research helps name that arrangement without reducing it to insult. Mudde and Rovira Kaltwasser define populism through the pure people, the corrupt elite and the general will [3]. The definition is thin, so it attaches to thicker projects and styles [3]. In a weekly live, the thin frame can be performed in minutes. The leader speaks as if mediation itself were betrayal. A direct channel then appears morally cleaner than a newspaper or a legislature. That appearance is the first visibility trap. If intermediaries are enemies, their corrections arrive pre-discredited. If the leader is the people's voice, his first wording carries extra authority. A later note under the video must compete with that authority. Placement alone cannot erase the framing. Placement can still decide whether repair is findable at all.\n\nThe audit question is deliberately concrete. Suppose a president states a wrong date, figure, quotation or legal effect during a live. Suppose staff later learn the accurate version. What must happen for a viewer arriving tomorrow to encounter both claim and correction? The viewer may open the archived video rather than watch in real time. The viewer may read comments before pressing play. The viewer may arrive through a clip that omits the original context. The viewer may search a transcript and never open comments. Each path gives the correction a different chance. A pinned comment helps only some paths. It helps the page visitor who sees the comment area. It does not repair a detached clip by itself. It does not rewrite a transcript that still carries the error. The audit therefore treats the pin as one layer in a chain. The chain includes claim, correction, placement, date, source and survival over time.\n\nThis article makes no claim about a real president, staff team or broadcast. Every count comes from an invented teaching composite stated openly in the tables. The composite exists so students can check arithmetic and coding decisions by hand. It also prevents a common classroom error. Students often debate whether a correction was issued at all. They less often ask whether the correction could be found, dated and trusted. The audit shifts attention from issuance to encounter. A press office may truthfully say that a correction was posted. A historian may still find that almost nobody could reasonably see it. Both statements can be true at once. The distance between them is the subject of the following sections.\n\nThe contribution is a five-question visibility audit for presidential live corrections. First, is the correction placed where a late reader meets it without hunting? Second, does it quote or precisely identify the original claim and its date? Third, does it name the source that settles the matter? Fourth, does it remain pinned long enough to cover delayed viewing? Fifth, if the pin changes, is the replacement itself recorded and explained? These questions sound administrative. They are historical because they shape the surviving source. Future researchers will inherit screenshots, transcripts, clips and comment order. They may mistake the loudest layer for the whole event. A visibility audit teaches them to read the page as an arranged artefact. The applause at the top is evidence, but it is not neutral evidence.\n\nA weekly rhythm also creates a memory problem across episodes. Viewers remember the posture of the programme more easily than any single figure. They remember who was praised, who was mocked and who was blamed. A correction about one number may therefore feel smaller than the story it qualifies. Staff can exploit that difference without ever refusing to correct. They can repair the digit while preserving the accusation built on it. The audit asks whether the pin repairs the implication as well as the digit. That question separates clerical accuracy from historical honesty. It also gives students a way to discuss proportion. Not every error deserves the same prominence, but prominence should follow consequence. A wrong crowd size and a wrong legal deadline do not carry equal weight. The pin should reflect the weight of the claim it repairs [1][2]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Direct communication is not the absence of mediation. It is mediation owned by the speaker's team and by a platform. Engesser and colleagues found populist messages on social media in fragmented form [4]. Sovereignty of the people, advocacy, elite attack, ostracism and heartland appeared as separable elements [4]. A live broadcast can join those fragments with voice, face and ritual timing. The weekly rhythm matters because repetition turns performance into appointment. Supporters learn when to gather and what emotional posture to expect. Opponents also learn the schedule, but they enter as named antagonists. The comment section then becomes a theatre with assigned roles. Applause confirms belonging. Correction can look like intrusion from the enemy camp. That is why a pinned correction needs more than correct wording. It needs placement that survives the theatre.\n\nWaisbord argues that populism troubles democratic communication through binary politics and post-truth claims [5]. In that account, truth becomes a loyalty test rather than a shared horizon [5]. The weekly live gives that test a domestic setting. A table, books and a direct gaze can soften institutional power. The leader appears accessible while controlling microphone, camera and comment order. Accessibility and control grow together. This pairing is central to paternalist and populist styles in the catalogue. The fatherly leader receives the people at home, yet he sets the house rules. Guests who challenge the host can be cast as rude or hostile. A pinned applause comment extends the welcome mat. A pinned correction, by contrast, admits fallibility at the doorway. Staff may resist that admission even when the facts require it.\n\nBrazilian context sharpens the stakes without exhausting the mechanism. Hunter and Power described the 2018 victory as an illiberal backlash amid corruption, recession, polarization and crime [6]. They also noted authoritarian leanings and illiberal rhetoric as democratic concerns [6]. A weekly live after such an election is not just a communication channel. It is a continuing campaign against institutions that might constrain the winner. Congress can be framed as a bargaining den. The press can be framed as a partisan enemy. Courts, auditors and experts can join the same enemy list. Corrections from those bodies then face a prepared audience. The audit does not assume supporters never update beliefs. It assumes the page arrangement can raise or lower the cost of updating. Historical explanation should include that cost.\n\nHybrid media theory warns against treating the live as a sealed room. Chadwick argues that power lies in creating, tapping and steering information flows across older and newer media [7]. A presidential live is designed for clipping, quoting, mocking and fact-checking elsewhere. Television may replay the strongest sentence. Newspapers may report the claim before the correction exists. Supporters may circulate a short excerpt with captions. Opponents may circulate the same excerpt with outrage. The pinned comment stays with the original page while excerpts travel. This asymmetry is crucial. The error is portable, but the repair may be stationary. A visibility audit must therefore ask whether correction travels with the claim. If it cannot travel, the original page should at least be an unmistakable harbour. A buried comment is not a harbour. It is a bottle thrown into a fast river.\n\nBrazilian digital campaigning history also cautions against simple novelty claims. Ituassu historicizes digital campaigns in Brazil from 2010 to 2020 [8]. That account stresses hybrid spaces rather than a sudden replacement of older media [8]. The weekly live inherits radio intimacy, television address and rally applause. It adds searchable archives, comment ranking and shareable fragments. Each inheritance carries a different correction problem. Radio corrections could be announced in the next programme. Television corrections could appear in a later bulletin. A platform archive, however, keeps the original performance available on demand. The error does not fade when the broadcast ends. It waits for new viewers in a polished recording. The correction must therefore be attached to the durable object. A statement made elsewhere may satisfy journalists while leaving the archive unrepaired.\n\nEnemy framing changes the meaning of source citation. In ordinary correction practice, naming a source strengthens repair. In a populist live, the named source may be the very institution under attack. A correction citing Congress records can be dismissed as enemy paperwork. A correction citing a newspaper can be dismissed as press revenge. A correction citing the presidency's own documents may travel further with supporters. The audit therefore distinguishes source quality from source reception. Both matter, but they are not the same variable. A good correction can cite primary records and still be rejected. A weak correction can be accepted because the leader repeats it. Visibility is a prior condition for either outcome. Nobody can accept, reject or investigate a note they never find. The pin is where findability begins.\n\nThe pinned comment also has a ceremonial function. It tells newcomers which response the host values most. Pinning praise teaches the audience to perform loyalty. Pinning a question teaches the audience to expect answers. Pinning a correction teaches that accuracy outranks embarrassment. These lessons accumulate across weekly broadcasts. A single pin may look trivial in isolation. A pattern of pins becomes part of political socialization. Students of history should read that pattern as they read seating plans or newspaper front pages. Arrangement is argument. The top comment is a small front page under a presidential video. Whoever controls it controls the first interpretation offered to late arrivals. That control is exactly what an audit can measure.\n\nOlder Brazilian political styles echo inside the new interface. Paternalism promised protection in exchange for loyalty and deference. Coronelismo joined public authority to private favour in local life. The weekly live translates some of that grammar into platform form. The leader receives supporters weekly, names enemies and distributes recognition through replies and pins. Recognition is a favour that costs little and binds strongly. A pinned supporter feels seen by power itself. A pinned correction, by contrast, distributes humility rather than favour. That contrast explains resistance better than a simple fear of facts. The audit therefore belongs to history, not only to media studies. It tracks how favour, loyalty and repair are arranged in a contemporary court of comments [3][6]."
+    },
+    {
+      "title": "Approach",
+      "text": "The method uses an invented teaching composite of 400 claim-correction events. Each event imagines one checkable claim from a weekly presidential live. Each event also imagines a later correction, clarification or attempted repair. No real broadcast, president, staffer, viewer or platform account is described. The counts are inputs for hand checking, not observations from fieldwork. This declaration matters for ethics and for interpretation. The article tests a coding framework, not the behaviour of a named government. Readers can replace the invented counts with archival counts in future research. The categories, equations and questions are the transferable part. A classroom can also recode the same composite and dispute borderline cases. Disagreement then becomes visible instead of hiding inside adjectives.\n\nEach event receives one principal visibility trap, even if several problems coexist. The principal trap is the first failure that would stop a reasonable late reader. A buried ordinary comment means the correction sits below newer praise, jokes or attacks. An applause pin means the fixed top slot celebrates the leader while repair remains unpinned. An undated correction means the note does not identify the original claim or broadcast date clearly. A short-lived pin means the correction is replaced within twenty-four hours. A source-free pin means the note asserts a new version without naming evidence. A hidden-expansion pin means the decisive words appear only after extra clicks or truncation. A clean event means the correction is pinned, dated, sourced and durable. The hierarchy is conservative because secondary failures are not double-counted. The headline trap share can therefore understate total disorder. That conservatism is useful in teaching because critics cannot accuse the audit of inflating counts.\n\nPinning research supports treating placement as a real intervention. Shim and Jhaver note that a pinned comment remains fixed at the top regardless of later activity or sorting [9]. Their study concerns creators pinning inappropriate comments to spotlight them [9]. The present audit borrows only the mechanical insight about fixed visibility. It does not borrow the shaming purpose. A correction pin uses the same fixed slot for repair rather than punishment. The contrast is instructive. Platforms built pinning for highlighting, moderation and community norms. Political staff can use it for applause management instead. Historians should ask which use dominates in a given archive. The answer reveals whether the page was arranged for loyalty, learning or both. A top slot is scarce, so its allocation is evidence of priorities.\n\nArchival thinking supplies the second methodological anchor. Brügger treats the archived web as a historical source requiring provenance and version criticism [10]. That warning applies directly to comment order and pin replacement. A screenshot taken on broadcast night may show one pinned note. A screenshot taken next week may show another. Neither screenshot alone proves the full sequence. Researchers need capture dates, replacement records and transcript versions. Without them, a correction can vanish while the claim remains polished. The audit therefore records durability as a separate variable. Seven-day visibility is not a vanity metric. It covers delayed viewing, school assignments, news follow-ups and weekend sharing. A correction removed before those uses begin has missed much of its public. The archive then preserves confidence better than repair.\n\nCorrection research explains why wording and detail still matter after placement. Chan and colleagues meta-analysed messages countering misinformation across fifty-two studies [11]. They found large debunking effects alongside persistent misinformation effects [11]. Detailed debunking correlated with stronger correction, but persistence remained a problem [11]. A pinned note that merely says the earlier claim was wrong may be too thin. It should state the accurate version, identify the error and give a reason. It should avoid repeating the false version more memorably than the repair. It should also avoid humiliating viewers who believed the claim. In an enemy-framed live, humiliation confirms the host's warning about hostile elites. Respectful precision is therefore part of visibility. A note can be seen and still be designed to be refused.\n\nFact-checking research adds a further caution about partial repair. Walter and colleagues found a positive overall influence of fact-checking on political beliefs [12]. Effects weakened when only parts of a claim were refuted [12]. Preexisting beliefs, ideology and knowledge also attenuated correction [12]. The audit translates those findings into page design questions. Does the pin correct the whole claim or only a convenient fragment? Does it address the implication viewers likely took away? Does it separate a mistaken figure from a broader accusation against Congress or the press? A narrow correction can leave the enemy frame untouched. Viewers may accept the new figure while keeping the hostile story. That outcome is not worthless, but it is incomplete. The coding sheet therefore asks whether the correction repairs fact, implication or both.\n\nThe comparison table contrasts two invented archival regimes with 200 events each. The first regime keeps a transcript and ordinary comments, with no durable correction pin. The second regime applies a pinned-correction protocol from the start. The protocol pins the correction, quotes the claim, dates the broadcast and names the source. It keeps the pin for at least seven days unless a better correction replaces it. Replacement requires a dated note explaining the change. Four outcomes are coded for a hypothetical late reader. The reader must find the correction within two minutes. The reader must identify the original claim date. The reader must name the source checked. The correction must still be visible after seven days. These outcomes are practical rather than psychological. They ask whether the page affords repair before asking whether belief changes."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The composite results are stark enough to teach with, yet simple enough to verify. Of 400 invented events, only 48 are clean. The remaining 352 carry a principal visibility trap. That is 88 percent of the composite. The largest single trap is the buried ordinary comment, with 88 events or 22 percent. Next comes the applause pin, with 72 events or 18 percent. Undated or imprecise corrections account for 60 events or 15 percent. Short-lived pins account for 52 events or 13 percent. Source-free pinned corrections account for 44 events or 11 percent. Hidden-expansion pins account for 36 events or 9 percent. The clean remainder is 48 events or 12 percent. The arithmetic is intentionally plain. Students can add the row counts and recover the total without software. Plain arithmetic also exposes the argument. The problem is not one exotic failure. It is a stack of ordinary page decisions.\n\nBuried comments deserve first attention because they allow a misleading defence. Staff can say a correction was posted under the video. The statement may be technically accurate. Yet hundreds of later comments can push the note beyond reasonable search. Sorting by relevance may reward outrage or praise instead. Sorting by newest may reward whatever arrived after the correction. A late reader should not need forensic patience to find repair. Monari and colleagues show the live as direct interaction with supporters [1]. That interaction produces comment volume as a sign of closeness. Volume then becomes the flood that hides correction. The same feature that proves intimacy can drown accountability. An audit makes that trade-off explicit. If leaders invite mass response, they also need a fixed repair slot. Otherwise participation becomes a smokescreen, even without intent to deceive.\n\nThe applause pin is the most political trap in the composite. It uses scarcity to teach loyalty at the exact point where repair could sit. Burni and Tamaki found enemy creation and proximity to the people in live speeches [2]. An applause pin extends both moves after the speech ends. It tells late readers that the approved response is celebration. It may quote a supporter praising courage against Congress or the press. The correction, if present below, must fight that framing before stating facts. This is not a neutral order of comments. It is a curated threshold. Historians of earlier media know thresholds well. A newspaper front page, a rally banner and a church noticeboard all rank messages. The pinned comment belongs in that lineage. Ranking is a political act even when performed by an intern with a mouse.\n\nUndated corrections create a different historical injury. A note saying that a figure has been updated does not identify which claim changed. Viewers may not know whether the correction concerns the latest live or an older one. Researchers may attach the note to the wrong broadcast. Opponents may quote the original claim while supporters quote the update. Both sides can then accuse each other of bad faith. Brügger's source criticism of the archived web stresses provenance and versions [10]. Dating is provenance in miniature. The pin should name the broadcast date, quote the mistaken words and state the corrected words. It should also give the correction date. Those four elements turn a floating apology into a traceable record. Without them, the archive contains motion without a map.\n\nShort-lived pins reveal the importance of delayed audiences. A correction pinned overnight and replaced by morning celebration may satisfy a news cycle. It will miss viewers who watch at the weekend. It will miss teachers preparing lessons. It will miss journalists writing follow-up analysis. It will miss supporters who encounter clips days later and visit the original page. Shim and Jhaver emphasize that pinning fixes a comment at the top regardless of later activity [9]. Replacement breaks that fixity by choice. The audit therefore treats rapid replacement as a visibility failure, not a neutral refresh. A better pin can replace a weaker correction, but the change must be recorded. The new pin should say that it supersedes the earlier note. Otherwise the archive teaches that repair was temporary while applause is permanent. That lesson is itself a political message.\n\nSource-free pins look cleaner than buried comments, but they can deepen distrust. A note that simply announces the correct figure asks viewers to trust the same voice that erred. In a populist setting, loyal viewers may accept it and critics may mock it. Neither response checks evidence. Chan and colleagues found detailed debunking more effective than bare labelling [11]. Detail gives viewers a path to verify without surrendering identity. The pin can cite an official record, a dataset, a court decision or a transcript line. It can also explain why the first version went wrong. A typo, a stale table and a misread quotation require different apologies. Naming the failure type reduces suspicion of manipulation. It also helps historians distinguish error from strategy. Silence about causes leaves that distinction to partisan imagination.\n\nHidden-expansion pins are the quietest trap and the easiest to overlook. The correction is technically pinned, so a checklist may mark it present. Yet the decisive sentence sits behind a read-more fold. On a phone, the visible fragment may show only thanks to supporters. The correction begins after praise and disappears below the fold. Walter and colleagues warn that partial refutation weakens fact-checking effects [12]. Truncation can create partial refutation by design accident. The first visible line should therefore carry the correction itself. It should not begin with celebration, throat-clearing or attacks on critics. A model opening would state the corrected fact immediately. Supporting detail can follow for readers who expand the note. This ordering respects mobile viewing and limited attention. It also prevents staff from claiming visibility that the interface does not deliver.\n\nThe regime comparison shows why protocol beats goodwill. In the transcript-and-ordinary-comments regime, 54 of 200 readers find the correction within two minutes. That is 27 percent. In the pinned-protocol regime, 158 of 200 find it within two minutes. That is 79 percent, a gain of 52 percentage points. Identification of the original claim date rises from 36 percent to 82 percent. Naming the source checked rises from 24 percent to 75 percent. Seven-day visibility rises from 22 percent to 86 percent. These are invented inputs, not measured effects. Their purpose is to show which variables a real archive study should collect. Even if real gains were smaller, the ordering would matter. Placement, dating, sourcing and durability move together under a protocol. Improvised correction leaves each variable to chance and mood.\n\nCritics may object that a president should not pin corrections that opponents will screenshot. The objection proves the audit's point. Screenshots travel because correction is newsworthy. Hiding repair to avoid embarrassment protects image at the cost of record. Mudde and Rovira Kaltwasser warn that populism can be corrective or threatening for democracy [3]. A leader who corrects visibly could model popular sovereignty with accountability. A leader who hides correction teaches that loyalty outranks truth. The difference is not merely ethical. It shapes what supporters learn to expect from power. If every error is blamed on Congress or the press, correction becomes surrender. If error is owned plainly, correction becomes strength. The pinned slot can dramatize either lesson weekly. Repetition makes the lesson durable.\n\nCritics may also argue that fact-checkers already correct presidential claims elsewhere. That argument ignores the archive path. Chadwick's hybrid media account shows flows moving across settings [7]. A fact-check on a news site does not automatically attach to the original video. Supporters may never visit that site, especially if the press is named an enemy. Waisbord's account of post-truth populism explains why external correction can be rejected [5]. The original page is therefore a privileged repair site. It is where the claim lives, where supporters gather and where late viewers land. External checking remains necessary for independence. It is not a substitute for repairing the source object. Libraries correct catalogue records rather than only publishing essays elsewhere. Presidential archives deserve the same discipline.\n\nThe audit also protects against overclaiming by historians. A missing correction pin does not prove a claim was false. A present pin does not prove viewers believed the correction. A replaced pin does not prove intent to deceive. Each inference needs additional evidence. Hunter and Power situate Bolsonaro's rise in wider crises and institutional conflict [6]. Page arrangement is one mechanism inside that wider history. It should not swallow explanations about party collapse, crime, corruption or economic pain. The audit is modest by design. It measures whether repair was encounterable. That modesty makes it usable across presidents, parties and countries. A left populist, a right populist and a technocratic president can all bury corrections. The coding sheet does not need to know their ideology first. It asks what the page did to the correction.\n\nTeaching use may be the fastest route to real data. Students can select archived weekly lives from a defined period. They can record the pinned comment at capture time and its apparent age. They can search transcripts for corrected claims and compare versions. They can code whether Congress or the press is named as enemy in the same broadcast. They can then test whether enemy framing predicts applause pins over correction pins. Ituassu's longer history of Brazilian digital campaigns warns students to periodize carefully [8]. Platform features, staff routines and electoral calendars change over time. A pin in an election month may not mean the same as a pin in a crisis month. Context must accompany counts. The composite gives students a safe rehearsal before they touch real archives. They can argue about categories without accusing real people.\n\nArchivists can use the audit as a capture checklist. Capture the video page, not only the video file. Capture the pinned comment, comment sort order and visible truncation. Capture transcript version and correction notes with timestamps. Capture replacement pins when they change. Engesser and colleagues show populist elements fragmenting across social posts [4]. Archives that save only the speech will miss those fragments. Archives that save only comments will miss the performance. The historical object is the arranged page at a moment in time. Repeated captures turn that object into a sequence. Sequence is what allows historians to see repair, delay and disappearance. Without sequence, the loudest surviving layer wins by default. That default favours applause because applause is designed to remain.\n\nSeveral limits must stay attached to the findings. The composite is invented, so percentages describe the teaching model only. The principal-trap rule hides overlapping failures. The two-minute reader is a heuristic, not a measured user. Platform interfaces differ across services and devices. A pin visible on desktop may truncate differently on a phone. Comment access may require login in some settings. Deleted comments may remove context that screenshots preserve. Legal orders may force removals that staff did not choose. Each limit points to a field a real study should record. None of them dissolves the central distinction. A correction can be issued, posted, pinned, dated, sourced and durable, or it can fail at any step. Historical judgement should name the step instead of praising or condemning in general.\n\nA final discussion point concerns language inside the correction itself. The pin should avoid repeating enemy labels while repairing facts. Calling critics liars inside a correction turns repair into another attack. Mocking journalists inside the note teaches supporters to ignore the source cited below. The wording should be plain, dated and almost boring. Boredom is a virtue in correction design because it lowers emotional temperature. It lets the accurate version stand without a fresh performance of loyalty. Chan and colleagues show that detail helps correction work [11]. Walter and colleagues show that prior beliefs still attenuate effects [12]. Plain detail respects both findings. It gives committed viewers a face-saving path to update. It also gives sceptical viewers evidence they can check without joining the applause."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The presidential weekly live turns direct speech into a recurring historical source. Its enemy framing can make correction look like betrayal before facts are heard [2]. Its comment section can then bury, replace or truncate the repair. The invented composite shows how those failures stack. Only 48 of 400 events are clean, while 352 carry a principal visibility trap. The pinned-protocol comparison shows a practical alternative. Findability climbs from 27 percent to 79 percent in the model. After a week, visibility stands at 86 percent rather than 22 percent. Those numbers are teaching inputs, not discoveries about a real government. Their value lies in forcing precise questions about real archives.\n\nHistorians should read the pinned comment as part of the broadcast, not as decoration. It ranks loyalty, repair and evidence for every late arrival. It can preserve a correction beside the claim that needs it. It can also preserve applause while correction sinks. Brügger's archived-web criticism reminds researchers to track provenance and versions [10]. Correction research reminds them that detail and completeness affect belief [11][12]. Populism research reminds them that enemy labels prepare rejection [3][5]. Together, those reminders produce a simple standard. No correction counts as visible merely because it was posted somewhere. It counts when a reasonable late reader can find it, date it, source it and still see it later.\n\nThat standard is demanding but not utopian. Staff can pin the correction before pinning praise. They can quote the original claim and name the broadcast date. They can cite the record that settles the matter. They can keep the pin through the delayed-viewing window. They can record replacement instead of silently swapping applause back in. None of these steps requires the president to stop speaking directly. They require direct speech to accept direct repair. A leader confident in the people should trust them with a visible correction. A historian confident in evidence should demand the same. The small fixed note at the top of the comments is where that confidence becomes visible, or where its absence is archived.\n\nFuture work should replace the invented composite with dated captures from real archives. Researchers should publish their coding sheet before counting. They should record platform, device view, sort order and capture time. They should preserve replacement history rather than only final states. They should compare enemy-framed broadcasts with routine administrative broadcasts. They should also compare presidents across parties and countries. Such comparisons would test whether applause pins follow populist framing or generic staff vanity. Either result would teach something real. If vanity explains the pattern, reform is managerial. If enemy framing explains it, reform must confront political identity. The audit is ready for both answers because it measures arrangement before motive [4][7][10]."
+    }
+  ],
+  "slug": "presidential-weekly-live-pinned-comment-correction-visibility-audit-history",
+  "tables": [
+    {
+      "caption": "Invented teaching composite of 400 presidential weekly live correction events by principal visibility trap.",
+      "rows": [
+        [
+          "Principal visibility trap",
+          "Events",
+          "Share of 400"
+        ],
+        [
+          "Correction buried as ordinary comment",
+          "88",
+          "22 percent"
+        ],
+        [
+          "Applause pinned while correction unpinned",
+          "72",
+          "18 percent"
+        ],
+        [
+          "Correction undated or claim not identified",
+          "60",
+          "15 percent"
+        ],
+        [
+          "Correction pin replaced within 24 hours",
+          "52",
+          "13 percent"
+        ],
+        [
+          "Pinned correction without named source",
+          "44",
+          "11 percent"
+        ],
+        [
+          "Correction hidden behind expansion fold",
+          "36",
+          "9 percent"
+        ],
+        [
+          "Clean durable pinned correction",
+          "48",
+          "12 percent"
+        ],
+        [
+          "Any material visibility trap",
+          "352",
+          "88 percent"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; no real president, broadcast, staffer or viewer is described."
+    },
+    {
+      "caption": "Invented teaching composite by transcript with ordinary comments against durable pinned-correction protocol.",
+      "rows": [
+        [
+          "Group",
+          "Cases",
+          "Rate"
+        ],
+        [
+          "Ordinary comments correction found in two minutes",
+          "54 of 200",
+          "27 percent"
+        ],
+        [
+          "Pinned protocol correction found in two minutes",
+          "158 of 200",
+          "79 percent"
+        ],
+        [
+          "Ordinary comments claim date identified",
+          "72 of 200",
+          "36 percent"
+        ],
+        [
+          "Pinned protocol claim date identified",
+          "164 of 200",
+          "82 percent"
+        ],
+        [
+          "Ordinary comments source named",
+          "48 of 200",
+          "24 percent"
+        ],
+        [
+          "Pinned protocol source named",
+          "150 of 200",
+          "75 percent"
+        ],
+        [
+          "Ordinary comments visible after seven days",
+          "44 of 200",
+          "22 percent"
+        ],
+        [
+          "Pinned protocol visible after seven days",
+          "172 of 200",
+          "86 percent"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; counts are inputs for hand checking, not archival data."
+    }
+  ],
+  "title": "The Correction Under the Applause: A Pinned-Comment Visibility Audit of the Presidential Weekly Live"
+}
