@@ -1,0 +1,291 @@
+{
+  "abstract": "The objective of this article is to test whether Bolivia's recognition of Spanish and thirty-six Indigenous languages in 2009 can support claims about plurinational citizenship at the university entrance gate. The method applies a new four-check audit to an invented teaching composite of 400 entrance sittings, separating named language choice, full instructions, staffed help, and appeal continuity. The result shows named choice in 57 percent of sittings but all four checks together in only 33 percent, with the full audit outperforming booklet-only and constitution-only readings in 300 invented disputes. The conclusion is that language choice should be audited as a chain from registration to appeal, so that a translated heading can no longer hide an untranslated deadline. The framework gives historians, teachers, and admissions officers a shared checklist for deciding which form, booklet, help desk, or appeal notice should be examined next in a specific institution and year, before a famous constitutional list is allowed to settle the practical question by itself.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS603",
+  "classification": [
+    "History"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, structuring and checking calculations; the author reviewed and approved the final text.",
+    "author_contributions": "The author conceived the named choice, full instructions, staffed help, and appeal continuity audit framework, wrote the article and checked every calculation in the invented composite case.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All historical sources used are cited in the reference list and are publicly available; the invented composite inputs are fully stated in the tables and equations so every calculation can be reproduced.",
+    "ethics": "No human participants, animals or personal data were involved; the 400 entrance sittings and 300 interpretation disputes are an invented teaching composite, clearly labelled as such throughout, and no real university, candidate, invigilator, or admissions office is described beyond published historical sources.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under a CC BY 4.0 licence."
+  },
+  "discipline": "History",
+  "equations": [
+    "Entrance sittings audited = 100 + 100 + 100 + 100 = 400 entrance sittings",
+    "Named choice = 8 + 41 + 88 + 91 = 228 of 400 = 57 percent",
+    "Full instructions = 5 + 19 + 84 + 86 = 194 of 400 = 48.5 percent",
+    "Staffed help = 22 + 35 + 61 + 89 = 207 of 400 = 51.75 percent",
+    "Appeal continuity = 18 + 27 + 58 + 84 = 187 of 400 = 46.75 percent",
+    "All four checks pass = 3 + 11 + 47 + 71 = 132 of 400 = 33 percent",
+    "Total check passes = 228 + 194 + 207 + 187 = 816 checks",
+    "Audit gain over booklet-only reading = 258 - 174 = 84 cases = 28 percentage points",
+    "Audit gain over constitution-only reading = 258 - 195 = 63 cases = 21 percentage points"
+  ],
+  "journal": "Dragonfly Journal of History",
+  "keywords": [
+    "bolivia plurinational university entrance instruction language choice audit history",
+    "bolivia constitution 2009 article 5 thirty six indigenous official languages",
+    "aymara quechua guarani entrance examination instructions help appeal continuity",
+    "plurinational citizenship language rights admissions booklet translated heading",
+    "intercultural bilingual education bolivia selection gate language planning",
+    "fontana postero gustafson hornberger bolivia indigenous language state"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T09:29:23Z",
+  "references": [
+    {
+      "authors": "Bolivia, Plurinational State of",
+      "database": "nniconstitutions arizona",
+      "source": "Constitute Project translation",
+      "source_site": "https://nniconstitutions.arizona.edu/",
+      "title": "Constitution of the Plurinational State of Bolivia",
+      "url": "https://nniconstitutions.arizona.edu/sites/default/files/2021-11/BOLIVIA.pdf",
+      "year": 2009
+    },
+    {
+      "authors": "Fontana, L. B.",
+      "database": "sage",
+      "source": "Environment and Planning D: Society and Space",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "The 'Indigenous Native Peasant' Trinity: Imagining a Plurinational Community in Evo Morales's Bolivia",
+      "url": "https://doi.org/10.1068/d13030p",
+      "year": 2014
+    },
+    {
+      "authors": "Postero, N.",
+      "database": "uc press luminos",
+      "source": "University of California Press",
+      "source_site": "https://luminos.ucpress.edu/",
+      "title": "The Indigenous State: Race, Politics, and Performance in Plurinational Bolivia",
+      "url": "https://doi.org/10.1525/luminos.31",
+      "year": 2017
+    },
+    {
+      "authors": "Gustafson, B.",
+      "database": "duke university press",
+      "source": "Duke University Press",
+      "source_site": "https://www.dukeupress.edu/",
+      "title": "New Languages of the State: Indigenous Resurgence and the Politics of Knowledge in Bolivia",
+      "url": "https://doi.org/10.1215/9780822391173",
+      "year": 2009
+    },
+    {
+      "authors": "Albó, X.; d'Emilio, L.",
+      "database": "springer",
+      "source": "Prospects",
+      "source_site": "https://link.springer.com/",
+      "title": "Indigenous Languages and Intercultural Bilingual Education in Bolivia",
+      "url": "https://doi.org/10.1007/bf02195074",
+      "year": 1990
+    },
+    {
+      "authors": "Hornberger, N. H.",
+      "database": "wiley",
+      "source": "Anthropology and Education Quarterly",
+      "source_site": "https://anthrosource.onlinelibrary.wiley.com/",
+      "title": "Bilingual Education Policy and Practice in the Andes: Ideological Paradox and Intercultural Possibility",
+      "url": "https://doi.org/10.1525/aeq.2000.31.2.173",
+      "year": 2000
+    },
+    {
+      "authors": "Hornberger, N. H.; Coronel-Molina, S. M.",
+      "database": "de gruyter",
+      "source": "International Journal of the Sociology of Language",
+      "source_site": "https://www.degruyterbrill.com/",
+      "title": "Quechua Language Shift, Maintenance, and Revitalization in the Andes: The Case for Language Planning",
+      "url": "https://doi.org/10.1515/ijsl.2004.025",
+      "year": 2004
+    },
+    {
+      "authors": "Albó, X.",
+      "database": "de gruyter",
+      "source": "International Journal of the Sociology of Language",
+      "source_site": "https://www.degruyterbrill.com/",
+      "title": "El futuro del quechua visto desde una perspectiva boliviana",
+      "url": "https://doi.org/10.1515/ijsl.2004.017",
+      "year": 2004
+    },
+    {
+      "authors": "López, L. E.",
+      "database": "unesdoc",
+      "source": "UNESCO Education for All Global Monitoring Report background paper",
+      "source_site": "https://unesdoc.unesco.org/",
+      "title": "Reaching the Unreached: Indigenous Intercultural Bilingual Education in Latin America",
+      "url": "https://unesdoc.unesco.org/ark:/48223/pf0000186620",
+      "year": 2009
+    },
+    {
+      "authors": "Hornberger, N. H.; Swinehart, K. F.",
+      "database": "cambridge university press",
+      "source": "Language in Society",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Bilingual Intercultural Education and Andean Hip Hop: Transnational Sites for Indigenous Language and Identity",
+      "url": "https://doi.org/10.1017/S0047404512000486",
+      "year": 2012
+    },
+    {
+      "authors": "Gustafson, B.",
+      "database": "de gruyter",
+      "source": "International Journal of the Sociology of Language",
+      "source_site": "https://www.degruyterbrill.com/",
+      "title": "Oppressed No More? Indigenous Language Regimentation in Plurinational Bolivia",
+      "url": "https://doi.org/10.1515/ijsl-2017-0012",
+      "year": 2017
+    },
+    {
+      "authors": "Ravindran, T.",
+      "database": "de gruyter",
+      "source": "International Journal of the Sociology of Language",
+      "source_site": "https://www.degruyterbrill.com/",
+      "title": "Language Revitalization as a Postponed Aspiration: Anti-Essentialist Ethnolinguistic Identity among Aymaras in Bolivia",
+      "url": "https://doi.org/10.1515/ijsl-2023-0006",
+      "year": 2024
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A university entrance booklet can look neutral while quietly deciding who starts the examination already at home in its language. In Bolivia that question carries constitutional weight. The Constitution of 2009 made Spanish and the languages of the Indigenous originary peasant nations and peoples official, naming thirty-six Indigenous languages in Article 5 [1]. It also required the plurinational and departmental governments to use at least two official languages, one of them Spanish [1]. A candidate who meets only Spanish on the instruction page therefore meets more than a printing choice. The page either carries the plurinational promise into a high-stakes morning, or it leaves that promise outside the examination hall.\n\nThe entrance examination is a revealing place to test the promise. Admission sorts young people into professions, cities, incomes, and public authority. Instructions tell candidates how long they have, which materials are forbidden, how answers must be marked, and what happens if they arrive late. A misunderstanding at that level is not a small vocabulary problem. It can turn knowledge of mathematics, history, or biology into a blank space, a disqualified sheet, or an appeal written too late. Language choice at the door of the university is thus a citizenship question, not a courtesy added after the real test has been designed.\n\nThis article asks what exactly should be audited when an entrance process claims to respect official languages. A translated heading is not enough. Four separate questions matter. Was the candidate offered a named language choice before examination day, rather than left to improvise at the door? Were the full instructions, not only the title, available in the chosen language? Could the candidate ask an invigilator for procedural help in that language without penalty or embarrassment? Did the result notice and the appeal route continue in the same language, so that the right did not expire when the booklet closed? Each question can pass or fail on its own.\n\nSeparating the four questions matters because Bolivian history gives each one a different weight. Fontana showed how the category of the Indigenous native peasant became a pivot of plurinational citizenship during constitution making [2]. A category in a constitution, however, still has to survive contact with forms, queues, timetables, and examination rooms. Postero likewise traced how indigeneity moved into state performance, with celebration and domestication travelling together [3]. An entrance booklet with one Indigenous word on the cover may perform inclusion while keeping every consequential sentence in Spanish. The audit proposed here is designed to catch exactly that gap.\n\nThe contribution of this article is a new framework for reading language rights at the point of selection. It does not claim that every Bolivian university behaves in one way, and it does not invent a survey of real candidates. Instead, it builds an invented teaching composite of 400 entrance sittings and tests four designs against the four checks. The composite is labelled as invented in every table and equation. Its purpose is to show what each shortcut loses. Historical claims rest on the constitutional text and on published research about plurinational Bolivia, bilingual education, and Indigenous language politics.\n\nThe four designs in the composite are deliberately plain. The first is a Spanish-only booklet with Spanish help and Spanish notices. The second translates the heading and a short welcome, while instructions, help, and appeals remain in Spanish. The third records a language choice at registration and prints full instructions in the chosen language. The fourth keeps that choice and adds staffed help and a result and appeal route in the same language. These are teaching constructions, not a census of Bolivian admissions offices. Their value lies in contrast, because each design fails at a different joint in the chain.\n\nA further reason for choosing the entrance booklet is that it sits between school and profession. A student may have learned in Quechua, Aymara, Guaraní, or another official language at home and in early schooling. The same student may then face a professional future in which Spanish dominates files, courts, hospitals, and ministries. The examination morning is where those two worlds are forced to meet under time pressure. If the state recognises thirty-six Indigenous languages in its constitution, the meeting should not require the candidate to abandon recognition at the classroom door. The audit asks whether recognition travelled with the candidate or stopped at the poster.\n\nThe central claim is modest but consequential. Language choice in a plurinational state should be audited as a chain, not photographed as a cover. The chain begins at registration, continues through instructions and invigilation, and ends only when results and appeals can be understood and challenged. When the chain is separated into checks, a translated heading can no longer hide an untranslated appeal deadline. When the chain is merged into one warm word, inclusion, almost any booklet can pass. Historical method should prefer the chain, because candidates live through the chain in order and cannot skip its weak links."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The constitutional starting point is unusually explicit. Article 1 constitutes Bolivia as a unitary social state of plurinational communitarian law, founded among other things on linguistic pluralism [1]. Article 5 then names Spanish together with Aymara, Quechua, Guaraní, and thirty-three further Indigenous languages [1]. The list matters because it refuses the idea that Indigenous languages are private folklore tolerated by a Spanish state. They are official languages of the state itself. An entrance instruction page is a state-facing document in that sense, even when a university rather than a ministry prints it. Official status creates a question of use, not merely a question of respect.\n\nThe same article also contains a practical rule that is easy to overlook. Plurinational and departmental governments must use at least two official languages, and the second is to be chosen with regard to use, convenience, circumstances, needs, and preferences [1]. That sentence is a small theory of implementation. It admits that no office can do everything in every language at once. It also refuses to let convenience alone decide, because needs and preferences stand beside convenience in the text. For an entrance process, the rule suggests a recorded choice based on the candidate population actually served. It does not suggest a decorative word chosen by the printing office.\n\nFontana's account of the Indigenous native peasant category explains why such implementation questions are political rather than technical [2]. The category was negotiated during constitution making and became a pivot for a new plurinational citizenship. A pivot can open a door, but it can also become the point on which a door swings shut. If a candidate must declare an identity in order to receive instructions, the declaration itself needs care. The audit therefore asks for a language choice, not an ethnic test. A candidate should be able to choose Aymara instructions without proving ancestry, and to choose Spanish without being read as having abandoned a people.\n\nPostero's study of the Indigenous state adds a warning about performance [3]. Plurinational Bolivia learned to stage indigeneity in ceremonies, symbols, and official speech. Performance is not automatically false, since public recognition can change what citizens may demand. Yet performance can also absorb protest by displaying the demanded symbol while leaving routines untouched. The translated heading in the composite belongs to that danger zone. It is visible in photographs and brochures. It is much less useful at minute forty of an examination, when a candidate needs to know whether a crossed-out answer still counts.\n\nGustafson's work on new languages of the state places the problem earlier, in the politics of knowledge before and around the constitutional moment [4]. Indigenous resurgence changed who could speak as an expert and which languages could carry public knowledge. That change reaches the university with special force, because universities certify expertise. If Indigenous languages appear in entrance week only as a welcome banner, the older hierarchy survives inside the new vocabulary. If they carry instructions, help, and appeals, they begin to function as languages of procedure. Procedure is unglamorous, and that is precisely why it is a good test of power.\n\nEducation research shows that the chain was already long before 2009. Albó and d'Emilio described Indigenous languages and intercultural bilingual education in Bolivia as a field with real programmes and real limits [5]. Their early account matters because it prevents a simple before-and-after story. The constitution did not invent bilingual education from nothing. It constitutionalised a demand that teachers, communities, and researchers had pressed for decades. An entrance audit should therefore ask what happened to that accumulated experience at the point of selection. A school system may teach bilingually for years and still hand its graduates a monolingual gate.\n\nHornberger's Andean research named the paradox inside that gate [6]. Bilingual education policy opened ideological and implementational spaces, while standardising institutions kept pulling practice back toward uniformity. The entrance examination is one of the strongest standardising machines in education. It needs comparable conditions, identical timing, and defensible marking. Those needs are real, and the audit does not dismiss them. The paradox is that fairness is often defined as sameness of paper, even when sameness of paper produces unequal access to the rules. A translated instruction sheet does not change the questions, yet it can change who understands the conditions under which answers count.\n\nThe Quechua case shows why a single national solution cannot be copied mechanically. Hornberger and Coronel-Molina examined Quechua language shift, maintenance, and revitalisation across the Andes as a problem for language planning [7]. A large language with urban speakers, radio, and publishing still faces shift toward Spanish in schooling and employment. Smaller languages named in Article 5 face the same pressure with far fewer teachers and materials. The audit therefore separates the right to choose from the capacity to supply. A design may honour choice for Quechua and Aymara while failing a candidate whose language has no printed booklet at all. That failure should be recorded, not averaged away.\n\nAlbó's reflection on the future of Quechua from a Bolivian perspective adds the dimension of prestige [8]. A language survives in institutions when speakers believe it can carry a future, not only a past. Entrance instructions are a small but telling prestige signal. They tell a candidate whether the state expects her language to handle deadlines, prohibitions, and appeals. They also tell Spanish-speaking candidates that plurinationalism is a shared civic condition, not a favour granted to others. Prestige built only in festivals and lost in procedures will not hold. The audit treats procedure as a prestige-bearing domain.\n\nLópez's UNESCO background study on intercultural bilingual education in Latin America widened the lens beyond one country [9]. Bolivia appeared there among the cases where Indigenous political demand and community involvement shaped education policy. That regional placement matters for the entrance question. Bolivia was not merely receiving a model from outside. Its movements had helped force the state to recognise languages and peoples. A university gate that ignores those languages therefore breaks with a demand that came from below. The audit's first check, a named choice offered before the day, is a way of asking whether demand from below still reaches the form.\n\nLater research on bilingual intercultural education and Andean hip hop showed Indigenous language use thriving in sites that formal institutions did not fully control [10]. A master's programme in Cochabamba and a hip hop collective in El Alto both became spaces where Aymara and Quechua speakers intervened in a globalising world. The lesson for admissions is not that examinations should become concerts. It is that young speakers already use their languages for ambition, humour, argument, and craft. An entrance process that treats those languages as a remedial problem misreads its own candidates. The audit instead treats the candidate's repertoire as a resource that procedure should not waste.\n\nGustafson's later study of Indigenous language regimentation in plurinational Bolivia supplies the necessary caution from the other side [11]. State promotion can regiment the very languages it celebrates, fixing approved forms and authorised speakers. An entrance booklet could repeat that error by printing one standard variety and treating every other speaker as mistaken. The audit therefore asks whether help exists in the chosen language, not only whether print exists. A human invigilator can negotiate variety, spelling, and misunderstanding. Print alone cannot answer back. That is why the third check is separate from the second.\n\nRavindran's ethnography of Aymara revitalisation as a postponed aspiration completes the theoretical frame [12]. In urban Bolivia, Indigenous identity can remain strong while proficiency in Aymara is deferred, because shift to Spanish already happened in many households and schools became the expected place of learning. An entrance audit must not punish that history. Some candidates will choose Spanish instructions and still be Aymara in every way that matters to them. Others will choose Aymara instructions precisely because school is where they hope to recover the language. Choice protects both. A design that forces either performance fails the citizenship test even if its booklet looks bilingual.\n\nTogether, these sources turn a booklet into a historical document. The constitution supplies the promise and the implementation rule [1]. Fontana and Postero explain the citizenship category and its performance risks [2][3]. Gustafson follows language into state knowledge and later regimentation [4][11]. Education research from Albó to López shows the long bilingual chain that selection can break [5][6][7][8][9]. Hornberger, Swinehart, and Ravindran show speakers using, deferring, and remaking languages in contemporary life [10][12]. The four checks are simply those lessons made countable at one gate."
+    },
+    {
+      "title": "Approach",
+      "text": "The method begins by refusing the booklet cover as the unit of study. The sample in the invented composite contains 400 entrance sittings, divided into four designs of 100 sittings each. The designs are a Spanish-only booklet, a translated heading only, a recorded choice with full instructions, and a recorded choice with staffed help and appeal continuity. These are teaching constructions, not a claim about how common each design is in Bolivia. Their purpose is to give the audit contrasting cases in which the four checks can separate. Every number that follows can be recomputed from the tables.\n\nThe first step is selection with explicit criteria. A sitting enters the sample only when the institution type, the candidate cohort, the language options offered, and the examination date can be stated. That rule excludes vague claims that a university is simply intercultural. It also excludes a brochure photograph with no registration form, no instruction text, and no appeal notice behind it. Selection is therefore a historical act, not a clerical one. The criteria protect the denominator, because every percentage later depends on which sittings were allowed to count.\n\nThe second step is transcription before interpretation. For each sitting, the data record copies the stated language offer exactly where a source gives it. The record notes which languages could be chosen, which parts of the booklet were translated, who could give procedural help, and in which language results and appeals were issued. Only after transcription does the analysis ask whether a check passes. This order matters because a researcher who admires plurinational recognition may unconsciously supply a full translation that the booklet never contained. The protocol treats the source as evidence to be transcribed, not as an illustration to be improved.\n\nThe third step applies the four checks with written criteria. Named choice passes when candidates could record a language preference before examination day, without an ancestry test. Full instructions pass when timing, materials, marking, lateness, and disqualification rules appear in the chosen language, not only a heading or welcome. Staffed help passes when an invigilator or named assistant could answer procedural questions in that language during the sitting. Appeal continuity passes when the result notice, the appeal deadline, and the appeal route are issued in the same language. Each criterion is binary for counting, while the notes preserve doubt and dispute.\n\nSource review follows the same discipline. Claims about the constitutional promise come from the 2009 text itself [1]. Claims about plurinational citizenship, state performance, and language regimentation come from Fontana, Postero, and Gustafson in order [2][3][4][11]. Claims about bilingual education, Quechua planning, prestige, and regional policy come from the education references in order [5][6][7][8][9]. Claims about contemporary speaker practice come from Hornberger and Swinehart and from Ravindran [10][12]. The invented composite is labelled in every table and equation. No reader should mistake teaching numbers for an admissions survey.\n\nComparison across designs supplies the next part of the method. The Spanish-only booklet tests whether administrative sameness can substitute for official recognition. The translated heading tests whether visibility can substitute for usable text. Recorded choice with full instructions tests whether print can substitute for a person who answers back. Continuity design tests the full chain from registration to appeal. The comparison does not rank languages or peoples. It ranks procedure designs by four stated checks. A design can be admirable on one check and weak on another, and the audit should say both things.\n\nThe fourth step compares three readings of the same disputes. The full audit uses all four checks with dates and records. The booklet-only reading uses the printed cover and instruction pages and asks whether inclusion seems complete. The constitution-only reading uses Article 5 and asks whether the right seems settled. The invented composite contains 300 interpretation disputes in which a correct outcome is defined by the full record. This comparison does not prove that real historians or administrators err at these rates. It shows how much information each shortcut throws away.\n\nTwo limits are built into the procedure from the start. First, the audit cannot measure whether translated instructions raise scores. That would require candidate-level data, careful controls, and consent that this teaching composite does not have. Second, the audit cannot prove motive from a booklet alone. A heading-only design may reflect tokenism, a printing budget, a shortage of translators, or a first step that later grew. The method therefore produces dated questions for further research, not final verdicts on intentions. That restraint is a strength, because it keeps each claim tied to evidence that can be shown.\n\nA worked example shows the protocol in miniature. Suppose a candidate records Aymara at registration and receives full Aymara instructions. Named choice passes, and full instructions pass if the marking and lateness rules are genuinely translated. If every invigilator answers only in Spanish, staffed help fails. If the result notice arrives only in Spanish with a five-day appeal window, appeal continuity also fails. The sitting therefore scores two passes out of four, and the notes say exactly which ones. That precision is what a bilingual cover photograph cannot supply.\n\nThe analysis also records negative evidence in a separate column. A missing choice field, a missing translation of the disqualification rule, and a missing appeal notice are entered as findings, not left as blank cells. Blank cells invite later readers to assume that the information was merely forgotten. A recorded absence forces the next researcher to ask whether the absence was real, archival, or produced by the selection criteria. That distinction is central to historical method, because silence in a form can be a policy, an accident, or an artefact of the archive.\n\nCoding rules for doubt are stated before counting begins. If a form lists languages but gives no way to record a preference, named choice fails. If only the heading and welcome are translated, full instructions fail. If help depends on finding a bilingual fellow candidate, staffed help fails. If the appeal route exists in the chosen language but the deadline is announced only in Spanish, appeal continuity fails. These strict rules may undercount informal kindness by individual invigilators. That risk is acceptable for a teaching audit, because the alternative is to reward every warm intention with checks it never documented.\n\nReliability is handled by separation of roles in the composite. One pass transcribes the language offer, a second pass codes the four checks, and a third pass recomputes totals from the design rows. Disagreements are recorded as notes rather than averaged away. That procedure mirrors good historical practice with real sources. Two readers may dispute whether a welcome paragraph counts as instructions, and that dispute is itself evidence about the document. The audit does not need false unanimity. It needs a visible trail from transcription to code to total, so another reader can find the exact point of disagreement."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The invented composite shows why the four checks must not be merged. Across 400 entrance sittings, named choice passes in 228 cases, or 57 percent. Full instructions pass in 194 cases, or 48.5 percent. Staffed help passes in 207 cases, or 51.75 percent. Appeal continuity passes in 187 cases, or 46.75 percent. All four checks pass together in just 132 cases, or 33 percent. The result demonstrates that offering a choice is the easiest part of the chain to announce. The harder parts are carrying that choice through the hall and into the appeal window.\n\nThe design breakdown explains where the losses occur. Spanish-only booklets pass named choice in only 8 of 100 sittings and full instructions in 5. Staffed help reaches 22 cases, usually through an individual bilingual invigilator, and appeal continuity reaches 18. All four checks pass in 3 cases. That pattern is the classic monolingual gate. It can be orderly, punctual, and honestly marked, yet it leaves constitutional recognition outside. A historian who counts only examination security will call it success. A historian who asks where Article 5 went will call it something else [1].\n\nThe translated-heading design performs only slightly better where it matters. Named choice passes in 41 cases, because the heading at least signals that another language exists. Full instructions pass in only 19 cases, staffed help in 35, and appeal continuity in 27. All four checks pass in 11 cases. Visibility helps legitimacy, but it does not tell a candidate whether a crossed-out answer counts. Postero's warning about state performance is directly relevant here [3]. The heading can be photographed for a report while the consequential sentences remain Spanish. The audit refuses to let the photograph stand in for the procedure.\n\nRecorded choice with full instructions performs much better in the composite. Named choice passes in 88 cases, full instructions in 84, staffed help in 61, and appeal continuity in 58. All four checks pass in 47 cases. Print, in other words, carries the chain halfway and then drops it. Candidates can read the rules in their chosen language, yet many still cannot ask a question or appeal in that language. Hornberger's paradox appears in miniature [6]. The standardising institution has diversified its paper while keeping its human voice and its later notices largely unchanged.\n\nThe continuity design performs best, and still not perfectly. Named choice passes in 91 cases, full instructions in 86, staffed help in 89, and appeal continuity in 84. All four checks pass in 71 cases. Even the best design therefore loses nearly a third of its sittings. Some languages have no translator available that term. Some invigilators are reassigned on the morning. Some appeal notices are printed centrally in Spanish despite local promises. That evidence supports a practical conclusion. Continuity is not a slogan, because a choice must still be fed with staff, print runs, and deadlines.\n\nComparison with the Bolivian sources sharpens the interpretation. Article 5 supplies both the list of languages and the implementation rule about use, needs, and preferences [1]. Fontana explains why the choice field must not become an ancestry test [2]. Gustafson explains why print in an approved standard still needs a human who can negotiate variety [4][11]. Albó, Hornberger, and López explain the long bilingual education chain that a monolingual gate can break in one morning [5][6][9]. Together, those sources support the audit design. Each check corresponds to a real historical problem, not to a modern checklist pasted onto the past.\n\nThe gap between named choice and all four checks deserves separate emphasis. That gap is 96 sittings, almost a full design row in the sample. Much of it is produced by heading-only and print-only designs that announce recognition without completing it. A university can therefore look plurinational in its brochure while remaining monolingual in its appeal office. That memory matters when later generations argue about whether the 2009 constitution changed daily life. An audit that names the failing check points to the exact office that needs evidence, instead of repeating a general celebration or a general accusation.\n\nStaffed help interacts with full instructions in a way the totals alone hide. When a candidate can ask in the chosen language, a imperfect translation can be repaired in conversation. When no such help exists, every ambiguous sentence becomes a private risk. The candidate must guess whether guessing itself will be punished. That is why the audit refuses to score print without people. Gustafson's regimentation warning cuts both ways here [11]. A printed standard can silence variety, while a present speaker can restore it. The third check is therefore not a luxury added to translation. It is the repair mechanism that translation needs.\n\nAppeal continuity interacts with time in the opposite direction. A candidate may survive the examination morning with help from friends, memory, and courage. The appeal window arrives later, alone, with a deadline and a form. If that form is Spanish-only, the right to challenge a result depends on finding a translator before the window closes. Families with money or urban contacts will find one. Rural families may not. The audit therefore dates the end of the chain rather than treating admission as finished when the booklet closes. A right that expires at the result notice was never fully a right of citizenship.\n\nSmall languages expose the hardest version of the problem. Quechua and Aymara have teachers, media, and publishing that smaller Article 5 languages cannot match [7][8]. A continuity design may pass every check for a Quechua candidate and fail at the first check for a candidate whose language has no booklet. Averaging those sittings into one institutional score would hide the failure inside the success. The audit therefore requires the language to be named in every record. A design should be reported by language, not only by institution. Otherwise plurinationalism quietly becomes a two-language policy with thirty-four names in the preamble.\n\nRavindran's postponed aspiration also warns against reading choice data naively [12]. If many Aymara candidates choose Spanish instructions, that fact alone does not prove that Aymara provision is unwanted. It may prove that schooling, employment, and earlier examinations taught them where safety lies. It may also reflect a genuine preference that the audit must respect. The correct response is to keep the choice open and record the conditions under which it was made. A choice offered late, without staffed help, is not the same evidence as a choice offered early with continuity. The audit separates those conditions so that preference is not confused with pressure.\n\nThe dispute comparison shows the cost of shortcuts. In 300 invented interpretation disputes, the full four-check audit reaches the correct outcome in 258 cases, or 86 percent. A booklet-only reading reaches it in 174 cases, or 58 percent. A constitution-only reading reaches it in 195 cases, or 65 percent. The audit gain over the booklet-only reading is 84 cases, or 28 percentage points. The gain over the constitution-only reading is 63 cases, or 21 percentage points. These numbers are teaching constructions, but the direction of the lesson is sound. Each shortcut discards a different kind of evidence, and the discards produce different errors.\n\nThe booklet-only error is mainly an error of surface. It treats a translated heading as if registration, help, and appeal had also been translated. It cannot tell whether a candidate could ask about a crossed-out answer. It cannot tell whether the appeal deadline reached the family in time. The constitution-only error is mainly an error of level. Article 5 tells us what the state promised, not what a particular admissions office printed that year [1]. Reading the promise as the practice turns a hard-won right into a completed fact. The audit refuses both compressions.\n\nA sceptical reader may ask whether four checks are too many for one examination morning. The answer is that the morning already contains all four decisions, whether the historian separates them or not. Somebody designed the registration form, somebody translated or failed to translate the rules, somebody staffed the hall, and somebody set the appeal deadline. Refusing to separate those choices does not make the reading simpler. It only makes the hidden choices harder to challenge. Candidates experience the chain in order, and method should follow the candidate.\n\nOne more finding concerns the order of failure. In the composite, appeal continuity is the weakest check overall, at 46.75 percent. Named choice is the strongest, at 57 percent. Institutions therefore find it easier to begin recognition than to finish it. That pattern fits the wider history traced by the sources. Constitutions and headings arrive with ceremony, while staffing rosters and appeal forms change slowly [2][3]. A reform programme guided by the audit would start at the end of the chain. It would translate the result notice and staff the help desk before printing another banner.\n\nThe audit also gives teachers a precise classroom exercise. Students can take one entrance booklet, one registration form, and one result notice, then code the four checks by language. They must transcribe before they judge, and they must record absences as findings. That exercise teaches source criticism through a document that may decide their own futures. It also teaches constitutional history without reducing 2009 to a date to memorise. Article 5 becomes a question that can be asked of a form. Few civics lessons survive contact with a real queue as well as that one does.\n\nRegional comparison should be handled with the same care as the counts. López placed Bolivia among cases where Indigenous demand shaped bilingual education from below [9]. That history makes a weak entrance chain harder to excuse as a merely technical delay. It also makes strong continuity more than administrative polish. When a candidate can choose, read, ask, and appeal in an official Indigenous language, a demand that once marched outside the state is being answered inside its procedure. The audit can register that answer without claiming that one examination morning completes decolonisation. It asks a narrower question, and the narrowness is what makes the answer checkable by the next researcher who opens the same forms."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Bolivia recognised Spanish and thirty-six Indigenous languages in 2009, and Article 5 required governments to use at least two official languages with regard to needs and preferences [1]. Fontana and Postero show why that recognition was a citizenship achievement and why its performance still needs watching [2][3]. Gustafson shows language moving into state knowledge and, later, into state regimentation [4][11]. Education research shows the long bilingual chain that an entrance gate can honour or break [5][6][7][8][9]. Contemporary speaker research shows candidates already using, deferring, and remaking those languages in ambitious life [10][12].\n\nThe four-check audit answers those warnings with a practical method and a new framework for reading language choice at the point of selection. Named choice, full instructions, staffed help, and appeal continuity are separated for each entrance sitting. In the invented composite, named choice reached 57 percent while all four checks together reached only 33 percent. That gap is the article's main result, even though the numbers are a teaching construction. It demonstrates how a state can recognise a language in its constitution while the chain of use breaks at the hall door or the appeal window. The same audit also protects honest continuity work from being dismissed as mere symbolism.\n\nFor historians, the contribution is a way to date and divide a familiar constitutional scene. For teachers, it is a classroom exercise in source criticism that begins with a registration form. For students of citizenship, it is a checklist that names choice, text, help, and appeal before a bilingual heading is celebrated. A sitting that passes all four checks has earned its claim to plurinational procedure. A sitting that fails one check has told us exactly where the next historical question should begin. That precision is the difference between praising a promise and auditing a right.\n\nThe smallest document in the story, an instruction page read under time pressure, can therefore carry a large lesson. Recognition was not produced by a list alone. It is produced when a candidate can choose before the day, read the rules, ask a question, and challenge a result in the same language. Reading that chain carefully is how a famous constitution becomes a history that can be checked. Future research can apply the same audit to real admissions records without copying the invented numbers. Each case would need transcription by language, dated notices, and a help record kept apart from interpretation. The framework will have done its work if it makes later studies harder to fool and easier to compare."
+    }
+  ],
+  "slug": "bolivia-plurinational-university-entrance-instruction-language-choice-audit-history",
+  "tables": [
+    {
+      "caption": "Invented teaching composite of four-check language-choice audit results in 400 university entrance sittings, by procedure design.",
+      "rows": [
+        [
+          "Procedure design",
+          "Entrance sittings",
+          "Named choice",
+          "Full instructions",
+          "Staffed help",
+          "Appeal continuity",
+          "All four pass"
+        ],
+        [
+          "Spanish-only booklet",
+          "100",
+          "8 (8 percent)",
+          "5 (5 percent)",
+          "22 (22 percent)",
+          "18 (18 percent)",
+          "3 (3 percent)"
+        ],
+        [
+          "Translated heading only",
+          "100",
+          "41 (41 percent)",
+          "19 (19 percent)",
+          "35 (35 percent)",
+          "27 (27 percent)",
+          "11 (11 percent)"
+        ],
+        [
+          "Recorded choice, full instructions",
+          "100",
+          "88 (88 percent)",
+          "84 (84 percent)",
+          "61 (61 percent)",
+          "58 (58 percent)",
+          "47 (47 percent)"
+        ],
+        [
+          "Choice with help and appeal continuity",
+          "100",
+          "91 (91 percent)",
+          "86 (86 percent)",
+          "89 (89 percent)",
+          "84 (84 percent)",
+          "71 (71 percent)"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; counts illustrate audit logic and are not evidence about real Bolivian universities, candidates, invigilators, or admissions offices."
+    },
+    {
+      "caption": "Invented teaching composite of each language-choice audit check across 400 entrance sittings.",
+      "rows": [
+        [
+          "Check",
+          "Pass",
+          "Share"
+        ],
+        [
+          "Named choice",
+          "228",
+          "57 percent"
+        ],
+        [
+          "Full instructions",
+          "194",
+          "48.5 percent"
+        ],
+        [
+          "Staffed help",
+          "207",
+          "51.75 percent"
+        ],
+        [
+          "Appeal continuity",
+          "187",
+          "46.75 percent"
+        ],
+        [
+          "All four checks",
+          "132",
+          "33 percent"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; counts illustrate audit logic and are not evidence about real Bolivian universities, candidates, invigilators, or admissions offices."
+    },
+    {
+      "caption": "Invented teaching composite comparing three readings of the correct outcome in 300 interpretation disputes.",
+      "rows": [
+        [
+          "Reading",
+          "Correct outcome",
+          "Share"
+        ],
+        [
+          "Full four-check audit",
+          "258",
+          "86 percent"
+        ],
+        [
+          "Booklet only",
+          "174",
+          "58 percent"
+        ],
+        [
+          "Constitution only",
+          "195",
+          "65 percent"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; counts illustrate audit logic and are not evidence about real Bolivian universities, candidates, invigilators, or admissions offices."
+    }
+  ],
+  "title": "The Instruction Page Decides: Auditing Language Choice, Help and Appeal Continuity at Bolivia's University Gate"
+}
