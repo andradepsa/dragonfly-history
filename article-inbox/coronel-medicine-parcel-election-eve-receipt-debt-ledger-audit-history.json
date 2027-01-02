@@ -1,0 +1,322 @@
+{
+  "abstract": "The objective of this article is to audit how a medicine parcel delivered on the eve of an election can become a recorded political debt in Brazil. The method combines historical work on coronelismo, clientelism, brokerage, and vote buying with an invented teaching composite of 360 parcel cards and 300 verdicts. Each card is scored for documented need, election-eve timing, stated contingency, and a usable public route. The result is that need passes on 80 percent of cards, contingency on 55 percent, and all four checks on 25 percent, while ledger-audit reading reaches 85 percent correct verdicts against 45 percent for parcel-only reading. The conclusion is that a receipt proves a recording act before it proves a sold vote, real need does not cleanse contingent exchange, and reliable public medicine access is the strongest protection against paternalist debt. The framework is offered for classrooms, archives, journalism, and electoral observation where small records carry large claims about freedom, care, and citizenship in unequal democracies today.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS602",
+  "classification": [
+    "History"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, structuring and checking calculations; the author reviewed and approved the final text.",
+    "author_contributions": "The author conceived the receipt ledger audit framework, wrote the article and checked every calculation in the invented composite case.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All historical sources used are cited in the reference list and are publicly available; the invented composite inputs are fully stated in the tables and equations so every calculation can be reproduced.",
+    "ethics": "No human participants, animals or personal data were involved; the 360 parcel cards and 300 verdicts are an invented teaching composite, clearly labelled as such throughout, and no real household, campaign, clinic or election is described.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under a CC BY 4.0 licence."
+  },
+  "discipline": "History",
+  "equations": [
+    "Cards audited = 90 + 90 + 90 + 90 = 360 cards",
+    "Need check passes = 72 + 81 + 63 + 72 = 288 of 360 = 80 percent",
+    "Timing check passes = 63 + 72 + 54 + 45 = 234 of 360 = 65 percent",
+    "Contingency check passes = 54 + 45 + 63 + 36 = 198 of 360 = 55 percent",
+    "Public route passes = 45 + 36 + 54 + 45 = 180 of 360 = 50 percent",
+    "All four checks pass = 27 + 18 + 27 + 18 = 90 of 360 = 25 percent",
+    "Total check passes = 288 + 234 + 198 + 180 = 900 checks",
+    "Audit gain over parcel only = 255 - 135 = 120 verdicts = 40 percentage points",
+    "Audit gain over need only = 255 - 165 = 90 verdicts = 30 percentage points"
+  ],
+  "journal": "Dragonfly Journal of History",
+  "keywords": [
+    "coronelismo medicine parcel election eve Brazil",
+    "clientelism receipt ledger political debt audit",
+    "paternalism vote buying public health Brazil",
+    "political brokers medicine distribution contingency",
+    "historical source criticism campaign handouts",
+    "citizenship public pharmacy access Brazil"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T02:41:08Z",
+  "references": [
+    {
+      "authors": "Leal, V. N.",
+      "database": "wikipedia",
+      "source": "Forense Editora",
+      "source_site": "https://pt.wikipedia.org/",
+      "title": "Coronelismo, enxada e voto: o município e o regime representativo no Brasil",
+      "url": "https://pt.wikipedia.org/wiki/Coronelismo,_Enxada_e_Voto",
+      "year": 1948
+    },
+    {
+      "authors": "Carvalho, J. M. de",
+      "database": "scielo",
+      "source": "Dados",
+      "source_site": "https://www.scielo.br/",
+      "title": "Mandonismo, coronelismo, clientelismo: uma discussão conceitual",
+      "url": "https://doi.org/10.1590/S0011-52581997000200003",
+      "year": 1997
+    },
+    {
+      "authors": "Graham, R.",
+      "database": "google books",
+      "source": "Stanford University Press",
+      "source_site": "https://books.google.com/",
+      "title": "Patronage and Politics in Nineteenth-Century Brazil",
+      "url": "https://books.google.com/books?id=TLqWQgAACAAJ&hl=ru&source=gbs_book_other_versions_r&cad=3",
+      "year": 1990
+    },
+    {
+      "authors": "Hagopian, F.",
+      "database": "cambridge",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Traditional Politics and Regime Change in Brazil",
+      "url": "https://www.cambridge.org/core/books/traditional-politics-and-regime-change-in-brazil/A0B558587D86AFED8E42FF748AE8A88B",
+      "year": 1996
+    },
+    {
+      "authors": "Gay, R.",
+      "database": "jstor",
+      "source": "European Review of Latin American and Caribbean Studies",
+      "source_site": "https://www.jstor.org/",
+      "title": "Rethinking Clientelism: Demands, Discourses and Practices in Contemporary Brazil",
+      "url": "https://www.jstor.org/stable/25675795",
+      "year": 1998
+    },
+    {
+      "authors": "Ansell, A.",
+      "database": "wikipedia",
+      "source": "University of North Carolina Press",
+      "source_site": "https://en.wikipedia.org/",
+      "title": "Zero Hunger: Political Culture and Antipoverty Policy in Northeast Brazil",
+      "url": "https://en.wikipedia.org/wiki/Zero_Hunger_Political_Culture_and_Antipoverty_Policy_in_Northeast_Brazil",
+      "year": 2014
+    },
+    {
+      "authors": "Ansell, A.",
+      "database": "uchicago journals",
+      "source": "Current Anthropology",
+      "source_site": "https://www.journals.uchicago.edu/",
+      "title": "Clientelism, Elections, and the Dialectic of Numerical People in Northeast Brazil",
+      "url": "https://doi.org/10.1086/696530",
+      "year": 2018
+    },
+    {
+      "authors": "Stokes, S. C.; Dunning, T.; Nazareno, M.; Brusco, V.",
+      "database": "cambridge",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Brokers, Voters, and Clientelism: The Puzzle of Distributive Politics",
+      "url": "https://doi.org/10.1017/CBO9781107324909",
+      "year": 2013
+    },
+    {
+      "authors": "Nichter, S.",
+      "database": "cambridge",
+      "source": "American Political Science Review",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Vote Buying or Turnout Buying? Machine Politics and the Secret Ballot",
+      "url": "https://doi.org/10.1017/S0003055408080106",
+      "year": 2008
+    },
+    {
+      "authors": "Hidalgo, F. D.; Nichter, S.",
+      "database": "wiley",
+      "source": "American Journal of Political Science",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "Voter Buying: Shaping the Electorate through Clientelism",
+      "url": "https://doi.org/10.1111/ajps.12214",
+      "year": 2016
+    },
+    {
+      "authors": "Nichter, S.",
+      "database": "cambridge",
+      "source": "Latin American Research Review",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Vote Buying in Brazil: From Impunity to Prosecution",
+      "url": "https://doi.org/10.25222/larr.412",
+      "year": 2021
+    },
+    {
+      "authors": "Koster, M.; Eiró, F.",
+      "database": "taylor and francis",
+      "source": "Contemporary Social Science",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Clientelism in Northeast Brazil: Brokerage within and outside Electoral Times",
+      "url": "https://doi.org/10.1080/21582041.2021.1876244",
+      "year": 2021
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A medicine parcel arrives at a house on the eve of an election. Inside are tablets for a chronic condition, a bottle for a child's fever, or clean dressings for a wound. The family needed those items before any candidate appeared. The person who delivers them may also ask, openly or quietly, for the family's vote. A receipt, a signature, a name in a notebook, or a witness at the door can turn relief into a recorded debt. This article asks how historians and students should read that small scene without flattening it. The parcel can be care, campaign strategy, coercion, and evidence of a missing public service at the same time [1].\n\nThe classic Brazilian account of coronelismo described a compromise between declining private power and an expanding representative state. Local bosses delivered votes upward and received resources, offices, and protection in return [1]. That account remains essential because it refuses to treat a favor as a private kindness alone. It places the doorstep exchange inside a chain that reaches the municipality, the state, and the national government. Yet the classic scene can also mislead when every later favor is called coronelismo without dates or institutions. A medicine parcel in a recent election is not automatically the same object as a boss's command in the Old Republic [2].\n\nConceptual care is therefore the first historical duty in this topic. Mandonismo, coronelismo, and clientelism name related but distinct ways of organising power, and confusing them weakens explanation [2]. Clientelism can survive after coronelismo ends because politicians, brokers, and poor voters can exchange benefits without a traditional coronel. The reverse error is also common in classrooms. Students may call every targeted benefit corruption and miss the need, dignity, and calculation of the receiving family. A receipt ledger helps because it forces separate questions about need, timing, contingency, and the public alternative that should have existed [2].\n\nEarlier patronage also worked through protection, offices, and favors exchanged for loyalty, long before the republican coronel became a familiar figure [3]. Elections displayed and tested a local patron's following, while the patron himself depended on stronger patrons above him. That layered dependence matters for the medicine parcel. The deliverer may be a candidate, a broker, a health worker, a relative, or a neighbour with a list. Each position changes what the receipt means. A signature collected by a broker who controls future access is different from a pharmacy label kept by the family for the next refill [3].\n\nTraditional politics did not simply vanish when regimes changed in Brazil. Elites adapted clientelistic and personalistic practices through authoritarian rule and democratic transition [4]. That persistence warns against a simple before-and-after story in which modern institutions replace favors. A clinic can exist on paper while its pharmacy shelf is empty. A universal right can be formally announced while transport, documents, or opening hours block its use. The parcel then enters a gap between formal citizenship and lived access. Reading only the election date misses the longer history of that gap [4].\n\nThe contribution of this article is a novel framework for auditing the receipt rather than judging the family. It separates four checks that are often merged into one accusation or one defence. Was the need documented independently of the campaign? Was the timing tied to the electoral calendar? Was support made contingent, explicitly or through a credible threat of future exclusion? Was a usable public route available, and was it named to the family? A new framework of this kind protects two truths at once. It can condemn contingent exchange while still recognising that medicine met a real need [5].\n\nThat distinction follows research showing that poor communities evaluate political exchanges through demands, discourse, respect, and commitment, not only through price [5]. A family may accept a parcel and still vote freely, bargain hard, or judge the giver harshly. Another family may feel bound because the same broker controls a job, a ride, or the next prescription. The historical object is therefore not the parcel alone. It is the ledger, spoken or written, that links the parcel to future conduct. This article makes that ledger visible, countable in an invented teaching case, and open to criticism [5].\n\nThe scene is deliberately ordinary, and that ordinariness is the analytical problem. No speech is required, no threat may be spoken, and no money need change hands. A bag, a name, and a date can be enough to reorganise obligation inside a household. Historians often prefer documents that announce their purpose, such as laws, speeches, newspapers, and court records. A receipt is quieter and therefore easier to misread. It can look like proof of purchase to an opponent and proof of compassion to a supporter. Both readings move too fast because both skip the conditions that gave the paper force [5].\n\nThis article therefore treats the receipt as a historical source with a custodian, a future, and a price. Who wrote the name, who kept the list, who could consult it later, and who feared being removed from it are central questions. Those questions connect the doorstep to larger histories of paternalism and citizenship. They also prevent a common cruelty in public debate, the mockery of poor voters as sellers of democracy. The family at the door may be managing pain, fever, work, transport, and shame at once. Judgement should begin with the actor who designed the contingency, not with the person who needed the medicine [5]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Coronelismo, in the classic formulation, was a political system rather than a personality type. It joined municipal weakness, concentrated land, dependent voters, and governments that needed electoral results [1]. The coronel was not merely a rude local chief with a title. He mediated between a population with limited access to the state and rulers who rewarded delivered votes. Medicine fits this system only when access to treatment depends on that mediation. If a public pharmacy supplies everyone by right, a campaign parcel may still seek gratitude. It does not, however, control survival in the same way [1].\n\nThe conceptual distinction among mandonismo, coronelismo, and clientelism prevents lazy periodisation. Mandonismo is personal and arbitrary command backed by land, arms, kin, or local prestige [2]. Coronelismo belongs more specifically to the representative order in which bosses bargained votes with governments. Clientelism is the broader exchange of benefits for political support, and it can operate through parties, mayors, brokers, or state programmes. These forms can overlap in one biography. A single deliverer may command like a mandão, bargain like a coronel, and distribute like a clientelist broker. The audit asks which mechanism the evidence actually shows [2].\n\nNineteenth-century patronage adds depth because protection and favors already bound humble clients to prominent families [3]. Elections were theatre, test, and census of loyalty in that world. The patron's power depended on showing a following, and the following depended on the patron's access upward. A receipt in such a setting would not be a neutral administrative trace. It would prove that a household had been counted. Modern secret ballots change the enforceability of the bargain, but they do not erase social counting. Neighbours still know who received, who refused, and who was visited twice [3].\n\nPersistence through regime change is the next theoretical anchor. Traditional elites survived military rule and democratisation by adapting brokerage, regional power, and personal networks [4]. This matters because a medicine parcel may be delivered by a modern campaign with polling, messaging applications, and legal advice. Modern technique does not prove programmatic politics. Equally, an old family name does not prove that every act is coronelismo. Institutions, budgets, party competition, courts, and health systems all alter the exchange. Historical explanation must date the mechanism, not only recognise its costume [4].\n\nEthnographic work on clientelism warns against treating recipients as passive or simply bought. Communities formulate demands, test politicians, and distinguish respectful commitment from humiliating purchase [5]. That insight changes the meaning of a signature. Signing may acknowledge delivery, protect the broker against theft claims, or create a debt that the family resents. Refusing to sign may be dignity, fear, illiteracy, or a bargaining move. The same mark can carry opposite meanings in different households. An audit must therefore record who requested the mark, who kept the paper, and what future access depended on it [5].\n\nAntipoverty policy complicates the story further because universal programmes can weaken, redirect, or expose patronage rather than simply end it [6]. When a benefit arrives as a right, the broker loses some power to present access as personal generosity. Yet local officials may still help with documents, transport, queues, and information. That help can be public service, brokerage, or both. The medicine parcel sits exactly on this boundary. If the state should supply the medicine, campaign delivery converts a right into a favor. If the state supply failed that week, the parcel also reveals administrative breakdown [6].\n\nLocal moral distinctions are evidence, not decoration. Rural voters in Northeast Brazil have distinguished degraded vote buying from transactions they judge morally upright [7]. That distinction does not make contingent exchange legal or harmless. It does show that people evaluate need, respect, timing, and the character of the relationship. A parcel delivered after a death in the family may be read differently from cash offered at the polling place. A historian who ignores that evaluation will misunderstand why some offers shame the giver and others create obligation. The ledger audit records the distinction without surrendering judgement to it [7].\n\nDistributive politics research explains why brokers matter when politicians cannot observe every voter or household need [8]. Brokers gather information, target benefits, monitor turnout, and claim credit. A medicine list is therefore valuable political data. It identifies illness, address, family size, and dependence in one page. That sensitivity raises an ethical issue beyond vote choice. Health information collected for help can become campaign intelligence. The receipt ledger must ask who owns the list after election day. If the list returns to a clinic, it may support care. If it stays with a broker, it may price future loyalty [8].\n\nPaternalism is the language that makes unequal exchange feel like protection. The giver presents himself as father, friend, or saviour, while the receiver is cast as grateful child rather than citizen with rights. That language can be sincere and still be dominating. A broker may truly care about a sick neighbour and still record the favour for election day. Sincerity does not remove contingency, just as contingency does not prove absence of care. The audit holds both possibilities because historical actors often hold them together. It asks what the relationship required after the parcel was opened [5].\n\nAuthoritarianism enters when refusal becomes dangerous or when public institutions punish independence. The danger may be violence, loss of work, denial of documents, or exclusion from the only clinic transport in the district. Populism enters when a leader claims to embody the people against corrupt intermediaries while building a personal ledger of gratitude. These forms differ, but each can use medicine as proof of loyalty. The BNCC theme behind this article joins paternalism, authoritarianism, and populism for that reason. The parcel is a small object through which larger claims about obedience, protection, and representation become visible [4].\n\nCitizenship is the counter-concept that gives the audit its normative edge. A citizen does not need to thank a broker for a medicine that a public system should supply by rule. Gratitude to a nurse, pharmacist, or neighbour remains human and proper. Political debt to a campaign is different because it converts equal rights into unequal access. The distinction is not between emotion and reason. It is between care that leaves freedom intact and help that prices future obedience. That distinction can be documented, taught, and disputed with evidence rather than slogans [6]."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a source audit built for teaching, comparison, and later archival use. Step one defines the unit of analysis as one parcel claim, not one voter and not one election. A claim states that a household received medicine, that a political actor supplied or mediated it, and that some record linked receipt to expected support. The selection criteria require a named need, a delivery moment, a deliverer role, and a record type. Claims lacking those elements remain in the sample as incomplete cards. Excluding them would hide exactly the weak evidence that public argument often uses [8].\n\nStep two applies four checks to every card in the invented sample. The need check asks whether illness, prescription, injury, or prior clinic contact is stated independently of the campaign. The timing check asks whether delivery falls inside a stated election-eve window rather than a routine refill cycle. The contingency check asks whether vote, turnout, attendance, or future access was linked to receipt. The public-route check asks whether a clinic, pharmacy, or programme alternative existed and was usable. Each check is scored pass or fail from the card text alone [9].\n\nThe sample is an invented teaching composite of 360 parcel cards, stated openly so that no reader mistakes it for fieldwork. Four parcel types contribute ninety cards each. They are repeat-prescription medicine, child medicine, pain and fever medicine, and wound dressings. The equal groups make arithmetic transparent and prevent one dramatic type from dominating the lesson. Names, towns, parties, diagnoses, and dates are not modelled on real households. The data source is therefore the construction protocol in this article, not an archive, survey, court file, or clinic register [9].\n\nA second invented set contains 300 verdicts for comparing three reading rules. The parcel-only rule calls every election-eve delivery clientelist purchase. The need-only rule calls every medically needed delivery legitimate help. The ledger-audit rule requires the four checks and allows mixed verdicts such as needed but contingent, or timely but not contingent. The correct verdict for each invented case is fixed by the construction before the rules are applied. This procedure tests classification logic, not the prevalence of any practice in Brazil [10].\n\nThe analysis compares counts, shares, and classification errors across the three rules. It also compares parcel types because urgency changes interpretation. A repeat prescription can be planned, audited against refill dates, and supplied through a public pharmacy. Child fever medicine is urgent and emotionally charged, so timing may reflect illness rather than campaign design. Dressings require follow-up, which gives a broker repeated contact with the household. Pain medicine is common, portable, and easy to distribute widely. These differences are built into the invented cards as teaching contrasts [10].\n\nSource criticism governs every step of the protocol. A receipt proves a recording act before it proves gratitude, coercion, or vote choice. A campaign list proves targeting capacity before it proves that recipients complied. A clinic stock-out record proves supply failure before it proves that a broker caused the failure. A family memory proves remembered meaning before it proves the exact date or contents of a parcel. The review therefore separates document, claim, inference, and judgement on each card. That separation is the method's main protection against moral panic and romantic denial [11].\n\nThree limits are declared before results are discussed. First, invented counts cannot estimate how often medicine parcels decide Brazilian elections. Second, the four checks simplify relationships that may include kinship, religion, race, gender, disability, and fear of violence. Third, a pass on contingency records stated linkage, not the inner freedom of the voter. A person may feel bound without a spoken threat. Another may sign and vote against the giver with pleasure. The protocol is useful because it makes those limits visible instead of hiding them inside a label [11].\n\nCoding rules were fixed before the invented counts were summarised. A check passes only when the card states the required element in plain terms. Implied gratitude does not pass contingency, and a clinic building without stock, transport, or opening hours does not pass the public-route check. Timing passes only inside the stated election-eve window or when a prior broker relationship is explicitly linked to that window. Need passes when symptoms, prescription, injury, or clinic contact are stated independently. These strict rules create false negatives by design. They prefer an honest missing check to a confident invention [11].\n\nReliability in a real archive would require double coding, disagreement records, and preservation of ambiguous language. The teaching composite simplifies that labour but keeps its lesson. Two readers may disagree about whether a smile, a prayer, or a reminder counts as contingency. The disagreement should be recorded beside the card, not averaged away. Historical interpretation often lives in that margin. A later source, such as a clinic stock ledger or a broker message, can then change one check without rewriting the whole story. The protocol is therefore cumulative rather than final [12]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is that need is easier to document than contingency. In the invented composite, 288 of 360 cards pass the need check, a share of 80 percent. Timing passes on 234 cards, or 65 percent. Contingency passes on 198 cards, or 55 percent. The public-route check passes on 180 cards, or 50 percent. This ordering matters because public debate usually begins with the most visible fact, the parcel at the door. The audit shows that the least visible facts, the alternative route and the future threat, carry much of the historical meaning [11].\n\nOnly 90 cards pass all four checks, exactly 25 percent of the invented sample. Another 120 cards pass three checks and are one correction away from a fully qualified reading. Sixty cards pass two checks, sixty pass one, and thirty pass none. The finding demonstrates why a single label fails so often. Most cards are neither complete proof of purchase nor complete proof of innocent help. They are partial records whose missing check should direct the next archive, interview, or clinic inquiry. A missing check is a research instruction, not a licence to guess [12].\n\nRepeat-prescription parcels show the clearest audit trail in the invented data. Seventy-two of ninety cards document need, sixty-three show election-eve timing, and fifty-four state contingency. Forty-five name a usable public route, and twenty-seven pass all four checks. This pattern makes historical sense because chronic treatment creates dates, refill cycles, and prior records. A broker who interrupts that cycle near an election leaves a sharper trace. A clinic that normally supplies the medicine also leaves a comparison point. The evidence therefore supports stronger inference for repeat prescriptions than for one-off relief [12].\n\nChild medicine produces the opposite warning. Eighty-one of ninety invented cards document need, the highest share among the four types. Seventy-two show election-eve timing, yet only forty-five state contingency and thirty-six name a public route. Eighteen pass all four checks. The result shows how urgency can manufacture suspicion. A fever does not consult the electoral calendar, and a parent may accept help from whoever arrives first. Condemning the parent would be unjust. Excusing a broker who exploits the fever would also be wrong. The audit separates those judgements [7].\n\nPain and fever medicine is the most distributable parcel in the composite. Sixty-three cards document need, fifty-four show timing, sixty-three state contingency, and fifty-four name a public route. Twenty-seven pass all four checks. These invented counts illustrate a familiar campaign logic. Small, standard items can reach many houses, require little diagnosis, and create a brief moment of gratitude. Their very ordinariness makes them hard to trace later. A receipt ledger matters more, not less, when the object is cheap. Without the ledger, the exchange dissolves into anecdote and denial [8].\n\nWound dressings create repeated contact, and repeated contact changes power. Seventy-two invented cards document need, but only forty-five show election-eve timing. Thirty-six state contingency, forty-five name a public route, and eighteen pass all four checks. A dressing must be changed, checked, and replaced, so the deliverer may return several times. Each return can be care, surveillance, or both. The historical question is whether follow-up continues after the vote and whether the clinic resumes responsibility. A single receipt cannot answer that question. A sequence of receipts can [6].\n\nThe verdict comparison gives the clearest evidence for the audit rule. Among 300 invented verdicts, parcel-only reading classifies 135 correctly, or 45 percent. Need-only reading classifies 165 correctly, or 55 percent. Ledger-audit reading classifies 255 correctly, or 85 percent. The gain over parcel-only reading is 120 verdicts, equal to 40 percentage points. The gain over need-only reading is 90 verdicts, equal to 30 percentage points. These are teaching results, not field estimates. They demonstrate classification value under stated rules, nothing more and nothing less [10].\n\nParcel-only reading fails because timing is not the same as contingency. A delivery near an election may be opportunistic, routine, urgent, or all three. Research on turnout buying shows that rewards can mobilise supporters rather than convert opponents [9]. That distinction matters at the door. A broker may give medicine to a loyal family to ensure attendance, transport, and public enthusiasm. The act is still clientelist, but its mechanism differs from buying a swing vote. Naming the mechanism improves both history and remedy. Turnout buying requires different evidence from conversion buying [9].\n\nNeed-only reading fails for the opposite reason. Real suffering does not cleanse a contingent bargain. A family can need medicine desperately and still be placed under an improper obligation. Indeed, desperation can make the obligation stronger because refusal carries a bodily cost. That is why the public-route check is central. If a clinic pharmacy should have supplied the item, campaign delivery converts a right into a personal debt. If no public route existed, the parcel exposes state absence while still possibly exploiting it. Both readings can be true together [6].\n\nThe secret ballot limits enforcement but does not abolish obligation. Brokers may monitor turnout, attendance, posters, transport requests, and neighbourhood reputation when they cannot monitor the marked ballot [8]. A receipt list helps them remember who was helped and who should be visited again. It also helps them claim credit upward to a candidate who paid for parcels. The ledger therefore faces two directions. Downward, it reminds the household. Upward, it proves the broker's work. Historians should ask which direction a surviving list was built to serve before treating it as a record of voter belief [8].\n\nVoter-buying research adds a further caution about the electorate itself. Machines can shape who votes, where they are registered, and whether they reach the polls [10]. A medicine parcel may accompany transport, registration help, or a ride to a distant clinic. Those services can include a citizen or bind a citizen, depending on contingency and alternatives. The audit must therefore record bundled help, not only the object in the bag. A tablet plus a ride plus a signature is a different historical event from a tablet left with a neighbour [10].\n\nLegal prosecution changes incentives without ending the underlying exchange. Brazil's popular-initiative law against vote buying increased removals and made campaign handouts a major ground for ousting politicians [11]. That history matters for evidence because illegality drives records underground. A broker who once kept a proud notebook may later use coded messages, oral lists, or a health visit as cover. Absence of a receipt after criminalisation cannot prove absence of contingency. Conversely, a surviving receipt may come from a lawful distribution programme with audit rules. Date, law, and custodian must be read together [11].\n\nBrokerage outside election time is equally important. Clientelism can order everyday life through projects, favours, and mediation long before campaign week [12]. A medicine parcel on election eve may be the visible tip of a year-round relationship. The broker may have found a job in March, paid a bus fare in June, and attended a funeral in September. By October, no threat needs to be spoken. The family already knows the ledger. An audit limited to campaign week would score contingency as absent and miss the accumulated debt. The timing check must therefore ask about prior contact [12].\n\nGender and care work shape who receives, signs, and remembers the parcel. Mothers, grandmothers, and daughters often manage medicine, queues, and clinic documents for a household. A broker may address the male voter while depending on a woman's care labour to use the medicine correctly. The receipt may carry her signature while the expected vote is discussed with someone else. That split is evidence about household power. It also warns against treating the household as one political mind. Different members can feel gratitude, resentment, fear, and freedom in different proportions [5].\n\nRace, territory, and disability can also change the cost of refusal. A family far from a clinic, dependent on one road, or repeatedly humiliated at public counters has fewer alternatives. A broker who knows that geography can price help more effectively. The public-route check must therefore measure usable access, not formal existence. Distance, transport cost, opening hours, document demands, stock reliability, and respectful treatment all count. A clinic on a map is not automatically a public route. A right that cannot be used without shame or danger is a weak alternative [7].\n\nThe framework also protects legitimate public distribution from false accusation. A health team may deliver medicine during an election period because treatment cannot wait. Its records should show need, stock source, professional responsibility, and continuity after the vote. It should not record party preference, promise future access for support, or hand lists to a campaign. Those features separate public care from clientelist mediation. The audit gives officials a way to prove the difference. It also gives citizens a language for demanding care without personal debt [4].\n\nFor teaching, the invented composite turns a moral argument into an evidence exercise. Students can dispute a check, propose a missing document, and see how the verdict changes. They learn that calling a recipient bought is an inference requiring contingency evidence. They also learn that calling a giver generous is an inference requiring a public-route comparison. The exercise respects poor families while refusing to sentimentalise power. That balance is the historical point. Paternalism works partly by making domination feel like care, and criticism must explain the feeling without mocking it [2].\n\nThree practical reforms follow from the analysis, each tied to a check. Public pharmacies need reliable stock and published refill rules so need does not wait for a broker. Election-period health delivery needs firewalls that keep patient lists away from campaigns. Complaint channels need protection for families who report contingency without losing treatment. These reforms do not assume that every parcel is corrupt. They reduce the conditions under which a parcel can become debt. The strongest anti-clientelist policy is a usable right that arrives before the broker does [11].\n\nThe distribution of completed checks also shows where research effort should go next. Cards with three checks need one targeted document, such as a clinic stock record or a message stating contingency. Cards with two checks need a different strategy, usually comparison across households visited by the same broker. Cards with one or no checks should not carry strong public claims at all. This triage saves scarce archival time and prevents weak cases from contaminating strong ones. It also gives journalists and students a defensible sentence: the record is incomplete in a named way [11].\n\nComparison across parcel types prevents a single moral tempo from governing every case. Repeat prescriptions reward longitudinal records, child medicine demands urgency controls, pain medicine requires network comparison, and dressings require follow-up sequences. Each type therefore points to a different archive. Pharmacy refill books, clinic triage notes, campaign purchase invoices, and home-visit schedules answer different checks. A historian who searches only newspapers will miss the paper that matters. A historian who searches only receipts will miss the public failure that made the receipt powerful [3].\n\nThe upward-facing ledger deserves separate attention because brokers must prove work to candidates. A list of names can be a claim for payment, fuel, future office, or protection after defeat. In that setting, the family signature may matter less as consent than as accounting evidence. The broker may exaggerate need, invent contingency, or record a visit that never occurred. Auditing the ledger therefore includes checking the broker against clinic, pharmacy, and neighbourhood sources. Clientelism is not only a relation between giver and receiver. It is also a labour market for intermediaries who sell access upward [8].\n\nDigital messages change the receipt without abolishing it. A photograph of a parcel, a location pin, a voice note, or a spreadsheet can perform the same counting work as a notebook. Digital traces may be richer, faster, and easier to copy, but they also expose health data to wider circulation. Deleting a message can become a political act, and keeping one can become insurance. The four checks still apply because the mechanism is unchanged. Need, timing, contingency, and public route remain the questions, even when the ledger lives on a telephone [12].\n\nA final implication concerns remedy design. Punishing recipients would deepen the harm and teach families to hide need. Punishing only the visible deliverer may miss the candidate who financed parcels and demanded lists. Effective remedy follows the ledger upward and the public failure downward. It sanctions contingent exchange, protects complainants, firewalls health records, and repairs pharmacy supply. That combination treats the parcel as evidence of two failures at once. One failure is electoral integrity. The other is a health right that arrived too late, too far away, or with too much shame [11].\n\nMemory adds another layer that the audit must respect without surrendering to it. Years later, a family may remember the parcel as the night a child recovered, while a rival remembers the same visit as proof of purchase. Both memories can be sincere because they preserve different parts of the event. Oral testimony is strongest on meaning, fear, gratitude, and humiliation. It is weaker on exact dates, stock levels, and the wording of a contingency. Combining memory with clinic and campaign records lets each source answer the question it can actually carry. That combination is historical method in miniature [5].\n\nThe same caution applies to silence. A family that never mentions the parcel may have forgotten it, feared the broker, protected a relative, or judged it unimportant beside later events. Silence in an interview is not proof that nothing happened. Silence in a clinic ledger may mean stock failure, informal supply, or a record kept elsewhere. The audit records silence as a missing check with a reason to investigate. It does not fill silence with the interpreter's preferred villain or hero. That restraint is especially important when poor households bear the reputational cost of other people's conclusions [7]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The medicine parcel is small, but the ledger around it can be large. It may contain need, timing, contingency, public failure, broker ambition, and family judgement in a few lines. This article has argued that those elements must be separated before they are judged together. Coronelismo, mandonismo, and clientelism remain distinct concepts, even when one deliverer combines their gestures [2]. A receipt does not prove a sold vote. A real illness does not prove innocent help. The audit asks what record was made, who kept it, and what future access depended on it [1].\n\nIn the invented teaching composite, need passed on 80 percent of cards and all four checks on only 25 percent. Ledger-audit reading reached 85 percent correct verdicts, against 45 percent for parcel-only reading. Those numbers are not estimates for Brazil. They are a demonstration that classification improves when timing, contingency, and public alternatives are examined together. The result supports a disciplined habit for archives, classrooms, journalism, and electoral observation. Ask for the missing check before naming the act [11].\n\nThe conclusion is therefore both critical and protective. It is critical of any political actor who converts medicine into contingent debt, especially when a public right should have supplied it. It is protective of families whose acceptance of help may express urgency, dignity, bargaining, or quiet resistance. Brokerage can persist through modern institutions, and law can drive its records into hiding [4][12]. A democratic health system answers that persistence with reliable access, firewalled records, and care that does not ask for a vote in return [12].\n\nFor students, the lesson is portable beyond one election or one country. Whenever help arrives with a list, ask what the list will do tomorrow. Whenever need is invoked to end discussion, ask whether a public right should have met that need without debt. Whenever timing is invoked to prove purchase, ask what contingency evidence connects help to obedience. Those three questions preserve compassion and criticism in the same act of reading. They also return agency to families who navigate unequal choices with intelligence and dignity [7].\n\nThe receipt at the door should therefore be neither worshipped as compassion nor brandished as automatic proof of corruption. It should be audited. A careful audit can show where care ended, where debt began, and where the state failed to arrive as a right. That is the contribution claimed here: a novel framework for reading small paper traces of paternal power. Its value will be tested only when real archives, clinics, courts, and families supply records that can resist it [12].\n\nFuture research should test the framework against records that were not designed for it. Clinic stock books can establish whether a public route truly existed on a given week. Campaign invoices can show whether parcels were bought centrally or improvised by brokers. Court files can reveal how contingency was phrased when a case reached prosecution. Family interviews can explain whether a signature felt like acknowledgement, protection, or debt. Each source will move different checks, and some will contradict the first reading. That contradiction is welcome because the framework is built to be corrected [11].\n\nComparison across municipalities would also discipline the argument. Where pharmacies are reliable and transport is public, a campaign parcel should carry less coercive force. Where one broker controls medicine, rides, documents, and work, the same parcel should carry more. Where parties compete and courts act quickly, contingency may become coded rather than disappear. Where health teams keep firewalled records, legitimate delivery should be easier to distinguish from brokerage. These comparisons turn a teaching audit into a research programme without pretending that invented counts already proved it [12].\n\nThe ethical stake remains clear after the arithmetic is finished. No family should have to trade political freedom for a child's fever medicine or a chronic prescription. No health worker should see a patient list converted into campaign intelligence. No broker should be able to hide behind the language of care while pricing obedience. At the same time, no observer should turn a recipient into a symbol of corruption without evidence of contingency. Democracy is defended both by prosecuting contingent exchange and by making public care arrive reliably, respectfully, and before the broker knocks [6]."
+    }
+  ],
+  "slug": "coronel-medicine-parcel-election-eve-receipt-debt-ledger-audit-history",
+  "tables": [
+    {
+      "caption": "Invented teaching composite of four-check audit results in 360 medicine parcel cards, by parcel type.",
+      "rows": [
+        [
+          "Parcel type",
+          "Cards",
+          "Need passes",
+          "Timing passes",
+          "Contingency passes",
+          "Public route passes",
+          "All four pass"
+        ],
+        [
+          "Repeat prescription",
+          "90",
+          "72 (80 percent)",
+          "63 (70 percent)",
+          "54 (60 percent)",
+          "45 (50 percent)",
+          "27 (30 percent)"
+        ],
+        [
+          "Child medicine",
+          "90",
+          "81 (90 percent)",
+          "72 (80 percent)",
+          "45 (50 percent)",
+          "36 (40 percent)",
+          "18 (20 percent)"
+        ],
+        [
+          "Pain and fever medicine",
+          "90",
+          "63 (70 percent)",
+          "54 (60 percent)",
+          "63 (70 percent)",
+          "54 (60 percent)",
+          "27 (30 percent)"
+        ],
+        [
+          "Wound dressings",
+          "90",
+          "72 (80 percent)",
+          "45 (50 percent)",
+          "36 (40 percent)",
+          "45 (50 percent)",
+          "18 (20 percent)"
+        ],
+        [
+          "All cards",
+          "360",
+          "288 (80 percent)",
+          "234 (65 percent)",
+          "198 (55 percent)",
+          "180 (50 percent)",
+          "90 (25 percent)"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; counts illustrate audit logic and are not evidence about real households, campaigns, or clinics."
+    },
+    {
+      "caption": "Invented teaching composite of completed audit checks per card across 360 medicine parcel cards.",
+      "rows": [
+        [
+          "Checks completed",
+          "Cards",
+          "Share",
+          "Reading"
+        ],
+        [
+          "Four checks",
+          "90",
+          "25 percent",
+          "Fully qualified"
+        ],
+        [
+          "Three checks",
+          "120",
+          "33.3 percent",
+          "One correction away"
+        ],
+        [
+          "Two checks",
+          "60",
+          "16.7 percent",
+          "Half specified"
+        ],
+        [
+          "One check",
+          "60",
+          "16.7 percent",
+          "Mostly parcel"
+        ],
+        [
+          "No checks",
+          "30",
+          "8.3 percent",
+          "Procedure needed"
+        ],
+        [
+          "All cards",
+          "360",
+          "100 percent",
+          "Invented composite"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; counts are calculated only from the counts stated in the approach."
+    },
+    {
+      "caption": "Invented teaching composite of correct verdicts under three reading rules in 300 cases.",
+      "rows": [
+        [
+          "Reading rule",
+          "Correct",
+          "Share",
+          "Main error"
+        ],
+        [
+          "Parcel only",
+          "135",
+          "45 percent",
+          "Timing treated as purchase"
+        ],
+        [
+          "Need only",
+          "165",
+          "55 percent",
+          "Need treated as innocence"
+        ],
+        [
+          "Ledger audit",
+          "255",
+          "85 percent",
+          "Missing checks remain"
+        ],
+        [
+          "All verdicts",
+          "300",
+          "100 percent",
+          "Invented composite"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; verdicts test classification logic and are not evidence about real elections."
+    }
+  ],
+  "title": "The Receipt at the Door: Auditing Medicine Parcels, Election-Eve Debt, and Paternalism in Brazil"
+}
