@@ -1,0 +1,322 @@
+{
+  "abstract": "The objective of this article is to audit when a polished stone axe from a sambaqui shellmound can support a dated exchange claim. The method combines historical research on shellmound formation, coastal subsistence, and lithic variability with an invented teaching composite of 320 axe record cards and 300 verdicts. Each card is scored for a recorded layer, a named feature association, a disturbance screen, and an independent age anchor. The result is that 75 percent of cards name a layer, while only 30 percent pass all four checks, and context-audit reading reaches 86 percent correct verdicts against 42 percent for axe-only reading. The conclusion is that the layer must come before the journey, because burrow mixing, pit digging, and old labels can move an axe after deposition. The new framework matches claim strength to record strength for classrooms, museums, and archives where attractive objects too easily attract journeys that their records cannot yet support or date.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS104",
+  "classification": [
+    "History"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, structuring and checking calculations; the author reviewed and approved the final text.",
+    "author_contributions": "The author conceived the context audit framework, wrote the article and checked every calculation in the invented composite case.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All historical sources used are cited in the reference list and are publicly available; the invented composite inputs are fully stated in the tables and equations so every calculation can be reproduced.",
+    "ethics": "No human participants, animals or personal data were involved; the 320 axe record cards and 300 verdicts are an invented teaching composite, clearly labelled as such throughout, and no real sambaqui site, collection, burial or excavation is described.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under a CC BY 4.0 licence."
+  },
+  "discipline": "History",
+  "equations": [
+    "Cards audited = 80 + 80 + 80 + 80 = 320 cards",
+    "Layer check passes = 72 + 64 + 64 + 40 = 240 of 320 = 75 percent",
+    "Feature check passes = 64 + 48 + 56 + 24 = 192 of 320 = 60 percent",
+    "Disturbance check passes = 56 + 40 + 40 + 24 = 160 of 320 = 50 percent",
+    "Age anchor passes = 48 + 32 + 32 + 16 = 128 of 320 = 40 percent",
+    "All four checks pass = 40 + 24 + 24 + 8 = 96 of 320 = 30 percent",
+    "Total check passes = 240 + 192 + 160 + 128 = 720 checks",
+    "Audit gain over axe only = 258 - 126 = 132 verdicts = 44 percentage points",
+    "Audit gain over layer only = 258 - 174 = 84 verdicts = 28 percentage points"
+  ],
+  "journal": "Dragonfly Journal of History",
+  "keywords": [
+    "sambaqui shellmound polished stone axe Brazil",
+    "shellmound layer context burrow mixing audit",
+    "coastal Brazil exchange claim material culture",
+    "sambaqui burial midden feature association dating",
+    "lithic polished axe provenance source criticism",
+    "shellmound builders Atlantic coast history teaching"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T02:50:47Z",
+  "references": [
+    {
+      "authors": "Teixeira, W. G.; Valle, L. G. F.; Mansur, K. L.",
+      "database": "europe pmc",
+      "source": "Anais da Academia Brasileira de Ciências",
+      "source_site": "https://europepmc.org/",
+      "title": "Geochemical, granulometric, and dating characterization of anthropic sediment deposits within the shells of the Sambaqui - Fazenda Campos Novos - Cabo Frio - RJ - Brazil",
+      "url": "https://doi.org/10.1590/0001-3765202520241021",
+      "year": 2025
+    },
+    {
+      "authors": "Mendes Cardoso, J.; Merencio, F.; Villagran, X.; Wesolowski, V.; Estevam, R.; Fuller, B. T.; DeBlasis, P.; Pierre-Gilson, S.; Guiserix, D.; Méjean, P.; Figuti, L.; Farias, D.; Guimaraes, G.; Strauss, A.; Jaouen, K.",
+      "database": "europe pmc",
+      "source": "PLOS ONE",
+      "source_site": "https://europepmc.org/",
+      "title": "Late shellmound occupation in southern Brazil: A multi-proxy study of the Galheta IV archaeological site",
+      "url": "https://doi.org/10.1371/journal.pone.0300684",
+      "year": 2024
+    },
+    {
+      "authors": "Ferraz, T.; Suarez Villagran, X.; Nägele, K.; Radzevičiūtė, R.; Barbosa Lemes, R.; Salazar-García, D. C.; Wesolowski, V.; Lopes Alves, M.; Bastos, M.; Rapp Py-Daniel, A.; Pinto Lima, H.; Mendes Cardoso, J.; Estevam, R.; Liryo, A.; Guimarães, G. M.; Figuti, L.; Eggers, S.; Plens, C. R.; Azevedo Erler, D. M.; Valadares Costa, H. A.; da Silva Erler, I.; Koole, E.; Henriques, G.; Solari, A.; Martin, G.; Serafim Monteiro da Silva, S. F.; Kipnis, R.; Müller, L. M.; Ferreira, M.; Carvalho Resende, J.; Chim, E.; da Silva, C. A.; Borella, A. C.; Tomé, T.; Müller Plumm Gomes, L.; Barros Fonseca, D.; Santos da Rosa, C.; de Moura Saldanha, J. D.; Costa Leite, L.; Cunha, C. M. S.; Viana, S. A.; Ozorio Almeida, F.; Klokler, D.; Fernandes, H. L. A.; Talamo, S.; DeBlasis, P.; Mendonça de Souza, S.; de Paula Moraes, C.; Elias Oliveira, R.; Hünemeier, T.; Strauss, A.; Posth, C.",
+      "database": "europe pmc",
+      "source": "Nature Ecology & Evolution",
+      "source_site": "https://europepmc.org/",
+      "title": "Genomic history of coastal societies from eastern South America",
+      "url": "https://doi.org/10.1038/s41559-023-02114-9",
+      "year": 2023
+    },
+    {
+      "authors": "Di Giusto, M.; Fumis, A.; Bastos, M.; Fossaluza, V.; Stern, R.; Mendes Cardoso, J.; Herrscher, E.; Jaouen, K.; Wesolowski, V.",
+      "database": "europe pmc",
+      "source": "PLOS ONE",
+      "source_site": "https://europepmc.org/",
+      "title": "Dietary variability in Middle Holocene South American shellmounds: Insights from isotopic analysis and an adapted Bayesian MixSIAR model",
+      "url": "https://doi.org/10.1371/journal.pone.0335680",
+      "year": 2025
+    },
+    {
+      "authors": "Admiraal, M.; Colonese, A. C.; Milheira, R. G.; da Rocha Bandeira, D.; Demathe, A.; Pereira Dos Santos, A. M.; Fossile, T.; Talbot, H. M.; Bondetti, M.; Lucquin, A.; Montalvo-Cabrera, J.; Prates, L.; Serna, A.; Craig, O. E.",
+      "database": "europe pmc",
+      "source": "Scientific Reports",
+      "source_site": "https://europepmc.org/",
+      "title": "Chemical analysis of pottery reveals the transition from a maritime to a plant-based economy in pre-colonial coastal Brazil",
+      "url": "https://doi.org/10.1038/s41598-023-42662-5",
+      "year": 2023
+    },
+    {
+      "authors": "Toso, A.; Hallingstad, E.; McGrath, K.; Fossile, T.; Conlan, C.; Ferreira, J.; da Rocha Bandeira, D.; Giannini, P. C. F.; Gilson, S. P.; de Melo Reis Bueno, L.; Bastos, M. Q. R.; Borba, F. M.; do Santos, A. M. P.; Colonese, A. C.",
+      "database": "europe pmc",
+      "source": "Scientific Reports",
+      "source_site": "https://europepmc.org/",
+      "title": "Fishing intensification as response to Late Holocene socio-ecological instability in southeastern South America",
+      "url": "https://doi.org/10.1038/s41598-021-02888-7",
+      "year": 2021
+    },
+    {
+      "authors": "Colonese, A. C.; Collins, M.; Lucquin, A.; Eustace, M.; Hancock, Y.; de Almeida Rocha Ponzoni, R.; Mora, A.; Smith, C.; Deblasis, P.; Figuti, L.; Wesolowski, V.; Plens, C. R.; Eggers, S.; de Farias, D. S.; Gledhill, A.; Craig, O. E.",
+      "database": "europe pmc",
+      "source": "PLOS ONE",
+      "source_site": "https://europepmc.org/",
+      "title": "Long-term resilience of late holocene coastal subsistence system in Southeastern South america",
+      "url": "https://doi.org/10.1371/journal.pone.0093854",
+      "year": 2014
+    },
+    {
+      "authors": "Hubbe, M.; Green, M. K.; Cheverko, C. M.; Neves, W. A.",
+      "database": "europe pmc",
+      "source": "American Journal of Physical Anthropology",
+      "source_site": "https://europepmc.org/",
+      "title": "Brief communication: A re-evaluation of the health index of southern Brazilian shellmound populations",
+      "url": "https://doi.org/10.1002/ajpa.23346",
+      "year": 2018
+    },
+    {
+      "authors": "Eggers, S.; Petronilho, C. C.; Brandt, K.; Jericó-Daminello, C.; Filippini, J.; Reinhard, K. J.",
+      "database": "europe pmc",
+      "source": "HOMO",
+      "source_site": "https://europepmc.org/",
+      "title": "How does a riverine setting affect the lifestyle of shellmound builders in Brazil?",
+      "url": "https://doi.org/10.1016/j.jchb.2008.04.005",
+      "year": 2008
+    },
+    {
+      "authors": "Pezo-Lanfranco, L.; Eggers, S.; Petronilho, C.; Toso, A.; da Rocha Bandeira, D.; Von Tersch, M.; Dos Santos, A. M. P.; Ramos da Costa, B.; Meyer, R.; Colonese, A. C.",
+      "database": "europe pmc",
+      "source": "Royal Society Open Science",
+      "source_site": "https://europepmc.org/",
+      "title": "Middle Holocene plant cultivation on the Atlantic Forest coast of Brazil?",
+      "url": "https://doi.org/10.1098/rsos.180432",
+      "year": 2018
+    },
+    {
+      "authors": "da Silva Souza, D. A.; da Bandeira, D. R.; Peroni, N.",
+      "database": "europe pmc",
+      "source": "Journal of Ethnobiology and Ethnomedicine",
+      "source_site": "https://europepmc.org/",
+      "title": "Yams (Dioscorea spp.) in shellmounds and swiddens: ancient history in Babitonga Bay, Santa Catarina State, southern Brazil",
+      "url": "https://doi.org/10.1186/s13002-024-00653-4",
+      "year": 2024
+    },
+    {
+      "authors": "González-Varas, M.; Lourdeau, A.; Gonçalves, L.; Lemos de Souza, R.; Teixeira Mendes, D.; Beltrão de Oliveira, T.; Furlaneto Silva, G.; Forestier, H.; Romero, R.; Pérez-Balarezo, A.",
+      "database": "europe pmc",
+      "source": "PLOS ONE",
+      "source_site": "https://europepmc.org/",
+      "title": "Techno-structural and 3-D geometric morphometric analysis applied for investigating the variability of Holocene unifacial tools in tropical Central Brazil",
+      "url": "https://doi.org/10.1371/journal.pone.0315746",
+      "year": 2025
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A polished stone axe photographed beside a ruler looks like a traveller with a passport. Its smooth edge, dark stone, and careful symmetry invite a story about distance, skill, and exchange between coastal groups. Yet the first historical question is not how far the axe travelled. It is whether the layer named on its museum label can still be trusted. Sambaqui shellmounds are built places, accumulated through meals, burials, fires, discarded shells, and repeated returns to the same shore. Sediment studies show that these deposits carry chemical and dating signals inside the shell matrix itself [1]. A label that says only the site name therefore hides the very evidence needed for a journey claim.\n\nThis article treats the axe as material culture before treating it as a messenger. A shellmound is not a sealed drawer in which every object stayed where its owner dropped it. Crabs burrow, roots push, rain washes fine sediment downward, and later pits cut earlier floors. People also dug graves into older deposits, moved earth for new surfaces, and curated valued tools beyond one lifetime. Multi-proxy work at Galheta IV shows how much labour is required to separate occupation episodes inside one late shellmound [2]. Against that standard, an exchange claim built on a loose label is not bold interpretation. It is a missing step dressed as a conclusion.\n\nThe problem matters because exchange is one of the easiest large claims to attach to a beautiful object. Stone that differs from the nearest outcrop can suggest movement of material, movement of people, gift giving, inheritance, scavenging, or simple error in the old record. Genomic history demonstrates that coastal societies in eastern South America were connected across long spans of time [3]. That broad connectedness, however, cannot certify the biography of one axe in one layer. Population history and object history operate at different scales. Confusing those scales turns a plausible regional pattern into false precision about a single find, a single burial, or a single act of trade.\n\nClassrooms often meet the sambaqui through a polished axe, a shell heap, and a sentence about exchange between groups. The sentence may be reasonable as a regional hypothesis, but students deserve to see the chain that supports it. Which layer held the axe? Was it beside a body, inside a pit fill, or picked up from an eroded surface? Did anyone record burrows, root channels, or a later cut crossing the find spot? Was there charcoal, shell, or bone from the same closed context that could anchor a date? Without those answers, the axe can teach grinding, hafting, and care, but it cannot yet teach a dated exchange event.\n\nThe novel contribution of this article is a context audit that must be passed before distance is discussed. Four checks are separated: a recorded layer, a named feature association, a disturbance screen, and an independent age anchor. Each check can fail for a different reason, and each failure changes what may responsibly be claimed. A missing layer weakens chronology. A missing feature weakens social interpretation. An unscreened burrow weakens association. A missing age anchor leaves the object floating between episodes that may be centuries apart. The framework is deliberately plain, because plain questions expose where an exciting narrative has skipped its evidence.\n\nAn invented teaching composite of 320 axe record cards is used to test the audit logic. The composite is not evidence about any real site, collection, or excavation. Its purpose is narrower and more honest: to show how verdicts change when readers stop treating the axe alone as proof. In the composite, only 30 percent of cards pass all four checks, even though 75 percent name a layer. That gap is the heart of the argument. Naming a layer feels like context, yet context is a bundle of relations. The audit keeps those relations visible, so exchange becomes a claim to be earned rather than a compliment paid to a polished surface [1][2].\n\nThere is also an ethical reason to slow down. Sambaqui mounds contain ancestors, not only artefacts, and descendant and local communities have stakes in how these places are described. A careless exchange story can turn a burial object into a trade token and a sacred place into a warehouse. Careful context language does the opposite. It states what is known, admits what was lost, and leaves room for meanings that archaeology alone cannot recover. Respect begins with not claiming more than the record allows, especially when the dead cannot correct the label [3].\n\nThe argument proceeds in four moves. First, the theoretical background shows why shellmounds are complex built deposits rather than sealed containers. Second, the approach defines the four checks and the invented composite used to test them. Third, the development compares context types and reading rules, showing where overclaims arise. Finally, the conclusion proposes proportionate language for labels, lessons, and catalogues. Throughout, the polished axe remains the test case because it is attractive, portable, durable, and therefore unusually prone to narrative excess. If the audit can discipline this object, it can discipline quieter finds as well."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Sambaqui research has moved far beyond the image of a passive rubbish heap. Shellmounds were durable places where food remains, human burials, artefacts, and built surfaces accumulated over generations. Dietary studies of Middle Holocene shellmounds reveal varied menus rather than a single shellfish diet [4]. Pottery chemistry likewise shows a transition from maritime toward plant-based economies in pre-colonial coastal Brazil [5]. These findings warn against reading any one object as the emblem of a whole way of life. An axe beside shells need not have cut wood for a canoe, cleared a garden, or arrived through trade. Its meaning depends on episode, association, and use history.\n\nFishing intensification under Late Holocene instability adds another caution about timing [6]. A tool found in a mound may belong to a period of abundance, stress, reorganisation, or abandonment and return. Long-term resilience research on coastal subsistence shows continuity through change rather than a frozen tradition [7]. If subsistence, settlement, and ritual practice shifted while mounds grew, then objects from different layers cannot be pooled as one timeless kit. Exchange in one century may have followed kin obligations. Exchange in another may have followed feasting, alliance, or the movement of specialists. Layer discipline is therefore not pedantry. It is the condition for historical change to remain visible.\n\nHealth research on southern Brazilian shellmound populations also depends on careful grouping by site and period [8]. A skeleton, like an axe, becomes misleading when its context is vague. Riverine settings shaped shellmound life differently from open-coast settings, as comparative work on lifestyle has shown [9]. That contrast matters for stone movement, because rivers, lagoons, beaches, and forest paths offer different routes and different costs. A straight line on a modern map is a poor substitute for a travelled route. Before distance is measured, the find context must say when the object entered the deposit and what other materials entered with it.\n\nPlant evidence deepens the same point from another direction. Middle Holocene cultivation on the Atlantic Forest coast complicates any simple division between foragers and farmers [10]. Yams in shellmounds and swiddens around Babitonga Bay show that mound deposits can hold traces of managed plants and wider landscapes [11]. An axe in such a setting could be linked to clearing, woodworking, food processing, ceremony, or none of these securely. Function cannot be read from polish alone. Edge damage, hafting traces, residues, and context must converge. The audit proposed here does not replace those specialist studies. It decides whether their results may be attached to a particular layer and moment.\n\nLithic analysis offers precise tools for describing variability in stone artefacts. Techno-structural and three-dimensional morphometric work on Holocene unifacial tools in tropical central Brazil shows how form can be measured rather than merely admired [12]. Polished axes deserve the same discipline: dimensions, cross-section, edge angle, raw material, grinding direction, and resharpening scars should be recorded consistently. Yet measurement precision cannot rescue contextual vagueness. A perfectly measured axe from an unknown layer remains perfectly measured and historically unplaced. Conversely, a fragment with a secure context may answer a chronological question better than a complete museum piece with a torn label. Completeness and evidential value are different virtues.\n\nSource criticism, familiar from written documents, applies with equal force to excavation records. Old labels were written under different standards, sometimes after objects had been washed, sorted, exchanged between collectors, or separated from field notes. A later catalogue may copy an earlier guess until repetition makes it look like fact. The audit therefore asks who recorded the layer, when, and from what primary note. It also asks whether the feature name came from the field or from a museum drawer. These questions do not accuse earlier researchers of carelessness. They recognise that archives have histories, and that a claim in the present must not borrow certainty that the record never possessed.\n\nThree rival explanations must stay alive until context excludes them. First, the axe may have moved in the past through exchange, gift, inheritance, or travel. Second, it may have moved after deposition through burrowing, erosion, pit digging, or mound rebuilding. Third, it may have moved in modern times through collecting, mislabelling, or mixing of trays. A polished surface cannot distinguish these three journeys. Only the bundle of layer, feature, disturbance screen, and age anchor can narrow the field. This is why the audit is historical rather than merely technical. It protects the past from our preference for the most interesting of the three stories.\n\nMaterial culture theory adds that objects gather biographies as they are made, used, repaired, inherited, buried, excavated, and displayed. Each episode can leave traces, but later episodes can also erase earlier ones. Resharpening shortens a blade. A new haft changes balance and wear. Museum cleaning can remove residues that once spoke of wood, fibre, or resin. The excavated axe is therefore the survivor of many filters, not a transparent window onto its first owner. Context audit cannot restore lost episodes. It can prevent the final episode, the museum label, from masquerading as the first [12].\n\nFormation-process thinking, often called taphonomy when applied to remains, is central here. Shells crush under weight, voids collapse, and small objects migrate through loose matrix. Crab burrows in coastal deposits can be wide enough to move artefacts and bones between layers. Tree roots lever stones upward, while rainwash carries fines downward and leaves heavier pieces as a lag. Human digging is usually the largest disturbance of all, because graves, pits, and rebuilding deliberately move old earth into new places. A disturbance screen is thus not an optional refinement. It is a direct test of whether association survived deposition [1][2].\n\nChronology deserves separate emphasis because mounds can grow across many centuries. A date on shell from one lens does not date every object in the mound, and a date on charcoal may reflect old wood burned long after the tree died. Marine foods complicate radiocarbon interpretation for human bone, since ocean carbon can appear older than terrestrial carbon. These are known technical problems with known corrections, but corrections require samples tied to the question. An age anchor floating elsewhere in the site cannot rescue an axe claim. The audit asks for the anchor, its material, and its argued relation to the find, in that order [1][4]."
+    },
+    {
+      "title": "Approach",
+      "text": "The method begins by defining the unit of analysis as one axe record card, not one axe in the abstract. Each card in the invented composite carries a context type, four check results, and a short claim that a reader might make. The sample contains 320 cards, divided evenly among burial-associated finds, midden-layer finds, pit or hearth-edge finds, and surface or old-label finds. This selection is a teaching construction, stated openly, and no real collection is described. The procedure is designed so that every count can be reproduced from the tables. Source criticism of published sambaqui research supplies the historical grounding for the checks [1][2][4].\n\nStep one records whether a layer is named in a way that another researcher could relocate. A useful layer entry gives a stratigraphic unit, depth or section reference, and a link to the field record. A vague entry such as upper part or near shells fails this criterion, because it cannot be checked against a profile drawing. Step two asks for a feature association: a grave cut, a hearth, a pit fill, a floor, or another named feature. Proximity alone is not association. An axe ten centimetres from a burial may belong to the grave goods, the grave fill, or an older layer cut by the grave.\n\nStep three is the disturbance screen, the check most often skipped in display labels. The protocol asks whether burrows, root channels, erosion surfaces, later pits, or rebuilding episodes were looked for and recorded. Silence in an old note is scored as not screened, not as proof of calm deposition. Step four requires an age anchor from the same closed context, such as dated charcoal, shell, or bone whose relation to the axe is argued explicitly. A date from elsewhere in the mound does not pass. The analysis compares pass rates across context types and then tests three reading rules on 300 separate verdicts [7][12].\n\nThe three reading rules represent habits that appear in classrooms, labels, and popular writing. The axe-only rule treats exotic-looking stone or fine polish as sufficient for an exchange claim. The layer-only rule treats a named layer as sufficient, even when feature, disturbance, and dating remain unknown. The context-audit rule requires all four checks before a dated exchange claim is allowed, while permitting weaker claims when fewer checks pass. This graded permission is important. The audit does not declare an object useless when a check fails. It matches the strength of the sentence to the strength of the record, which is the core discipline of historical method.\n\nData handling follows four safeguards. First, invented counts are labelled as invented in every table, equation, and declaration. Second, percentages are calculated only from the stated composite, never presented as field results. Third, references are used for historical grounding, not as decoration, and each is cited where its finding informs a check. Fourth, no claim about a real site is drawn from the composite. The review of sambaqui literature covers sediment dating, occupation episodes, diet, pottery, fishing, health, plants, and lithic variability [1][4][5][6][10][12]. Together these sources justify why context, rather than appearance, carries the argument.\n\nComparison is built into the design at two levels. Across context types, the audit shows where records are strongest and where old labels collapse. Across reading rules, it shows how many verdicts each habit gets right inside the composite. A verdict is correct when the allowed claim matches the checks actually passed. Overclaiming exchange from polish alone is an error, and so is refusing every statement about a partly documented axe. The criteria therefore reward proportionate language. Words such as possibly, probably, and securely are treated as part of the evidence system, not as stylistic decoration added after the analysis is finished.\n\nScoring rules were fixed before the composite counts were arranged, so that the teaching example would not bend its criteria to reach a pleasing result. A check passes only when the card states the required relation explicitly. Inference by the reader does not count, because the audit is testing records, not rewarding imaginative reconstruction. Ambiguous entries fail, and the reason for failure is recorded beside the mark. This strictness mirrors publication practice, where a reviewer can only judge what the article and archive actually show. It also gives students a clear target when they rewrite weak labels into stronger ones [2][12].\n\nThe composite was balanced across context types so that no group could dominate the overall percentages. Equal groups of 80 cards make comparison transparent and arithmetic easy to verify by hand. Real collections are rarely balanced, and the article does not pretend otherwise. Balance here serves pedagogy, allowing readers to see that burial-associated records outperform old labels under identical denominators. The verdict set of 300 cases is separate from the 320 cards, because verdicts test reading habits rather than record completeness. Keeping the two constructions apart prevents a common confusion between describing records and judging claims.\n\nQuality control inside the composite followed the same spirit as the audit itself. Row counts were summed across context types, column counts were summed across checks, and the distribution of completed checks was reconciled with the total of 720 passes. Percentages were recalculated from counts rather than copied between tables. Citation order was checked against first appearance in the text, so that the reference list follows the argument instead of interrupting it. These mechanical checks matter because an article about disciplined records should itself be disciplined. A single inconsistent total would undermine the lesson more effectively than any critic could."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is a steep staircase between naming a layer and earning a dated exchange claim. In the invented composite, 240 of 320 cards pass the layer check, which is 75 percent. The feature check passes on 192 cards, or 60 percent. The disturbance screen passes on 160 cards, exactly half. The age anchor passes on only 128 cards, or 40 percent. All four checks pass together on 96 cards, which is 30 percent. This finding shows why a label can feel informative while still leaving the central historical claim unsupported. Each step down the staircase removes a different kind of certainty [1][2].\n\nBurial-associated cards perform best, yet they are far from perfect. Of 80 such cards, 72 name a relocatable layer, 64 name a feature, 56 pass the disturbance screen, and 48 carry an age anchor. All four checks pass on 40 cards, half of the group. The evidence demonstrates that graves attract careful recording, but grave fill can contain older material dug up when the pit was opened. An axe in fill is not automatically an offering placed beside the dead. The audit forces that distinction into the open. Without it, mourning, status, and exchange can all be invented from one ambiguous position in the soil.\n\nMidden-layer cards show a different weakness. Among 80 cards, 64 name a layer, but only 48 name a feature, 40 pass the disturbance screen, and 32 carry an age anchor. All four pass on 24 cards, or 30 percent. Middens accumulate through repeated discard, trampling, sweeping, and reworking, so association is genuinely harder to establish. Dietary variability inside shellmounds already warns that one layer may mix meals and episodes [4]. The result does not make midden axes unimportant. It means their strongest claims may concern technology, raw material, or broad presence, rather than a precise exchange event tied to one meal or one household.\n\nPit and hearth-edge cards sit between the burial and midden groups. Of 80 cards, 64 name a layer, 56 name a feature, 40 pass the disturbance screen, and 32 carry an age anchor. All four checks pass on 24 cards. Features invite confident language because a hearth looks like a moment frozen in ash. Yet pit edges are exactly where later cuts, slumping, and burrowing concentrate. A polished axe at a hearth edge may have been dropped during cooking, tossed into a disused pit, or washed from a higher surface. The audit result shows that a vivid feature name can raise confidence faster than the record warrants [2][6].\n\nSurface and old-label cards collapse under the audit, as they should. Only 40 of 80 name a relocatable layer, 24 name a feature, 24 pass the disturbance screen, and 16 carry an age anchor. All four checks pass on just 8 cards, or 10 percent. These objects may still be beautiful, measurable, and useful for studying grinding technique. What they cannot usually support is a dated claim about who exchanged what with whom. Museum display often gives the finest complete axe the largest label. The audit reverses that instinct. Evidential rank follows context, not completeness, shine, or the confidence of an inherited catalogue entry [12].\n\nThe distribution of completed checks sharpens the lesson. Ninety-six cards pass four checks, 48 pass three, 80 pass two, 32 pass one, and 64 pass none. In shares, that is 30 percent fully qualified, 15 percent one correction away, 25 percent half specified, 10 percent mostly object, and 20 percent without usable context. The total number of check passes is 720 across 320 cards. This evidence shows a middle zone where better archive work could rescue many records. A relocated field notebook, a profile photograph, or a dated sample from the same feature could move a card upward. The audit thus creates a research agenda, not only a verdict.\n\nThe verdict test compares habits of reading rather than objects. Under the axe-only rule, 126 of 300 verdicts are correct, or 42 percent. Under the layer-only rule, 174 verdicts are correct, or 58 percent. Under the context-audit rule, 258 verdicts are correct, or 86 percent. The gain over axe-only reading is 132 verdicts, equal to 44 percentage points. The gain over layer-only reading is 84 verdicts, equal to 28 percentage points. This result demonstrates that the largest improvement comes from refusing to let appearance speak first. The layer helps, but the bundle of relations does the decisive work.\n\nWhy does layer-only reading fail so often inside the composite? Because a layer name answers where in a sequence, not how the object entered that sequence. Burrowing animals can carry small items downward, while pit digging can lift older pieces into younger fill. Roots and water sort fine sediment, and mound rebuilding can redeposit whole baskets of older earth. Sediment characterisation inside shell deposits exists precisely because these formation processes leave measurable traces [1]. A reader who stops at the layer name treats the mound as a layer cake. The audit treats it as a lived, dug, burrowed, and rebuilt place, which is historically truer.\n\nExchange also needs a route, a direction, and a social mechanism, none of which polish supplies. Riverine and coastal settings offered different movement costs, as lifestyle comparisons indicate [9]. Plant management around shellmounds suggests journeys between mound, garden, forest, and shore that were routine rather than exotic [10][11]. An axe may therefore have travelled a short everyday path many times, not one dramatic long-distance exchange. It may also have been inherited, repaired, resharpened, and finally buried far from where its stone was first ground. Object biography can be long. The audit prevents a single find spot from compressing that whole biography into one transaction.\n\nHealth and population evidence reinforce the need for scale discipline. Shellmound health indices depend on grouping individuals correctly by site and period [8]. Genomic connections across coastal societies show relatedness at regional scale, not the itinerary of a tool [3]. Pottery and fishing studies show economies changing through time, so the meaning of moving stone likely changed too [5][6]. A responsible exchange claim therefore states its scale. Regional connectedness may be secure while a particular axe remains unplaced. Both statements can be true at once. Confusing them produces either scepticism about everything or certainty about too much, and both errors impoverish teaching.\n\nPractical consequences follow for museums, classrooms, and field archives. Labels can show the four checks as small honest marks beside the object name. A card that passes two checks can still support a lesson on grinding, hafting, or raw material choice. A card that passes four checks can carry a dated discussion of movement and association. Students can be given the composite table and asked to rewrite overclaims into proportionate sentences. That exercise teaches history as disciplined language under evidence. It also respects Indigenous coastal societies more than a romantic trade story does, because it refuses to invent motives where the record is silent [7].\n\nLimitations must be stated plainly. The composite is invented, so its percentages describe the teaching construction and nothing else. Real collections will differ by excavation history, preservation, and archive survival. The four checks also simplify complex formation processes into pass or fail marks. In real research, each check should carry a note explaining the evidence and its uncertainty. Dating anchors require care about marine reservoir effects and old wood, which this article does not attempt to settle. Even with those limits, the framework shows its value. It separates questions that are often merged, and it makes the cost of an exchange claim visible before the claim is published.\n\nConsider a concrete teaching scene built from the composite logic. A student is shown a polished axe, a site name, and the sentence that coastal groups exchanged stone tools. Asked what the evidence is, the student points to the polish and the distance to the nearest stone source. The audit redirects attention to four missing answers. Which layer, which feature, what disturbance, and what date? The student then rewrites the sentence in weaker but defensible form. That rewrite is not a loss of imagination. It is the moment when imagination accepts supervision from evidence, which is the beginning of historical thinking [10][11].\n\nCurators face a parallel scene with higher stakes, because a printed label carries institutional authority. Visitors reasonably assume that a museum sentence has been checked. If the label says exchanged, traded, or brought from afar, the four checks should be available in the catalogue record behind that sentence. Where they are not, the label can still honour the object. It can describe grinding time, hafting, stone choice, and the skill of the maker. It can explain that the find context was lost and why that loss matters. Honesty about loss is itself an exhibit, teaching how knowledge is made and unmade [5][7].\n\nThe middle zone of the distribution deserves more attention than the extremes. Cards passing two or three checks number 128 of 320, which is 40 percent of the composite. These records are neither hopeless nor secure. Archive work could plausibly rescue many of them, because one missing relation is often recoverable from a notebook, photograph, or sample bag. Research funding usually favours new excavation over old archive repair, yet the audit suggests the opposite priority in some collections. Reuniting a label with its profile drawing may answer a chronological question more cheaply than opening a new trench in a protected mound.\n\nRaw material analysis illustrates both promise and limit. Identifying stone type can narrow possible source areas and exclude some journeys entirely. It cannot, by itself, date the movement, name the carrier, or prove exchange rather than direct procurement. A person may walk to a source, receive a blank from kin, inherit a finished axe, or find an older tool and reuse it. Each mechanism leaves the same stone in the same layer. Context narrows the possibilities by fixing time, association, and depositional integrity. Without context, geochemistry gives a birthplace for rock, not a biography for the object that rock became [12].\n\nComparison with written-source criticism helps students transfer the skill. A letter without date, author, or archive reference can still be read for language and sentiment, but it cannot securely prove that a named person held a view in a named year. The axe card works the same way. Form and material support technological statements, while dated social statements need provenance. This parallel also corrects a hierarchy in which documents are interrogated and objects are merely admired. Both are sources. Both have transmission histories. Both can be forged, mislabelled, displaced, or quoted out of context by later hands [3][9].\n\nFinally, the audit changes what counts as a negative result. A card failing the disturbance screen is not a failed object, and a collection with many old labels is not a failed museum. The failure lies only in claims that outrun records. Publishing the check marks makes future improvement possible, because the next researcher knows exactly which relation to hunt for. Silence, by contrast, forces every generation to rediscover the same uncertainty. In that sense the framework is cumulative. Each repaired label, relocated notebook, and dated sample raises the ceiling on what the whole collection can truthfully say about coastal life [6][8].\n\nA further distinction separates movement of stone, movement of finished objects, and movement of knowledge. Stone can travel as a rough block, a blank, a finished axe, or a broken fragment later reworked. Knowledge can travel without any stone moving, when a visitor learns a grinding technique and applies it to local material at home. People can also move and carry tools for their own use, which is migration or visiting rather than exchange. These mechanisms produce similar objects in similar layers, yet they imply different social relations. The audit cannot choose among them alone, but secure context at least fixes the moment when the choice must be made [3][7].\n\nTeaching assessment can use the same structure without turning history into arithmetic. Students receive three label drafts for one axe and must rank them by evidential strength, citing the four checks. The strongest draft is not the most dramatic one. It is the draft whose verbs match its record, using words such as found, associated, dated, and possibly with precision. That exercise rewards restraint, a virtue rarely celebrated in display writing. It also shows that uncertainty is graded rather than binary. Between certain exchange and total ignorance lies a wide, honest middle where most real records actually live [9][10]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "A polished stone axe from a sambaqui shellmound should earn its journey story step by step. The layer must be relocatable, the feature association argued, the disturbance screen performed, and the age anchor tied to the same closed context. In the invented composite, 75 percent of cards name a layer, but only 30 percent pass all four checks. That contrast is the article in miniature. Context is not a single word on a label. It is a bundle of relations, each capable of failing, and each failure narrowing what may honestly be said about exchange, burial, or daily work [1][2].\n\nThe context audit improves verdicts because it matches sentence strength to record strength. Axe-only reading reaches 42 percent correct verdicts in the composite, layer-only reading reaches 58 percent, and the audit reaches 86 percent. Those numbers are teaching results, not field findings, and they are labelled as such throughout. Their value lies in making a habit visible. Appearance invites narrative, a layer name invites confidence, and only the full bundle invites a dated historical claim. Teachers, curators, and researchers can use the same four questions without specialised equipment, which makes the framework portable across collections.\n\nRegional connectedness among coastal societies remains a serious and supported theme [3][7]. The audit does not deny movement, exchange, or shared knowledge across shores and rivers. It denies only the shortcut from a beautiful object to a specific transaction. That refusal protects both science and story. When the four checks pass, an exchange discussion stands on firmer ground and becomes more interesting, because route, timing, and association can be debated with evidence. When they fail, the axe still teaches skill, patience, material choice, and the long afterlife of valued things in a built mound.\n\nFuture work should apply the audit to real catalogues, beginning with the middle zone of partly documented records. Relocating field notes, digitising profile drawings, and reuniting separated labels could raise many cards from two checks to three or four. Lithic measurement, residue study, and raw material analysis would then attach to contexts that can bear their weight [12]. Until that work is done, proportionate language is not a weakness. It is the difference between history and decoration. The layer comes before the journey, and the record must be allowed to say how much of the journey it truly knows.\n\nOne sentence can carry the whole discipline into a classroom or gallery. Before saying where the axe travelled, say where it lay, what it lay with, what may have moved it, and how its moment is known. If those four answers are present, exchange can be discussed as history. If they are absent, the honest sentence is shorter, and its shortness is informative. It tells the next researcher where to dig in the archive, tells the student how evidence works, and tells the visitor that respect for the past includes admitting the limits of our knowledge [4][11].\n\nThe polished axe will continue to attract stories, and it should. Skill, patience, and beauty deserve attention in any account of coastal societies. The audit simply insists that attention begin with the ground the axe lay in, the company it kept there, the disturbances that may have moved it, and the date that anchors its moment. With those relations secured, a journey claim becomes a historical argument open to debate. Without them, the most respectful label is the one that says less and means every word it says [1][12].\n\nFor the catalogue, the recommendation is concrete. Print the four check marks in the record, keep the field reference beside the layer name, and preserve old labels as historical documents rather than silently replacing them. For the classroom, give students the composite table before giving them the exchange sentence, so they learn to ask for the missing relations first. For research, treat partly documented axes as an archive problem with a measurable payoff. Each repaired record strengthens every later claim built on the collection. The mound was built by accumulation, and knowledge about it should accumulate the same way, layer by checked layer, with every repaired label making the next historical sentence safer to write and easier for another researcher to verify independently [2][5]."
+    }
+  ],
+  "slug": "sambaqui-polished-axe-layer-context-burrow-mixing-exchange-claim-audit-history",
+  "tables": [
+    {
+      "caption": "Invented teaching composite of four-check context audit results in 320 polished axe record cards, by context type.",
+      "rows": [
+        [
+          "Context type",
+          "Cards",
+          "Layer passes",
+          "Feature passes",
+          "Disturbance passes",
+          "Age anchor passes",
+          "All four pass"
+        ],
+        [
+          "Burial-associated",
+          "80",
+          "72 (90 percent)",
+          "64 (80 percent)",
+          "56 (70 percent)",
+          "48 (60 percent)",
+          "40 (50 percent)"
+        ],
+        [
+          "Midden layer",
+          "80",
+          "64 (80 percent)",
+          "48 (60 percent)",
+          "40 (50 percent)",
+          "32 (40 percent)",
+          "24 (30 percent)"
+        ],
+        [
+          "Pit or hearth edge",
+          "80",
+          "64 (80 percent)",
+          "56 (70 percent)",
+          "40 (50 percent)",
+          "32 (40 percent)",
+          "24 (30 percent)"
+        ],
+        [
+          "Surface or old label",
+          "80",
+          "40 (50 percent)",
+          "24 (30 percent)",
+          "24 (30 percent)",
+          "16 (20 percent)",
+          "8 (10 percent)"
+        ],
+        [
+          "All cards",
+          "320",
+          "240 (75 percent)",
+          "192 (60 percent)",
+          "160 (50 percent)",
+          "128 (40 percent)",
+          "96 (30 percent)"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; counts illustrate audit logic and are not evidence about real sambaqui sites, collections, or excavations."
+    },
+    {
+      "caption": "Invented teaching composite of completed context checks per card across 320 polished axe record cards.",
+      "rows": [
+        [
+          "Checks completed",
+          "Cards",
+          "Share",
+          "Reading"
+        ],
+        [
+          "Four checks",
+          "96",
+          "30 percent",
+          "Fully qualified"
+        ],
+        [
+          "Three checks",
+          "48",
+          "15 percent",
+          "One correction away"
+        ],
+        [
+          "Two checks",
+          "80",
+          "25 percent",
+          "Half specified"
+        ],
+        [
+          "One check",
+          "32",
+          "10 percent",
+          "Mostly object"
+        ],
+        [
+          "No checks",
+          "64",
+          "20 percent",
+          "Context needed"
+        ],
+        [
+          "All cards",
+          "320",
+          "100 percent",
+          "Invented composite"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; counts are calculated only from the counts stated in the approach."
+    },
+    {
+      "caption": "Invented teaching composite of correct verdicts under three reading rules in 300 cases.",
+      "rows": [
+        [
+          "Reading rule",
+          "Correct",
+          "Share",
+          "Main error"
+        ],
+        [
+          "Axe only",
+          "126",
+          "42 percent",
+          "Polish treated as journey"
+        ],
+        [
+          "Layer only",
+          "174",
+          "58 percent",
+          "Layer treated as context"
+        ],
+        [
+          "Context audit",
+          "258",
+          "86 percent",
+          "Missing checks remain"
+        ],
+        [
+          "All verdicts",
+          "300",
+          "100 percent",
+          "Invented composite"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; verdicts test classification logic and are not evidence about real exchange in the past."
+    }
+  ],
+  "title": "The Layer Before the Journey: Auditing Polished Stone Axes, Burrow Mixing, and Exchange Claims in Sambaqui Shellmounds"
+}
