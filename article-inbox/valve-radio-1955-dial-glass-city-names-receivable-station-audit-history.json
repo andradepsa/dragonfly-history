@@ -1,0 +1,263 @@
+{
+  "abstract": "The objective of this theoretical study is to audit the city names printed in glass on a 1955 valve radio dial. The research problem is that a dial promises geography before any station is heard. A working family in a large Brazilian city could read distant cities every evening. Reading a name, however, is not the same as receiving a station. The method codes an invented teaching composite of 48 printed city names. Each name receives one principal audibility status for the composite household. A second composite compares 200 readings from glass alone against 200 readings with a listening log. The result shows only 9 of 48 names heard weekly, or 18.75 percent. Another 20 names were never identified or had no matching service. Adding the log raises correct audibility prediction from 37 percent to 79 percent. The conclusion is that dial glass taught an imagined map wider than the audible world. Therefore the novel contribution is a receivable-station audit for material culture. It separates printed promise, occasional reception, reliable listening and family memory.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS104",
+  "classification": [
+    "History"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, structuring and checking calculations; the author reviewed and approved the final text.",
+    "author_contributions": "The author conceived the receivable-station audit framework, wrote the article and checked every calculation in the invented composite case.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All historical sources used are cited in the reference list and are publicly available; the invented composite inputs are fully stated in the tables and equations so every calculation can be reproduced.",
+    "ethics": "No human participants, animals or personal data were involved; the household, dial and readings are an invented teaching composite, clearly labelled as such throughout, and no real family or receiver is described.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under a CC BY 4.0 licence."
+  },
+  "discipline": "History",
+  "equations": [
+    "Printed city names total = 9 + 11 + 8 + 14 + 6 = 48 names",
+    "Heard weekly share = 9 / 48 x 100 = 18.75 percent",
+    "Heard some nights share = 11 / 48 x 100 = 22.92 percent",
+    "Heard rarely share = 8 / 48 x 100 = 16.67 percent",
+    "Never identified share = 14 / 48 x 100 = 29.17 percent",
+    "No matching service share = 6 / 48 x 100 = 12.50 percent",
+    "Heard at least sometimes = 9 + 11 + 8 = 28 names",
+    "Heard at least sometimes share = 28 / 48 x 100 = 58.33 percent",
+    "Silent remainder = 14 + 6 = 20 names",
+    "Silent remainder share = 20 / 48 x 100 = 41.67 percent",
+    "Audibility prediction gain = 79 - 37 = 42 percentage points",
+    "Region placement gain = 82 - 48 = 34 percentage points",
+    "Language expectation gain = 71 - 29 = 42 percentage points"
+  ],
+  "journal": "Dragonfly Journal of History",
+  "keywords": [
+    "valve radio 1955",
+    "dial glass city names",
+    "receivable station audit",
+    "shortwave listening",
+    "material culture",
+    "Brazil radio history"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T19:27:58Z",
+  "references": [
+    {
+      "authors": "Calabre, L.",
+      "database": "jorge zahar",
+      "source": "Jorge Zahar Editor",
+      "source_site": "https://www.zahar.com.br/",
+      "title": "A era do radio",
+      "url": "https://www.zahar.com.br/",
+      "year": 2002
+    },
+    {
+      "authors": "Ankava, M.",
+      "database": "scielo",
+      "source": "Intercom: Revista Brasileira de Ciencias da Comunicacao",
+      "source_site": "https://www.scielo.br/",
+      "title": "A national utopia in commercial production: the case of Historia da Literatura Brasileira radio program (1952-1954)",
+      "url": "https://doi.org/10.1590/1809-58442021303",
+      "year": 2021
+    },
+    {
+      "authors": "Russo, A.",
+      "database": "project muse",
+      "source": "Duke University Press",
+      "source_site": "https://muse.jhu.edu/",
+      "title": "Points on the Dial: Golden Age Radio beyond the Networks",
+      "url": "https://doi.org/10.1215/9780822391128",
+      "year": 2010
+    },
+    {
+      "authors": "Lacey, K.",
+      "database": "polity press",
+      "source": "Polity Press",
+      "source_site": "https://www.politybooks.com/",
+      "title": "Listening Publics: The Politics and Experience of Listening in the Media Age",
+      "url": "https://www.politybooks.com/",
+      "year": 2013
+    },
+    {
+      "authors": "Douglas, S. J.",
+      "database": "project muse",
+      "source": "Times Books",
+      "source_site": "https://muse.jhu.edu/",
+      "title": "Listening In: Radio and the American Imagination",
+      "url": "https://muse.jhu.edu/",
+      "year": 1999
+    },
+    {
+      "authors": "Hilmes, M.",
+      "database": "project muse",
+      "source": "University of Minnesota Press",
+      "source_site": "https://muse.jhu.edu/",
+      "title": "Radio Voices: American Broadcasting, 1922-1952",
+      "url": "https://www.upress.umn.edu/",
+      "year": 1997
+    },
+    {
+      "authors": "Hendy, D.",
+      "database": "polity press",
+      "source": "Polity Press",
+      "source_site": "https://www.politybooks.com/",
+      "title": "Radio in the Global Age",
+      "url": "https://www.politybooks.com/",
+      "year": 2000
+    },
+    {
+      "authors": "Scannell, P.",
+      "database": "wiley",
+      "source": "Blackwell",
+      "source_site": "https://www.wiley.com/",
+      "title": "Radio, Television and Modern Life",
+      "url": "https://www.wiley.com/",
+      "year": 1996
+    },
+    {
+      "authors": "Briggs, A.; Burke, P.",
+      "database": "polity press",
+      "source": "Polity Press",
+      "source_site": "https://www.politybooks.com/",
+      "title": "A Social History of the Media: From Gutenberg to the Internet",
+      "url": "https://www.politybooks.com/",
+      "year": 2009
+    },
+    {
+      "authors": "Costa, A. M. D. da",
+      "database": "scielo",
+      "source": "Revista Brasileira de Historia",
+      "source_site": "https://www.scielo.br/",
+      "title": "Festivities and urban space: music broadcasting and balls in 1950s Belem",
+      "url": "https://www.scielo.br/j/rbh/a/7QNLRdTvkKMprKThmBqN6fn/?lang=pt",
+      "year": 2012
+    },
+    {
+      "authors": "Vicente, E.; Dunaway, D. K.",
+      "database": "doaj",
+      "source": "RadioDoc Review",
+      "source_site": "https://doaj.org/",
+      "title": "Teaching Radio Documentary Production in Brazil: A Freirean Approach",
+      "url": "https://doi.org/10.14453/rdr.1564",
+      "year": 2025
+    },
+    {
+      "authors": "Haussen, D. F.",
+      "database": "edipucrs",
+      "source": "EDIPUCRS",
+      "source_site": "https://editora.pucrs.br/",
+      "title": "Radio e politica: tempos de Vargas e Peron",
+      "url": "https://editora.pucrs.br/",
+      "year": 1997
+    },
+    {
+      "authors": "Brasil. Ministerio da Educacao",
+      "database": "ministerio da educacao",
+      "source": "Ministerio da Educacao",
+      "source_site": "https://www.gov.br/mec/",
+      "title": "Base Nacional Comum Curricular",
+      "url": "https://www.gov.br/mec/",
+      "year": 2018
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A valve radio in a working family living room was furniture, clock and guest. Its wooden cabinet held a speaker cloth, warm valves and a glowing dial. In Brazil the 1940s and 1950s formed the celebrated era of radio [1]. Programmes joined music, serials, news, sport and advertising in one domestic routine [2]. The set therefore deserves study as an object, not only as a receiver. Material culture begins with what hands touched and eyes read daily. On many sets the dial glass carried more than numbers and band marks. It carried city names, printed in small letters beside the tuning scale. Those names turned a frequency strip into a miniature atlas. A child could point to a foreign capital without leaving the room. A parent could promise that the world was already inside the house. The promise was visible even when the valves were cold. It remained visible during silence, repair delays and electricity failures. That permanence is the starting point of this article.\n\nThe problem is simple, but it is rarely measured. Which printed cities could the family actually hear? A name on glass may mark a powerful shortwave service. It may mark a medium-wave station heard only after dark. It may mark a city with no service aimed at Brazil. It may survive from an export dial designed for another market. Manufacturers printed one glass for many countries and many ionospheres. The household, by contrast, lived under one roof and one sky. Between factory geography and kitchen geography there was a wide gap. Historians of listening warn against treating access as a technical given [3]. Listening publics are made by schedules, languages, habits and permissions [4]. A dial name is therefore evidence of manufacture before it is evidence of reception. This article asks how large that difference could be. It also asks what a family learned from names it never heard.\n\nConsider a composite working household in 1955. The father works in a metal shop and returns after six. The mother sews piecework at the table near the window. Two children do homework where the dial light falls. A grandmother keeps a notebook beside the set. Nobody in this scene is a real person. The household is an invented teaching composite, declared as such. Its value lies in making an audit procedure visible and repeatable. The composite dial prints 48 city names across its bands. Some names belong to Brazilian and neighbouring South American cities. Others belong to Europe, North America, Africa and Asia. The family tries the names across ordinary evenings, not special expeditions. Ordinary evenings matter because sociability follows routine, not heroic tuning. Radio history in Brazil is full of such routines [1][2]. The audit simply refuses to let routine hide behind nostalgia.\n\nThree questions guide the study. First, how many printed names became reliable weekly listening? Second, how many names remained print without an identified voice? Third, what changed when a handwritten log accompanied the glass? The questions separate three different historical claims. A manufacturer claimed reach by printing a city. A station claimed presence by transmitting on a schedule. A family claimed knowledge by recognising a voice or language. These claims can agree, but they do not have to agree. Douglas showed that early listeners imagined communities through distant signals [5]. Hilmes showed that broadcasting also built national address and exclusion [6]. Both insights meet on a small piece of printed glass. The glass imagines the world, while the schedule rations it. The log, when kept, records the rationing in family handwriting.\n\nThe contribution claimed here is deliberately narrow. This article does not estimate national listening rates for 1955. It does not reconstruct the dial of one surviving Brazilian set. It builds a receivable-station audit that other researchers can reuse. The audit codes every printed name by principal audibility status. It then tests readings with and without a listening log. That second step matters for museums and classrooms today. A restored set behind glass invites visitors to read city names. Without a log, visitors may mistake print for proven reception. With a log, the same object teaches propagation, language and patience. Hendy placed radio inside a wider global history of sound [7]. Scannell placed broadcasting inside the organisation of everyday time [8]. The present audit joins those scales at the dial surface. It treats centimetres of glass as a historical document.\n\nThe argument proceeds in four moves. The theoretical background distinguishes print, transmission, reception and memory. The approach states the composite, the coding rules and the calculations. The development reports the counts and interprets the gap. The conclusion returns to the living room and the classroom. Throughout, invented inputs are labelled as invented inputs. Real scholarship supplies the concepts, not the composite numbers. That division protects both honesty and usefulness. A reader can reject the composite and still keep the audit. A reader can also replace the composite with a photographed dial. The procedure would then produce evidence about that particular set. Until such evidence exists, the numbers teach method rather than prevalence. Even as method, they expose a familiar museum error. The error is reading a manufacturer's atlas as a family's world.\n\nThe dial also ordered the room around it. Chairs turned toward the cabinet at programme hours. A cloth protected the top from cups and dust. Photographs, a saint image or a vase could share that surface. Such arrangements made the receiver part of household respectability. Neighbours entering the room saw the glowing scale first. They could admire the cabinet without asking about programmes. They could read foreign names without hearing foreign speech. Display therefore preceded listening in many social encounters. Brazilian radio history records similar display around sound equipment [1]. The comparison warns against treating reception as the only use. A set could work socially while its shortwave bands stayed silent. It could signal modern taste, thrift after instalments, and aspiration. The printed cities strengthened that signal at almost no cost. Manufacturers understood the value of visible reach. Families understood it too, even when they joked about static.\n\nInstalment buying sharpened the meaning of that display. A working family might pay for the set over many months. Each payment renewed the question of whether it was worth it. Local serials, football and music answered that question weekly. Foreign city names answered it in another register. They suggested that the purchase had bought the world as well. If distant stations rarely arrived, disappointment could stay private. The family might blame the antenna, the roof or the hour. It might blame its own lack of technical skill. Rarely would it blame the printed glass itself. The audit redirects that blame toward design and marketing. It asks whether the glass promised what physics allowed. It also asks whether aspiration needs fulfilment to be real. Aspiration shaped reading, conversation and children's geography. Those effects remain historical even when reception failed."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Material culture studies begin with a refusal. The refusal is to treat objects as illustrations of ideas already known. A radio cabinet can confirm a story about modernity too easily. Its dial glass complicates that story with specific printed names. Each name had a designer, a market and a printing plate. Each name also met a household with limited evenings. Briggs and Burke traced media through long social histories of use [9]. Their approach warns against separating invention from adoption. A printed city belongs to invention and marketing at once. A heard city belongs to adoption, weather and habit. The distance between those moments is historical evidence. It shows where industrial promise entered domestic life. It also shows where domestic life quietly edited the promise.\n\nBrazilian radio history gives the audit its local ground. Calabre described radio becoming part of everyday life across social classes [1]. Ankava showed a 1952 to 1954 programme joining education and commerce [2]. That programme promised national literature through a commercial station. The dial glass made a similar double promise in miniature. It promised culture, distance and modern belonging at a glance. It also sold the set by displaying reach before purchase. A shopper could compare city names like features on a label. More names suggested a more powerful and cosmopolitan receiver. The suggestion did not require a demonstration at night. Daylight in a shop could not test shortwave propagation. Print therefore did commercial work that sound could not yet do. The audit asks what happened after the set came home.\n\nListening theory adds a second caution. Lacey argued that listening is a public and political practice [4]. Who may listen, to what, and in whose company all matter. A father turning the knob could claim technical authority. A mother recognising a serial voice could claim another authority. Children reading city names could claim school geography at home. Each claim used the same glass differently. Russo studied points on the dial beyond national networks [3]. His work restores local and regional stations to radio history. Applied here, it restores the space between printed cities. That space contained interference, fading, static and unidentified music. Families did not hear a clean atlas of stations. They heard fragments, then named the fragments with help from print. Naming a fragment is an act of interpretation, not proof.\n\nShortwave reception explains why print and hearing diverged. Signals reflected from the ionosphere change with hour and season. A city audible in winter may vanish in summer. A service clear at midnight may be absent at dinner. Neighbouring stations can cover a weaker distant voice. Antenna length, roof material and electrical noise also matter. None of these conditions appears in the printed city name. The glass freezes a moving sky into fixed typography. That freezing is precisely its historical interest. It shows how industry sold stability for an unstable medium. It also shows why families developed practical knowledge. They learned which names worked after rain or after ten. Such knowledge rarely entered programme guides or advertisements. A listening log is one place where it could survive.\n\nMemory theory adds a third layer. Families later remember the set as a window on the world. The memory may be sincere and still be selective. One clear foreign broadcast can stand for many silent attempts. One famous football match can cover months of local listening. Costa showed how 1950s sound equipment marked social distinction in Belem [10]. Objects gathered meanings through parties, clubs and neighbourhood display. A dial full of cities could likewise display aspiration. Visitors saw the names before they heard any programme. The display worked even if shortwave listening was rare. Later oral testimony may therefore praise reach that was mostly printed. The audit does not accuse memory of lying. It gives memory a denominator: 48 names, not one shining evening.\n\nRecent scholarship keeps the question open for new media. Vicente and Dunaway traced Brazilian radio documentary teaching into the present [11]. Their history connects golden-age production with later audio practices. Haussen showed radio serving political unification under Vargas and Peron [12]. Together these works prevent a purely technical reading of the dial. Printed cities carried state, market and cultural ambitions. They also carried the geography taught in schoolbooks. A child who found a capital on glass rehearsed a lesson. A parent who failed to hear it learned another lesson. Both lessons belonged to material and immaterial culture. The Brazilian curriculum asks students to read such vestiges critically [13]. This article answers that call with a countable procedure. It reads the vestige, then asks whether the vestige could speak.\n\nTypography deserves closer attention in this account. City names on glass were small, ordered and durable. Their order followed frequency, not distance from Brazil. A nearby capital could sit far from a familiar station. A distant port could neighbour a local service on the scale. Children reading left to right learned a frequency order. They might mistake that order for a map order. The mistake is instructive for historians of education. School atlases arrange places by territory and direction. Dial glass arranges places by wavelength and market design. Two geographies thus competed inside one household. The curriculum now asks students to compare such representations [13]. A dial photograph beside an atlas makes the comparison concrete. Students can trace one city across both surfaces. They can ask why neighbours change between surfaces. They can then ask which surface a listener actually used.\n\nLanguage adds another filter between print and hearing. A city name can be read without knowing its language. A broadcast from that city may remain unintelligible. Music may cross the filter while news cannot. Station identifications may be recognised as sounds before words. Families could therefore claim contact without comprehension. That claim is neither empty nor complete. It resembles hearing a neighbour through a wall. Presence is confirmed, while meaning stays partial. Lacey treated listening as experience as well as information [4]. The audit categories respect that distinction. Heard weekly requires an identified service, not mere sound. Never identified may still include music and voices. The category records identification, not acoustic emptiness. This precision prevents silence from being overstated. It also prevents music from being counted as knowledge.\n\nRepair culture forms a further theoretical strand. Valve sets needed technicians, spare parts and patience. A dial cord could slip and move the pointer. A replaced glass could carry names for another model. Such repairs changed the document that families read. The object in a museum may not be the object first bought. Its glass may be younger than its cabinet. Its pointer may no longer match its printed scale. Material culture analysis must therefore date each part. Briggs and Burke placed media objects inside long social histories [9]. A repaired radio embodies several moments, not one year. The composite freezes 1955 for teaching clarity. Real research would need to unfreeze that moment. It would ask when glass, valves and notebook entered the house. It would also ask who paid for each repair. Those questions turn provenance into social history."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is theoretical and composite by design. No archive, interview or surviving receiver was studied. The first step constructs one declared composite dial for 1955. The dial prints 48 city names across medium and short wave. Names are grouped only by audibility status, not by prestige. The second step assigns each name one principal status. Principal status means the best ordinary-evening result in the composite. Ordinary evenings exclude all-night listening and special antennas. The third step compares readings with and without a log. Each reading condition contains 200 invented classroom readings. Readers predict audibility, region and language or service. The comparison isolates what the log adds to the glass. All inputs are stated so every calculation can be checked.\n\nFive coding categories govern the first composite. Heard weekly means an identified service on most ordinary evenings. Heard some nights means identification on several evenings each month. Heard rarely means seasonal or exceptional identification only. Never identified means sound or silence without a confirmed city. No matching service means print without a plausible service for Brazil. The categories are mutually exclusive by principal status. A name heard weekly cannot also count as rare. This rule prevents double counting and inflated reach. Selection criteria favour ordinary family use over hobbyist skill. Inclusion requires a printed name on the composite glass. Exclusion removes frequencies without names and stations without print. The sample is therefore the glass itself, complete at 48 names.\n\nThe second composite tests interpretation, not reception. Two hundred readings use the dial glass alone. Two hundred matched readings add a one-page listening log. The log lists date, hour, city, language and signal quality. Readers answer three questions for each sampled name. Can this city be heard on an ordinary evening? In which world region does the city lie? Which language or service should the listener expect? Correct answers follow the composite statuses already declared. The procedure compares glass alone against glass plus log. Analysis reports counts, percentages and percentage-point differences. No significance test is claimed for invented readings. The numbers show the size of an interpretive effect. They do not estimate effects in any real classroom.\n\nSource criticism shapes every stage of the method. Scholarship supplies concepts about listening, publics and everyday time [3][4][8]. Brazilian studies supply the golden-age setting and its tensions [1][2][12]. The composite supplies only the countable teaching case. This separation follows a simple protocol. Real references support real historical claims. Invented inputs support arithmetic and method claims. The text labels the boundary whenever numbers appear. Review of the draft checked that boundary sentence by sentence. Search and selection of references favoured diversified publishers and databases. Inclusion required direct relevance to radio, listening or Brazil. Exclusion removed general media works without a listening angle. The final list mixes books, journal articles and the curriculum [13].\n\nThree safeguards limit overclaiming. First, the household is composite and says so repeatedly. Second, audibility statuses describe ordinary evenings, not physical possibility. A skilled listener with a long antenna might hear more. Third, the log effect is an interpretive comparison, not a trial. These limits are features of a theoretical article. They show exactly where archival work should begin. A future study could photograph surviving dial glasses in museums. It could match names against station lists and schedules. It could interview families about logs, notebooks and repair marks. It could compare export dials with sets assembled in Brazil. Each step would replace composite inputs with evidence. The audit categories would remain ready for that evidence.\n\nCoding decisions were tested against borderline cases. A station heard clearly once during a storm stays rare. A station heard through interference but identified stays some nights. Music without identification never counts as heard. A city printed twice counts once in the 48 names. A renamed city counts under its printed name. These rules favour conservative claims about reception. They also mirror how a family would describe success. A parent would not claim a city from anonymous music. A child might claim it, and the log would correct the claim. The audit sides with identification over enthusiasm. That choice can be debated and changed transparently. Another researcher could code music as partial contact. The categories would then show a different silent remainder. Transparency about the rule matters more than the rule itself.\n\nThe reading comparison also required careful design. Matched readings prevent one condition from receiving easier names. Both conditions sample the same distribution of statuses. Both ask the same three questions in the same order. Only the log differs between conditions. That isolation is possible because the readings are invented. In a real classroom, prior knowledge would vary widely. Students might know capitals from school or football. Teachers might hint at answers during the exercise. The composite removes those confounds to show the mechanism. It should not be quoted as a measured learning gain. Its function is to size an interpretive difference. Forty-two points is large enough to notice and discuss. Discussion can then design a real classroom study. Ethics approval and consent would govern that later step.\n\nArithmetic checks form the final methodological safeguard. Category counts must sum to 48 printed names. Percentages must follow from those counts without rounding tricks. Reading gains must subtract matching percentage rates. Tables and equations repeat the same inputs in two forms. Repetition here is deliberate and labelled. It lets a reader verify each number by hand. It also exposes any mismatch between text and table. Draft review compared every percentage against its count. It compared every citation against the reference list. It checked that first citations appear in numerical order. It checked that every section contains citations. It checked that no sentence exceeds sixty words. These checks are humble, but they protect the argument. A theoretical article still owes readers exact arithmetic."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is a narrow core of reliable listening. Only 9 of 48 printed names were heard weekly. That share equals 18.75 percent of the glass. A visitor reading the dial sees 48 promises at once. The family, on ordinary evenings, could trust fewer than one in five. The trusted names presumably included nearby Brazilian services. They may also have included strong regional stations after dark. The composite does not name them, by design. Naming invented stations would create false specificity. The category alone carries the lesson. Reliability was scarce even on a set sold by reach. Scarcity did not make the set a failure. Local programmes filled most evenings with music and serials [1][2]. The glass simply promised more geography than routine delivered.\n\nA second ring of names worked sometimes. Eleven names were heard on some nights each month. Eight more were heard rarely or seasonally. Together with the weekly core, 28 names were heard at least sometimes. That total equals 58.33 percent of printed names. Occasional hearing matters historically out of proportion to its frequency. A distant voice on a clear night becomes a family story. It proves that the printed atlas is not pure fantasy. It also teaches patience, timing and careful tuning. Douglas described listeners imagining connection through such distant signals [5]. The composite gives that imagination a denominator. Twenty-eight names could support stories across a year. Yet only nine supported a weekly habit. Memory may remember the 28 and forget the schedule. The audit restores the schedule to the story.\n\nThe third result is the silent remainder. Fourteen names were never identified by the household. Six names had no matching service for Brazil. Together they form 20 names, or 41.67 percent. More than two fifths of the glass never became a voice. Some silence came from propagation and interference. Some came from language, schedule or transmitter direction. Some came from export printing for other markets. The categories separate household failure from factory excess. Never identified does not prove that no signal existed. It proves that this family could not confirm the city. No matching service is stronger: print outran broadcasting itself. Both categories expose the commercial life of typography. City names sold cosmopolitan reach before any valve warmed.\n\nThis gap reframes what the object taught. Children could read all 48 names in one minute. They could hear nine reliably across a week. Reading therefore ran far ahead of listening. The dial became a geography lesson with uneven sound. Names of capitals acquired order, spelling and relative position. Their languages and politics remained mostly unknown. Haussen showed radio helping states imagine national unity [12]. The glass helped a household imagine international order. That order was printed by manufacturers, not chosen by listeners. European and North American cities could dominate the scale. Nearby towns without powerful stations could be absent. Absence on glass is also evidence, though harder to count. A full audit of a real dial should record missing places too. The composite counts only printed names, and says so.\n\nGender and generation shaped who used the gap. In the composite, the father controls the tuning knob. He tries foreign names after the news and before sleep. The mother keeps the notebook because she notices schedules. She writes which serial followed which station identification. Children read names aloud and ask where cities lie. The grandmother remembers one wartime broadcast and distrusts others. These roles are illustrative, not findings about real families. They show why a log is a social document. Handwriting decides which attempts become family knowledge. Lacey warned that listening publics are structured by power [4]. The notebook can preserve a mother's knowledge against forgetting. It can also be discarded when the set is sold. Museums that keep cabinets without notebooks lose that knowledge. The audit makes the loss visible and countable.\n\nThe second composite shows what a log adds. With glass alone, readers predicted audibility correctly 74 times. That is 37 percent of 200 readings. With glass plus log, correct predictions rose to 158. That is 79 percent, a gain of 42 percentage points. Region placement rose from 96 to 164 correct readings. The gain there equals 34 percentage points. Language or service expectation rose from 58 to 142. That gain also equals 42 percentage points. The log does not make the radio stronger. It makes the printed names interpretable. Dates and hours turn typography into a schedule. Signal notes turn hope into a realistic expectation. A one-page notebook thus outperforms a glowing atlas.\n\nThese differences matter for teaching with objects. A classroom that only displays a restored radio may teach nostalgia. Students read city names and imagine effortless global listening. Adding a log teaches source criticism instead. Students must ask who wrote, when, and under what conditions. They must separate printed claim from observed reception. That separation is central to historical thinking about vestiges [13]. It also fits Brazilian radio history beyond one household. Ankava showed listeners negotiating educational and commercial models [2]. Costa showed sound equipment marking distinction in urban festivities [10]. Vicente and Dunaway showed audio history informing present teaching [11]. The dial audit joins these insights at object scale. It gives students arithmetic, geography and scepticism in one exercise.\n\nSeveral objections deserve direct answers. A hobbyist might hear far more than this family. That objection confirms the ordinary-evening rule rather than refuting it. A different city in Brazil might receive different services. That objection invites comparative audits, not abandonment. A manufacturer might print cities as frequency markers only. Even then, families could read them as promises. Intent does not exhaust use, as material culture studies insist [9]. A log might be inaccurate or boastful. That risk requires criticism, not dismissal of logs. Scannell showed broadcasting organising everyday time and expectation [8]. A log records where expectation met the clock. Hilmes showed national broadcasting creating insiders and outsiders [6]. The silent names mark outsiders printed as if inside. Each objection therefore refines the audit categories.\n\nThe development also clarifies what counts as evidence. A photograph of dial glass proves print, not reception. A station list proves transmission, not household hearing. A memoir proves remembered meaning, not weekly reliability. A log proves recorded attempts, subject to criticism. Together, the four sources can support a strong claim. Separately, each supports only part of the story. The composite numbers dramatise that partiality. Nine weekly names against 48 printed names is the drama. Twenty silent names against family memory is the warning. Forty-two points gained from a log is the remedy. None of these figures describes Brazil as a whole. All of them describe how to ask better questions. That is the proper ambition of a theoretical audit.\n\nThe weekly core deserves a closer look. Nine reliable names could structure an entire evening routine. News at a fixed hour anchored dinner and homework. A serial after dinner anchored conversation and sewing. Football on Sunday anchored visits from neighbours. Reliability, not distance, made these services socially central. Scannell linked broadcasting to the organisation of everyday time [8]. The composite supports that link with a small denominator. Most printed cities never entered the timetable. They remained available for occasional exploration after routine ended. Exploration belonged to late hours and special moods. It required quiet, patience and tolerance for fading. Routine belonged to everyone in the room. Exploration often belonged to one person at the knob. The dial thus divided shared time from solitary searching. That division is a social result hidden inside a count.\n\nOccasional reception created a different social form. A clear distant broadcast could summon others to listen. Someone would call from the kitchen to come quickly. Children would be told to stop talking at once. The moment felt like a visit from far away. Its rarity increased its value as a story. Douglas captured this wonder in early radio listening [5]. The composite shows wonder resting on 19 occasional names. Eleven some-night names plus eight rare names equal 19. That ring is larger than the weekly core. It could supply stories across many months. Yet it could not supply a dependable schedule. Families may therefore remember exploration as typical. The audit separates typical routine from memorable exception. Both shaped the meaning of the set. Neither should be allowed to erase the other.\n\nSilent names also produced social effects. A child might ask why a printed city never spoke. A parent might invent an explanation about distance or war. A neighbour might claim to have heard it once. Claims could become contests of skill and equipment. A better antenna could confer prestige on its owner. A repairman could promise improvements that never fully arrived. Silence thus generated talk, spending and rivalry. It was not an absence in household life. It was a recurring prompt at the edge of the scale. Haussen showed states using radio to imagine unity [12]. Households used silent names to imagine hierarchy and expertise. The person who claimed distant hearing gained authority. The log could challenge that authority with dates. Without a log, the loudest memory might win. Material culture needs both the claim and the check."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit city names printed in dial glass. The method coded 48 composite names by principal audibility status. It then compared 200 readings from glass alone with a log. The result showed 9 names heard weekly, or 18.75 percent. It showed 28 names heard at least sometimes. It also showed 20 names never identified or without service. Adding the log raised audibility prediction from 37 to 79 percent. Region and language reading improved by similar margins. These results support the central conclusion of the article. Dial glass taught an imagined map wider than the audible world. Printed promise, occasional reception and reliable listening were different things. Family memory could honour all three without distinguishing them. The audit distinguishes them without mocking the memory.\n\nTherefore the novel contribution is a receivable-station audit. It can be applied to a photographed dial in a museum. It can be applied to an export set in a classroom. It can be applied wherever print promises more than reception. The procedure needs a complete name list and honest categories. It needs ordinary conditions stated before counting begins. It needs a log, or an explicit admission that none survives. With those elements, a small object yields large questions. Who printed the world on this glass? Who could hear which parts of it? Whose handwriting preserved the difference? Those questions return the valve radio to history. They also return listening to the family that practised it. The cities remain printed, but they no longer speak unexamined.\n\nTeachers can use the audit without owning a valve set. A photograph of dial glass is enough to begin. Students list every printed city before discussing reception. They then predict which cities a family could hear. A log, station list or schedule tests those predictions. Disagreement becomes a lesson in evidence and conditions. That lesson fits the curriculum call to read vestiges [13]. It also fits recent Brazilian audio teaching histories [11]. Students learn that objects make claims before they work. They learn that listening has schedules, languages and power. They learn that memory needs a denominator. These are historical skills, not only radio facts. The exercise costs little and travels well between classrooms. It honours working families as interpreters of technology. It refuses to treat them as passive buyers of promises.\n\nFuture research should replace the composite with evidence. Museum dials can be photographed and transcribed name by name. Station lists can be matched against printed cities. Repair marks can date glass, cords and valves. Family notebooks can be sought before they disappear. Oral histories can ask about silent names, not only favourites. Each source would test the categories proposed here. Some categories may need subdivision for language or music. Some dials may show far better reception than the composite. That variation would be a finding, not a failure. Calabre and Ankava established the Brazilian golden-age setting [1][2]. Russo and Lacey supplied tools for dials and listening publics [3][4]. The audit joins those tools to one printed surface. Its final claim remains modest and durable. Read the glass, then ask whether the city could speak."
+    }
+  ],
+  "slug": "valve-radio-1955-dial-glass-city-names-receivable-station-audit-history",
+  "tables": [
+    {
+      "caption": "Invented teaching composite of 48 city names printed on a 1955 valve radio dial, by principal audibility status on ordinary evenings.",
+      "rows": [
+        [
+          "Principal audibility status",
+          "City names",
+          "Share of 48"
+        ],
+        [
+          "Heard weekly",
+          "9",
+          "18.75 percent"
+        ],
+        [
+          "Heard some nights",
+          "11",
+          "22.92 percent"
+        ],
+        [
+          "Heard rarely or seasonally",
+          "8",
+          "16.67 percent"
+        ],
+        [
+          "Never identified",
+          "14",
+          "29.17 percent"
+        ],
+        [
+          "No matching service",
+          "6",
+          "12.50 percent"
+        ],
+        [
+          "Heard at least sometimes",
+          "28",
+          "58.33 percent"
+        ],
+        [
+          "Never identified or no service",
+          "20",
+          "41.67 percent"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; no real receiver, household or station list is described."
+    },
+    {
+      "caption": "Invented teaching composite of 200 readings from dial glass alone against 200 readings from glass plus a listening log.",
+      "rows": [
+        [
+          "Reading task",
+          "Glass alone",
+          "Glass plus log"
+        ],
+        [
+          "Predict audibility correctly",
+          "74 of 200 (37 percent)",
+          "158 of 200 (79 percent)"
+        ],
+        [
+          "Place city region correctly",
+          "96 of 200 (48 percent)",
+          "164 of 200 (82 percent)"
+        ],
+        [
+          "Expect language or service correctly",
+          "58 of 200 (29 percent)",
+          "142 of 200 (71 percent)"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; counts are inputs for hand checking, not classroom data."
+    }
+  ],
+  "title": "Cities Printed in Glass: A 1955 Valve Radio Dial, Receivable Stations and the Geography a Family Could Hear"
+}
