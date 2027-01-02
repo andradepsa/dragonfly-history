@@ -1,0 +1,286 @@
+{
+  "abstract": "The objective of this article is to audit how a Festa do Divino mast raising records honour, labour and succession inside a five-generation family vow. The method codes an invented teaching composite of 400 mast-raising records by principal material trap. It then compares a crew roster alone against a roster plus a handover card read aloud before the ropes are pulled, with 200 cases in each group. The results show 376 of 400 records, or 94 percent, carrying a material trap, led by rope crews named only as helpers. The handover card raises named succession from 29 to 82 percent and credited rope inspection from 37 to 79 percent. It also raises ribbon makers named from 23 to 75 percent in the same invented composite. The conclusion is that a vow is inherited fairly only when pulling, calling, braiding, inspecting and succeeding are named as distinct gifts. Therefore the novel contribution is a five-question handover audit for mast crews, elders, ribbon makers, children and the next family generation. This original framework protects festive work from romantic readings and gives teachers a hand-checkable exercise in material and immaterial culture.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS104",
+  "classification": [
+    "History"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, structuring and checking calculations; the author reviewed and approved the final text.",
+    "author_contributions": "The author conceived the mast-raising handover audit framework, wrote the article and checked every calculation in the invented composite case.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All historical sources used are cited in the reference list and are publicly available; the invented composite inputs are fully stated in the tables and equations so every calculation can be reproduced.",
+    "ethics": "No human participants, animals or personal data were involved; the mast-raising records are an invented teaching composite, clearly labelled as such throughout, and no real town, family, elder, child or rope crew is described.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under a CC BY 4.0 licence."
+  },
+  "discipline": "History",
+  "equations": [
+    "Any material trap cases = 400 - 24 = 376 cases",
+    "Any material trap share = 376 / 400 x 100 = 94 percent",
+    "Rope crew helpers share = 84 / 400 x 100 = 21 percent",
+    "Elder caller succession share = 76 / 400 x 100 = 19 percent",
+    "Ribbon makers unnamed share = 68 / 400 x 100 = 17 percent",
+    "Borrowed rope inspection share = 60 / 400 x 100 = 15 percent",
+    "Child bearer consent share = 52 / 400 x 100 = 13 percent",
+    "Safety check skipped share = 36 / 400 x 100 = 9 percent",
+    "Principal trap total = 84 + 76 + 68 + 60 + 52 + 36 + 24 = 400 cases",
+    "Roster alone successor rate = 58 / 200 x 100 = 29 percent",
+    "Handover card successor rate = 164 / 200 x 100 = 82 percent",
+    "Successor named gain = 82 - 29 = 53 percentage points",
+    "Rope inspection gain = 79 - 37 = 42 percentage points",
+    "Ribbon makers named gain = 75 - 23 = 52 percentage points",
+    "Safety pause gain = 71 - 33 = 38 percentage points"
+  ],
+  "journal": "Dragonfly Journal of History",
+  "keywords": [
+    "Festa do Divino",
+    "mast raising",
+    "family vow",
+    "festive labour",
+    "intangible heritage",
+    "succession audit"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T20:55:00Z",
+  "references": [
+    {
+      "authors": "Leal, J.",
+      "database": "scielo",
+      "source": "Mana",
+      "source_site": "https://www.scielo.br/",
+      "title": "O trabalho que a festa dá. Etnografias do trabalho festivo",
+      "url": "https://doi.org/10.1590/1678-49442023v29n3e2023038.pt",
+      "year": 2023
+    },
+    {
+      "authors": "Abreu, M.",
+      "database": "nova fronteira",
+      "source": "Nova Fronteira; Fapesp",
+      "source_site": "https://www.historia.uff.br/nupehc/livros.php",
+      "title": "O Império do Divino: Festas religiosas e cultura popular no Rio de Janeiro, 1830-1900",
+      "url": "https://www.historia.uff.br/nupehc/livros.php",
+      "year": 1999
+    },
+    {
+      "authors": "Instituto do Patrimônio Histórico e Artístico Nacional",
+      "database": "iphan",
+      "source": "IPHAN",
+      "source_site": "https://bcr.iphan.gov.br/",
+      "title": "Festa do Divino Espírito Santo de Pirenópolis: registro no Livro das Celebrações",
+      "url": "https://bcr.iphan.gov.br/wp-content/uploads/tainacan-items/65968/66815/Festa-do-Divino-de-Pirenopolis_de_Certidao_.pdf",
+      "year": 2010
+    },
+    {
+      "authors": "Gonçalves, J. R. S.; Contins, M.",
+      "database": "scielo",
+      "source": "Horizontes Antropológicos",
+      "source_site": "https://www.scielo.br/",
+      "title": "Entre o Divino e os homens: a arte nas festas do Divino Espírito Santo",
+      "url": "https://www.scielo.br/j/ha/a/gG4skxXPfFBhTWhqXxJtmnq/?lang=pt&format=pdf",
+      "year": 2008
+    },
+    {
+      "authors": "UNESCO",
+      "database": "unesco",
+      "source": "UNESCO",
+      "source_site": "https://ich.unesco.org/",
+      "title": "Convention for the Safeguarding of the Intangible Cultural Heritage",
+      "url": "https://ich.unesco.org/en/convention",
+      "year": 2003
+    },
+    {
+      "authors": "Brandão, C. R.",
+      "database": "funarte",
+      "source": "Funarte",
+      "source_site": "https://www.funarte.gov.br/",
+      "title": "O Divino, o Santo e a Senhora",
+      "url": "https://rebisa.santoandre.sp.gov.br/bib/57964",
+      "year": 1978
+    },
+    {
+      "authors": "Leal, J.",
+      "database": "edicoes 70",
+      "source": "Edições 70",
+      "source_site": "https://periodicoseletronicos.ufma.br/",
+      "title": "O culto do Divino: migrações e transformações",
+      "url": "https://periodicoseletronicos.ufma.br/index.php/rpcsoc/article/download/9685/5625/29096",
+      "year": 2017
+    },
+    {
+      "authors": "Frade, C.",
+      "database": "uerj",
+      "source": "Textos Escolhidos de Cultura e Arte Populares",
+      "source_site": "https://www.e-publicacoes.uerj.br/",
+      "title": "Festas do Divino no Brasil",
+      "url": "https://www.e-publicacoes.uerj.br/tecap/article/download/12631/9807/42849",
+      "year": 2005
+    },
+    {
+      "authors": "Leal, J.",
+      "database": "scielo",
+      "source": "Sociologia & Antropologia",
+      "source_site": "https://www.scielo.br/",
+      "title": "Os encantados nas festas do Divino: estrutura e antiestrutura",
+      "url": "https://doi.org/10.1590/2238-38752019v924",
+      "year": 2019
+    },
+    {
+      "authors": "Silva, L. T.; Noronha, V.",
+      "database": "crossref",
+      "source": "Licere",
+      "source_site": "https://periodicos.ufmg.br/",
+      "title": "Lazer, juventude e a Festa do Divino: práticas sociais em uma comunidade ribeirinha",
+      "url": "https://doi.org/10.35699/2447-6218.2021.36316",
+      "year": 2021
+    },
+    {
+      "authors": "Ronchetti, A. G.; Pelaez, N.; Müller, S. G.",
+      "database": "crossref",
+      "source": "Textos Escolhidos de Cultura e Arte Populares",
+      "source_site": "https://www.e-publicacoes.uerj.br/",
+      "title": "Massa da promessa: uma manifestação de fé da comunidade local",
+      "url": "https://doi.org/10.12957/tecap.2015.16349",
+      "year": 2015
+    },
+    {
+      "authors": "Valim, M. D. C. A.",
+      "database": "crossref",
+      "source": "Interações",
+      "source_site": "https://periodicos.pucminas.br/",
+      "title": "Os impactos da globalização na preservação dos patrimônios culturais: a festa do divino de Mogi das Cruzes - SP",
+      "url": "https://periodicos.pucminas.br/interacoes/article/download/14349/13671/",
+      "year": 2018
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A tall wooden mast rises slowly above a crowded street. Ropes tighten in many hands at once. An elder calls the rhythm from beside the hole. Children watch the red banner climb toward the sky. Drums, prayers and fireworks mark the moment when the mast stands. Photographs usually keep the banner, the dove and the smiling family. They rarely keep the names on every rope. That missing record is the subject of this article [1].\n\nThe catalogue theme is a Festa do Divino kept by one family promise across five generations in a small interior town. The theme belongs to material and immaterial culture in Brazilian secondary history. A vow survives because objects, foods, names and duties are handed down together. The mast makes that handing down visible for one public minute. It also hides the preparation that made the minute possible. Someone cut, carried, decorated and steadied the pole before the crowd cheered.\n\nFestivals of the Holy Spirit have a long Brazilian history. In nineteenth-century Rio de Janeiro they joined devotion, popular sociability and public control [2]. Stalls, music, brotherhoods and police rules shaped who could appear and how. The festival created a people in public, but it did not create equality automatically. A family vow in a smaller town carries a quieter version of the same tension. Honour gathers near the banner while work spreads along the ropes.\n\nThe registered festival of Pirenopolis shows how durable this ritual structure can be. Its official record names the folias, the crowning of an emperor and the empire as central elements [3]. It also notes later additions such as masked figures and cavalcades. Continuity there did not mean a frozen programme. Each generation added, removed and defended particular rites. A five-generation family vow should be read with the same care.\n\nThe problem addressed here is precise and practical. Festival accounts often name the vow payer, the host family and the child who carries the crown. They less often name the rope crew, the elder who calls the pull, or the women who braid ribbons onto the mast. They may say that the family has always raised the mast. That sentence sounds warm, yet it can erase the exact people who learned the knots. It can also hide whether a successor was ever chosen.\n\nThree research questions follow from that problem. First, which material traps recur when a mast raising is written down as a simple family tradition? Second, what changes when a short handover card is read aloud before the pull begins? Third, which questions should a teacher, archivist or family ask before calling the succession complete? The gap is not a lack of devotion. The gap is a lack of named transmission.\n\nThis article therefore audits the mast raising, not the whole festival calendar. The choice is deliberate because the mast joins body, object and memory in one test. A rope can slip if the crew is badly placed. A pole can lean if the hole, wedges and calls are not coordinated. A tradition can lean in the same way when succession rests on one ageing memory. The physical scene gives students a concrete way to discuss inheritance.\n\nThe novel contribution is a five-question handover audit built for this scene. It asks who pulls, who calls, who decorates, who inspects and who succeeds. Each question separates a gift that festival language often folds into one word, tradition. The audit is original in its combination, not in claiming to discover the festival. It extends earlier work on festive labour toward the brief, risky minute of raising. It also gives the next generation a record that can be checked by hand.\n\nA warning belongs at the start rather than in a footnote. The 400 records analysed below are an invented teaching composite, clearly labelled as such throughout. No real town, family, elder, child or rope crew is described. The counts are inputs for hand checking, not fieldwork and not archival data. Real claims about real festivals rest only on the cited literature. The composite exists so that coding choices can be inspected, disputed and recalculated.\n\nReaders should also resist a simple decline story. A mast raised with a borrowed rope is not automatically less authentic. A safety pause is not a failure of faith. A daughter named as successor is not a break with the vow by herself. Change can protect a promise when it is recorded honestly. The audit judges the record and the handover, not the sincerity of anyone's devotion.\n\nThe mast is a useful object for history teaching because it refuses abstraction. Students can point to the hole, the wedges, the ropes and the banner. They can ask who dug, who tied, who watched the lean and who decided that the pole was safe. Each answer turns a celebration photograph into a labour record. Each missing answer shows how easily public memory keeps the symbol and drops the crew. The scene therefore joins source criticism to respect for ordinary skill.\n\nFamily memory deserves the same double treatment. It is evidence, because relatives remember calls, quarrels, loans and reconciliations that no parish book recorded. It is also a selection, because pride and grief edit what a family repeats. The audit does not ask students to distrust grandmothers. It asks them to ask grandmothers better questions, with names, dates and objects attached. A vow remembered in detail is easier to hand on than a vow remembered as atmosphere.\n\nOne further distinction guides the reading that follows. Keeping a vow is not the same act as keeping every detail unchanged. A rope may be replaced, a route may move and a successor may be a daughter rather than a son. The promise can survive each change when the community recognises the act and records the reason. What endangers continuity is silent substitution, where nobody can later explain who decided or who learned. The audit therefore values explained change over unexplained sameness."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Popular Catholic festivals are best read as total social scenes. They join prayer, food, money, clothing, music, rivalry and care in one public order. Goncalves and Contins argue that the art of the Divino festivals resists separation from magical-religious and moral obligation [4]. Crowns, banners, altars and long tables are not decoration added after belief. They are part of the counter-gift offered in thanks for graces received. A decorated mast belongs in that same account.\n\nThis point matters for method as much as for interpretation. If ribbons are only ornament, the hands that braided them can stay unnamed. If the mast is an offering, then cutting, carrying, braiding and raising are devotional acts. The audit therefore treats labour as part of the gift, not as backstage support. It asks whether the written record gives each act a name. Where the record is silent, honour flows upward by default.\n\nHeritage language adds a second lens, provided it is used carefully. The UNESCO convention defines intangible cultural heritage through practices and skills recognised by communities themselves [5]. It stresses transmission from generation to generation and constant recreation in response to environment and history. That definition refuses the idea that safeguarding means freezing a festival. A family vow can change its rope, its crew and even its successor rules. What must remain visible is who recognises, carries and recreates the practice.\n\nBrandao's classic study of Pirenopolis keeps the analysis close to the ground. He described the Divino festival together with the Rosary and Saint Benedict celebrations in the same town [6]. His account shows agents negotiating interests inside a shared ritual calendar. The festival could disarticulate under pressure, yet it also reorganised loyalties. For a family vow, the lesson is that unity is an achievement, not a natural fact. A handover card is one small tool for achieving it openly.\n\nLeal's wider work follows the cult of the Divine across migrations and transformations. Festivals moved between the Azores, North America and Brazil, changing as communities moved [7]. That Atlantic scale prevents a narrow reading of one town as timeless. A mast in a Brazilian street carries Portuguese forms, African presences and local inventions together. Students should ask which elements travelled, which were remade, and who did the remaking. The rope crew is a good place to start those questions.\n\nFrade's survey of Divino festivals in Brazil underlines regional variety within a recognisable grammar. Crowns, sceptres, banners, masts, food distribution and small gifts recur across many places [8]. Yet the same object can carry different duties in different towns. In one place the mast captain feeds the crowd. In another the raising opens a novena or closes a cycle of visits. Comparison should therefore begin with local sequence, not with a universal checklist.\n\nThree concepts organise the audit that follows. The first is conversion, meaning the moment when help becomes obligation or honour. A neighbour who pulls every year may slowly become indispensable without ever being named. The second is custody, meaning who holds the rope, the list, the photograph and the story afterwards. The third is succession, meaning whether the next caller, captain or host is chosen before crisis forces a choice. Each concept can be coded from a short record.\n\nA fourth concept, refusal, protects the analysis from forced harmony. A person may decline a rope because of age, illness, work or disagreement. A family may refuse a sponsor whose money would rename the festival. A child may not want to carry the banner in front of a crowd. Refusal recorded with respect is evidence of agency. Refusal erased from the record makes consent look automatic when it was not.\n\nGender and age cut across all four concepts. Public pulling is often photographed as men's work, while braiding, cooking and remembering are treated as natural female help. Elders may hold the calls in memory while younger relatives hold the phones that record them. Children may be placed at the centre for one minute and excluded from decisions for the rest of the year. The audit names these positions separately so that students can see the pattern. It does not assume that visibility and power are the same thing.\n\nSafety belongs inside heritage discussion rather than outside it. A heavy pole, a crowd, fireworks and uneven ground create real risk. Care for bodies is not a modern intrusion into an old rite. Communities have always judged ground, weather, rope and strength before lifting. Writing the inspection down simply makes that judgement transmissible. The next crew should inherit the caution as well as the courage.\n\nThe theoretical claim can now be stated plainly. A vow is transmitted through named acts, not through blood alone. Blood may explain who feels called to continue. It does not teach knots, calls, ribbon order or the right to pause. Those skills pass when someone demonstrates, names and records them. The composite below tests how often a simple record fails that standard. It also tests how much a short spoken card can repair.\n\nMaterial culture theory helps explain why the pole itself carries memory. Wood darkens where hands, rain and smoke have touched it across years. A notch may mark where a rope once slipped or where a captain climbed. Replacement wood can therefore feel like loss even when it is safer. The audit records inspection and replacement rather than demanding that old material survive at any cost. Care for people outranks care for timber when the two conflict.\n\nImmaterial culture is not the opposite of that material record. The call rhythm, the prayer before pulling and the joke that releases tension are skills held in bodies. They vanish from a caption unless someone writes who led them. Transmission needs rehearsal space where a younger caller can fail safely. A festival day crowd is a poor classroom for a first attempt. The handover card should therefore name an apprentice before the public minute arrives.\n\nRecognition by the community is the hinge between these lenses. Outsiders may photograph the banner and call the scene folklore. Participants may speak of promise, grace, obligation and thanks. A careful record keeps the participants' words beside the analyst's categories. That respect also improves accuracy, because local terms often mark duties that generic labels flatten. Captain, caller, maker and successor are not interchangeable roles. Naming them in local language, then explaining them, is part of the historical work."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical teaching construction with explicit steps. Step one defines the unit of analysis as one mast-raising record. Each record contains a crew roster, a short festival note and a succession line. Step two codes every record by its principal material trap. Step three compares two recording regimes with equal group sizes. Step four checks every percentage by hand from the stated counts.\n\nThe sample is invented and must be read that way. It contains 400 composite records, divided into 200 roster-only cases and 200 roster-plus-card cases. No archive was consulted for these counts. No interview, photograph or parish book stands behind them. The invention is declared in the abstract, tables, equations and declarations. This transparency is part of the method, not an apology after it.\n\nSelection criteria for the literature were narrower than the festival itself. Sources had to address the Divino festival, its labour, its heritage status or its transmission. Preference went to peer-reviewed studies, recognised heritage records and classic monographs. Leal's ethnography of festive work supplied the central warning against product-only readings [9]. His account of mast fetching, raising and lowering in Sao Luis grounded the scene selection. Other sources were included only where they changed a coding decision.\n\nInclusion and exclusion rules were applied before coding began. A record entered the composite only if a mast, a crew and a succession question were all present. Records centred on auctions, kitchens or banner visits were excluded from this audit. Those scenes deserve their own instruments rather than borrowed categories. Exclusion here is a scope decision, not a judgement of importance. It keeps the five questions tied to one risky minute.\n\nThe coding protocol uses seven principal traps. They are rope crew named only as helpers, elder caller without a named successor, ribbon makers unnamed, borrowed rope returned without an inspection note, child bearer chosen without a consent note, safety check skipped in the written plan, and nothing material. Each record receives exactly one principal trap. Secondary problems are discussed in prose but not double-counted in Table 1. This rule keeps the denominator honest at 400.\n\nTwo coders are imagined in the teaching design, although no real coding team existed. The first coder reads only the roster and festival note. The second coder reads the same material plus the handover card where one exists. Disagreements are resolved by returning to the five questions in order. If a name, inspection or successor cannot be pointed to in the text, it is coded as absent. Goodwill is not counted as evidence.\n\nThe handover card is deliberately short enough to read aloud. It names the rope crew, the caller, the ribbon makers and the child bearer. It states who inspected the rope, hole and wedges. It names the successor for the caller and for the host family role. It also states that any crew member may call a safety pause. Reading it takes less than a minute in the composite design.\n\nAnalysis compares rates rather than inventing significance tests. Percentages are calculated from the stated numerators and denominators. Differences are reported in percentage points, not as relative percent change. This choice suits a teaching composite whose counts were set by construction. A p-value would pretend that sampling had occurred when it had not. The honest result is a clear before-and-after contrast inside the model.\n\nReview of the literature also shaped what the audit refuses to measure. It does not score faith, beauty or authenticity. It does not rank towns, families or generations. Silva and Noronha show how young people build identity through the festival in a riverside community [10]. Their work warns against treating youth presence as mere assistance. The audit therefore asks whether young crew members are named and taught, not whether they look traditional.\n\nLimitations are substantial and should travel with every result. The composite cannot estimate how common any trap is in real Brazilian festivals. It cannot prove that a handover card would work in a particular town. It cannot capture song, prayer, humour or the feeling of the rope. What it can do is expose coding choices and train careful reading. Fieldwork would need consent, local categories and community review before any real counting began.\n\nReplicability rests on the tables and equations rather than on hidden data. Another teacher can rebuild the 400 records from the stated trap counts. Another class can change one count and watch every percentage move. Students can also rewrite the card for a banner visit or a kitchen roster. The procedure is portable because its questions are plain. Its numbers are not portable beyond the model.\n\nData checking followed a simple source protocol. Every percentage was recomputed from the table counts with a hand calculator logic shown in the equations. Trap counts were summed to confirm the 400 denominator. Comparison groups were summed separately to confirm 200 cases each. Any sentence reporting a rate was checked against its numerator before inclusion. This procedure is intentionally boring, because boring checks catch exciting errors.\n\nSearch decisions for the literature are reported so that another reader can dispute them. The review favoured studies of the Divino festival over general festival theory. It included heritage law only where transmission language changed the coding. It excluded tourism promotion, parish announcements and unattributed folklore summaries. Those exclusions keep the theoretical base close to the mast, the vow and the crew. A different question would justify a different shelf of sources."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show a record that honours the object more reliably than the crew. Of the 400 invented records, 376 carry a material trap and only 24 carry nothing material. The largest single trap is the rope crew named only as helpers, with 84 records or 21 percent. The elder caller without a named successor follows with 76 records or 19 percent. Together these two traps account for 160 records, or 40 percent of the composite. The pattern is not random clutter; it is honour pooling at the top.\n\nRibbon makers unnamed form the third trap, with 68 records or 17 percent. This result matters because the mast is read visually before it is read textually. Ribbons, fruit, bottles and the banner tell the crowd that the pole has been prepared with care. When makers stay unnamed, care appears as a property of the family name. The women and elders who braided, tied and checked the decorations become atmosphere. Table 1 keeps that erasure countable instead of merely lamentable.\n\nBorrowed rope returned without an inspection note appears in 60 records, or 15 percent. Borrowing itself is not coded as a trap. Neighbours lending rope, ladders, trucks and hands is one way a vow stays communal. The trap begins when return closes the story without recording condition. Fraying, knots and stretched sections then travel silently into the next year. Custody without inspection turns generosity into inherited risk.\n\nChild bearer chosen without a consent note appears in 52 records, or 13 percent. Children at the centre of Divino festivals can carry crowns, banners and flowers with real pride. The audit does not question that pride. It asks whether the record shows a choice, a rehearsal and a right to step back. A photograph of a smiling child cannot answer those questions alone. Consent noted in advance protects both child and family memory.\n\nSafety check skipped in the written plan is the smallest named trap, with 36 records or 9 percent. Small does not mean minor. One skipped check can matter more than twenty missing names. The composite separates frequency from severity so that discussion can weigh both. Students should notice that the rarest trap may deserve the first repair. Counting tells where records fail often; judgement tells where failure can hurt.\n\nThe comparison in Table 2 shows what a spoken card changes inside the model. Named succession rises from 58 of 200 roster-only cases to 164 of 200 card cases. That is a move from 29 percent to 82 percent, a gain of 53 percentage points. The card works here because succession must be spoken before the pull. A successor discovered after an elder falls ill is a crisis appointment. A successor named in public can shadow, ask and practise.\n\nCredited rope inspection rises from 74 of 200 to 158 of 200 cases. In percentage terms the move is from 37 percent to 79 percent, a gain of 42 points. The mechanism is mundane, which is precisely its strength. Someone must say who checked the rope, the hole and the wedges. Once spoken, the check can be questioned, repeated or taught. Silence had made the same work invisible even when it happened.\n\nRibbon makers named rise from 46 of 200 to 150 of 200 cases. The rate moves from 23 percent to 75 percent, a gain of 52 percentage points. This is the second-largest gain in the composite. It suggests that naming is cheap once a ritual slot exists for it. The card does not create the braiding skill. It creates a public second in which the skill receives its makers' names.\n\nAllowed safety pause rises from 66 of 200 to 142 of 200 cases. That move, from 33 percent to 71 percent, is a gain of 38 percentage points. It is the smallest gain and perhaps the hardest in real life. A pause can feel like doubt in front of neighbours, sponsors and cameras. Naming the right to pause before tension rises changes its meaning. The pause becomes part of devotion rather than an interruption of it.\n\nThese findings should be read against the literature, not as replacements for it. Ronchetti and colleagues show how the bread of promise in Florianopolis carries health vows in edible form [11]. Their study warns that recipes and meanings can be lost without records and safeguarding plans. The mast audit makes a parallel point for rope, ribbon and call. Objects survive in photographs more easily than the knowledge that raised them.\n\nValim's study of Mogi das Cruzes adds a warning about scale and tourism. Globalisation and heritage policy can protect a festival while also pressing it toward spectacle [12]. A taller mast, a larger crowd and a better camera angle may reward the visible minute. Preparation, inspection and succession remain slow and hard to broadcast. The handover card resists that pressure by giving the slow work a spoken place. It is a small anti-spectacle device inside a spectacular scene.\n\nFive generations should not be read as five identical repetitions. The first generation may remember illness, drought or danger behind the promise. The second may remember a parent's voice more than the original grace. The third may negotiate with parish, mayor and sponsors. The fourth may film everything and still miss the knot. The fifth may inherit a folder, a rope and a question. Transmission succeeds when each generation can say what it received and what it changed.\n\nThat is why the audit separates pulling, calling, decorating, inspecting and succeeding. A family can be strong in one act and fragile in another. Strong pullers cannot compensate for an unnamed successor. Beautiful ribbons cannot compensate for a frayed rope. A devoted elder cannot compensate forever for untaught calls. The five questions locate fragility before the festival day exposes it. They also locate strength that deserves public thanks.\n\nTeachers can use the composite without pretending it is field data. Students first code ten invented records and defend each principal trap. They then rewrite one roster as a handover card and recode it. Finally they compare their percentages with Table 2 and explain any difference. The exercise teaches denominator discipline, source criticism and respect for festive labour together. It fits material and immaterial culture because the pole and the promise are analysed as one scene.\n\nArchivists and families can adapt the same questions to real records with consent. A photograph caption can name the crew from left to right. A parish note can record who lent the rope and who inspected it. A family folder can hold the card beside the banner list and kitchen accounts. None of this requires turning devotion into bureaucracy. It requires deciding that names are part of the offering.\n\nTwo objections deserve direct answers. The first says that writing names down kills spontaneity. The composite suggests the opposite division of labour: the card is fixed so that the festival can improvise safely. The second says that real communities already know who does what. Often they do, until migration, illness or conflict removes the person who knew. Writing is for the year when memory is absent, not for the year when everyone is present.\n\nThe audit also refuses to treat women, elders and children as symbols only. Ribbon makers are skilled workers in the record, not background colour. Elders are teachers whose calls need apprentices, not relics to be quoted. Children are participants whose consent and rehearsal matter. Young pullers are successors in training, not spare muscle. Naming each role correctly is a historical act because it decides what the future can know.\n\nEvidence in this section therefore points one way. Inside the invented composite, a short spoken handover sharply improves naming, inspection and succession. Outside the composite, the cited literature explains why such naming matters. The claim is modest, checkable and useful. It does not prove that every family should adopt the same card. It proves that a record without names cannot demonstrate fair transmission.\n\nLeal's warning about festive work returns here with practical force [1]. If analysis begins only when the mast stands, the crew has already disappeared. Beginning with fetching, digging, braiding and inspecting changes who counts as a festival maker. The composite numbers give that shift a classroom shape. Students can see honour move when the record starts earlier. They can also debate whether public thanks should follow the same order as the work.\n\nAbreu's imperial Rio reminds readers that crowds are governed as well as gathered [2]. Permits, police, sponsors and parish rules still shape who may occupy a street. A family vow does not float above municipal power. Naming the crew may also name who negotiated the closure, the fireworks and the sound. That wider record protects the family when rules change. It also shows students that devotion and administration have long shared the same square.\n\nThe Pirenopolis registration offers a final comparison rather than a template [3]. A large registered festival can support dossiers, safeguarding plans and public funding debates. A small family vow may have one folder and one ageing caller. Scale changes the tools, but not the underlying question of transmission. Who is learning the act, and where is that learning recorded? The five questions travel because they are small enough for a folder and clear enough for a classroom.\n\nA last result concerns what the card cannot repair by itself. It cannot return land, pay for wood or settle a family dispute about hosting. It cannot make a mayor open a street or a parish accept a date. It cannot teach a knot to hands that never practise. The card is a record and a prompt, not a substitute for money, permission or rehearsal. Its value lies in making those needs visible early enough to negotiate. A named successor without practice is still a fragile succession.\n\nThat limit strengthens rather than weakens the contribution. The audit tells a family which conversation must happen next. If inspection is named but the rope is old, the next act is replacement. If ribbon makers are named but exhausted, the next act is recruitment and rest. If a child consents but never rehearses, the next act is a quiet practice afternoon. Each finding points to a concrete repair instead of a general plea to value tradition. Evidence becomes useful when it assigns the next kindness."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit how a Festa do Divino mast raising records honour, labour and succession inside a five-generation family vow. The method coded 400 invented teaching records and compared a roster alone with a roster plus a spoken handover card. The results show 376 records with a material trap, led by rope crews named only as helpers. Named succession rose from 29 to 82 percent when the card was read aloud. Ribbon makers named rose from 23 to 75 percent in the same model.\n\nThe conclusion is that transmission must be named act by act. Pulling, calling, braiding, inspecting and succeeding are distinct gifts inside one vow. Therefore the novel contribution is a five-question handover audit that teachers, archivists and families can check by hand. This original framework extends festive-work scholarship toward the brief minute when the mast rises [1]. It also respects heritage as recreation by communities, not as a frozen script [5].\n\nA family promise across five generations deserves better than the sentence that it has always been done. Always hides the elder who called, the hands that braided and the neighbour who lent the rope. It also hides the successor who was never asked. The Pirenopolis record shows that durable festivals change while keeping a recognisable grammar [3]. A named handover lets a smaller family festival change with the same honesty.\n\nFuture work should leave the composite behind and begin with consent. Real families could adapt the card in their own words and decide what may be archived. Researchers could compare mast raising with banner visits, kitchens and auctions without merging their categories. Students could test whether naming changes who volunteers the following year. Each step would replace invented counts with situated evidence.\n\nThe mast will still rise to drums, prayer and applause. The banner will still catch the light above the street. What changes is the record underneath the celebration. Names spoken before the pull become part of the offering itself. A vow handed down with its workers named is easier to keep, to teach and to trust.\n\nThe practical recommendation is deliberately modest. Read the names before the ropes tighten. Say who inspected the pole and who may call a pause. Name the successor while the elder can still teach in public. Thank the ribbon makers in the same breath as the host family. These sentences cost less than a minute and change what the next generation inherits.\n\nHistory teaching gains a concrete scene from that minute. Students meet material culture in wood, rope and ribbon. They meet immaterial culture in call, prayer, consent and succession. They also meet the ethics of counting, because invented numbers are labelled and real sources are cited. The mast rises, the banner opens, and the record finally holds the hands that raised it.\n\nThe five questions can be written on one card and kept with the banner. Who pulls, who calls, who decorates, who inspects and who succeeds? Asked every year, they turn memory into apprenticeship. Answered in public, they turn labour into honour while the workers can still hear the thanks. That is the fairest way for a promise to reach its sixth generation."
+    }
+  ],
+  "slug": "festa-divino-mast-raising-rope-crew-generation-handover-audit-history",
+  "tables": [
+    {
+      "caption": "Invented teaching composite of 400 Festa do Divino mast-raising records by principal material trap.",
+      "rows": [
+        [
+          "Principal trap",
+          "Records",
+          "Share of 400"
+        ],
+        [
+          "Rope crew named only as helpers",
+          "84",
+          "21 percent"
+        ],
+        [
+          "Elder caller without named successor",
+          "76",
+          "19 percent"
+        ],
+        [
+          "Ribbon makers unnamed",
+          "68",
+          "17 percent"
+        ],
+        [
+          "Borrowed rope returned without inspection note",
+          "60",
+          "15 percent"
+        ],
+        [
+          "Child bearer chosen without consent note",
+          "52",
+          "13 percent"
+        ],
+        [
+          "Safety check skipped in written plan",
+          "36",
+          "9 percent"
+        ],
+        [
+          "Nothing material",
+          "24",
+          "6 percent"
+        ],
+        [
+          "Any material trap",
+          "376",
+          "94 percent"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; no real town, family, elder, child or rope crew is described."
+    },
+    {
+      "caption": "Invented teaching composite by crew roster alone against roster plus handover card read aloud.",
+      "rows": [
+        [
+          "Group",
+          "Cases",
+          "Rate"
+        ],
+        [
+          "Roster alone successor named",
+          "58 of 200",
+          "29 percent"
+        ],
+        [
+          "Handover card successor named",
+          "164 of 200",
+          "82 percent"
+        ],
+        [
+          "Roster alone rope inspection credited",
+          "74 of 200",
+          "37 percent"
+        ],
+        [
+          "Handover card rope inspection credited",
+          "158 of 200",
+          "79 percent"
+        ],
+        [
+          "Roster alone ribbon makers named",
+          "46 of 200",
+          "23 percent"
+        ],
+        [
+          "Handover card ribbon makers named",
+          "150 of 200",
+          "75 percent"
+        ],
+        [
+          "Roster alone safety pause allowed",
+          "66 of 200",
+          "33 percent"
+        ],
+        [
+          "Handover card safety pause allowed",
+          "142 of 200",
+          "71 percent"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; counts are inputs for hand checking, not fieldwork or archival data."
+    }
+  ],
+  "title": "Who Holds the Rope? A Festa do Divino Mast-Raising Crew, Vow Succession and Handover Audit"
+}
