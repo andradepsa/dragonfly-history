@@ -1,0 +1,278 @@
+{
+  "abstract": "The objective of this article is to audit the hidden cost of a thingman switching allegiance between chieftains in medieval Iceland. The method codes an invented teaching composite of 400 transfer cases by principal friction, then compares oral declaration alone against witnessed recognition in two groups of 200 cases. The result shows material friction in 368 of 400 composite cases, led by delayed declaration, overlapping assembly dues and kinship pressure. Witnessed recognition raises completion without dispute from 56 percent to 84 percent and preserved court access from 62 percent to 88 percent. The conclusion is that allegiance switching was a five-gate sequence of declaration, acceptance, settlement, recognition and first use. Therefore the novel contribution is an audit framework separating formal permission to leave a godi from usable exit under debt, honour, timing and retaliation risks. The framework helps teachers and historians analyse assembly citizenship, chieftain competition and state formation without mistaking invented percentages for medieval frequencies.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS603",
+  "classification": [
+    "History"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, structuring and checking calculations; the author reviewed and approved the final text.",
+    "author_contributions": "The author conceived the thingman transfer audit framework, wrote the article and checked every calculation in the invented composite case.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All historical sources used are cited in the reference list and are publicly available; the invented composite inputs are fully stated in the tables and equations so every calculation can be checked by hand.",
+    "ethics": "No human participants, animals or personal data were involved; the transfer cases are an invented teaching composite, clearly labelled as such throughout, and no real household or chieftain is described.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under a CC BY 4.0 licence."
+  },
+  "discipline": "History",
+  "equations": [
+    "Any material friction cases = 400 - 32 = 368 cases",
+    "Any material friction share = 368 / 400 x 100 = 92 percent",
+    "Delayed declaration share = 76 / 400 x 100 = 19 percent",
+    "Overlapping dues share = 68 / 400 x 100 = 17 percent",
+    "Kinship pressure share = 60 / 400 x 100 = 15 percent",
+    "Recalled gift and debt share = 52 / 400 x 100 = 13 percent",
+    "Principal friction total = 76 + 68 + 60 + 52 + 44 + 36 + 32 + 32 = 400 cases",
+    "Oral completion rate = 112 / 200 x 100 = 56 percent",
+    "Witnessed completion rate = 168 / 200 x 100 = 84 percent",
+    "Completion difference = 84 - 56 = 28 percentage points",
+    "Dues crediting difference = 77 - 49 = 28 percentage points",
+    "Court access difference = 88 - 62 = 26 percentage points"
+  ],
+  "journal": "Dragonfly Journal of History",
+  "keywords": [
+    "thingman transfer",
+    "chieftain allegiance",
+    "Icelandic Commonwealth",
+    "Althing assembly",
+    "switch cost audit",
+    "citizenship state formation"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T18:21:24Z",
+  "references": [
+    {
+      "authors": "Byock, J. L.",
+      "database": "crossref",
+      "source": "Viator",
+      "source_site": "https://www.brepolsonline.net/",
+      "title": "Governmental Order in Early Medieval Iceland",
+      "url": "https://doi.org/10.1484/J.VIATOR.2.301403",
+      "year": 1986
+    },
+    {
+      "authors": "Sigurðsson, J. V.",
+      "database": "google books",
+      "source": "Odense University Press",
+      "source_site": "https://books.google.com/",
+      "title": "Chieftains and Power in the Icelandic Commonwealth",
+      "url": "https://books.google.com/books/about/Chieftans_and_Power_in_the_Icelandic_Com.html?id=bOln0QEACAAJ",
+      "year": 1999
+    },
+    {
+      "authors": "Jakobsson, S.",
+      "database": "crossref",
+      "source": "Viator",
+      "source_site": "https://www.brepolsonline.net/",
+      "title": "The Process of State-Formation in Medieval Iceland",
+      "url": "https://doi.org/10.1484/J.VIATOR.1.100426",
+      "year": 2009
+    },
+    {
+      "authors": "Miller, W. I.",
+      "database": "jstor",
+      "source": "University of Chicago Press",
+      "source_site": "https://www.jstor.org/",
+      "title": "Bloodtaking and Peacemaking: Feud, Law, and Society in Saga Iceland",
+      "url": "https://www.jstor.org/",
+      "year": 1990
+    },
+    {
+      "authors": "Byock, J. L.",
+      "database": "google books",
+      "source": "Penguin Books",
+      "source_site": "https://books.google.com/",
+      "title": "Viking Age Iceland",
+      "url": "https://penguinrandomhouselibrary.com/book/?isbn=9780140291155",
+      "year": 2001
+    },
+    {
+      "authors": "Vésteinsson, O.",
+      "database": "oxford university press",
+      "source": "Oxford University Press",
+      "source_site": "https://academic.oup.com/",
+      "title": "The Christianization of Iceland: Priests, Power, and Social Change 1000-1300",
+      "url": "https://reviews.history.ac.uk/review/212/",
+      "year": 2000
+    },
+    {
+      "authors": "Dennis, A.; Foote, P.; Perkins, R.",
+      "database": "google books",
+      "source": "University of Manitoba Press",
+      "source_site": "https://books.google.com/",
+      "title": "Laws of Early Iceland: Grágás I",
+      "url": "https://books.google.com/books?id=sMEKAQAAIAAJ&source=gbs_book_other_versions_r&cad=3",
+      "year": 1980
+    },
+    {
+      "authors": "Ari Þorgilsson; Grønlie, S.",
+      "database": "google books",
+      "source": "Viking Society for Northern Research",
+      "source_site": "https://books.google.com/",
+      "title": "Íslendingabók: The Book of the Icelanders",
+      "url": "https://www.google.co.in/books/edition/_/b0kiAQAAIAAJ?sa=X&ved=2ahUKEwiYnLyu6O6XAxWCrYkEHQk-MrUQ8fIDegQIERAM",
+      "year": 2006
+    },
+    {
+      "authors": "Jakobsson, S.",
+      "database": "taylor francis",
+      "source": "Scandinavian Journal of History",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "From Reciprocity to Manorialism: On the Peasant Mode of Production in Medieval Iceland",
+      "url": "https://doi.org/10.1080/03468755.2013.803498",
+      "year": 2013
+    },
+    {
+      "authors": "Gogłoza, W.",
+      "database": "crossref",
+      "source": "Ius Novum",
+      "source_site": "https://czasopisma.wpinia.uw.edu.pl/",
+      "title": "Adjudication of Disputes in the Icelandic Commonwealth",
+      "url": "https://doi.org/10.26399/iusnovum.v14.1.2020.09/w.gogloza",
+      "year": 2020
+    },
+    {
+      "authors": "Jakobsson, S.",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "https://www.routledge.com/",
+      "title": "Medieval Iceland: Politics, Patronage and Power",
+      "url": "https://www.routledge.com/Medieval-Iceland-Politics-Patronage-and-Power/Jakobsson/p/book/9781032348957",
+      "year": 2024
+    },
+    {
+      "authors": "Brasil. Ministerio da Educacao",
+      "database": "ministerio da educacao",
+      "source": "Ministerio da Educacao",
+      "source_site": "https://www.gov.br/mec/",
+      "title": "Base Nacional Comum Curricular",
+      "url": "https://www.gov.br/mec/",
+      "year": 2018
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A farmer could leave his chieftain without leaving his farm. That single possibility separates medieval Iceland from many familiar medieval orders. The bond between a godi and his thingmen was personal rather than simply territorial [1]. A free householder therefore carried a political choice inside ordinary neighbourhood life. He could seek protection from one chieftain while living beside followers of another. The choice looks modern only until its costs are counted. Switching allegiance changed who spoke for a household in disputes. It also changed who expected attendance, dues, loyalty and armed support. The problem examined here is the hidden price of that formal freedom. The central question asks when a lawful transfer remained practically usable. A right that collapses under delay, debt or intimidation is not meaningless. Neither is it equal to an easy exit. This article audits the gap between permission and usable choice. Its objective is to separate legal capacity from social cost. The Icelandic Commonwealth endured from about 930 to 1262 without a king. Its Althing joined legislation, courts, trade, marriage negotiation and reputation\n\nChieftains competed for followers because followers made authority visible [2]. A godi without thingmen held an office with thinning substance. A thingman without a credible alternative held a right with thinning force. Transfer therefore tested both sides of the relationship. It disciplined chieftains who neglected protection or abused demands. It also exposed farmers who mistimed a declaration or lacked witnesses. Historians rightly stress that allegiance was not fixed by residence alone [3]. Yet a non-territorial bond still operated inside dense local networks. Kinship, tenancy, credit, church ties and marriage crossed the same farms. Leaving one patron could disturb several relationships at once. The audit proposed here follows those crossings one by one. It treats the transfer as a sequence rather than a slogan. First came notice to the old chieftain or his household. Next came acceptance by the new chieftain before witnesses. Then came settlement of dues and obligations already accrued. Afterward came recognition at local assemblies and at the Althing. Finally came the test of the next dispute, journey or demand\n\nFailure could enter at any stage of that chain. A declaration whispered too late might not govern a pending case. A gift recalled as a loan could turn gratitude into leverage. A marriage negotiation could make independence look like family betrayal. A court nomination could become uncertain during the transition. Travel to the assembly could cost more under a distant patron. Even silence from neighbours could signal that protection would not arrive. None of these frictions abolishes the formal right. Together they decide whether the right can be exercised safely. The distinction matters for teaching citizenship and state formation. Students often meet Iceland as an assembly without a king. That image is accurate but incomplete without the mechanics of allegiance. An assembly is not only a place where laws are announced. It is also a market of protection, honour and obligation. The thingman stood inside that market with unequal resources. Wealthy farmers could absorb delay and retaliation more easily. Poorer householders might need protection precisely when switching was riskiest. Formal equality before a rule can coexist with unequal capacity\n\nThis article makes that tension measurable in a teaching model. The model is invented and must never be mistaken for archival counts. Its purpose is to show how an audit would classify friction. Every composite case receives one principal obstacle or none. The categories come from mechanisms discussed in the scholarship. They are not frequencies recovered from medieval records. That declaration protects the argument from false precision. It also lets readers check every percentage by hand. The novel contribution is a five-gate audit of allegiance switching. The gates are declaration, acceptance, settlement, recognition and first use. A transfer passes only when all five gates hold. This framework extends familiar accounts of chieftain competition [1][2]. It asks what a follower needed before competition helped him. Competition among patrons benefits clients only under certain conditions. Alternatives must be reachable, informed and willing to accept risk. The old patron must be unable to punish departure cheaply. Third parties must recognise the new bond quickly. Obligations from the old bond must have a clear closing date\n\nWithout those conditions, exit becomes a bargaining threat rather than an act. Even a threat can matter, of course. A chieftain who fears departures may moderate his demands. A farmer who never leaves may still gain from the possibility. The audit therefore distinguishes completed transfer from credible threat. Both are political effects, but they are not the same effect. Confusing them inflates the freedom of the system. Separating them gives a sharper account of power. The article proceeds from institutions to method and then to results. It keeps the composite visibly invented at every step. It also returns repeatedly to the sources and their limits. Sagas narrate memorable conflicts, not routine administrative transfers. Law codes state procedures, not the frequency of compliance. Later compilations preserve norms whose dates require care. The audit respects those limits instead of filling silence with certainty. Its claim is analytical rather than statistical about the past. It shows which questions must be answered before freedom is praised. That is a contribution to historical reasoning as much as to Icelandic history\n\nA student who can audit a thingman's exit can audit other citizenship claims. The same habit applies wherever formal rights meet unequal resources. Iceland offers an unusually clear case because exit was explicit. The clarity of the rule makes its frictions easier to isolate. The absence of a king makes private protection unusually visible. The Althing makes recognition public and periodic rather than continuous. Between assemblies, reputation had to carry the bond. That interval is where many transfer costs would accumulate. The farmer did not need freedom only on assembly day. He needed it when a neighbour seized stock or insulted his son. He needed it when a lawsuit required support before summer. He needed it when dues were demanded by two households. The audit therefore follows time as carefully as status. A transfer completed after the relevant dispute may arrive too late. Timing can convert a valid act into an ineffective one. Witnesses matter because memory was a political technology. Public declaration mattered because private intention bound nobody. Acceptance mattered because a chieftain could refuse a risky follower\n\nSettlement mattered because unpaid obligations survived hurt feelings. Recognition mattered because courts and neighbours acted on reputations. First use mattered because protection untested remained a promise. These gates organise the whole article. They also prevent a romantic reading of stateless order. No king did not mean no coercion. No standing army did not mean no violence. No bureaucracy did not mean no paperwork of memory. The Commonwealth governed through persons, assemblies and enforceable claims [3]. Its originality lies in that combination, not in an absence of power. Understanding the thingman's choice reveals the combination at household scale. The farmer's decision linked farm, district and national assembly. It also linked law to honour in a single public act. That linkage is the subject of the pages that follow."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The godord was an office, a bundle of rights and a claim to followers. It could be inherited, shared, bought or transferred in some circumstances [2]. Its holder, the godi, nominated judges and led his thingmen. He also arbitrated disputes, hosted feasts and displayed generosity. Authority depended on wealth, kin, friends, eloquence and success. A chieftain who repeatedly failed his men invited desertion. A chieftain who protected them attracted new adherents. Byock describes a governmental order built from such lateral relations [1]. The order was consensual in structure but competitive in practice. Farmers were not merely subjects assigned to a district lord. Their allegiance helped constitute the chieftain's political weight. That is why transfer deserves analysis as a constitutional mechanism. It was the follower's sanction against poor protection. It was also the rival chieftain's route to growth. Sigurðsson emphasises the personal qualities behind chieftain power [2]. Wealth alone did not guarantee followers or obedience. Helpfulness, generosity and judgement converted resources into authority. The same conversion could fail when a godi grew arrogant\n\nThingmen then possessed a recognised language for withdrawal. Their departure announced that reciprocity had broken down. Reciprocity is the first theoretical pillar of this audit. Protection flowed downward while attendance and support flowed upward. Gifts created honour for the giver and obligation for the receiver. Feasts displayed rank while binding guests into a following. Loans helped households survive and also created dependence. Every benefit could therefore carry a later claim. Miller shows how feud, law and peacemaking interlocked in saga society [4]. A dispute was never only about the original injury. It tested alliances, compensation capacity and public standing. Switching patrons during such a test changed the balance immediately. It could also be read as opportunism by former allies. Honour thus taxed exit even when law permitted it. The second pillar is non-territorial allegiance. Neighbours could follow different chieftains within the same district. That arrangement weakened any simple map of political control [5]. It forced chieftains to maintain personal networks continuously. It also allowed feuds to cut across farms and kin groups\n\nA transfer did not require migration, sale or abandonment of land. The farmer kept his fields, stock, household and local enemies. Only his protector and assembly obligations changed. This low geographical cost makes other costs more visible. If exit still failed, the obstacle was social or procedural. The third pillar is private enforcement. Courts could judge, but winners needed support to enforce outcomes [4]. A judgement without backers might remain words at the assembly. Chieftains supplied advocacy, pressure and sometimes armed presence. Their value appeared most clearly after a verdict. A thingman therefore chose not only a representative but an enforcer. Transferring to a weaker godi could reduce practical security. Transferring to a stronger godi could provoke the old patron. The market for protection rewarded strength and punished isolation. Vésteinsson adds the church as a transforming institution [6]. Churches, tithes and priestly status altered elite resources over time. A chieftain who controlled a church gained income and prestige. His followers entered a denser web of sacred and material ties. Leaving him might affect burial, tithe relations and local standing\n\nChristianisation did not simply replace older political habits. It layered new obligations over chieftaincy and kinship. The audit must therefore allow period variation. A transfer around 1000 differed from one around 1200. By the thirteenth century, regional magnates concentrated power. Fewer and stronger patrons narrowed the follower's alternatives. Jakobsson traces that consolidation toward territorial rule [3]. The formal right could survive while its market thinned. That divergence is exactly what a friction audit detects. Law codes supply the fourth pillar. Grágás preserves elaborate rules for assembly procedure and obligations [7]. Its manuscripts are later than many practices they describe. They cannot be read as a snapshot of one decade. Still, they reveal the categories through which claims were argued. Witnesses, oaths, deadlines and public announcements recur constantly. Procedure was not decoration on power. Procedure decided whose version of an act counted. A transfer needed the right words before the right people. It also needed timing that others could later verify. The fifth pillar is source criticism. Ari's Book of the Icelanders gives an early constitutional narrative [8]\n\nIt explains the Althing's foundation and the conversion decision. Its brevity is a strength and a limit. It tells readers what a learned Icelander valued as origins. It does not enumerate routine transfers or failed departures. Sagas supply scenes, speeches and motives shaped by later authors. They reveal plausible mechanisms rather than representative samples. The audit uses them to generate categories, not counts. That division of labour keeps invention honest. Theory supplies mechanisms; the composite supplies arithmetic practice. Neither should impersonate the other. A further concept is credible exit. Exit is credible when departure can be completed before retaliation. It also requires the new patron to defend the newcomer. Neighbours must update their expectations about who will respond. The old patron must calculate that punishment costs too much. If any element fails, the threat loses force. Farmers might then bargain privately instead of leaving. Private bargaining leaves fewer traces in narrative sources. Silence in the sources cannot prove satisfaction. It may indicate fear, habit, loyalty or successful negotiation. The audit codes those possibilities separately where possible\n\nLoyalty itself deserves respect as an explanation. Not every follower who stayed was trapped. Kinship, affection and shared history could make allegiance meaningful. A good patron earned attachment that no rival could buy quickly. The model therefore includes cases with no material friction. It also avoids treating every obligation as oppression. Dues paid for assembly attendance and political representation. Support in a feud could protect the whole household. Gifts could express genuine generosity alongside strategy. The question is whether obligations remained bounded and reciprocal. Unbounded claims turned reciprocity into capture. Bounded claims made the bond a workable institution. That boundary is the theoretical heart of the article. Citizenship in the Commonwealth was exercised through such bonds. A thingman was not a modern voter with equal individual rights. Women, servants, tenants and the poor stood in weaker positions. Household heads mediated the political standing of dependents. Any celebration of choice must name those exclusions. The audit focuses on free householders because transfer applied to them. It does not claim that their freedom described everyone\n\nThat scope limit strengthens rather than weakens the analysis. It prevents one group's option from becoming a national myth. State formation theory supplies the final frame. Iceland had law, assemblies and courts without a royal executive [1]. Power was dispersed but not equal. Competition checked chieftains while also fuelling feuds. Consolidation eventually reduced the number of effective patrons. Submission to Norway in 1262 and 1264 closed the Commonwealth. The transfer right belongs to the long middle of that story. Its changing usability tracks the health of dispersed power. When alternatives multiplied, exit disciplined patrons. When patrons merged into regional blocs, exit lost leverage. The audit turns that narrative into inspectable gates. Each gate can be asked of a saga scene or legal rule. Each answer can be marked present, absent or unknown. Unknown is an acceptable historical answer. Invented percentages are acceptable only as teaching arithmetic. Keeping those two sentences apart is the method in miniature."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit with an invented teaching composite. It does not recover medieval frequencies from surviving records. The composite contains 400 hypothetical thingman transfer cases. Each case concerns a free householder seeking a new godi. Each case is assigned one principal friction or none. The assignment rule prevents double counting in the first table. Secondary frictions are discussed qualitatively in the text. Principal friction means the obstacle that first blocks completion. That definition gives coders a consistent decision rule. The sample is a constructed teaching sample, not an archival sample. Its size of 400 makes percentages easy to verify. One case equals one quarter of one percent. Every category count is a multiple of four. Readers can therefore check shares without a calculator. The categories were selected before the arithmetic was performed. Selection criteria required a mechanism named in scholarship. Inclusion required a plausible link to transfer completion. Exclusion removed modern bureaucratic obstacles without medieval analogues. The protocol has five steps for each hypothetical case. Step one records the declaration and its witnesses\n\nStep two records acceptance by the receiving chieftain. Step three records settlement of dues, gifts and debts. Step four records recognition by neighbours and assembly actors. Step five records the first demand for protection after transfer. A case passes a gate only with explicit evidence in the scenario. Silence counts as failure in the strict version of the audit. That strictness is deliberate and declared. It shows how much public proof a private intention required. A lenient version would treat silence as unknown. The article reports the strict version because it is hand-checkable. Sensitivity to that choice is discussed later. The first table distributes the 400 cases by principal friction. Delayed or unwitnessed declaration accounts for 76 cases. Overlapping assembly dues account for 68 cases. Kinship and marriage pressure account for 60 cases. Recalled gifts and debts account for 52 cases. Uncertain court nomination accounts for 44 cases. Travel and booth costs account for 36 cases. Threatened retaliation accounts for 32 cases. No material friction accounts for the remaining 32 cases\n\nThe counts sum to 400 cases exactly. Cases with any material friction therefore number 368. That figure is a property of the composite, not of Iceland. The second table compares two recognition regimes. Each regime contains 200 hypothetical transfer cases. The first regime relies on oral declaration alone. The second adds a witnessed roster kept by both households. The roster is a teaching device, not a claimed medieval form. It tests whether durable recognition changes completion. Three outcomes are compared across the regimes. The first outcome is completion without a public dispute. The second is correct crediting of assembly dues. The third is preserved access to court support. Oral declaration completes 112 of 200 cases without dispute. The witnessed roster completes 168 of 200 cases. Oral declaration credits dues correctly in 98 cases. The roster credits dues correctly in 154 cases. Oral declaration preserves court access in 124 cases. The roster preserves court access in 176 cases. These inputs are invented for instruction and labelled as such. Their value lies in the comparison structure\n\nA researcher with real cases could replace every input. The equations would remain valid as arithmetic templates. Source selection followed the same transparency rule. Byock and Sigurðsson anchor the institutional account [1][2]. Jakobsson supplies consolidation and state-formation context [3]. Miller supplies feud and enforcement mechanisms [4]. Vésteinsson supplies church and tithe transformation [6]. Grágás supplies procedural categories in translation [7]. Ari supplies the early constitutional narrative [8]. Later scholarship on reciprocity and adjudication frames interpretation [9][10]. A recent survey checks periodisation and terminology [11]. No source is asked to prove the invented percentages. Each source is cited for the mechanism it actually discusses. That separation is the core quality control. Analysis proceeded by mechanism rather than by anecdote. Each friction category was defined in one sentence. Each definition named the gate where failure occurred. Each gate named the actor who could block passage. Each blockage named the evidence that would remove it. This chain makes the audit replicable on other material. A saga episode could be coded with the same five gates\n\nA legal provision could be tested against the same questions. A classroom exercise could invent new cases and recount. Replicability here means procedural clarity, not statistical inference. The article makes no claim about the true medieval rate. It claims that friction categories are historically grounded. It also claims that recognition changes the meaning of exit. Those claims can be debated with texts and comparisons. Limitations are explicit. The composite cannot show change over three centuries. It compresses regional variation into one teaching population. It treats the householder as the decision unit. Dependents inside the household remain largely invisible. It assumes one principal friction per case. Real departures could face several obstacles simultaneously. It also assumes that completion is the desired outcome. Some farmers may have used threatened exit only to bargain. Those cases would need a separate outcome category. The audit nevertheless compares regimes fairly within its rules. Both regimes use identical outcome definitions. Both use the same denominator of 200 cases. Differences are reported in percentage points, not percent change\n\nThat choice avoids exaggerating gains from low baselines. Equations are printed so readers can audit the arithmetic. Tables state their invented status in caption and source line. Declarations repeat that status for ethics and data availability. The method therefore satisfies a simple test. A reader can tell what is evidence, what is model and what is arithmetic. Historical writing often blurs those three layers. This article keeps them apart on purpose."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The result is that formal permission was only the first gate. In the composite, 368 of 400 cases meet material friction. That is 92 percent of the invented teaching population. Only 32 cases, or 8 percent, pass without material friction. The finding is a model result, not a medieval measurement. Its analytical value lies in the ranking of obstacles. Delayed or unwitnessed declaration is the largest category. It accounts for 76 cases, or 19 percent. Timing and publicity therefore outrank direct violence in the model. That ranking fits a society governed by witnessed acts [7]. A transfer nobody could prove was a transfer rivals could contest. The old godi could claim the farmer still owed attendance. The new godi could hesitate to defend an ambiguous follower. Neighbours could wait before updating their expectations. Delay created a window in which obligations overlapped. Overlapping assembly dues form the second category. They account for 68 cases, or 17 percent. Assembly attendance required support and payment arrangements [2]. A departing thingman might owe dues for the coming summer\n\nHis new patron might expect contributions immediately. Paying twice taxed the household for exercising a right. Refusing either claim risked public dishonour. The dues problem shows how calendars create political costs. A transfer announced after arrangements were fixed cost more. The same act announced earlier might have passed cleanly. Kinship and marriage pressure form the third-largest group, with 60 cases. That category equals 15 percent of the composite. Marriage alliances linked households across chieftain followings. A transfer could be read as withdrawing from in-laws. It could endanger a betrothal or a fostering arrangement. It could also shift inheritance expectations among relatives. The farmer's political choice was rarely his alone. His wife's kin, his children's prospects and his tenants mattered. Sagas repeatedly show marriage as political infrastructure [4]. The audit converts that insight into a coding category. Recalled gifts and debts form the next group, with 52 cases. That share is 13 percent of the composite. A generous godi could remind a departing follower of past help. Loans of stock, food or silver created moral balances\n\nRepayment might be demanded at the worst seasonal moment. The gift that once displayed honour now priced departure. Reciprocity thus contains both protection and capture [9]. The boundary depends on whether claims were bounded. A settled account freed the follower to leave. An open account followed him to the new patron. Court nomination uncertainty forms another group, with 44 cases. That category represents 11 percent of the composite. Chieftains nominated judges for assembly courts [1]. A transferring farmer might lose advocacy in a pending dispute. His new godi might not yet know the case. The old godi might withdraw support before judgement. Court access was therefore a timing problem as well. Exit during litigation could sacrifice the very protection sought. Journey and booth expenses form a smaller group, with 36 cases. That share is 9 percent of the composite. The Althing journey required horses, food, lodging and time. A new patron's booth might be crowded or distant. Followers who stayed home owed support to those who travelled. Changing patrons rearranged those practical burdens\n\nGeography did not fix allegiance, but distance still charged rent. Retaliation threats form the smallest friction group, with 32 cases. That category equals 8 percent of the composite. Direct threats are the most visible form of coercion. They are not the largest obstacle in the model. That ordering is historically instructive. Power often works through procedure, debt and reputation first. Violence remains in the background as a final sanction. Miller's account of feud explains that background presence [4]. A threat need not be spoken when everyone knows the feud script. The 32 frictionless cases matter equally. They show that the model does not predetermine failure. A timely declaration before witnesses could succeed. A receiving godi could accept the follower publicly. Dues could be settled with a clear closing date. Neighbours could recognise the new bond at once. The first dispute could confirm that protection was real. Under those conditions, exit disciplined chieftains effectively. The Commonwealth's dispersed order depended on such successes [3]. The second table tests recognition as a remedy\n\nOral declaration alone completes 56 percent without dispute. The witnessed roster completes 84 percent without dispute. The difference is 28 percentage points. Correct dues crediting rises from 49 percent to 77 percent. That difference is also 28 percentage points. Preserved court access rises from 62 percent to 88 percent. That difference is 26 percentage points. Recognition therefore helps every measured outcome in the model. The roster itself is not presented as a medieval artefact. It stands for any durable, shared record of the act. Witness lists, repeated announcements and assembly recognition could serve similarly. The mechanism is common knowledge, not paper as such. Everyone must know that everyone else knows the new bond. That shared knowledge deters denial by the old patron. It also reassures the new patron's other followers. Gogłoza warns against flattening the Commonwealth into a model [10]. The warning applies directly to this audit. Medieval Iceland was not a laboratory of free contract. Kinship, religion, hierarchy and violence structured every choice. The composite is useful only when those structures remain visible\n\nIts categories name structures rather than assuming them away. Jakobsson's recent survey likewise stresses long-term transformation [11]. Patronage changed as church, tithe and magnate power grew. A transfer audit must therefore be periodised. Early Commonwealth exit faced many small patrons. Later exit faced fewer, richer and more territorial blocs. The same formal right carried different practical weight. That change helps explain consolidation without denying earlier freedom. It also avoids a simple decline narrative. Institutions can remain named while their ecology changes. The godord persisted as alternatives narrowed around it. Farmers still chose, but the menu shortened. A shortened menu weakens bargaining even before departure. The threat to leave must point somewhere credible. Regional blocs could also collude informally against switchers. No conspiracy is required for that effect. Each magnate may simply refuse another's dissatisfied followers. Refusal protects elite relations at the follower's expense. Acceptance is therefore a gate controlled by patrons. The farmer's right required a willing receiver. That dependence limits any language of pure individual choice. Citizenship was relational in structure and in practice\n\nThe audit's five gates capture that relational quality. Declaration belongs to the farmer and his witnesses. Acceptance belongs to the receiving chieftain. Settlement belongs to both households and their creditors. Recognition belongs to neighbours and assembly actors. First use belongs to the next opponent who tests the bond. No single actor controls the whole sequence. Power is dispersed across the sequence itself. That dispersion is the Commonwealth in miniature. It explains both resilience and fragility. Many veto points prevented royal centralisation for centuries. The same veto points could trap a household locally. Freedom and blockage grew from the same institutional soil. Teaching that paradox is better than choosing a slogan. Students can code a saga transfer with the five gates. They can mark each gate present, absent or unknown. They can then defend the coding from the text. Unknown gates teach source criticism directly. The exercise also separates narrative drama from routine process. A saga may celebrate a bold departure speech. The audit asks who witnessed it and what happened next\n\nThose questions return honour to its material setting. They also reveal women and dependents at the edges. A wife's kin may decide whether departure is survivable. Servants and tenants may bear costs without choosing. Children may inherit the consequences of a father's switch. The householder's freedom rested on a household hierarchy. Naming that hierarchy prevents democratic overclaiming. The Althing was an assembly of free men in a ranked society. Its openness was real by medieval standards and limited by ours. Both halves of that sentence must survive. The composite percentages should never be quoted as findings about Iceland. They are findings about the teaching model's assumptions. Quoting them otherwise would repeat the error the article warns against. The durable result is the audit structure. It can travel to other assemblies, clienteles and citizenship regimes. Wherever exit is formal, five questions follow. Was departure declared in a provable way? Did a receiver accept the departing person? Were old obligations closed on a known date? Did third parties recognise the new status? Did the new status survive its first test? Those questions expose costs that rights language hides\n\nThey also identify reforms that would make exit usable. Public declaration windows would reduce timing disputes. Standard dues settlement would prevent double payment. Witnessed recognition would deter denial and retaliation. Protection during pending cases would remove litigation traps. Each reform corresponds to a friction category. The model thus generates institutional design insight. It does so without pretending to measure the medieval past. Sensitivity analysis strengthens the point. If silence counted as unknown rather than failure, completion would rise. The ranking of categories might also shift. Declaration problems would shrink under a lenient rule. Debt and kinship problems would remain comparatively stable. That difference tells researchers where source quality matters most. Procedural categories depend heavily on recorded proof. Material categories leave traces in property and marriage. A real research programme would code those traces separately. It would also compare regions and decades. It would treat saga scenes as selected, memorable cases. Routine successful transfers may be underrepresented in narrative. Failed transfers may be dramatised because they caused feuds. Selection bias therefore cuts in both directions\n\nThe audit names the bias instead of averaging it away. That honesty is a result in its own right. It shows how a theoretical article can use numbers responsibly. Numbers organise assumptions and expose arithmetic. They do not manufacture evidence where sources are silent. The distinction should govern every classroom use of the tables."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit the cost of switching allegiance in medieval Iceland. The method coded an invented teaching composite of 400 thingman transfer cases. It also compared oral declaration with witnessed recognition in two groups of 200. The result shows material friction in 368 composite cases, or 92 percent. Delayed declaration, overlapping dues and kinship pressure led the categories. Witnessed recognition raised completion from 56 percent to 84 percent. It raised correct dues crediting from 49 percent to 77 percent. It raised preserved court access from 62 percent to 88 percent. The conclusion is that exit was a sequence, not a slogan. Declaration, acceptance, settlement, recognition and first use all had to hold. Departure did not require abandoning the farm itself. He could not leave the web of kin, debt, honour and timing. That web decided whether formal freedom became usable choice. The novel contribution is the five-gate audit of allegiance switching. It extends accounts of chieftain competition and dispersed power [1][2][3]. It also respects warnings against modelling the Commonwealth too neatly [10]\n\nThe composite percentages describe the teaching model, never medieval frequencies. Teachers can reuse the gates on saga scenes and legal provisions. Students can mark each gate present, absent or unknown. That exercise joins citizenship, state formation and source criticism. It fits the curricular aim of analysing political formation and citizenship [12]. Iceland without a king still had coercion, hierarchy and exclusion. Its assembly still offered a real and consequential form of choice. Holding both truths together is the article's final claim. A right to exit matters most when its costs are visible. Counting those costs, even in an invented composite, teaches historians where to look. The thingman's road to a new godi began at his own farm gate. Whether he arrived depended on witnesses, settlement and recognition. Future research could code named saga episodes gate by gate. It could compare districts where rival chieftains lived close together. It could also compare decades before and after tithe introduction. Such work would replace invented inputs with documented scenes. It would still face silence about routine, successful departures\n\nThat silence should be reported as a limit, not filled. The audit also invites comparison beyond Iceland. Clienteles in other medieval societies faced similar exit costs. Modern citizenship regimes hide comparable costs behind paperwork and fees. The five gates travel because they ask about proof and recognition. They do not assume that every society valued exit equally. They simply make the price of leaving inspectable. That inspectability is the difference between praise and analysis. Commonwealth Iceland deserves analysis precisely because its institutions were inventive. Inventiveness did not abolish inequality or dependence. It organised them through assemblies, patrons and public memory. A thingman's choice reveals that organisation at human scale. His household felt the constitution as dues, witnesses and protection. Historians should meet the constitution at that scale too. That dependence is not a footnote to Commonwealth freedom. It is the mechanism by which freedom worked or failed. Readers should therefore quote the gates, not the percentages, as the finding. The percentages belong to the classroom model that made the gates visible\n\nThe gates belong to the historical argument about allegiance, recognition and cost. Keeping that distinction intact protects both teaching and scholarship from false precision."
+    }
+  ],
+  "slug": "iceland-althing-thingman-transfer-chieftain-allegiance-switch-cost-audit-history",
+  "tables": [
+    {
+      "caption": "Invented teaching composite of 400 thingman transfer cases by principal material friction.",
+      "rows": [
+        [
+          "Principal friction",
+          "Cases",
+          "Share of 400"
+        ],
+        [
+          "Delayed or unwitnessed declaration",
+          "76",
+          "19 percent"
+        ],
+        [
+          "Overlapping assembly dues",
+          "68",
+          "17 percent"
+        ],
+        [
+          "Kinship and marriage pressure",
+          "60",
+          "15 percent"
+        ],
+        [
+          "Recalled gifts and debts",
+          "52",
+          "13 percent"
+        ],
+        [
+          "Uncertain court nomination",
+          "44",
+          "11 percent"
+        ],
+        [
+          "Travel and booth costs",
+          "36",
+          "9 percent"
+        ],
+        [
+          "Threatened retaliation",
+          "32",
+          "8 percent"
+        ],
+        [
+          "No material friction",
+          "32",
+          "8 percent"
+        ],
+        [
+          "Any material friction",
+          "368",
+          "92 percent"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; no medieval household, chieftain or assembly record is described."
+    },
+    {
+      "caption": "Invented teaching composite by oral declaration alone against witnessed recognition roster.",
+      "rows": [
+        [
+          "Group",
+          "Cases",
+          "Rate"
+        ],
+        [
+          "Oral declaration completed without dispute",
+          "112 of 200",
+          "56 percent"
+        ],
+        [
+          "Witnessed roster completed without dispute",
+          "168 of 200",
+          "84 percent"
+        ],
+        [
+          "Oral declaration dues credited correctly",
+          "98 of 200",
+          "49 percent"
+        ],
+        [
+          "Witnessed roster dues credited correctly",
+          "154 of 200",
+          "77 percent"
+        ],
+        [
+          "Oral declaration court access preserved",
+          "124 of 200",
+          "62 percent"
+        ],
+        [
+          "Witnessed roster court access preserved",
+          "176 of 200",
+          "88 percent"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; counts are inputs for hand checking, not archival data."
+    }
+  ],
+  "title": "Leaving Without Moving: A Thingman Transfer, Chieftain Allegiance and the Switch Cost Audit in Medieval Iceland"
+}
