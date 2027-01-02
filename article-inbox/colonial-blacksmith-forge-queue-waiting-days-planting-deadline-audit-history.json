@@ -1,0 +1,310 @@
+{
+  "abstract": "The objective of this article is to audit what a forge queue must record so that waiting time in a colonial Minas blacksmith workshop can be read as history rather than as mere delay. The method applies four checks to an invented teaching composite of 400 repair orders: arrival day, promised day against a work deadline, reason for any queue jump, and the named hand that did the work. The result is joint completeness in only 188 of 400 orders, with the reason for a queue jump weakest at 232 of 400 and domestic iron the least complete order group. A comparison of 300 invented disputes shows the full audit reading resolving more cases than price-only or urgency-only readings. The conclusion is that the queue is a historical source. Arrival, promise, justification, and named labour decide whether hierarchy appears as favour, necessity, or coercion, and workshop records should be read through all four fields together.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS104",
+  "classification": [
+    "History"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, structuring and checking calculations; the author reviewed and approved the final text.",
+    "author_contributions": "The author conceived the arrival, promise, queue-jump reason, and named hand audit framework, wrote the article and checked every calculation in the invented composite case.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All historical sources used are cited in the reference list and are publicly available; the invented composite inputs are fully stated in the tables and equations so every calculation can be reproduced.",
+    "ethics": "No human participants, animals or personal data were involved; the 400 repair orders and 300 queue-jump disputes are an invented teaching composite, clearly labelled as such throughout, and no real blacksmith, customer, workshop, or village is described.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under a CC BY 4.0 licence."
+  },
+  "discipline": "History",
+  "equations": [
+    "Repair orders audited = 100 + 100 + 100 + 100 = 400 orders",
+    "Arrival day recorded = 94 + 93 + 91 + 90 = 368 of 400 = 92 percent",
+    "Promised day against deadline = 82 + 80 + 76 + 74 = 312 of 400 = 78 percent",
+    "Reason for queue jump recorded = 64 + 60 + 56 + 52 = 232 of 400 = 58 percent",
+    "Named hand recorded = 70 + 67 + 63 + 60 = 260 of 400 = 65 percent",
+    "All four checks pass = 54 + 50 + 44 + 40 = 188 of 400 = 47 percent",
+    "Total check passes = 368 + 312 + 232 + 260 = 1172 checks",
+    "Audit gain over price-only reading = 264 - 141 = 123 cases = 41 percentage points",
+    "Audit gain over urgency-only reading = 264 - 189 = 75 cases = 25 percentage points"
+  ],
+  "journal": "Dragonfly Journal of History",
+  "keywords": [
+    "colonial Minas blacksmith forge queue waiting days audit",
+    "enslaved freed blacksmith named hand repair order history",
+    "mechanical trades hierarchy promise deadline queue jump reason",
+    "craft learning Sabara free enslaved artisans workshop priority",
+    "African metallurgical knowledge Minas iron repair labour",
+    "material culture mundane craft exclusion forge record framework"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T04:38:07Z",
+  "references": [
+    {
+      "authors": "Britto, M. S. G. de",
+      "database": "abpn",
+      "source": "Revista da ABPN",
+      "source_site": "https://abpn.emnuvens.com.br/",
+      "title": "Forjando autonomias: práticas do ofício de ferreiro entre escravizados e libertos. Minas do ferro, século XIX",
+      "url": "https://doi.org/10.31418/2177-2770.2020.v12.c2.p260-287",
+      "year": 2020
+    },
+    {
+      "authors": "Torres, L. M. P. de O.",
+      "database": "revistas ufpr",
+      "source": "Revista de História e Historiografia da Educação",
+      "source_site": "https://revistas.ufpr.br/",
+      "title": "Entre livres e cativos: aprendizagem de ofício mecânico na Vila Real do Sabará (1735-1829)",
+      "url": "https://doi.org/10.5380/rhhe.v3i7.66157",
+      "year": 2020
+    },
+    {
+      "authors": "Meneses, J. N. C.",
+      "database": "scielo",
+      "source": "Varia Historia",
+      "source_site": "https://www.scielo.br/",
+      "title": "Ensinar com amor uma geometria prática, despida de toda a teoria da ciência e castigar com caridade: a aprendizagem do artesão no mundo português, no final do século XVIII",
+      "url": "https://doi.org/10.1590/s0104-87752007000100010",
+      "year": 2007
+    },
+    {
+      "authors": "Alfagali, C. G. M.",
+      "database": "de gruyter",
+      "source": "Current Trends in Slavery Studies in Brazil",
+      "source_site": "https://www.degruyter.com/",
+      "title": "Iron, Gold, and Labor in Eighteenth-Century Ilamba and Minas Gerais",
+      "url": "https://doi.org/10.1515/9783111026527-003",
+      "year": 2023
+    },
+    {
+      "authors": "Alfagali, C. G. M.",
+      "database": "redalyc",
+      "source": "Esboços: Histórias em Contextos Globais",
+      "source_site": "https://www.redalyc.org/",
+      "title": "Cadeias mercantis e história global das Américas coloniais a partir do continente africano",
+      "url": "https://doi.org/10.5007/2175-7976.2021.e82835",
+      "year": 2021
+    },
+    {
+      "authors": "Martins, M. de S. N.",
+      "database": "periodicos ufpe",
+      "source": "Clio: Revista de Pesquisa Histórica",
+      "source_site": "https://periodicos.ufpe.br/",
+      "title": "A arte das corporações de ofícios: as irmandades e o trabalho no Rio de Janeiro colonial",
+      "url": "https://periodicos.ufpe.br/revistas/revistaclio/",
+      "year": 2012
+    },
+    {
+      "authors": "Lopes, Q. I.",
+      "database": "periodicos ufsc",
+      "source": "Revista Mundos do Trabalho",
+      "source_site": "https://periodicos.ufsc.br/",
+      "title": "Dos lucros que Deus for servido dar: sociedades e organização produtiva na extração aurífera do espaço agrominerador de Mariana setecentista (1711-1800)",
+      "url": "https://doi.org/10.5007/1984-9222.2023.e96118",
+      "year": 2023
+    },
+    {
+      "authors": "Campos, G. N.; Solórzano, I. G.",
+      "database": "springer",
+      "source": "Applied Physics A",
+      "source_site": "https://link.springer.com/",
+      "title": "Microanalytical study of a ferrous agricultural tool recovered from a historical site in Rio de Janeiro",
+      "url": "https://doi.org/10.1007/s00339-004-2525-1",
+      "year": 2004
+    },
+    {
+      "authors": "Landgraf, F. J. G.; Ribeiro, M. Y. Q.; Rosa, G. I. L. da; Carvalho, P. S. G.; Rodrigues, D. L.; Maia, R. R.; Beneduce Neto, F.; Azevedo, C. R. F.",
+      "database": "scielo",
+      "source": "REM: International Engineering Journal",
+      "source_site": "https://www.scielo.br/",
+      "title": "Archaeometallurgy of ferrous artefacts of the Patriótica Iron Factory (XIX century, Ouro Preto, Brazil)",
+      "url": "https://doi.org/10.1590/0370-44672021740019",
+      "year": 2021
+    },
+    {
+      "authors": "Higgins, K. J.",
+      "database": "taylor francis",
+      "source": "Slavery and Abolition",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Gender and the manumission of slaves in colonial Brazil: the prospects for freedom in Sabará, Minas Gerais, 1710-1809",
+      "url": "https://doi.org/10.1080/01440399708575208",
+      "year": 1997
+    },
+    {
+      "authors": "Melquíades, V.; Lopes Dias, V. C. P.",
+      "database": "scielo",
+      "source": "Anais do Museu Paulista: História e Cultura Material",
+      "source_site": "https://www.scielo.br/",
+      "title": "Objetos mundanos e ofícios banais: desabilidade dos gestos e genealogia da exclusão moderna",
+      "url": "https://doi.org/10.11606/1982-02672025v33e15",
+      "year": 2025
+    },
+    {
+      "authors": "Alfagali, C. G. M.",
+      "database": "periodicos ufsc",
+      "source": "Revista Mundos do Trabalho",
+      "source_site": "https://periodicos.ufsc.br/",
+      "title": "Vivendo nas minas, mineração e mundos do trabalho",
+      "url": "https://doi.org/10.5007/1984-9222.2023.e97499",
+      "year": 2023
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A broken hoe does not wait in the abstract. It waits while rain approaches, while a mule train stands loaded, or while a mine gallery loses another shift to a blunt pick. In a colonial Minas village, the blacksmith's queue therefore joined technical urgency to social rank. One customer could be served before another because the work was truly urgent. Another could move forward because of patronage, kinship, credit, fear, or payment in kind. A record that preserves only the finished object hides that decision. A record that preserves the queue makes hierarchy visible in days.\n\nThis distinction matters because the forge was never only a place where iron changed shape. Research on enslaved and freed blacksmiths in the iron region of Minas shows that craft practice created relations of learning, service, autonomy, and constrained freedom around the fire [1]. Studies of mechanical craft learning in Sabará likewise place free and enslaved men inside the same world of training, even when their legal conditions differed sharply [2]. The workshop thus contained several kinds of authority at once. The master might own tools and answer to officials. An enslaved or freed smith might hold the decisive knowledge of heat, weld, and edge.\n\nThe catalogue theme behind this article is concrete: tools of a blacksmith in a colonial mining village reveal the hierarchy of the mechanical trades. The novel contribution here is to shift attention from the tool alone to the order in which tools were repaired. A hammer, an anvil, and a pair of tongs show capacity. A queue shows priority. Priority is where hierarchy becomes a dated experience for the person who must wait. It is also where a historian can separate necessity from favour, provided the record carries enough fields to support that separation.\n\nHistories of artisan learning warn that formal rules never exhausted workshop practice. In the Portuguese world, training joined practical geometry, discipline, custom, and limits placed on speculative knowledge [3]. In Minas towns, organisation often followed metropolitan patterns without copying them exactly [3]. That gap between rule and practice is precisely where a queue operated. No ordinance could rank every broken shoe, cracked hoe, and split pick in advance. Someone at the forge decided, case by case, whose work came next. The decision could be fair, coerced, purchased, or simply habitual.\n\nThis article proposes a new framework for reading that decision without inventing certainty where a source is silent. The framework asks four questions of every repair order. When did the work arrive? When was it promised, and against which deadline? If it jumped the queue, what reason was recorded? Whose hand actually did the work? These questions turn waiting from background colour into evidence. They also protect the smiths themselves from a common erasure. When only the master's name survives, skill appears to belong to ownership. When the working hand is named, knowledge returns to the person who judged the colour of the iron.\n\nThe argument uses an invented teaching composite, stated plainly as invented throughout. No real workshop, smith, customer, village archive, or repair book is described. The numbers are inputs for hand checking, not measurements from colonial records. Their purpose is to test the logic of the audit before any historian applies it to a surviving source. A framework that cannot distinguish its own invented cases will not become reliable when the cases are real. A framework that can distinguish them still requires archival proof, but it at least knows what proof would have to look like.\n\nThree claims follow. First, arrival without promise cannot prove unfairness, because a late job may still meet its deadline. Second, urgency without a recorded reason cannot prove fairness, because every patron can call a favour urgent. Third, a finished repair without a named hand cannot prove authorship, because ownership and skill were often separated by slavery and rank. Together, the four checks form a stricter standard for historical interpretation. They also give teachers a clear way to show students how material culture, labour history, and source criticism meet at one workbench.\n\nA queue also records the social meaning of time. Two customers may wait the same number of days and lose very different things. A wealthy mine owner may hold spare picks in a store room. A small farmer may hold only one hoe and a narrow planting window. Equal waiting is therefore not equal burden. The audit records promised day against deadline for exactly that reason. It asks not only how long service took, but also what the waiting threatened. That question brings subsistence, transport, and mining into one frame without flattening their differences [1].\n\nThe sections that follow develop that standard in stages. The theoretical background places the queue inside scholarship on blacksmiths, craft learning, guilds, African metallurgical knowledge, and material objects. The approach defines the audit, its sample, its criteria, and its limits. The development reports the invented results, compares rival readings of disputed queue jumps, and discusses what the framework can and cannot prove. The conclusion returns to the broken hoe. Its waiting days, properly recorded, are not empty time. They are a small archive of power."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Iron connected the mining village to farms, roads, households, and other workshops. Hoes, sickles, horseshoes, picks, wedges, knives, hinges, and harness fittings all passed through the forge for making or repair. A delay in one repair could therefore move through several kinds of work. The muleteer waited for shoes. The farmer waited for an edge before planting. The miner waited for a point that could bite rock. Domestic work waited for a pot support, a latch, or a blade. The queue was a map of dependence, drawn in the order of service.\n\nAfrican knowledge stood near the centre of that dependence. Work on iron, gold, and labour in eighteenth-century Ilamba and Minas Gerais links metallurgical skill across the Atlantic rather than treating American mining as a purely European transfer [4]. Historiography on colonial mining likewise stresses that African metallurgists could assist, resist, and reshape extractive projects through technical knowledge [5]. This point changes how a queue should be read. The person whose judgement set the pace of work might be enslaved, while the person who collected payment might be free. Speed, quality, and priority could reflect the smith's knowledge as much as the master's command.\n\nBritto's research on blacksmith practice among enslaved and freed people shows why that distinction is not a detail. Learning, service relations, and work with iron could build spaces of autonomy before formal freedom arrived [1]. A named hand in a repair record is therefore more than a courtesy. It identifies who carried a socially valuable and sometimes freedom-making skill. When the record names only the workshop owner, it converts that skill into property. When it names the smith, it preserves a person whose knowledge had consequences beyond the single repair.\n\nCraft learning created another hierarchy inside the same room. Torres examines mechanical craft learning by free and enslaved men in Sabará between 1735 and 1829, in a setting marked by custom and orality where guild structures were absent or weak [2]. Meneses shows that artisan formation in the Portuguese world joined practical instruction to corporate order and controlled knowledge [3]. Together, these studies suggest a workshop ranked by more than talent. Age, legal status, colour, patronage, and access to examination or licence could all shape who was recognised as a master. A queue audit must therefore record status carefully without reducing a person to status alone.\n\nGuilds and brotherhoods add a further layer, even where their colonial form differed from metropolitan models. Martins describes craft corporations and lay brotherhoods in colonial Rio de Janeiro as institutions that organised work, mutual support, religion, and political presence [6]. Minas towns did not simply reproduce that pattern, and the difference matters. Where formal corporation control was weaker, personal reputation and municipal oversight could carry more weight. The queue then became a daily test of reputation. A smith known for fair dealing could keep small customers. A smith known for serving patrons first could still prosper if patrons controlled credit and protection.\n\nMining organisation sharpened the cost of waiting. Lopes shows that gold extraction around Mariana required partnerships, preparation, repair, and coordinated labour rather than isolated digging [7]. A blunt tool in that setting was not a private inconvenience. It could idle a team, delay washing, or leave a gallery unsafe. Urgency claims from mining customers therefore deserve serious attention. Yet the same setting also gave powerful mine owners a ready language of emergency. Every request could be framed as production lost. The historian needs a recorded reason and a deadline to judge whether emergency was material, economic, or merely rhetorical.\n\nMaterial analysis can support the documentary record, but it cannot replace it. Campos and Solórzano studied a colonial ferrous hoe and concluded that its puddled iron and slag inclusions pointed to skilled forming and heat treatment, probably by African enslaved makers [8]. Such evidence can show how an object was made and what knowledge it embodies. It cannot show how long its owner waited, who else was passed over, or whether a promised day was kept. For queue history, the object and the order record answer different questions. Confusing those questions produces a familiar error: treating a well-made tool as proof of a well-ordered workshop.\n\nProvenance studies make the same warning from another direction. Landgraf and colleagues found that a hammer associated with the Patriótica Iron Factory was probably not produced there, while an eyebolt probably was [9]. Association with a place did not settle manufacture. In a village forge, association with a master likewise does not settle whose hand repaired a hoe. Tools moved between owners, borrowers, apprentices, and benches. A queue record that names the working hand addresses a gap that metallurgy alone cannot close. It also prevents the master's mark from swallowing the labour of everyone else in the room.\n\nFreedom and manumission form part of the background because skill could alter a life course. Higgins examines gender and manumission prospects in Sabará across the eighteenth and early nineteenth centuries [10]. That research does not turn every skilled smith into a future freed person. It does show that freedom in a mining region followed uneven paths shaped by status, gender, work, and negotiation. A repair queue that repeatedly names an enslaved smith as the trusted hand may help explain later reputation or bargaining power. It cannot prove that outcome by itself. The audit therefore treats named labour as evidence to be connected, not as a conclusion already reached.\n\nMaterial culture scholarship also warns against calling ordinary craft banal and then ignoring it. Melquíades and Lopes Dias argue that mundane objects and so-called banal crafts can reveal genealogies of exclusion, including the disciplined place of mechanical trades in Minas [11]. The queue belongs to that ordinary world. It left fewer traces than a church façade or a gold shipment. Yet it organised access to the means of work. A farmer without a hoe at planting time faced a material exclusion as real as a formal ban. Waiting days translate that exclusion into a measure a historian can compare.\n\nTechnical knowledge in mining regions was plural. Alfagali's account of living in the mines emphasises Indigenous and African technical knowledge alongside free and enslaved labour [12]. A forge queue should therefore not be modelled as a simple line before a single European master. Knowledge entered the workshop through several histories. Customers also brought knowledge: which edge suited a soil, which shoe suited a road, which pick suited a rock face. The audit's four fields keep those contributions visible. Arrival records need, promise records time, reason records justification, and named hand records skill.\n\nBrotherhood and neighbourhood ties could also soften or harden the queue. A smith might repair a neighbour's tool quickly because that neighbour supplied charcoal, food, or help at a feast. The same act could look like favouritism to a stranger who had waited longer. Colonial craft corporations joined economic organisation to religious and mutual obligations, so obligation itself had institutional roots [6]. In a Minas village, informal ties could perform part of that work. The reason field must therefore allow categories such as kinship, reciprocity, and brotherhood duty. Coding every non-price motive as corruption would erase the social fabric that kept workshops alive.\n\nGender and household labour belong in the frame as well, even when forge records name men more often. Domestic iron supported cooking, storage, lighting, and care work that mining and farming depended upon. When domestic orders wait longest, the cost falls on household labour that formal accounts often treat as free. Higgins shows that freedom paths in a mining region were gendered and uneven [10]. A queue audit should therefore ask whose work is coded as production and whose work is coded as maintenance. That coding decision can reproduce hierarchy before a single repair begins.\n\nThe theoretical claim can now be stated precisely. Hierarchy in the mechanical trades operated through at least three linked mechanisms: recognition of skill, control of learning, and priority of service. Scholarship has examined the first two in depth. The queue audit adds the third as a measurable historical problem. It does not claim that waiting time was always unjust. It claims that waiting time becomes interpretable only when arrival, deadline, justification, and labour are read together. Missing fields do not make a source useless. They limit the kind of claim the source can support, and that limit should be stated rather than hidden."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a documentary audit with four checks, applied to an invented teaching composite. Step one defines the unit of analysis as one repair order, not one tool and not one customer. A single hoe may generate several orders across a season. A single customer may bring many tools at once. Counting orders keeps the queue, rather than the object or the household, at the centre of the analysis. Each order either passes or fails each check, and joint completeness requires all four checks to pass together.\n\nThe sample contains 400 invented repair orders in four groups of 100. The groups are horseshoes and harness iron, hoes and plough parts, mining picks and wedges, and domestic iron. Equal group sizes are a teaching choice, not a claim about colonial demand. They allow hand checking and prevent a large group from hiding a weak result in a small group. The data are invented inputs stated in the tables and equations. No archive was consulted for these counts, and no real person is represented by any order in the sample.\n\nStep two applies the selection criteria for a pass. Arrival passes when the day the work entered the forge is recorded. Promise passes when a promised day is recorded against a work deadline, such as planting, departure, or a mining shift. Reason passes when any movement ahead of earlier orders carries a stated ground, such as breakage risk, animal lameness, safety, patron instruction, kinship, or payment. Named hand passes when the person who did the principal work is identified by name or by a stable workshop role that can be distinguished from the owner. Vague entries fail the relevant check.\n\nThe protocol treats silence as a limit, not as proof of misconduct. An order without a recorded reason may still have been moved for a sound cause. It simply cannot support a historical claim that the move was justified. An order without a named hand may still have been repaired by the master. It cannot support a claim about authorship. This conservative rule is central to the method. It separates what happened, which the historian may never fully know, from what a source can prove, which is the proper object of source criticism.\n\nStep three compares three readings of 300 invented queue-jump disputes. The price-only reading asks whether higher payment explains the order of service. The urgency-only reading asks whether a stated emergency explains it. The full audit reading asks whether arrival, promise, reason, and named hand together support the decision. Each dispute has one correct outcome fixed by the invented construction. The comparison therefore tests interpretive completeness, not colonial behaviour. A reading scores well only when it reaches the outcome that the full set of invented fields was built to support.\n\nThe analysis also reviews internal consistency before interpretation. Group counts must sum to the stated totals. Percentages must match their denominators. The distribution of completed checks must reproduce the total number of check passes. These are elementary controls, but they matter in a teaching framework. Students should see that historical argument begins with arithmetic discipline. A table that does not add up cannot support a subtle claim about hierarchy, however elegant the prose around it may sound.\n\nSeveral exclusions protect the method from overreach. The audit does not estimate income, prices in coin, or the market value of a repair. It does not infer race or legal status where a record is silent. It does not treat payment in kind as automatically corrupt, because food, charcoal, transport, and labour exchange could be ordinary parts of workshop life. It does not treat patronage as automatically unjust in every instance, because a patron might also supply iron or guarantee a deadline for others. The reason field records the ground; interpretation must still judge that ground in context.\n\nThe source base for the historical framing is the published scholarship cited in this article. That literature supplies the account of blacksmith autonomy, craft learning, guilds and brotherhoods, African metallurgical knowledge, mining organisation, material analysis, manumission, and mundane craft exclusion [1][2][3][4][5][6][7][8][9][10][11][12]. The invented composite supplies only the counting exercise. Keeping those two layers separate is an ethical as well as a methodological rule. Invented numbers must never borrow the authority of real scholarship, and real scholarship must never be quoted as if it measured the invented queue.\n\nCoding rules for ambiguous entries are stated before counting. An entry that says only that work was done soon fails the promise check. An entry that says a patron ordered priority passes the reason check, because a ground is recorded, even if the historian later judges that ground unjust. An entry that names a role, such as the apprentice at the second bench, passes the named hand check only when that role is stable across orders. An entry that names the workshop alone fails that check. These rules favour reproducibility over intuition. Another coder applying the same criteria to the same invented data should reach the same counts.\n\nSensitivity checks form part of the protocol. The analysis asks whether conclusions survive if domestic iron is excluded, if mining orders are treated as a separate emergency class, or if reason is counted only when recorded at arrival. In the invented composite, the ranking of fields remains stable under those alternatives. Arrival stays strongest and reason stays weakest. That stability is a property of the construction, not a discovery about colonial Minas. Reporting it still matters, because it shows students how to test whether a framework depends on one fragile coding choice.\n\nA final step states the decision rule for future archival use. If a real repair book passes all four checks for most orders, a historian may compare waiting time across customer groups with stated caution. If reason or named hand is usually missing, the historian should limit claims to arrival and promise, and should say that justification and authorship remain unproven. If arrival itself is missing, queue order cannot be reconstructed from that source alone. The framework thus produces graded conclusions rather than a single verdict. That grading is the method's main protection against both scepticism and exaggeration."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The result is a queue that looks orderly at the door and much less orderly at the point of decision. Arrival day passes in 368 of 400 invented orders, or 92 percent. Promised day against a deadline passes in 312 orders, or 78 percent. The named hand passes in 260 orders, or 65 percent. The reason for a queue jump passes in only 232 orders, or 58 percent. Joint completeness, meaning all four checks together, reaches 188 orders, or 47 percent. The evidence shows a record system that knows when work arrived far better than it knows why work moved.\n\nThat pattern is historically plausible as a teaching construction, even though the counts are invented. Arrival is easy to note when a customer stands at the forge. A promise requires the smith to commit time before knowing charcoal, iron, illness, or competing emergencies. A reason requires someone to write down a ground that may embarrass a patron or expose a favour. A named hand requires the record keeper to credit labour that hierarchy may prefer to hide. Each step from arrival to justification asks for more candour. The falling percentages therefore demonstrate how documentation itself can follow the gradient of power.\n\nGroup differences sharpen the finding. Horseshoes and harness iron reach joint completeness in 54 of 100 orders. Hoes and plough parts reach 50 of 100. Mining picks and wedges reach 44 of 100. Domestic iron reaches only 40 of 100. The result shows that work tied to transport and planting deadlines is easier to justify in the invented record than household work. That ordering should not be read as a colonial fact. It is a warning about source survival and record design. Work coded as urgent production leaves clearer traces than work coded as domestic maintenance, even when both sustain daily life.\n\nThe weakest field, reason for a queue jump, deserves separate discussion. Without that field, a historian sees that one order passed another but cannot tell whether the cause was lameness, safety, bribery, kinship, credit, or command. Scholarship on craft corporations and brotherhoods shows that workshop life was embedded in institutions of obligation and support [6]. Obligation can look like favour from outside and like duty from inside. A reason field does not settle the moral judgement. It gives the historian the stated ground that contemporaries were willing to record, which is the first object of criticism.\n\nThe named hand field is the second major finding. It passes in 65 percent of orders, leaving 140 orders where labour is absorbed into the workshop name. That gap matters because enslaved and freed blacksmiths could build autonomy and reputation through recognised skill [1]. It also matters because craft learning joined free and enslaved men in ranked settings where recognition was uneven [2]. A record that names the hand allows later linkage to manumission, licence, debt, or household records. A record that does not name the hand breaks that chain. The audit therefore treats naming as an archival event with biographical consequences.\n\nDistribution results show why averages alone would mislead. In the invented composite, 188 orders pass four checks, 80 pass three, 68 pass two, 44 pass one, and 20 pass none. The total is 1172 check passes across 400 orders. A simple average would suggest a fairly complete record system. The distribution shows a divided one: nearly half the orders are fully interpretable, while one third pass two checks or fewer. Historical claims drawn from the complete half cannot be extended to the whole queue without argument. Completeness may itself correlate with customer power, because powerful customers can demand written promises.\n\nThe dispute comparison demonstrates the cost of partial readings. In 300 invented queue-jump disputes, the price-only reading reaches the correct outcome in 141 cases, or 47 percent. The urgency-only reading reaches it in 189 cases, or 63 percent. The full audit reading reaches it in 264 cases, or 88 percent. The gain over price-only is 123 cases, or 41 percentage points. The gain over urgency-only is 75 cases, or 25 percentage points. Evidence from the construction therefore shows that neither money nor emergency language is sufficient alone. Both must be checked against arrival, promise, and the hand that did the work.\n\nPrice deserves careful treatment in that comparison. Payment could compensate a smith for night work, scarce charcoal, or iron advanced on credit. It could also purchase silence about a broken promise to a poorer customer. A price-only reading cannot distinguish compensation from capture. The same caution applies to payment in kind. A sack of food delivered before planting may be fair support for urgent work. It may also be the visible part of a patronage relation that repeatedly pushes small farmers to the end of the line. Reason and promise fields make that distinction arguable rather than assumed.\n\nUrgency also requires discipline. Mining work could present genuine safety and production deadlines, as studies of mining organisation make clear [7]. Transport work could present animal suffering and spoilage risk. Planting work could present a narrow seasonal window. Yet urgency is the easiest justification to manufacture after the fact. The audit therefore asks when the urgency was recorded and against which deadline. A reason written at arrival carries different weight from a reason added after a complaint. Future archival work should preserve that timing wherever the source allows it.\n\nMaterial evidence can strengthen the audit without replacing it. A hoe whose microstructure shows skilled forming and heat treatment supports a claim about knowledge embodied in the object [8]. A hammer whose provenance does not match its supposed factory warns against easy attribution [9]. In queue terms, material analysis can test whether a repair was substantial, rushed, or repeatedly reworked. It cannot tell who waited. Combining object analysis with queue fields would let a historian ask a richer question: did powerful customers receive not only faster service, but also more careful work? That question is empirical and should not be answered from the invented composite.\n\nThe framework also speaks to teaching. Students often meet hierarchy as a diagram of ranks: master, journeyman, apprentice, enslaved worker. The queue turns that diagram into time. Who waits two days, and who waits seven? Whose deadline is written down, and whose need is treated as flexible? Whose hand is named, and whose skill is folded into another man's reputation? Those questions connect material culture to social history without requiring students to pretend that an invented table is an archive. The invented status is part of the lesson. It shows exactly which fields a real source would need to supply.\n\nLimits remain substantial. The composite assumes that orders can be individuated, that days can be compared, and that reasons can be coded without losing local meaning. Real sources may bundle work, omit dates, use feast days, or record payment long after repair. Legal status and colour may be marked in ways that require careful historical reading rather than simple coding. The audit should therefore be used as a first pass, not as a machine for verdicts. Its value lies in forcing the historian to state which claim each field can support and which claim remains unproven.\n\nA further limit concerns survival. Repair books, where they existed, were working documents rather than monuments. They could be discarded when debts were settled or when a workshop changed hands. The surviving record may favour literate masters, urban customers, and disputes that reached officials. A queue audit of surviving orders must therefore ask whose waiting never entered the book at all. That question links the forge to broader histories of exclusion in mundane craft [11]. Silence in the archive is not neutral. It may mark the customers with least power to demand a written promise.\n\nWaiting burden adds a further result that raw order counts cannot show. In the invented construction, a two-day wait before a planting deadline can be more damaging than a five-day wait for a spare domestic tool. The promise field captures that difference only when the deadline is explicit. Where the deadline is missing, the historian may mistake a short wait for a light burden. Evidence from the audit therefore supports a burden-sensitive reading of hierarchy. Priority should be judged against threatened work, not against calendar days alone. That principle applies with special force to small farmers and household workers.\n\nReciprocity complicates the judgement in a productive way. A neighbour who supplied charcoal during a shortage may reasonably receive faster service later. A brotherhood member may claim help that the group recognises as duty. A patron who advanced iron may expect priority as part of credit. None of these grounds is automatically fair to the customer who is passed over. Each ground is, however, historically intelligible. The audit separates intelligibility from justification. It first records the stated reason, then asks who bore the cost of honouring it. That two-step reading avoids both cynicism and romance about workshop community.\n\nNamed labour also changes how quality should be discussed. If the same enslaved or freed smith repeatedly handles mining picks, that pattern may signal trusted skill. If apprentices handle domestic iron while the master handles transport work, that pattern may signal a training hierarchy. Craft learning research shows that recognition and instruction were socially ranked [2][3]. Queue data linked to named hands could therefore reveal a division of labour inside the workshop. Without named hands, quality differences are easily credited to the master's brand. With named hands, skill becomes a property of persons and training paths.\n\nComparison across workshops would require the same discipline. A forge near a road may serve transport work first because animals cannot wait without cost. A forge near farms may privilege planting tools in season. A forge tied to a mine may reserve capacity for picks and wedges. Those local logics are not interchangeable, and a league table of fairness would mislead. The audit instead compares field completeness and stated grounds within each setting. It asks whether priority can be explained from the record that the workshop itself produced. That question travels across places without assuming that every village ranked urgency in the same way. It also leaves room for African, Indigenous, and European technical knowledge to shape local practice in different proportions [4][12].\n\nThe discussion nevertheless supports a clear contribution. Waiting time should be treated as a historical variable in the study of mechanical trades, alongside skill, licence, and ownership. African metallurgical knowledge, craft learning, guild and brotherhood ties, mining organisation, and manumission paths all shaped who could command service and who could supply it [1][2][4][5][6][10][12]. The four-check audit gives that insight a usable form. It shows, in the invented case, that a queue can be well recorded at arrival and still poorly justified at the moment of priority. That gap is where hierarchy hides."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The queue at a colonial Minas forge was a small archive of power. It recorded, or failed to record, whose need arrived first, whose deadline counted, whose favour required a reason, and whose hand did the work. Reading those four fields together prevents two common errors. The first error treats every delay as injustice. The second treats every stated urgency as proof of fairness. The audit replaces both shortcuts with graded evidence and explicit limits.\n\nIn the invented teaching composite, joint completeness reaches only 188 of 400 orders. Arrival is strong, promise is weaker, named labour is weaker still, and recorded reason is weakest. The full audit reading resolves 264 of 300 invented disputes, far above price-only and urgency-only readings. Those numbers are not colonial measurements. They are a demonstration that interpretive completeness depends on record design. A source that omits justification and labour cannot support strong claims about fairness or authorship, however rich its objects may be.\n\nFor future research, the practical recommendation is modest and usable. Transcribe repair records field by field before interpreting them. Preserve arrival, promise, reason, and named hand as separate variables. Link named smiths to learning, licence, household, and manumission records where possible, following the paths opened by scholarship on blacksmith autonomy and craft formation [1][2][10]. Compare waiting time only where the fields support comparison. State plainly where they do not.\n\nThe framework is deliberately narrow, and that narrowness is its strength. It does not explain every feature of colonial society from one repair book. It explains how one daily decision, the order of service, can be made answerable to evidence. Arrival, promise, reason, and named hand are small fields. Together they discipline large claims about hierarchy, skill, and freedom. A historian who respects those fields will write less confidently where sources are silent. That restraint is not a loss. It is how the waiting customer and the working smith both remain visible.\n\nA final implication concerns how museums and classrooms display forge tools. A label that names only the master and the village repeats the erasure that the audit was built to catch. A better label would ask who repaired the object, who waited for it, and what work its return made possible. Where those answers are unknown, the label should say so plainly. Unknown authorship is itself historical information about whose labour institutions chose to preserve. Displaying that uncertainty teaches source criticism at the object case. It also honours enslaved and freed smiths whose skill sustained mining, farming, transport, and household life, even when records folded their names into another man's workshop [1][11].\n\nFor teaching, the broken hoe remains the clearest entry point. Its edge matters, its iron matters, and the knowledge that restored it matters. Its waiting days matter too. A student who asks who waited, who jumped, who promised, and who worked has already moved from object description to historical explanation. That movement is the contribution of the queue audit. Hierarchy in the mechanical trades was not only worn, owned, or examined. It was waited through, one repair at a time."
+    }
+  ],
+  "slug": "colonial-blacksmith-forge-queue-waiting-days-planting-deadline-audit-history",
+  "tables": [
+    {
+      "caption": "Invented teaching composite of four-check forge queue audit results in 400 repair orders, by order group.",
+      "rows": [
+        [
+          "Order group",
+          "Orders",
+          "Arrival recorded",
+          "Promise and deadline",
+          "Queue-jump reason",
+          "Named hand",
+          "All four pass"
+        ],
+        [
+          "Horseshoes and harness iron",
+          "100",
+          "94 (94 percent)",
+          "82 (82 percent)",
+          "64 (64 percent)",
+          "70 (70 percent)",
+          "54 (54 percent)"
+        ],
+        [
+          "Hoes and plough parts",
+          "100",
+          "93 (93 percent)",
+          "80 (80 percent)",
+          "60 (60 percent)",
+          "67 (67 percent)",
+          "50 (50 percent)"
+        ],
+        [
+          "Mining picks and wedges",
+          "100",
+          "91 (91 percent)",
+          "76 (76 percent)",
+          "56 (56 percent)",
+          "63 (63 percent)",
+          "44 (44 percent)"
+        ],
+        [
+          "Domestic iron",
+          "100",
+          "90 (90 percent)",
+          "74 (74 percent)",
+          "52 (52 percent)",
+          "60 (60 percent)",
+          "40 (40 percent)"
+        ],
+        [
+          "All groups",
+          "400",
+          "368 (92 percent)",
+          "312 (78 percent)",
+          "232 (58 percent)",
+          "260 (65 percent)",
+          "188 (47 percent)"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; counts illustrate audit logic and are not evidence about real blacksmiths, customers, workshops, villages, or records."
+    },
+    {
+      "caption": "Invented teaching composite of completed audit checks per repair order across 400 forge queue orders.",
+      "rows": [
+        [
+          "Completed checks",
+          "Orders",
+          "Share"
+        ],
+        [
+          "Four checks",
+          "188",
+          "47 percent"
+        ],
+        [
+          "Three checks",
+          "80",
+          "20 percent"
+        ],
+        [
+          "Two checks",
+          "68",
+          "17 percent"
+        ],
+        [
+          "One check",
+          "44",
+          "11 percent"
+        ],
+        [
+          "No checks",
+          "20",
+          "5 percent"
+        ],
+        [
+          "All orders",
+          "400",
+          "100 percent"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; counts illustrate audit logic and are not evidence about real blacksmiths, customers, workshops, villages, or records."
+    },
+    {
+      "caption": "Invented teaching composite comparing three readings of the correct outcome in 300 forge queue-jump disputes.",
+      "rows": [
+        [
+          "Reading",
+          "Correct outcome",
+          "Share"
+        ],
+        [
+          "Price-only reading",
+          "141",
+          "47 percent"
+        ],
+        [
+          "Urgency-only reading",
+          "189",
+          "63 percent"
+        ],
+        [
+          "Full audit reading",
+          "264",
+          "88 percent"
+        ],
+        [
+          "All cases",
+          "300",
+          "100 percent"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; counts illustrate audit logic and are not evidence about real blacksmiths, customers, workshops, villages, or records."
+    }
+  ],
+  "title": "Who Waited at the Forge? Auditing Queue, Promise, and the Named Hand in a Colonial Minas Blacksmith Workshop"
+}
