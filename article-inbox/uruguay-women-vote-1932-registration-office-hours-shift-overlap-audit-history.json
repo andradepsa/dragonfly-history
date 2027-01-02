@@ -1,0 +1,291 @@
+{
+  "abstract": "The objective of this article is to audit whether registration office hours fitted working women's shifts after Uruguay recognised women's suffrage in 1932, rather than assuming that a legal right automatically became practical access. The method applies four checks, covering usable time window, documents ready, journey and queue fit, and possibility of return, to an invented teaching composite of 400 registration attempts across four schedule types. The result shows documents ready in 90.25 percent of attempts but all four checks passing in only 54.5 percent, with evening opening performing best. It also compares that audit with readings based only on the date of the law or only on the final number of registered names, and it states what archival evidence would be needed to replace the composite with documented history. The conclusion is that citizenship has a schedule as well as a statute, and non-registration should never be read as apathy before the clock is checked.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS603",
+  "classification": [
+    "History"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, structuring and checking calculations; the author reviewed and approved the final text.",
+    "author_contributions": "The author conceived the usable window, documents, journey and queue, and return possibility audit framework, wrote the article and checked every calculation in the invented composite case.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All historical sources used are cited in the reference list and are publicly available; the invented composite inputs are fully stated in the tables and equations so every calculation can be reproduced.",
+    "ethics": "No human participants, animals or personal data were involved; the 400 registration attempts and 300 interpretation disputes are an invented teaching composite, clearly labelled as such throughout, and no real woman, office, register, employer, or timetable is described.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under a CC BY 4.0 licence."
+  },
+  "discipline": "History",
+  "equations": [
+    "Registration attempts audited = 100 + 100 + 100 + 100 = 400 attempts",
+    "Usable time window recorded = 52 + 64 + 78 + 86 = 280 of 400 = 70 percent",
+    "Documents ready recorded = 88 + 90 + 91 + 92 = 361 of 400 = 90.25 percent",
+    "Journey and queue fit recorded = 70 + 74 + 82 + 85 = 311 of 400 = 77.75 percent",
+    "Return possible recorded = 61 + 66 + 74 + 80 = 281 of 400 = 70.25 percent",
+    "All four checks pass = 38 + 47 + 62 + 71 = 218 of 400 = 54.5 percent",
+    "Total check passes = 280 + 361 + 311 + 281 = 1233 checks",
+    "Audit gain over law-date-only reading = 261 - 174 = 87 cases = 29 percentage points",
+    "Audit gain over register-count-only reading = 261 - 153 = 108 cases = 36 percentage points"
+  ],
+  "journal": "Dragonfly Journal of History",
+  "keywords": [
+    "uruguay women vote 1932 registration office hours shift overlap audit history",
+    "women suffrage uruguay 1932 first national vote 1938 registration access",
+    "working women voter registration timetable office hours citizenship history",
+    "female enfranchisement latin america electoral administration schedule friction",
+    "usable window documents journey queue return framework suffrage audit",
+    "registration desk source criticism apathy inference women voters history"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T09:05:05Z",
+  "references": [
+    {
+      "authors": "Castillo, I.",
+      "database": "cambridge university press",
+      "source": "Perspectives on Politics",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Motivation Alignment, Historical Cleavages, and Women's Suffrage in Latin America",
+      "url": "https://doi.org/10.1017/S1537592722000147",
+      "year": 2023
+    },
+    {
+      "authors": "Lavrin, A.",
+      "database": "university of nebraska press",
+      "source": "University of Nebraska Press",
+      "source_site": "https://www.nebraskapress.unl.edu/",
+      "title": "Women, Feminism, and Social Change in Argentina, Chile, and Uruguay, 1890-1940",
+      "url": "https://books.google.com/books?id=sHC2AAAAIAAJ",
+      "year": 1995
+    },
+    {
+      "authors": "Ehrick, C.",
+      "database": "university of new mexico press",
+      "source": "University of New Mexico Press",
+      "source_site": "https://www.unmpress.com/",
+      "title": "The Shield of the Weak: Feminism and the State in Uruguay, 1903-1933",
+      "url": "https://books.google.com/books?id=jWM6fa5MAi4C",
+      "year": 2005
+    },
+    {
+      "authors": "Sapriza, G.",
+      "database": "scielo",
+      "source": "Revista Estudos Feministas",
+      "source_site": "https://www.scielo.br/",
+      "title": "Nos habíamos amado tanto. Años revueltos. Mujeres, colectivos y la pelea por el espacio público",
+      "url": "https://doi.org/10.1590/0104-026X2015v23n3p933",
+      "year": 2015
+    },
+    {
+      "authors": "Towns, A.",
+      "database": "cambridge university press",
+      "source": "Journal of Latin American Studies",
+      "source_site": "https://www.cambridge.org/",
+      "title": "The Inter-American Commission of Women and Women's Suffrage, 1920-1945",
+      "url": "https://doi.org/10.1017/S0022216X10001367",
+      "year": 2010
+    },
+    {
+      "authors": "Ramirez, F. O.; Soysal, Y.; Shanahan, S.",
+      "database": "jstor",
+      "source": "American Sociological Review",
+      "source_site": "https://www.jstor.org/",
+      "title": "The Changing Logic of Political Citizenship: Cross-National Acquisition of Women's Suffrage Rights, 1890 to 1990",
+      "url": "https://doi.org/10.2307/2657357",
+      "year": 1997
+    },
+    {
+      "authors": "Teele, D. L.",
+      "database": "annual reviews",
+      "source": "Annual Review of Political Science",
+      "source_site": "https://www.annualreviews.org/",
+      "title": "Women's Suffrage: Causes and Consequences",
+      "url": "https://doi.org/10.1146/annurev-polisci-033123-125642",
+      "year": 2025
+    },
+    {
+      "authors": "Castillo, I.",
+      "database": "taylor and francis",
+      "source": "Journal of Iberian and Latin American Studies",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Democratization and inclusion: what women's enfranchisement tells us about the second wave of democracy",
+      "url": "https://doi.org/10.1080/14701847.2024.2374142",
+      "year": 2024
+    },
+    {
+      "authors": "Marques, T. C. de N.",
+      "database": "scielo",
+      "source": "Topoi",
+      "source_site": "https://www.scielo.br/",
+      "title": "Women's rights and regional politics under Cold War. Political and civil rights for Latin American women, 1944-1954",
+      "url": "https://doi.org/10.1590/2237-101X02405204",
+      "year": 2023
+    },
+    {
+      "authors": "Wang, Y.-T.; Lindenfors, P.; Sundström, A.; Jansson, F.; Paxton, P.; Lindberg, S. I.",
+      "database": "wiley",
+      "source": "European Journal of Political Research",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "Women's rights in democratic transitions: A global sequence analysis, 1900-2012",
+      "url": "https://doi.org/10.1111/1475-6765.12201",
+      "year": 2017
+    },
+    {
+      "authors": "Posada-Carbó, E.",
+      "database": "cambridge university press",
+      "source": "Journal of Latin American Studies",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Electoral Juggling: A Comparative History of the Corruption of Suffrage in Latin America, 1830-1930",
+      "url": "https://doi.org/10.1017/S0022216X00005782",
+      "year": 2000
+    },
+    {
+      "authors": "Buck, S. A.",
+      "database": "wiley",
+      "source": "History Compass",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "New Perspectives on Female Suffrage",
+      "url": "https://doi.org/10.1111/j.1478-0542.2005.00133.x",
+      "year": 2005
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A law can open a door at an hour when the person invited through it is still at work. That simple mismatch is the subject of this article. Uruguay recognised women's right to vote and to stand for office in December 1932, early by regional standards. Yet a right announced in a statute still had to be converted into a name on a register. Between the statute and the ballot stood an office, a timetable, a queue, and a working day.\n\nHistorians rightly ask why reform came when it did. One influential answer stresses the alignment of electoral calculation and beliefs about social order among decision makers [1]. That explanation accounts for the vote in the legislature. It does not, by itself, account for the hours during which a newly enfranchised woman could present herself to register. This article therefore shifts attention from the moment of concession to the timetable of access.\n\nThe shift is not a denial of politics. Feminist organisation, party competition, and state reform all shaped the Uruguayan outcome. Studies of the Southern Cone show women pressing claims about labour, civil status, health, and political rights over several decades [2]. Work on Uruguay in particular links feminist activism to the making of an interventionist state [3]. Those struggles created the legal opening. The question here is narrower, and deliberately so.\n\nWhat would a registration record need to show before historians could say that office hours fitted women's working lives? A register that merely lists successful names cannot answer that question. It records who arrived, not who was turned back by a closed door. It also hides the woman who came once, lacked a document, and could not return before the deadline. Silence in such a source is not evidence of ease.\n\nThe Uruguayan chronology makes the problem sharper. Women voted in the local Cerro Chato plebiscite in 1927, before national enfranchisement. The suffrage law followed in 1932, but a coup in 1933 interrupted normal electoral politics. Women first voted in a national election in 1938. Scholarship on Uruguayan feminism warns against treating that first national ballot as the end of inequality [4]. The interval between law and ballot is itself a historical object.\n\nThis article proposes a new framework for reading that interval at the level of the registration desk. It audits four conditions: a usable time window, documents ready to present, a journey and queue that fit inside the window, and a realistic chance to return if something failed. The contribution is a source-critical test, not a claim about any real office. An invented teaching composite of 400 registration attempts shows how the test works.\n\nThe composite is invented, and it is labelled as invented throughout this article. No real woman, office, register, employer, or timetable is described by its counts. Its purpose is to make the logic checkable before anyone applies it to archives. If the four conditions cannot be separated in a teaching example, they will not be separated in a dusty register either. Clarity here protects caution later.\n\nThree readings are compared. The first reads only the date of the law and assumes access followed. The second reads only the number of names registered and assumes effort or interest explains the rest. The third applies the full four-condition audit. The argument is that the third reading asks better historical questions, even when the surviving evidence remains incomplete. It turns an absence into a named unknown rather than a quiet assumption.\n\nThe stakes reach beyond one small country. Every suffrage reform creates a first register, and every first register was compiled under some timetable. Teachers, clerks, seamstresses, domestic workers, nurses, and shop assistants did not share one free hour. A history of citizenship that ignores the clock risks mistaking a schedule for a sentiment. Apathy is too easy an explanation for a closed office.\n\nThe article proceeds in four moves. First, it places office hours inside wider debates about suffrage, citizenship, and electoral administration. Second, it states the audit method, its criteria, and its limits. Third, it works through the invented composite and compares the three readings. Finally, it states what archival evidence would be needed to replace the composite with history. The conclusion is modest by design, because the evidence imagined here is modest too.\n\nRegistration is an unglamorous word, and that is part of its importance. Grand narratives prefer congresses, manifestos, and election nights. Yet the roll compiled in an office decided whose ballot could exist on election night at all. Studying that compilation restores administration to democratic history. It also restores time, the resource working women had least to spare, to the centre of the story.\n\nA further reason for caution is respect for the women who did register. Their names on a roll represent effort under constraints, not effortless inclusion. Some may have lost wages, arranged care, travelled far, or returned twice. Celebrating their arrival should not erase the cost of arriving. The audit honours that cost by naming its components instead of treating success as proof that no barrier existed.\n\nThe choice of Uruguay is deliberate for another reason. Early reform invites a congratulatory narrative in which a progressive country simply recognised equality sooner than its neighbours. Congratulation may be deserved, but it can stop inquiry too early. If even an early reformer imposed timetable friction, then friction is a general feature of enfranchisement, not a sign of backwardness. The audit is thus a tool for comparative history, tested here on a favourable case."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Suffrage history often begins with a date. A constitution changes, a law passes, and a timeline gains a milestone. Dates matter, because legal exclusion is real and its removal is a victory. But a date is a thin description of access. It says nothing about distance, documents, fees, opening hours, or the permission of an employer. A fuller history asks how a right was exercised, by whom, and at what cost in time.\n\nInternational organisation formed part of that fuller story in the Americas. The Inter-American Commission of Women pressed the case for political rights across the hemisphere between 1920 and 1945 [5]. Such pressure helped make suffrage a recognised standard rather than a local eccentricity. Yet an international standard still landed in a municipal office. The distance between a conference resolution and a registration desk is where this article works.\n\nCross-national research likewise shows that women's suffrage spread as a changing model of political citizenship [6]. By the early twentieth century, exclusion increasingly required justification. Uruguay's early reform fits that wider movement, without being reducible to it. Local parties, feminist networks, and reformist traditions gave the global model a specific institutional form. The office timetable was one small part of that form, easily overlooked precisely because it looks administrative.\n\nRecent synthesis warns against two lazy stories about suffrage. The first says modernisation delivered the vote automatically. The second says early women voters were apathetic, conservative, or uninterested in policy [7]. Both stories flatten women's agency. The office-hours question adds a third caution. Even a motivated, organised woman needed a window in which registration was physically possible. Motivation cannot be inferred from a register compiled at inconvenient hours.\n\nRegional timing also resists a single wave. Most Latin American countries enfranchised women after the Second World War, while a few reformed earlier [8]. Uruguay belongs to the early group, alongside Ecuador and, in a more restricted form, Brazil. Early reform is often read as evidence of an especially open political culture. That reading may be partly right. It still leaves open how open the registration office was at four in the afternoon.\n\nAfter 1945, inter-American diplomacy and human-rights language gave women's political rights new regional backing [9]. Uruguay had already crossed the legal threshold by then. Its later debates concerned civil rights, representation, and the gap between formal equality and lived subordination. That gap is the theoretical home of the present audit. Formal equality can coexist with practical friction, and friction often hides in routine administration.\n\nSequence research on democratisation makes a similar point at national scale. Women's civil and political rights do not arrive in one instant, and their order shapes democratic development [10]. Registration sits inside that sequence, between a legal right and its repeated use. A woman entered on a roll could vote, be counted, and be courted by parties. A woman kept off the roll by timetable friction remained legally equal and electorally absent.\n\nElectoral administration in Latin America has never been a neutral machine. Comparative work on the corruption of suffrage shows how rules, officials, and local power shaped who voted and how votes were counted [11]. Office hours are gentler than fraud, but they belong to the same family of filters. A filter need not be corrupt to be unequal. It only needs to fit some lives better than others.\n\nHistoriography of female suffrage has moved toward such differentiated questions. Newer perspectives stress variation by class, race, region, and political context rather than a single march of progress [12]. The timetable audit follows that direction. It asks which women a given schedule fitted: the teacher after school, the clerk at lunch, the domestic worker on an afternoon off, or none of them. Difference, not average access, is the object.\n\nUruguayan feminism itself was differentiated. Leaders such as the physician Paulina Luisi built organisations that linked suffrage to health, education, and legal reform [2][3]. Working women, meanwhile, faced employers, shifts, and household labour that professional advocates could sometimes rearrange. A movement could win a law for all women while its own members enjoyed unequal ease in using it. That tension deserves measurement, not embarrassment.\n\nThe Batllista reform era supplies context without supplying an answer. Early twentieth-century Uruguay expanded public education, labour protection, and state welfare under Colorado Party governments. Such reforms made the state a familiar presence in daily life. They also multiplied offices, forms, and official hours. A reforming state can widen rights and routinise access at the same time. Both effects belong in the same historical account.\n\nConsider the four conditions as translations of familiar historical problems. The time window translates the working day into evidence. Documents translate civil status, literacy, residence, and marital naming into a test at the desk. Journey and queue translate geography and staffing into minutes. The chance to return translates a single failure into either a delay or an exclusion. Each translation can be checked against sources, if sources survive.\n\nThe framework also guards against a common inference. Low registration is often read as low interest, especially for women. That inference assumes equal opportunity to register. Where office hours clash with paid work or care work, the assumption fails. The audit therefore treats interest as a conclusion to be earned, not a default. It asks first whether the door was open when a woman could reach it.\n\nNone of this makes office hours the master key to suffrage history. Parties mobilised voters, families debated respectability, newspapers instructed readers, and officials could help or hinder. Timetable friction is one mechanism among several. Its value is that it is concrete, comparable, and often recoverable from notices, regulations, and memoirs. A mechanism that can be checked is preferable to a mood that cannot.\n\nThe theoretical claim is therefore limited but firm. Citizenship has a schedule as well as a statute. Historians who recover the schedule can distinguish exclusion by law from exclusion by timetable, and both from genuine disengagement. That distinction is the contribution this article offers to suffrage historiography. The next section turns the distinction into a method with explicit steps and criteria.\n\nThe concept of a filter helps connect these literatures. Legal exclusion is the bluntest filter, removing a whole category by statute. Administrative filters are finer, sorting within the legally included by time, place, paper, and persistence. Social filters add respectability, family permission, and employer tolerance. A complete history follows a woman through every filter, not only the first. Failure at any stage produces the same empty space on the roll.\n\nTime itself has a history in this period. Factory whistles, school bells, tram schedules, and office clocks organised urban life with increasing precision. Women's paid and unpaid work was timed by other people's schedules as well as their own. Registration inserted one more timed obligation into that crowded day. Asking whether the obligation fitted is therefore a historical question, not a modern imposition.\n\nComparison with men's registration sharpens the gender analysis. Men had faced registration filters for decades, and parties had learned to help supporters through them. Women entered the system without that accumulated machinery of assistance, at least at first. Feminist organisations and parties could supply help, information, and accompaniment. Where such help existed, timetable friction fell. Where it did not, the office clock governed alone.\n\nCitizenship theory often distinguishes status, rights, and participation. Suffrage law changes status and confers a right. Registration converts that right into a participatory capacity recorded by the state. The conversion step is easy to miss because it produces paperwork rather than speeches. Yet paperwork decides who can act when the election arrives. A theory of citizenship without a registration desk is incomplete in a practical sense.\n\nRespectability formed another filter that timetables could intensify. A woman registering alone, travelling after dark, or queuing among strangers might face family or neighbourhood judgement. Evening opening, helpful for workers, could therefore carry social costs that daytime opening did not. No schedule is neutral for every woman. The audit must ask not only when the office opened, but what appearing at that hour meant."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is an audit, not a reconstruction of a real registration campaign. Its first step is to state the unit of analysis. Here the unit is one registration attempt by one woman at one office on one day. That choice matters, because a woman who failed on Tuesday and succeeded on Friday made two attempts. Counting only final names would erase the failed Tuesday from history.\n\nThe second step is to define four criteria before looking at any counts. A usable window means the office was open during time the woman could actually use. Documents ready means she could present the papers the desk required. Journey and queue fit means travel plus waiting did not exceed the usable window. Return possible means a failed attempt could be repeated before the deadline without prohibitive cost.\n\nThese criteria were selected to separate distinct causes of failure. A closed office, a missing paper, a long queue, and no second chance are different problems with different remedies. Lumping them as non-registration hides the remedy and blames the woman. Separation is the core of the protocol. Each criterion can pass or fail independently, and the pattern of failures carries the interpretation.\n\nThe sample is an invented teaching composite of 400 attempts. It is divided into four schedule types of 100 attempts each. The types are morning-only opening, afternoon-only opening, split morning and afternoon opening, and one weekly evening opening added to daytime hours. No type is presented as a real Uruguayan timetable. The division exists to show how schedule design changes the audit result.\n\nData in the composite are counts of attempts passing each criterion. They were constructed to be internally consistent and easy to verify. Every total can be recomputed from the table, and every percentage uses 400 or 100 as its denominator. That transparency is deliberate. A teaching example that cannot be checked teaches trust in the author, not skill in the reader.\n\nSource criticism governs any future archival use. A regulation stating office hours is one source, but actual practice may have differed. A newspaper notice may announce special registration days. A memoir may recall a queue, a kind clerk, or a refused document. The audit requires the historian to name which source supports each criterion. Unnamed support is treated as unknown, never as a pass.\n\nThe analysis compares three readings of 300 invented interpretation disputes. In each dispute, a reader must decide whether non-registration reflected timetable friction or disengagement. The law-date reading uses only the fact that suffrage was legal. The register-count reading uses only the number of names finally enrolled. The full audit uses all four criteria. Correctness in the composite is defined by construction, so the comparison tests logic, not archival truth.\n\nThis design follows the caution in suffrage historiography against automatic stories [7][12]. It also respects the administrative filter highlighted in electoral history [11]. A method that cannot distinguish a closed door from a refused invitation will reproduce the old apathy story in new language. The protocol therefore forbids inferring motive from absence alone. Motive requires positive evidence, such as testimony, organisation records, or explicit refusal.\n\nSeveral limits must be stated plainly. The composite cannot estimate real Uruguayan registration rates. It cannot rank real offices, towns, or occupations. It cannot show that evening opening existed or that any employer refused leave. Those are empirical questions for archives. What the composite can do is expose the assumptions hidden in simpler readings and specify the evidence that would settle them.\n\nSelection of schedule types also carries a limit. Real offices may have opened on Saturdays, extended hours near deadlines, or sent clerks to workplaces. Each variation would change the window and return criteria. The four types here are a teaching grid, not a typology of the past. A historian using the audit should replace the grid with documented schedules and say so explicitly.\n\nReview of the arithmetic is part of the method. Totals, shares, and gains are stated as equations so that errors can be found. Tables repeat the same counts in a second form, allowing cross-checking. If a table and an equation disagree, the article fails its own standard. That discipline mirrors the demand placed on historical sources: show the working, or the claim does not stand.\n\nEthical care applies even to invented cases. The women in the composite are not portraits of real people, and no occupation is used as a stereotype of virtue or apathy. Domestic workers, teachers, clerks, and seamstresses appear as schedule holders, not as symbols. In archival work, named women deserve the same restraint. A register entry is a person, not merely a data point.\n\nThe procedure can be summarised as a sequence. Define the attempt, state the four criteria, document the schedule, score each criterion from named sources, and only then interpret absence. Compare simpler readings against the full audit to reveal what they assume. Report unknowns as unknowns. That sequence is the method, and the next section applies it to the invented counts.\n\nA worked miniature shows the scoring discipline. Suppose an invented seamstress can leave work only after six, while an invented office closes at five. Her window fails, however ready her documents may be. Suppose instead that the office opens one evening, but the queue outlasts her free hour. Her journey and queue check fails. The pattern, not a general impression of difficulty, determines the interpretation offered.\n\nThe audit also records near misses. An attempt passing three checks is closer to success than one passing none, and the missing check identifies the remedy. Reporting only the all-four rate would hide that gradient. Tables therefore show every criterion separately before the combined result. Readers can see whether failure concentrates in time, paper, travel, or return, and can dispute the interpretation on visible grounds.\n\nCoding rules for ambiguous evidence are stated in advance. If a source shows an office open but says nothing about a woman's free time, the window is unknown, not passed. If documents are listed but their availability is unclear, that check is unknown too. Unknowns are reported beside passes and failures. This rule prevents the archive's silence from being converted into administrative success by default.\n\nFinally, the audit distinguishes stated hours from honoured hours. An office might close early, run out of forms, or turn away a queue at the door. Each event converts a formally usable window into a failed attempt. Diaries, complaints, and newspaper reports are the sources most likely to catch such moments. Without them, the historian reports the stated schedule and labels practice as unknown."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The invented composite contains 400 registration attempts, divided equally among four schedule types. Morning-only opening produced the weakest audit profile. Only 52 of 100 attempts had a usable window, and only 38 passed all four criteria. Documents were ready in 88 attempts, so paperwork was not the main obstacle in that group. The binding constraint was time, exactly the constraint a register of successful names would hide.\n\nAfternoon-only opening performed somewhat better in the composite. A usable window appeared in 64 of 100 attempts, and 47 passed all four criteria. The improvement is instructive because nothing else changed by design. The same women, documents, and journeys met a different clock. A historian reading only final names might call the afternoon group more interested. The audit shows a schedule effect instead.\n\nSplit morning and afternoon opening raised the all-four pass count to 62 of 100. The usable window reached 78 attempts, journey and queue fitted in 82, and a return was possible in 74. Two shorter windows fitted more working patterns than one block. That result demonstrates why total opening hours are a crude measure. Placement of hours can matter as much as their number.\n\nAdding one weekly evening opening produced the strongest profile in the composite. The usable window reached 86 of 100 attempts, and 71 passed all four criteria. Evening access helped women whose paid work filled the daytime. It did not solve every problem, since documents, queues, and return visits still failed sometimes. The evidence in this teaching example supports schedule placement as a real variable, not a decorative detail.\n\nAcross all 400 attempts, a usable window appeared in 280 cases, or 70 percent. Documents were ready in 361 cases, or 90.25 percent. Journey and queue fitted in 311 cases, or 77.75 percent. A return was possible in 281 cases, or 70.25 percent. All four criteria passed in only 218 cases, or 54.5 percent. The gap between the best single criterion and the full audit is the central finding.\n\nThat gap matters because each criterion looks reassuring alone. A report saying documents were ready in nine attempts out of ten sounds like smooth access. A report saying the window fitted in seven attempts out of ten sounds acceptable. Combined, however, barely half the attempts passed everything. Historical access is conjunctive: a woman needed every condition at once. Averages that ignore conjunction flatter the system.\n\nThe pattern of failure also shows where remedies would differ. Morning-only failure calls for different hours or employer leave. Document failure calls for clearer notices, help with papers, or acceptance of alternative proof. Queue failure calls for more clerks, more days, or appointments. Return failure calls for longer registration periods or correction without penalty. One undifferentiated non-registration rate cannot choose among those remedies.\n\nComparison of the three readings sharpens the point. In 300 invented interpretation disputes, the full audit reached the constructed correct outcome in 261 cases, or 87 percent. The law-date reading reached it in 174 cases, or 58 percent. The register-count reading reached it in 153 cases, or 51 percent. The audit gain over the law-date reading is 87 cases, or 29 percentage points.\n\nThe gain over the register-count reading is larger still. It amounts to 108 cases, or 36 percentage points. That result should not surprise historians of elections. Final rolls are outcomes, not explanations, and outcomes compress every filter into one number [11]. Reading the roll as interest repeats the compression. The audit decompresses it into window, documents, journey, and return.\n\nThese results align with wider suffrage scholarship without borrowing its authority. Motivation alignment explains why legislators acted when they did [1]. Feminist organisation explains pressure and preparation [2][3]. International norms explain why exclusion became harder to defend [5][6]. None of those explanations, alone, tells us whether the office was open after a shift. The audit fills a different explanatory slot.\n\nThe Uruguayan sequence gives that slot historical weight. A law in 1932, a coup in 1933, and a first national vote in 1938 created an unusual registration horizon [4]. Women had years to anticipate a ballot, yet political uncertainty surrounded the wait. Registration drives, party organisation, and state administration during that interval deserve close study. Office hours would be one recoverable detail among many in such a study.\n\nClass difference is where the audit earns its keep. A professional woman might rearrange a morning, send papers ahead, or return easily. A domestic worker might depend on an employer's afternoon off. A factory worker might face a fixed shift and a long journey. The same timetable therefore imposed different costs. Scholarship stressing differentiated suffrage experience supports that attention to unequal cost [12].\n\nCare work belongs in the same analysis. A window that fits paid work may clash with school hours, cooking, or care for elders. The composite folds care into the usable window rather than treating it separately. Archival work could separate it where sources allow. Either way, free time is not empty time. A schedule audit that ignores household labour would reproduce the blindness it criticises.\n\nDocuments deserve equal care. A married name, a birth record, proof of residence, or a witness requirement could each stop an attempt. Such stops are sometimes read as bureaucracy in general. The audit asks which document, required by whom, and correctable how. That specificity connects registration to civil status, a central feminist concern in the Southern Cone [2]. Paperwork was politics at desk height.\n\nJourney and queue translate geography into citizenship. Distance from office, tram fare, weather, and staffing all consumed the usable window. Rural women faced different journeys from women in the capital. A national law thus met local geographies. Regional timing research shows reform dates varying across countries [8]. The audit suggests effective access could vary across streets within one country.\n\nReturn possibility is the most neglected criterion. A first failure need not be final if correction is cheap and time remains. Where return required another day of lost wages, failure hardened into exclusion. Deadline design therefore matters as much as opening hours. A generous deadline with poor hours may still exclude. A short deadline with evening opening may include. Both dimensions must be reported together.\n\nThe composite also warns against celebrating evening opening too quickly. In the teaching counts, evening access still left 29 of 100 attempts failing at least one criterion. Night travel, safety, family permission, and fatigue could all limit its value. A real historian would need testimony before praising a timetable. The audit shows what to ask; it does not supply the answers for any real town.\n\nWhat evidence would replace invention with history? Electoral regulations and office notices could establish stated hours. Newspapers could show special days, queues, and instructions to women. Party and feminist organisation records could show registration help. Memoirs and oral histories could recover employer leave, document trouble, and return visits. Each source maps to a named criterion, which keeps the audit honest.\n\nUntil such evidence is assembled, restraint is the correct conclusion. Uruguay's early suffrage law remains a major democratic achievement. It also remains the beginning, not the whole, of access. The finding here is methodological: four separated criteria reveal friction that dates and rolls conceal. That revelation is enough to justify the framework, and no invented count should be quoted as a Uruguayan fact.\n\nOccupational contrast makes the composite easier to imagine, without turning imagination into evidence. A teacher might use a late afternoon window but struggle with a morning one. A shop assistant might be free only when the shop closed, exactly when offices closed too. A domestic worker might depend on a single weekly afternoon. Each pattern is plausible; none is asserted about a real person. Plausibility guides archive questions, never replaces answers.\n\nParty organisation could soften or sharpen every filter. A party that transported supporters, checked documents, and reminded them of deadlines lowered friction for its own voters. A party that helped only likely supporters turned administration into selection. Feminist organisations faced the same choice between universal help and strategic help. The audit can detect such selection only if help itself is recorded as evidence.\n\nNewspapers would be a rich source for that recording. Notices told women where to go, what to bring, and when offices opened. Editorials praised registration or mocked women's supposed indifference. Advertisements and timetables on the same page reveal the competing claims on a woman's day. Reading the notice beside the timetable is a small act of historical imagination with documentary discipline.\n\nThe strongest objection is that office hours may have been generous and well publicised. That is entirely possible, and the audit welcomes the proof. Generous hours, documented and corroborated, would pass the window check and redirect attention elsewhere. A framework that can clear a suspect is more trustworthy than one that only convicts. The point is to test the clock, not to blame it in advance.\n\nThe return criterion interacts with political uncertainty in a way worth noting. Between 1932 and 1938, a woman asked to register could not be certain when, or under what regime, she would vote. Registering early required effort for a deferred and uncertain benefit. That uncertainty raised the effective cost of every queue and second visit. Timetable friction therefore weighed more heavily than it would before a fixed, imminent election.\n\nGeography inside the capital deserves the same attention as the rural journey. An office across the city could consume a lunch hour in travel alone. Neighbourhood offices, if they existed, would change the journey check completely. Mapping offices against workplaces and homes is thus part of the audit. Distance is measured in minutes of usable time, not only in streets on a map.\n\nEmployer permission links the audit to labour history. Leave to register is a small workplace right, easily granted or refused. A sympathetic employer could release a whole workshop; a hostile one could make registration cost a day's pay. Union organisation might negotiate such leave, turning a private favour into a collective claim. Those negotiations, if documented, would show citizenship being bargained at the factory gate."
+    },
+    {
+      "title": "Conclusion",
+      "text": "A suffrage law tells historians when exclusion ended in principle. A registration timetable tells them when inclusion was possible in practice. This article has argued that both belong in the history of citizenship. Uruguay's 1932 reform, followed by a first national women's vote in 1938, makes the distinction vivid [4]. The interval between principle and practice is not empty time.\n\nThe four-condition audit offers a new framework for studying that interval. It separates usable window, documents, journey and queue, and return possibility. In the invented composite, documents were ready in 90.25 percent of attempts, yet all four conditions passed in only 54.5 percent. That contrast is the lesson. Access fails by conjunction, and single reassuring figures hide the failure.\n\nThe comparison of readings reinforces the contribution. The full audit outperformed the law-date reading by 29 percentage points and the register-count reading by 36 points in the teaching disputes. Those gains are constructed, not discovered in an archive. Their value lies in showing what simpler readings assume. A date assumes access; a roll assumes interest; an audit asks for evidence.\n\nWider scholarship supports the questions, even though it cannot answer them for a particular office. Suffrage was neither automatic nor a gift to passive recipients [7]. It emerged from organisation, party calculation, international norms, and changing ideas of citizenship [1][5][6]. Registration friction belongs in that story as the last administrative mile. Small mechanisms can have large distributive effects.\n\nFuture research should replace every invented count with documented evidence. Stated hours, actual practice, document rules, travel, queues, and correction procedures can each be sourced or marked unknown. Occupation and care responsibilities should be recovered where possible, without turning women into stereotypes. The result would be a history of enfranchisement measured at the desk, not only proclaimed in the statute.\n\nThe final claim is modest and portable. Before calling non-registration apathy, check the clock. Before celebrating a law, ask when the office opened, who could come, what papers were demanded, and whether a failed attempt could be repeated. Citizenship has a schedule. Historians who recover that schedule will write a fairer history of the vote.\n\nThat discipline also protects the achievement of Uruguayan suffragists from a false fragility. Showing friction at the registration desk does not diminish the victory of 1932. It shows what women overcame to turn a statute into ballots, and what remained unequal after formal equality. A mature history can hold triumph and friction in the same hand. Indeed, it must, if the women who queued are to be seen clearly.\n\nFor teachers, the framework offers a classroom exercise with a serious point. Students can audit an invented timetable, discover how conjunction hides failure, and then ask what sources would prove the real schedule. That sequence teaches source criticism through a concrete democratic problem. It also teaches respect for administrative detail. Democracy lives in offices and hours as well as in constitutions and speeches.\n\nOne last caution concerns the language historians use for women who never reached the roll. Words such as apathetic, indifferent, or unprepared describe an inner state that a missing name cannot prove. The audit replaces those adjectives with checkable conditions and named unknowns. That replacement is fairer to the dead and more useful to the living. It also leaves the door open, at a documented hour, for better evidence to enter."
+    }
+  ],
+  "slug": "uruguay-women-vote-1932-registration-office-hours-shift-overlap-audit-history",
+  "tables": [
+    {
+      "caption": "Invented teaching composite of four-check registration office hours audit results in 400 attempts, by schedule type.",
+      "rows": [
+        [
+          "Schedule type",
+          "Attempts",
+          "Usable window",
+          "Documents ready",
+          "Journey and queue fit",
+          "Return possible",
+          "All four pass"
+        ],
+        [
+          "Morning only",
+          "100",
+          "52 (52 percent)",
+          "88 (88 percent)",
+          "70 (70 percent)",
+          "61 (61 percent)",
+          "38 (38 percent)"
+        ],
+        [
+          "Afternoon only",
+          "100",
+          "64 (64 percent)",
+          "90 (90 percent)",
+          "74 (74 percent)",
+          "66 (66 percent)",
+          "47 (47 percent)"
+        ],
+        [
+          "Split morning and afternoon",
+          "100",
+          "78 (78 percent)",
+          "91 (91 percent)",
+          "82 (82 percent)",
+          "74 (74 percent)",
+          "62 (62 percent)"
+        ],
+        [
+          "One weekly evening added",
+          "100",
+          "86 (86 percent)",
+          "92 (92 percent)",
+          "85 (85 percent)",
+          "80 (80 percent)",
+          "71 (71 percent)"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; counts illustrate audit logic and are not evidence about real women, offices, registers, employers, timetables, or elections."
+    },
+    {
+      "caption": "Invented teaching composite of each audit check across 400 registration attempts.",
+      "rows": [
+        [
+          "Check",
+          "Pass",
+          "Share"
+        ],
+        [
+          "Usable time window",
+          "280",
+          "70 percent"
+        ],
+        [
+          "Documents ready",
+          "361",
+          "90.25 percent"
+        ],
+        [
+          "Journey and queue fit",
+          "311",
+          "77.75 percent"
+        ],
+        [
+          "Return possible",
+          "281",
+          "70.25 percent"
+        ],
+        [
+          "All four checks",
+          "218",
+          "54.5 percent"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; counts illustrate audit logic and are not evidence about real women, offices, registers, employers, timetables, or elections."
+    },
+    {
+      "caption": "Invented teaching composite comparing three readings of the correct outcome in 300 interpretation disputes.",
+      "rows": [
+        [
+          "Reading",
+          "Correct outcome",
+          "Share"
+        ],
+        [
+          "Full four-check audit",
+          "261",
+          "87 percent"
+        ],
+        [
+          "Law date only",
+          "174",
+          "58 percent"
+        ],
+        [
+          "Register count only",
+          "153",
+          "51 percent"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; counts illustrate audit logic and are not evidence about real women, offices, registers, employers, timetables, or elections."
+    }
+  ],
+  "title": "Open When She Could Come? Auditing Registration Office Hours Against Working Women's Shifts After Uruguay's 1932 Suffrage Law"
+}
