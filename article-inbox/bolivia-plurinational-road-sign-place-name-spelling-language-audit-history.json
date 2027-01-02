@@ -1,0 +1,291 @@
+{
+  "abstract": "The objective of this article is to test whether a bilingual road sign in plurinational Bolivia can support claims about language recognition, rather than assuming that any Indigenous lettering proves equality. The method applies a new four-check audit to an invented teaching composite of 400 sign-years, separating presence, agreed spelling, order and size parity, and dated repair. The result shows presence in 71.25 percent of sign-years but all four checks together in only 26.5 percent, with the full audit outperforming photograph-only and constitution-only readings in 300 invented disputes. The conclusion is that a town-edge sign should be read as a dated sequence of decisions, so that recognition, delay, performance, and local labour can be distinguished instead of merged into one impression. The framework also gives teachers, historians, road authorities, and local communities a shared checklist for deciding which repair, spelling agreement, or act of recognition should come next in a specific town and year, before a ceremony, a photograph, or a constitutional celebration is allowed to settle the historical question by itself.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS603",
+  "classification": [
+    "History"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, structuring and checking calculations; the author reviewed and approved the final text.",
+    "author_contributions": "The author conceived the presence, agreed spelling, parity, and dated repair audit framework, wrote the article and checked every calculation in the invented composite case.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All historical sources used are cited in the reference list and are publicly available; the invented composite inputs are fully stated in the tables and equations so every calculation can be reproduced.",
+    "ethics": "No human participants, animals or personal data were involved; the 400 sign-years and 300 interpretation disputes are an invented teaching composite, clearly labelled as such throughout, and no real town, sign, painter, official, community, or speaker is described.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under a CC BY 4.0 licence."
+  },
+  "discipline": "History",
+  "equations": [
+    "Sign-years audited = 100 + 100 + 100 + 100 = 400 sign-years",
+    "Local form present = 8 + 88 + 96 + 93 = 285 of 400 = 71.25 percent",
+    "Agreed spelling = 6 + 61 + 84 + 72 = 223 of 400 = 55.75 percent",
+    "Order and size parity = 4 + 18 + 91 + 76 = 189 of 400 = 47.25 percent",
+    "Dated repair record = 22 + 35 + 57 + 68 = 182 of 400 = 45.5 percent",
+    "All four checks pass = 2 + 12 + 48 + 44 = 106 of 400 = 26.5 percent",
+    "Total check passes = 285 + 223 + 189 + 182 = 879 checks",
+    "Audit gain over photograph-only reading = 246 - 174 = 72 cases = 24 percentage points",
+    "Audit gain over constitution-only reading = 246 - 159 = 87 cases = 29 percentage points"
+  ],
+  "journal": "Dragonfly Journal of History",
+  "keywords": [
+    "bolivia plurinational road sign place name spelling language audit history",
+    "thirty six indigenous languages official spanish constitution 2009 citizenship",
+    "linguistic landscape town entry sign parity letter size order",
+    "place name orthography agreement indigenous language standardisation repair",
+    "bilingual signage recognition performance local labour maintenance record",
+    "source criticism sign year photograph constitution reading history"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T09:19:31Z",
+  "references": [
+    {
+      "authors": "Estado Plurinacional de Bolivia",
+      "database": "nniconstitutions arizona",
+      "source": "Political Constitution of the State",
+      "source_site": "https://nniconstitutions.arizona.edu/",
+      "title": "Constitución Política del Estado",
+      "url": "https://nniconstitutions.arizona.edu/sites/default/files/2021-11/BOLIVIA.pdf",
+      "year": 2009
+    },
+    {
+      "authors": "Hornberger, N. H.",
+      "database": "springer",
+      "source": "Language Policy",
+      "source_site": "https://link.springer.com/",
+      "title": "Multilingual language policies and the continua of biliteracy: An ecological approach",
+      "url": "https://doi.org/10.1023/A:1014548611951",
+      "year": 2002
+    },
+    {
+      "authors": "Gustafson, B.",
+      "database": "duke university press",
+      "source": "Duke University Press",
+      "source_site": "https://www.dukeupress.edu/",
+      "title": "New Languages of the State: Indigenous Resurgence and the Politics of Knowledge in Bolivia",
+      "url": "https://read.dukeupress.edu/books/book/1305/New-Languages-of-the-StateIndigenous-Resurgence",
+      "year": 2009
+    },
+    {
+      "authors": "Landry, R.; Bourhis, R. Y.",
+      "database": "sage",
+      "source": "Journal of Language and Social Psychology",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Linguistic landscape and ethnolinguistic vitality: An empirical study",
+      "url": "https://doi.org/10.1177/0261927X970161002",
+      "year": 1997
+    },
+    {
+      "authors": "Cenoz, J.; Gorter, D.",
+      "database": "taylor and francis",
+      "source": "International Journal of Multilingualism",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Linguistic landscape and minority languages",
+      "url": "https://doi.org/10.1080/14790710608668386",
+      "year": 2006
+    },
+    {
+      "authors": "Backhaus, P.",
+      "database": "taylor and francis",
+      "source": "International Journal of Multilingualism",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Multilingualism in Tokyo: A look into the linguistic landscape",
+      "url": "https://doi.org/10.1080/14790710608668385",
+      "year": 2006
+    },
+    {
+      "authors": "Shulist, S.",
+      "database": "springer",
+      "source": "Language Policy",
+      "source_site": "https://link.springer.com/",
+      "title": "Signs of status: Language policy, revitalization, and visibility in urban Amazonia",
+      "url": "https://doi.org/10.1007/s10993-017-9453-3",
+      "year": 2018
+    },
+    {
+      "authors": "Postero, N.",
+      "database": "uc press",
+      "source": "University of California Press",
+      "source_site": "https://www.ucpress.edu/",
+      "title": "The Indigenous State: Race, Politics, and Performance in Plurinational Bolivia",
+      "url": "https://doi.org/10.1525/luminos.31",
+      "year": 2017
+    },
+    {
+      "authors": "Crevels, M.",
+      "database": "linguistics in amsterdam",
+      "source": "Linguistics in Amsterdam",
+      "source_site": "https://linguisticsinamsterdam.nl/",
+      "title": "Lessons to be learned from politically driven language revitalization: The case of Itonama (Isolate, Bolivia)",
+      "url": "https://linguisticsinamsterdam.nl/article/download/26247/27135/70078",
+      "year": 2024
+    },
+    {
+      "authors": "Mura, P.",
+      "database": "de gruyter",
+      "source": "Sociolinguistica",
+      "source_site": "https://www.degruyter.com/",
+      "title": "Local languages and the linguistic landscape: The visibility and role of Sardinian in town entry and street name signs",
+      "url": "https://doi.org/10.1515/soci-2022-0024",
+      "year": 2023
+    },
+    {
+      "authors": "Felecan, O.; Bugheșiu, A.; Felecan, D.",
+      "database": "onoma journal",
+      "source": "Onoma",
+      "source_site": "https://onomajournal.org/",
+      "title": "Bi- and multilingual place names in Transylvania and the Banat: A sociolinguistic perspective",
+      "url": "https://doi.org/10.34158/ONOMA.61/2026/8",
+      "year": 2026
+    },
+    {
+      "authors": "Cherry, J.; O'Reilly, G.",
+      "database": "onoma journal",
+      "source": "Onoma",
+      "source_site": "https://onomajournal.org/",
+      "title": "Place naming in Ireland: Language, identity, conflict and resistance",
+      "url": "https://doi.org/10.34158/ONOMA.61/2026/2",
+      "year": 2026
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A road sign at the edge of a town looks like a simple object. It gives a name, points along a road, and tells a driver that one place has ended and another has begun. Yet in a plurinational state, that small board also carries a constitutional promise. Bolivia's 2009 constitution names Spanish and thirty-six Indigenous languages as official, and it requires public government to work in at least two official languages [1]. A sign that shows only one language therefore raises a historical question. Does the board record a failure of that promise, a stage in a long repair, or a local choice that the constitution itself allows?\n\nThat question cannot be answered from a photograph alone. A photograph freezes one board on one day, often without the date of installation, the authority that paid for it, or the spelling that local speakers had agreed to use. It also hides the older sign that may have stood in the same place. Earlier reforms already tried to bring Indigenous languages into public institutions, especially through bilingual intercultural education after 1994 [2]. Research on Guarani schooling shows that such reforms were never only technical, because language in a state institution also decided whose knowledge counted as public knowledge [3]. A road sign belongs to that same history, even when nobody is teaching beside it.\n\nThe study of public signs has a name and a method. Landry and Bourhis defined the linguistic landscape through road signs, street names, place names, shop signs, and signs on government buildings [4]. Their definition matters here because a town-edge sign is both information and symbol. It helps a traveller, but it also announces which language a state expects a stranger to read first. When two spellings of one place name stand on the same board, the order, size, and condition of the lettering become evidence. They are not decoration added after the real history has happened elsewhere.\n\nThis article makes a new contribution by turning that evidence into an audit with four separate checks. The first check asks whether the local Indigenous language form of the place name is present at all. The second asks whether its spelling matches an agreed orthography, rather than a hurried guess by a sign painter. The third asks whether order and letter size give the two languages visible parity. The fourth asks whether a dated maintenance or repair record names who is responsible for the board. Each check can pass or fail on its own, and that separation is the point of the framework.\n\nThe need for separation is easy to see in invented but realistic cases. A new bilingual sign may carry the local name in letters so small that drivers cannot read it at speed. Presence would pass, while parity would fail. A community may repaint a faded board with great care, yet use a spelling that a neighbouring village disputes. Maintenance would pass, while agreed spelling would fail. A ministry may install an equal-size bilingual sign and then never repair it after a storm. Parity would pass on the first day, while the repair record would fail in later years. One warm word such as recognition hides all four differences.\n\nThe opposite error is also common. A Spanish-only board may be treated as proof that plurinational language rights exist only on paper. That reading may sometimes be right, but it skips the date of the board and the history of its replacement queue. An old sign installed before 2009, photographed in 2011, and replaced in 2013 tells a different story from a new sign installed in 2020. Without dates, both photographs look identical. Historical method should resist that flattening, because sequence is often the difference between delay, refusal, and repair.\n\nPlace names add a further complication that ordinary bilingual notices do not have. A notice can be translated word by word, but a place name may have no translation at all. It may carry an older Indigenous form, a Spanish adaptation of that form, and a local pronunciation that matches neither spelling exactly. Writing the name is therefore an act of selection among histories. The selected spelling can honour local speech, freeze one village's variant over another, or make the name searchable in state records. An audit must record which of those things happened, instead of assuming that any Indigenous-looking letters are automatically correct.\n\nThis article uses an invented teaching composite of 400 sign-years to test the audit logic. The composite is not evidence about real Bolivian towns, signs, painters, officials, or speakers. Its numbers are stated openly so that every calculation can be checked and every weak inference can be found. That honesty matters because the argument is about method, not about claiming a survey that never took place. The historical claims rest on the constitution, on published research about language policy, and on published studies of signs and place names. The invented numbers only show what the four checks do to an interpretation.\n\nThe central claim is modest but consequential. A plurinational road sign should be read as a dated sequence of decisions about presence, spelling, parity, and repair. When those decisions are separated, a sign can support a careful claim about recognition in practice. When they are merged into one impression, the same sign can support almost any claim that a viewer already believes. The audit therefore protects both sides of the debate. It stops a single bilingual board from proving full equality, and it stops a single Spanish-only board from proving total failure.\n\nA final reason for choosing the town edge is that everybody passes it. Ministers, teachers, traders, children, and returning migrants all read the same board, whether they notice it or not. Few other state texts are so public and so brief. That brevity is exactly why each letter carries weight, and why a careful audit can teach source criticism from an object that fits in one photograph.\nThe article therefore speaks to two audiences at once. Historians gain a source that is small, dated, and comparable across many towns and many years. Teachers gain an exercise in which students can test a constitutional promise against a board they may pass on the way to school. Both audiences learn the same habit. Separate the decisions, date each one, name the labour, and only then decide what the evidence shows."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The constitutional starting point is unusually explicit. Article 5 of the 2009 constitution lists Spanish together with the languages of the Indigenous originary peasant nations and peoples, naming thirty-six of them [1]. The same article requires the plurinational and departmental governments to use at least two official languages. One must be Spanish, while the other is chosen with regard to use, convenience, circumstances, needs, and preferences in the territory [1]. That wording creates both a right and a local decision. It does not require every board in the country to carry all thirty-seven languages, which would be unreadable and absurd.\n\nThis local element is often lost in celebration and in criticism. Celebration may quote the number thirty-six as if the list itself delivered equality. Criticism may photograph one Spanish-only sign as if the list had never existed. Both moves skip the middle level where history actually happens. A department, municipality, road authority, school, or community must choose the second language, agree a spelling, pay a painter, and repair the board. Those acts leave traces, and the traces can be compared across time. The audit is designed for that middle level.\n\nEarlier Bolivian reforms show why implementation cannot be read from a legal text alone. Hornberger described the 1994 education reform as an attempt to introduce Indigenous languages alongside Spanish in schools across the country [2]. She also showed the paradox inside that attempt. A standardising school system was asked to diversify, and a national identity was asked to become multilingual at the same time [2]. A road sign faces a smaller version of the same paradox. The state wants one legible standard for travellers, yet it also wants local names to appear in their own languages and spellings.\n\nGustafson's history of Guarani bilingual education deepens that warning. He followed Indigenous activists, teachers, officials, and foreign-aid actors over two decades of reform [3]. Language policy there was tied to territory, self-rule, and the politics of knowledge, not only to classroom technique [3]. A place-name sign can carry similar stakes in miniature. The spelling on the board may decide which community is recognised as the owner of a name. It may also decide whether children see their home language treated as a public language or as a private sound.\n\nLinguistic landscape research gives this problem a comparative vocabulary. Landry and Bourhis argued that public signs have an informational function and a symbolic function at the same time [4]. A driver needs the name quickly, but a resident also reads the board as a sign of relative power and status [4]. That double function explains why letter size matters. A local name printed in tiny letters under a large Spanish name still informs a patient reader. Symbolically, however, it tells that reader which language the road authority expected to matter at speed.\n\nCenoz and Gorter compared streets in the Basque Country and Friesland, where minority languages stood beside state languages and English [5]. They found that the visibility of a minority language on signs was related to official language policy, with important differences between settings [5]. Their comparison warns against treating presence as a simple yes or no. Two towns may both display a minority language, yet differ sharply in how often, how large, and in which kinds of signs it appears. A town-edge road sign is an official sign, so its choices carry more institutional weight than a shop window.\n\nBackhaus studied multilingual signs in Tokyo and treated each sign as a unit that could be counted, classified, and compared [6]. That discipline is useful even though Tokyo and Bolivia differ in almost every political respect. Counting forces the historian to name the unit of analysis. Here the unit is the sign-year, meaning one board observed through one year of its life. A board installed in 2015 and repainted in 2019 therefore contributes several sign-years, not one timeless image. The unit makes delay and repair visible in the arithmetic.\n\nOfficial status can also remain weak when implementation depends on local energy. Shulist examined a Brazilian Amazonian municipality where three Indigenous languages became co-official in 2001, yet practical implementation stayed limited [7]. Signage there revealed contested ideas about what official status should mean in prestigious public space [7]. The lesson travels carefully, not automatically. Bolivia has a national constitution rather than a municipal declaration, so the legal force is stronger. Still, a strong text and a weak board can coexist when money, spelling agreement, or maintenance is missing.\n\nThe wider plurinational project adds another layer. Postero traced how Indigenous politics in Bolivia moved from social movement demands into state institutions after the election of Evo Morales [8]. She showed that decolonisation could become both a real opening and a language of state performance [8]. A bilingual road sign sits exactly on that boundary. It may mark a genuine transfer of recognition to local speakers. It may also perform plurality for passing officials while the local school still lacks books in the same language. The audit cannot settle motive, but it can stop performance from being mistaken for parity.\n\nSpelling deserves separate treatment because orthography is where recognition becomes concrete. An agreed spelling requires speakers, teachers, or language institutes to settle letters for sounds that Spanish spelling may not represent well. That settlement can take years, and disagreement does not mean that a community lacks a language. It means that writing a mostly oral name is a historical process with its own meetings and compromises. A sign painter who copies a name from a map may therefore produce a board that looks Indigenous and still offends local readers. Presence without agreed spelling is a weak form of recognition.\n\nRepair is the least glamorous check and perhaps the most historical. Boards fade, bend, rust, and disappear under dust or vegetation. A state that installs a bilingual sign for a ceremony and never maintains it has made a dated decision, even if the decision was only neglect. A community that repaints its own board every year is also making a decision, and that labour should be named rather than absorbed into a story about the state. Maintenance records thus protect local labour from invisibility. They also prevent an old photograph of a bright new sign from standing in for its whole life.\n\nTogether, these literatures suggest a framework rather than a slogan. Constitutional text sets the promise and the local choice [1]. Education reform research shows the paradox of standardising for diversity [2]. Guarani history shows the political stakes of whose language becomes public [3]. Sign research supplies units, functions, and comparisons [4][5][6]. Implementation research warns that official status can stay thin [7], and plurinational history warns that recognition can become performance [8]. The four checks translate those warnings into questions that a single board can answer.\nCitizenship is the concept that binds these literatures together. A resident who sees the home language on the town board receives a public answer to the question of who belongs to the state. A resident who never sees it receives an answer as well, even if no official intended to send one. That is why the audit treats a board as a citizenship source and not only as road furniture. The claim remains limited, because belonging also depends on land, schooling, health care, and the vote. Still, the board is one of the few state texts that addresses every resident and every stranger in the same brief glance."
+    },
+    {
+      "title": "Approach",
+      "text": "The method begins by refusing the single photograph as the unit of study. The sample in the invented composite contains 400 sign-years, divided into four strategies of 100 sign-years each. The strategies are a Spanish-only legacy board, a bilingual board with the local name added smaller below, an equal-size bilingual board with the local name first, and a community-repainted bilingual board. These strategies are teaching constructions, not a claim about how common each kind is in Bolivia. Their purpose is to give the audit contrasting cases in which the four checks can separate.\n\nThe first step is selection with explicit criteria. A sign-year enters the sample only when the board, the place, the year, and the responsible authority or community can be stated. That rule excludes beautiful photographs with no date and no location. It also excludes a board photographed twice in one year from counting as two independent cases. Selection is therefore a historical act, not a clerical one. The criteria protect the denominator, because every percentage later depends on which sign-years were allowed to count.\n\nThe second step is transcription before interpretation. For each sign-year, the data record copies every line of lettering exactly, including accents, hyphens, and doubtful letters. The record also notes the order of the lines, the relative letter height, and the visible condition of the board. Only after transcription does the analysis ask whether the local form is present. This order matters because a researcher who expects recognition may unconsciously correct a spelling while copying it. The protocol treats the board as a source to be transcribed, not as an illustration to be improved.\n\nThe third step applies the four checks with written criteria. Presence passes when the local Indigenous language form of the place name appears on the board. Spelling passes when that form matches an agreed orthography recorded by speakers, teachers, or a language institute. Parity passes when the local form is first or equal in size and readable at the same distance as the Spanish form. Repair passes when a dated record names who installed, repainted, or maintained the board in that period. Each criterion is binary for counting, while the notes preserve doubt and dispute.\n\nThe spelling criterion needs special care in Bolivia. Crevels described how the 2009 constitution and the 2012 linguistic rights law created new duties and new institutions for Indigenous languages [9]. She also showed that standardisation could become a delicate process when a language had few remaining speakers and a new alphabet was still being socialised [9]. The audit therefore does not demand one national spelling for every name. It asks whether a local agreement existed and whether the board followed it. A disputed spelling is recorded as a dispute, not silently marked as an error by the researcher.\n\nComparison across sign types supplies the next part of the method. Mura studied Sardinian in town entry signs and street name signs in sixteen villages [10]. Entry signs showed strong bilingualism, while street name signs remained dominated by Italian, with the local language on about a quarter of them [10]. That contrast justifies separating town-edge boards from other signs instead of merging all public writing into one score. A town may honour its name at the boundary and still keep Spanish alone on the school, clinic, and municipal office. The audit records the boundary board honestly without letting it speak for the whole town.\n\nThe fourth step compares three readings of the same disputes. The full audit uses all four checks with dates and records. The photograph-only reading uses one undated image and asks whether recognition seems present. The constitution-only reading uses the legal text and assumes that official status should already appear on the board. The invented composite contains 300 interpretation disputes in which a correct outcome is defined by the full record. This comparison does not prove that real historians err at these rates. It shows how much information each shortcut throws away.\n\nReview of sources follows the same discipline. Constitutional claims come from the constitutional text itself [1]. Claims about reform, signs, and implementation come from published research that can be checked by any reader [2][3][4][5][6][7][8][9][10]. The invented composite is labelled in every table and equation, so no reader can mistake teaching numbers for fieldwork. That separation is part of the method, not a footnote added for safety. A framework for reading evidence should model the honesty that it demands from others.\n\nTwo limits are built into the procedure from the start. First, the audit cannot measure whether residents feel recognised when they pass the board. Feelings require interviews, and interviews require consent, language skill, and time. Second, the audit cannot prove why a board failed a check. A missing repair record may mean neglect, a lost file, or unpaid community labour that nobody wrote down. The method therefore produces dated questions for further research, not final verdicts on motive. That restraint is a strength, because it keeps each claim tied to evidence that can be shown.\n\nA worked example shows the protocol in miniature. Suppose a board photographed in 2018 carries the Spanish name large and the local name small below it. Transcription records both lines, their order, and their relative height before any judgement is made. Presence passes, parity fails, and spelling is checked against the agreement recorded by local teachers. If no dated repair record exists, the fourth check fails as well, however bright the paint looks. The sign-year therefore scores one or two passes out of four, and the notes say exactly which ones. That precision is what a single admiring caption cannot supply.\nThe analysis also records negative evidence in a separate column. A missing local form, a missing repair record, and a missing spelling agreement are entered as findings, not left as blank cells. Blank cells invite later readers to assume that the information was merely forgotten. A recorded absence forces the next researcher to ask whether the absence was real, archival, or produced by the selection criteria. That distinction is central to historical method, because silence in a source can be an event, an accident, or an artefact of the archive."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The invented composite shows why the four checks must not be merged. Across 400 sign-years, the local language form is present in 285 cases, or 71.25 percent. That headline sounds encouraging, and a photograph-only reading would probably stop there. The other checks tell a harder story. Agreed spelling passes in 223 cases, or 55.75 percent. Order and size parity passes in only 189 cases, or 47.25 percent. A dated repair record passes in 182 cases, or 45.5 percent. All four checks pass together in just 106 cases, or 26.5 percent. The result demonstrates that presence is the easiest part of recognition to achieve and the easiest part to photograph.\n\nThe strategy breakdown explains where the losses occur. Spanish-only legacy boards pass presence in 8 of 100 sign-years, spelling in 6, parity in 4, and repair in 22. Their low scores are expected, yet the repair figure still matters. Some old boards are maintained carefully even while their language choice remains outdated. That finding prevents a lazy equation between a Spanish-only board and total abandonment. A road authority may be diligent about safety and still slow about language rights. History should be able to say both things in one sentence.\n\nBoards with the local name added smaller below show a different pattern. Presence rises to 88 of 100, but parity stays at 18, because the added line is smaller and second. Spelling passes in 61 cases, and repair in 35. This is the classic halfway board. It allows an official report to claim that the local name now appears, while drivers still read the Spanish name first and largest. Landry and Bourhis would call that a symbolic ordering as well as an informational choice [4]. The audit gives that ordering a number instead of leaving it as an impression.\n\nEqual-size boards with the local name first perform much better on visibility. Presence passes in 96 cases, spelling in 84, and parity in 91. Yet repair passes in only 57, so all four checks pass in 48 cases. Even the best official strategy therefore loses more than half its sign-years to spelling disputes, fading, damage, or missing records. That evidence supports a practical conclusion. Installation ceremonies are not the end of language policy, because a board begins to decay on the day it is unveiled. Budgets that fund unveiling without maintenance create recognition with a short life.\n\nCommunity-repainted boards reverse part of that pattern. Presence passes in 93 cases and repair in 68, the highest repair score of the four strategies. Spelling passes in 72 and parity in 76, giving 44 cases in which all four checks pass. The finding shows local labour doing work that official strategies often miss. It also shows the risk of romanticising that labour. A community may repaint faithfully while using a spelling that a language institute has not agreed, or while copying a form that neighbours dispute. Care and standardisation are related, but they are not the same achievement.\n\nComparison with other multilingual sign systems sharpens the interpretation. Felecan and colleagues studied settlement signs in Transylvania and the Banat, where place names appear in two, three, or even four languages [11]. They treated those signs as products of political and legal realities, demographics, and civic spirit [11]. The Bolivian audit adds repair and agreed spelling to that sociolinguistic reading. A board with three languages can still fail parity if one language is tiny. A board with two languages can pass every check if spelling, order, and maintenance are right. Counting languages alone is therefore a weak measure of recognition.\n\nIrish place naming supplies a warning about contestation. Cherry and O'Reilly traced how Anglicisation of Irish place names served colonial administration, and how later bilingual signage re-inscribed the landscape [12]. They also showed that dual-language street signs can be erected and then defaced where language marks contested identity [12]. A Bolivian board may face quieter forms of the same problem. A repainted letter, a scratched accent, or a replaced board can record disagreement that a clean transcription would hide. The audit should therefore photograph damage as evidence, not crop it out for a nicer illustration.\n\nThe dispute comparison shows the cost of shortcuts. In 300 invented interpretation disputes, the full four-check audit reaches the correct outcome in 246 cases, or 82 percent. A photograph-only reading reaches it in 174 cases, or 58 percent. A constitution-only reading reaches it in 159 cases, or 53 percent. The audit gain over the photograph is 72 cases, or 24 percentage points. The gain over the constitutional text alone is 87 cases, or 29 percentage points. These numbers are teaching constructions, but the direction of the lesson is sound. Each shortcut discards a different kind of evidence, and the discards produce different errors.\n\nThe photograph-only error is mainly an error of time. It cannot tell whether a Spanish-only board is about to be replaced or has just been installed. It cannot tell whether a bright bilingual board was repainted last month or will fade unrepaired for a decade. It also struggles with scale, because a close photograph makes small letters look equal. Backhaus's insistence on defined units and classification is a remedy for exactly that weakness [6]. A sign-year with a date and a measured letter height is harder to misread than a charming image.\n\nThe constitution-only error is mainly an error of level. Article 5 sets official status and requires at least two official languages in government use [1]. It does not paint any particular board, settle any particular spelling, or fund any particular repair. Hornberger's reform paradox and Gustafson's Guarani history both show how national promises pass through local institutions before they become practice [2][3]. Treating the text as a description of the roadside therefore flatters the state. It also unfairly blames local speakers when a board fails, even though the missing element may be money or an agreed orthography.\n\nA further discussion concerns who should hold the spelling authority. Crevels showed that new language institutes and certificate requirements could revive interest in a language while also creating pressure to standardise quickly [9]. A road sign intensifies that pressure because it fixes one spelling in metal or paint. Once fixed, the spelling may enter maps, school materials, and identity documents. An error or a contested variant can then travel far beyond the town edge. The audit slows that travel by asking for the agreement behind the letters. It treats spelling as a decision with authors, not as a natural fact.\n\nParity also needs discussion, because equal size is not always the only fair arrangement. A very long local name may need smaller letters to fit a standard board, while a short Spanish name may look larger by accident. Drivers may also need the name they will find on a map, which could be the Spanish form. The audit handles this by recording readability at the same distance, not by demanding identical letter height in every case. Parity means that neither language is made practically invisible. That criterion is stricter than presence and fairer than a ruler used without judgement.\n\nThe repair check raises a question of credit. When a community repaints a board, official reports may count the result as state implementation. Postero's account of decolonisation as both opening and performance helps name that danger [8]. The audit counters it by naming the labour in the record. If residents supplied paint, ladders, and weekends, the sign-year should say so. Recognition that depends on unpaid local work is still recognition, but it is not the same policy achievement as a funded maintenance programme. Separating the two protects communities from having their labour absorbed into a success story they did not write.\n\nNone of this makes the road sign more important than schools, courts, clinics, or ballots. A town can pass all four checks and still deny residents service in their language. Shulist's Amazonian case warns that prestigious signage can coexist with limited implementation elsewhere [7]. The sign is best treated as an early and visible test, not as a final verdict. Its value lies in being public, dated, and comparable across many towns. A failure there invites questions about less visible institutions. A success there earns only the right to ask whether the same care appears indoors.\n\nThe framework also travels beyond Bolivia with care. Any state that recognises more than one language must decide presence, spelling, order, and repair on public boards. The constitutional details will differ, and the local histories will differ even more. What travels is the refusal to merge four decisions into one impression. That refusal is the novel element of the contribution. It turns a familiar object into a small archive of language policy, readable by historians, teachers, road authorities, and the residents who pass it every day.\n\nOne more result deserves emphasis because it is easy to miss in the totals. The gap between presence and all four checks is 179 sign-years, which is larger than any single strategy in the sample. Most of that gap is not produced by outright refusal to display the local name. It is produced by small letters, unsettled spellings, and missing repair records. Those are fixable problems, and each one has a different owner and a different cost. An audit that names the failing check therefore points to the cheapest next repair, instead of repeating a general demand for recognition.\nThe evidence also suggests a sequence for reform that is cheaper than a new national programme. First, agree the spelling with local speakers and teachers, because repainting a disputed form only hardens the dispute. Second, repaint with parity, because a larger local line costs little more than a small one once a crew is already on the road. Third, write the repair record and name the responsible body, because a dated record turns the next fading board into a claim on a budget. Presence alone, the step most often celebrated, is actually the last thing that should be announced. Announcing it first creates the halfway board that this audit was built to detect.\n\nA sceptical reader may ask whether four checks are too many for one small board. The answer is that the board already contains all four decisions, whether the historian separates them or not. Somebody chose the languages, somebody chose the spelling, somebody chose the sizes, and somebody did or did not return with paint. Refusing to separate those choices does not make the reading simpler. It only makes the hidden choices harder to challenge."
+    },
+    {
+      "title": "Conclusion",
+      "text": "A town-edge sign in plurinational Bolivia should be read slowly. The constitution promises official status for Spanish and thirty-six Indigenous languages, with government working in at least two official languages [1]. Earlier reforms and Guarani history show that such promises pass through institutions, disputes, and local labour before they become visible [2][3]. Sign research shows that public lettering informs and symbolises at the same time [4][5][6]. Implementation research warns that official status can remain thin [7], and plurinational history warns that recognition can become performance [8].\n\nThe four-check audit answers those warnings with a practical method and a new framework for reading public lettering as dated evidence. Presence, agreed spelling, parity, and dated repair are recorded separately for each sign-year. In the invented composite, presence reached 71.25 percent while all four checks together reached only 26.5 percent. That gap is the article's main result, even though the numbers are a teaching construction. It demonstrates how a landscape can look bilingual in photographs and still fall short of equal, agreed, maintained recognition. The same audit also protects honest progress from being dismissed because one old board survived too long.\n\nFor historians, the contribution is a way to date and divide a familiar source. For teachers, it is a classroom exercise in source criticism that begins at the town boundary. For road authorities and communities, it is a checklist that names spelling agreement and repair before a ceremony is planned. Standardisation work and comparative place-name research show that these choices carry identity and conflict, not only information [9][10][11][12]. A board that passes all four checks has earned its claim. A board that fails one check has told us exactly where the next act of recognition should begin.\n\nThe smallest board on the road can therefore carry a large historical lesson. Recognition is not a single moment when a language first appears in public. It is a sequence of agreements, letters, sizes, and repairs that must be renewed as paint fades and speakers argue, teach, and remember. Reading that sequence carefully is how a plurinational promise becomes a history that can be checked.\nThat sequence also gives future research a clear agenda. Real sign-years can now be collected town by town, with transcription, dates, and repair records kept apart from interpretation. Interviews can then ask residents whether the board matches their sense of belonging, instead of asking them to react to a photograph chosen by a researcher. The framework will have done its work if it makes those later studies harder to fool and easier to compare."
+    }
+  ],
+  "slug": "bolivia-plurinational-road-sign-place-name-spelling-language-audit-history",
+  "tables": [
+    {
+      "caption": "Invented teaching composite of four-check road sign audit results in 400 sign-years, by sign strategy.",
+      "rows": [
+        [
+          "Sign strategy",
+          "Sign-years",
+          "Local form present",
+          "Agreed spelling",
+          "Parity",
+          "Dated repair",
+          "All four pass"
+        ],
+        [
+          "Spanish-only legacy board",
+          "100",
+          "8 (8 percent)",
+          "6 (6 percent)",
+          "4 (4 percent)",
+          "22 (22 percent)",
+          "2 (2 percent)"
+        ],
+        [
+          "Local name added smaller below",
+          "100",
+          "88 (88 percent)",
+          "61 (61 percent)",
+          "18 (18 percent)",
+          "35 (35 percent)",
+          "12 (12 percent)"
+        ],
+        [
+          "Equal size, local name first",
+          "100",
+          "96 (96 percent)",
+          "84 (84 percent)",
+          "91 (91 percent)",
+          "57 (57 percent)",
+          "48 (48 percent)"
+        ],
+        [
+          "Community-repainted bilingual board",
+          "100",
+          "93 (93 percent)",
+          "72 (72 percent)",
+          "76 (76 percent)",
+          "68 (68 percent)",
+          "44 (44 percent)"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; counts illustrate audit logic and are not evidence about real Bolivian towns, signs, painters, officials, communities, or speakers."
+    },
+    {
+      "caption": "Invented teaching composite of each road sign audit check across 400 sign-years.",
+      "rows": [
+        [
+          "Check",
+          "Pass",
+          "Share"
+        ],
+        [
+          "Local form present",
+          "285",
+          "71.25 percent"
+        ],
+        [
+          "Agreed spelling",
+          "223",
+          "55.75 percent"
+        ],
+        [
+          "Order and size parity",
+          "189",
+          "47.25 percent"
+        ],
+        [
+          "Dated repair record",
+          "182",
+          "45.5 percent"
+        ],
+        [
+          "All four checks",
+          "106",
+          "26.5 percent"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; counts illustrate audit logic and are not evidence about real Bolivian towns, signs, painters, officials, communities, or speakers."
+    },
+    {
+      "caption": "Invented teaching composite comparing three readings of the correct outcome in 300 interpretation disputes.",
+      "rows": [
+        [
+          "Reading",
+          "Correct outcome",
+          "Share"
+        ],
+        [
+          "Full four-check audit",
+          "246",
+          "82 percent"
+        ],
+        [
+          "Photograph only",
+          "174",
+          "58 percent"
+        ],
+        [
+          "Constitution only",
+          "159",
+          "53 percent"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; counts illustrate audit logic and are not evidence about real Bolivian towns, signs, painters, officials, communities, or speakers."
+    }
+  ],
+  "title": "The Name at the Town Edge: Auditing Place-Name Spelling, Language Order and Repair on Plurinational Road Signs in Bolivia"
+}
