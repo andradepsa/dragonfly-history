@@ -1,0 +1,266 @@
+{
+  "abstract": "The objective of this theoretical study is to audit transcript punctuation after the pause in a FEB veteran testimony. A full stop can turn hesitation into certainty. A comma can turn searching memory into smooth sequence. The method uses a declared composite, invented for teaching and fully stated here. It codes 240 pause tokens by their principal punctuation treatment. It then compares two transcript versions of 120 uncertainty-bearing clauses. One version cleans every pause away. The other keeps a visible pause mark. Results show full stops on 72 tokens, exactly 30 percent of the composite. Bracketed pause notes and ellipses together cover another 72 tokens. Clean clauses invite a certain reading in 96 of 120 cases, or 80 percent. Pause-marked clauses do so in only 42 cases, or 35 percent. The gap is therefore 45 percentage points. Date claims show a smaller but still material gap of 25 points. The conclusion is that punctuation is historical evidence, not decoration. Archives should preserve the pause, name the convention, and keep audio beside transcript. Readers should compare testimony with the military report without letting either genre erase uncertainty. This new framework contributes a checkable audit for oral sources, classroom reading, and editorial practice.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS101",
+  "classification": [
+    "History"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, structuring and checking calculations; the author reviewed and approved the final text.",
+    "author_contributions": "The author conceived the transcript punctuation audit framework, wrote the article and checked every calculation in the invented composite case.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All historical and methodological sources used are cited in the reference list; the invented composite inputs are fully stated in the tables and equations so every calculation can be reproduced.",
+    "ethics": "No human participants, animals or personal data were involved; the veteran, testimony, military report, pause tokens and clauses are an invented teaching composite, clearly labelled as such throughout.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under a CC BY 4.0 licence."
+  },
+  "discipline": "History",
+  "equations": [
+    "Pause token total = 72 + 48 + 36 + 36 + 24 + 24 = 240 tokens",
+    "Full stop share = 72 / 240 x 100 = 30 percent",
+    "Comma share = 48 / 240 x 100 = 20 percent",
+    "Visible hesitation tokens = 36 + 36 + 24 = 96 tokens",
+    "Visible hesitation share = 96 / 240 x 100 = 40 percent",
+    "Clean certainty rate = 96 / 120 x 100 = 80 percent",
+    "Marked certainty rate = 42 / 120 x 100 = 35 percent",
+    "Certainty gap = 80 - 35 = 45 percentage points",
+    "Date trust gap = 70 - 45 = 25 percentage points",
+    "Emotion attribution gain = 65 - 30 = 35 percentage points"
+  ],
+  "journal": "Dragonfly Journal of History",
+  "keywords": [
+    "FEB veteran testimony",
+    "transcript punctuation audit",
+    "oral history pause",
+    "certainty and hesitation",
+    "military report comparison",
+    "historical sources narrative"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T17:39:20Z",
+  "references": [
+    {
+      "authors": "Rosenheck, U.",
+      "database": "revista esbocos",
+      "source": "Revista Esbocos",
+      "source_site": "https://periodicos.ufsc.br/index.php/esbocos/article/download/2175-7976.2015v22n34p142/32221",
+      "title": "Olive drab in black and white: the Brazilian Expeditionary Force, the US Army and racial national identity",
+      "url": "https://doi.org/10.5007/2175-7976.2016v22n34p142",
+      "year": 2016
+    },
+    {
+      "authors": "Portelli, A.",
+      "database": "suny press",
+      "source": "The Death of Luigi Trastulli and Other Stories: Form and Meaning in Oral History, State University of New York Press",
+      "source_site": "https://www.reimaginethepast.org/wp-content/uploads/Handout-8_What-Makes-Oral-History-Different__Eng.pdf",
+      "title": "What makes oral history different",
+      "url": "https://www.reimaginethepast.org/wp-content/uploads/Handout-8_What-Makes-Oral-History-Different__Eng.pdf",
+      "year": 1991
+    },
+    {
+      "authors": "Bucholtz, M.",
+      "database": "elsevier",
+      "source": "Journal of Pragmatics",
+      "source_site": "https://doi.org/10.1016/S0378-2166(99)00094-6",
+      "title": "The politics of transcription",
+      "url": "https://doi.org/10.1016/S0378-2166(99)00094-6",
+      "year": 2000
+    },
+    {
+      "authors": "Thompson, P.",
+      "database": "oxford university press",
+      "source": "Oxford University Press",
+      "source_site": "https://www.oup.com.au/books/higher-education/history/9780192893178",
+      "title": "The Voice of the Past: Oral History",
+      "url": "https://www.oup.com.au/books/higher-education/history/9780192893178",
+      "year": 2000
+    },
+    {
+      "authors": "Alberti, V.",
+      "database": "editora fgv",
+      "source": "Editora FGV",
+      "source_site": "https://museu.pm.ro.gov.br/historia-oral/2/",
+      "title": "Ouvir contar: textos em historia oral",
+      "url": "https://museu.pm.ro.gov.br/historia-oral/2/",
+      "year": 2004
+    },
+    {
+      "authors": "Nora, P.",
+      "database": "jstor",
+      "source": "Representations",
+      "source_site": "https://www.jstor.org/stable/2928520",
+      "title": "Between memory and history: les lieux de memoire",
+      "url": "https://www.jstor.org/stable/2928520",
+      "year": 1989
+    },
+    {
+      "authors": "Schacter, D. L.",
+      "database": "pubmed",
+      "source": "American Psychologist",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/10199218/",
+      "title": "The seven sins of memory: insights from psychology and cognitive neuroscience",
+      "url": "https://doi.org/10.1037/0003-066X.54.3.182",
+      "year": 1999
+    },
+    {
+      "authors": "Oliver, D. G.; Serovich, J. M.; Mason, T. L.",
+      "database": "oxford academic",
+      "source": "Social Forces",
+      "source_site": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1400594/",
+      "title": "Constraints and opportunities with interview transcription: towards reflection in qualitative research",
+      "url": "https://doi.org/10.1353/sof.2006.0023",
+      "year": 2005
+    },
+    {
+      "authors": "Poland, B. D.",
+      "database": "sage journals",
+      "source": "Qualitative Inquiry",
+      "source_site": "https://journals.sagepub.com/doi/10.1177/107780049500100302",
+      "title": "Transcription quality as an aspect of rigor in qualitative research",
+      "url": "https://doi.org/10.1177/107780049500100302",
+      "year": 1995
+    },
+    {
+      "authors": "Lapadat, J. C.; Lindsay, A. C.",
+      "database": "sage journals",
+      "source": "Qualitative Inquiry",
+      "source_site": "https://study.sagepub.com/sites/default/files/judith%20c%20lapadat%2099.pdf",
+      "title": "Transcription in research and practice: from standardization of technique to interpretive positionings",
+      "url": "https://doi.org/10.1177/107780049900500104",
+      "year": 1999
+    },
+    {
+      "authors": "Oliveira, A. B.; Bernardes, M. M. R.; Kneodler, T. S.; Lourenco, M. B. C.",
+      "database": "scielo",
+      "source": "Texto e Contexto Enfermagem",
+      "source_site": "https://www.scielo.br/j/tce/a/tYZSMWczRmgWGcmFJLsNpMP/abstract/?lang=en",
+      "title": "Memories revealed: veteran nurses discourses on their fight for reinstatement in the military field",
+      "url": "https://doi.org/10.1590/0104-07072017002720016",
+      "year": 2017
+    },
+    {
+      "authors": "Nascimento, L. S.; Steinbruch, F. K.",
+      "database": "scielo",
+      "source": "RAUSP Management Journal",
+      "source_site": "https://www.scielo.br/j/rmj/a/bvqcVKmZwgG6bLk36sScbFQ/?format=html&lang=en&ilang=en",
+      "title": "The interviews were transcribed, but how? Reflections on management research",
+      "url": "https://doi.org/10.1108/RAUSP-05-2019-0092",
+      "year": 2019
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A veteran stops before naming a village in Italy. The recorder keeps running through four seconds of silence. Then he says the name slowly, with a rising tone. On the printed page, that moment can look very different. A transcriber may write a full stop before the name. Another may write three dots and keep the search visible. A third may delete the pause and join both clauses. Each page tells the reader how sure the speaker was. Yet the speaker never chose any of those marks.\n\nThat small editorial act is the problem of this article. The question is direct and testable in a teaching model. How much certainty does punctuation add after a pause? The setting is a testimony recorded about seventy years after the war. The comparison document is a military report written near the events. One source remembers, hesitates, corrects, and sometimes refuses. The other source orders, dates, abbreviates, and closes each item. Reading them together is necessary and also dangerous. Their different genres can be mistaken for different truth values.\n\nThe Brazilian Expeditionary Force, known as the FEB, fought in Italy. Its soldiers were popularly called pracinhas in Brazil. Published memoirs and oral testimonies later reshaped public memory of them. Research on those testimonies shows identity being argued through recollection [1]. A veteran speaking late in life addresses several audiences at once. He speaks to family, to former comrades, and to the nation. He also speaks to an interviewer holding a microphone. His pauses belong to that whole scene of address. They are not empty spaces between real words.\n\nOral history theory has long warned against flattening that scene. Portelli argued that oral sources reveal meaning as well as events [2]. Subjectivity is not contamination to be scrubbed from the record. It is part of what the historian must interpret. The transcript, however, quietly converts sound into visual order. Tone, rhythm, volume, and silence survive only through conventions. Punctuation is the most familiar of those conventions. Because it looks like ordinary grammar, readers rarely question it.\n\nTranscription studies make the same warning from another direction. Bucholtz showed that transcripts take sides through representation [3]. Naturalized transcription follows written discourse conventions closely. Denaturalized transcription keeps visible links to oral form. Neither style is innocent, and neither is automatically superior. Each style enables some interpretations and discourages others. The audit proposed here therefore avoids a simple purity rule. It asks what each mark does to perceived certainty.\n\nThis article makes a novel contribution to that debate. It offers a new framework for counting punctuation effects. The framework separates pause, mark, clause, and reader inference. That separation is the original move of the study. Many discussions praise faithful transcription in general terms. Fewer specify which mark changes which historical judgement. Here the judgements are certainty, date trust, and emotional attribution. Each judgement receives a count, a rate, and a difference.\n\nThe evidence is a declared composite, not an archival discovery. Every veteran, village, pause, and clause is invented here. No real interview was coded for this theoretical exercise. No real military report is quoted or paraphrased below. The invention is deliberate, transparent, and pedagogically useful. It lets one mechanism vary while everything else stays fixed. Readers can check every total with pencil and paper. They can also reject the inputs and rerun the logic.\n\nThree distinctions organise the argument from the start. First, a pause is an event in recorded time. Second, punctuation is an editorial sign on a page. Third, certainty is an inference made by a reader. Confusing those three layers produces bad source criticism. A long silence does not prove a false memory. A neat sentence does not prove a true one. The audit keeps the layers apart so they can be related.\n\nThe military report needs the same layered reading. Its full stops were also chosen by a writer. Its dates came from orders, logs, and staff routines. Its silence about fear may reflect genre, not absence. A report can be precise about a road junction. It can still omit hunger, confusion, and friendly fire. Testimony can be wrong about a calendar date. It can still preserve the felt order of a night march. Neither document should be used as a lie detector.\n\nClassrooms often stage this comparison too quickly for students. The old voice sounds warm, hesitant, and human. The typed report sounds cold, brief, and official. Students then choose a winner before analysing either source. Punctuation helps push that premature choice along. Clean testimony reads like a polished memoir chapter. Pause-marked testimony reads like thinking still in progress. The words may be identical in both versions. Only the editorial surface has changed between them.\n\nArchives face a practical version of the same problem. Audio files are large, fragile, and hard to search. Transcripts are portable, quotable, and easy to index. Researchers therefore cite the transcript far more often. Search engines also reward the cleanest available text. Over time, the edited page can replace the recorded voice. That replacement is convenient and quietly consequential. A pause deleted for readability may vanish from scholarship.\n\nThe article proceeds through theory, method, and worked results. Theoretical Background places punctuation inside memory and genre. Approach defines the composite, categories, and counting rules. Development and Discussion reports rates and tests rival readings. Conclusion returns to archives, teaching, and editorial responsibility. Throughout, citations support concepts rather than invented counts. The counts stand or fall by their stated arithmetic.\n\nA further complication comes from translation across time and register. The veteran speaks Portuguese shaped by region and generation. The transcript may standardise spelling without announcing that choice. Military terms may be expanded for younger readers. Place names in Italy may receive modern Italian spelling. Each kindness to the reader alters the surviving surface. Punctuation belongs to that same family of kindnesses. The audit therefore treats helpfulness and distortion as neighbours. Good editing can do both at the same time. Naming the edit is what separates help from concealment."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Oral history begins with a relationship, not a document. Thompson treated recorded testimony as evidence with its own rules [4]. The interview creates a source through dialogue and trust. Memory, identity, and present concerns shape every answer. That shaping does not make testimony useless to historians. It makes naive extraction from testimony indefensible. The historian must ask who spoke, to whom, and why. The historian must also ask who typed the result.\n\nBrazilian oral history developed strong archival guidance for that work. Alberti described interviews as sources constituted through method [5]. Preparation, recording, transcription, and custody all matter. A transcript is therefore one stage in a longer chain. Each stage can preserve or narrow the original encounter. Marking silences and interruptions is one preservation choice. Smoothing them away is another, with different effects. The choice should be documented rather than hidden.\n\nMemory also works beyond the individual speaker. Nora distinguished living memory from deliberate sites of memory [6]. Anniversaries, monuments, museums, and archives organise remembrance. A FEB testimony recorded decades later enters that organised field. The veteran may repeat phrases heard at commemorations. He may resist those phrases with a private detail. His pause may mark the border between both registers. Punctuation can hide that border from later readers.\n\nCollective frames help explain such border moments. Public memory supplies ready plots for wartime service. Heroism, sacrifice, neglect, and homecoming are available plots. Personal recollection may fit one plot only partly. Hesitation can signal friction between plot and episode. A comma may absorb the friction into narrative flow. An ellipsis may leave the friction visible on the page. Neither mark explains the friction by itself.\n\nCognitive research adds a further caution about certainty. Schacter classified memory errors into seven broad sins [7]. Transience, blocking, misattribution, and bias are relevant here. A speaker may retrieve a scene without its date. He may attach a correct detail to a wrong place. He may also know that his retrieval is incomplete. The pause can carry that metacognitive warning to listeners. Deleting it removes evidence about his own confidence.\n\nConfidence and accuracy are related but not identical. A fluent answer can still be confidently wrong. A hesitant answer can still be substantially right. Historians should therefore avoid two opposite shortcuts. The first shortcut treats hesitation as proof of unreliability. The second treats emotion as proof of authenticity. Both shortcuts replace analysis with a mood. Punctuation can trigger either mood before analysis begins.\n\nPortelli helps keep the analysis on firmer ground [2]. Oral sources tell us what people believed they did. They also tell us what meaning events later acquired. A pause before a place name may show searching. It may also show grief, tact, or fear of contradiction. The historian cannot decide from duration alone. Context, sequence, and corroboration must do that work. The transcript should preserve the cue for that work.\n\nBucholtz adds the politics of who receives which surface [3]. Powerful speakers often receive cleaned, standardised transcripts. Marginal speakers may receive heavily marked dialect spellings. One surface confers authority before content is judged. The other surface invites condescension or comic reading. Veterans can occupy both positions across different settings. A general may be polished by an official publication. A private may be quoted with every stumble preserved. The audit must therefore ask whose pauses get deleted.\n\nGrammar and prosody are not the same system. Written punctuation marks syntactic and rhetorical boundaries. Speech uses pitch, tempo, breath, and silence instead. Mapping one system onto the other requires judgement. A falling tone may invite a full stop. A held breath may invite a dash or ellipsis. A short silence may need no mark at all. No universal conversion table can settle every case.\n\nCertainty itself has several distinct objects in testimony. A speaker may be certain about sequence but not date. He may trust a face but doubt a surname. He may remember fear clearly and orders vaguely. He may know a road yet forget its military name. A single clean sentence can flatten those differences. Pause marks can localise uncertainty at the right clause. That localisation is valuable for historical criticism.\n\nThe military report has its own certainty surface. Staff writing favours completed actions and named units. Times, grid references, and casualties receive compact forms. Doubt may be moved to annexes or omitted entirely. Later readers can mistake compactness for complete knowledge. The report author also worked under institutional pressure. He wrote for superiors, records, and possible inquiry. His full stops served command as much as description.\n\nGenre comparison should therefore be symmetrical and explicit. Testimony should not be graded only by report standards. Reports should not be graded only by narrative standards. Each source answers some questions better than others. Each source also hides some questions from view. Punctuation is one hiding place among several. Vocabulary, paragraphing, headings, and omissions hide things too. This article isolates punctuation to make it countable.\n\nFour theoretical claims follow from the literature reviewed. First, transcription is interpretation, not mechanical copying. Second, memory cues include hesitation and self-correction. Third, collective plots can pressure individual recollection. Fourth, genre conventions manufacture different certainty effects. The composite audit translates those claims into operations. It does not prove them again with invented numbers. It shows how an archive could test their consequences.\n\nNarrative velocity adds another layer to the punctuation problem. A battle lasting hours may be told in two sentences. A quiet meal may receive ten minutes of narration. Pauses often gather where velocity changes abruptly. The speaker moves from summary into a single remembered scene. Or he leaves a scene and returns to general reflection. A full stop can make that shift look planned. An ellipsis can show the gear change happening live. Historians interested in meaning should want that cue preserved [2].\n\nSilence also has social rules inside an interview room. A veteran may pause because a spouse is listening nearby. He may pause because a grandchild entered with coffee. He may wait for the interviewer to stop writing notes. He may search for a word that will not offend. None of those pauses is primarily about memory failure. Coding them all as uncertainty would be a category error. Context notes from the recording session help prevent that error. Alberti's archival chain includes such session documentation for good reason [5].\n\nThe report genre has social rules of its own. Officers wrote upward through a chain of command. Bad news required framing, timing, and sometimes omission. A terse line may hide a dispute about responsibility. A confident time may hide two conflicting unit clocks. Staff punctuation served institutional closure after action. Reading that closure as neutral fact repeats its purpose. Symmetrical criticism asks who needed each document to sound settled. That question links punctuation to power in both genres [3]."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit with stated inputs. All persons, places, pauses, and clauses are invented. The design follows one fictional FEB veteran testimony. It also imagines one contemporary military report beside it. No archive was visited and no audio was analysed. The purpose is theoretical clarification through checkable arithmetic. Readers should treat every rate as a model result. They should not cite any rate as a wartime finding.\n\nTranscription choices were framed as a continuum of representation. Oliver and colleagues contrast naturalism with denaturalism in transcription [8]. Naturalism captures utterances in maximum feasible detail. Denaturalism removes stutters, pauses, and nonstandard features. This audit borrows that contrast for two page versions. The clean version removes pause evidence almost completely. The marked version keeps one visible sign per pause. Both versions use exactly the same spoken words.\n\nQuality control requires naming threats to transcript trustworthiness. Poland argued that transcription quality belongs inside research rigour [9]. Deliberate tidying and accidental alteration both threaten quality. Sentence structure decisions are a named source of alteration. That warning motivates the category system used below. Each pause receives exactly one principal treatment code. Ambiguous cases are assigned by the strongest visible mark. The rule is crude, explicit, and reproducible by hand.\n\nTranscription is also theory-laden in its basic categories. Lapadat and Lindsay showed that choices enact interpretive positions [10]. A codebook therefore reveals the auditor's theory of reading. This codebook assumes readers infer certainty from closure. Full stops signal closure more strongly than commas. Ellipses and bracketed notes signal continuation or interruption. Deleted pauses signal that nothing needs explaining. Those assumptions are stated so they can be challenged.\n\nThe first sample contains 240 invented pause tokens. A pause token is one silence before a content clause. Short breaths inside a word are excluded by definition. Interviewer pauses are excluded from the veteran count. Laughter, coughing, and recorder handling are also excluded. Inclusion requires a following claim about the past. Exclusion removes purely social talk about coffee or chairs. The sample size was chosen for clean percentage arithmetic.\n\nSelection criteria were fixed before any counting began. Each token had to precede a date, place, person, or action. Each token needed one principal punctuation treatment. Each treatment had to be visible or clearly absent. Tokens with overlapping speech were excluded from the model. Tokens at paragraph boundaries were kept in the sample. Their treatment still affects how the next claim reads. The protocol thus favours consequential pauses over decorative ones.\n\nSix categories exhaust the 240 pause tokens. Full stop means the prior clause closes completely. Comma means the pause becomes ordinary sentence flow. Ellipsis means trailing or searching speech stays visible. Dash means interruption or abrupt restart stays visible. Bracketed note means words such as pause appear explicitly. Deleted means no mark records the silence at all. Category counts are inputs, not discoveries from data.\n\nThe second sample contains 120 uncertainty-bearing clauses. Each clause contains a hedge, correction, or searching pause. Examples include maybe, I think, or a restarted name. The same 120 clauses appear in both transcript versions. Clean transcription deletes pause marks and regularises punctuation. Marked transcription preserves ellipsis, dash, or bracketed note. Word order and vocabulary remain identical across versions. Only the editorial surface changes between the two readings.\n\nThree reader judgements are coded for each version. Certain reading means the clause sounds settled and final. Date credited means a stated date sounds trustworthy. Emotion attributed means feeling is assigned to the veteran. These judgements are also invented model inputs. They simulate how a careful reader might respond. They do not report an experiment with human participants. Their role is to expose the size of possible effects.\n\nAnalysis proceeds in five explicit steps for replication. Step one checks that category counts sum to 240. Step two converts each count into a percentage share. Step three converts each judgement count into a rate. Step four subtracts marked rates from clean rates. Step five tests sensitivity under alternative category assignments. Search, selection, inclusion, and exclusion rules are stated above. Data, source, sample, criteria, and protocol are therefore visible. Compare, review, method, procedure, and analysis are all operationalised.\n\nSeveral safeguards limit overclaiming from the composite design. First, invented inputs cannot estimate real archive frequencies. Second, reader judgements cannot substitute for reader research. Third, one veteran cannot represent all FEB testimony. Fourth, one report genre cannot represent all staff writing. Fifth, punctuation interacts with layout and prior knowledge. The model isolates one mechanism for inspection. Real studies should replace inputs with coded archival evidence.\n\nEthics also shaped the choice of a fictional case. No elderly veteran is exposed to public error counting. No family hears a relative reduced to a percentage. No nurse, private, or officer is quoted without consent. The composite protects real people while testing a method. Archives applying the method need consent and custody rules. They also need narrator review where agreements require it. Technical elegance never overrides those obligations to speakers.\n\nCoding reliability was modelled through a simple disagreement rule. Two imaginary coders classify each pause independently first. Disagreements are resolved by the strongest visible mark. A bracketed note outranks an ellipsis in that hierarchy. An ellipsis outranks a dash for searching speech. A dash outranks a comma for abrupt restart. A full stop outranks every weaker boundary sign. Deleted pauses are coded only when no sign appears. The hierarchy is arbitrary but fully declared in advance. Real projects should report agreement before resolving disagreements.\n\nA worked miniature example clarifies the coding unit. Imagine the clause about a river crossing at dawn. The veteran pauses before naming the far bank village. A full stop before the village closes the prior clause. An ellipsis before the village keeps the search visible. A bracketed note names the silence as a pause. Deletion joins crossing and village into one smooth claim. Four pages result from one recorded silence. The audit counts which page an archive chose to publish."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result concerns how pauses reach the page. Full stops close 72 of the 240 invented tokens. That count equals exactly 30 percent of the sample. Commas absorb another 48 tokens into sentence flow. Their share is exactly 20 percent of the sample. Together, closure and flow account for half the pauses. A reader meeting only those pages sees little searching. The voice appears to move from claim to claim.\n\nVisible hesitation marks cover a smaller combined share. Ellipses mark 36 tokens, or 15 percent exactly. Bracketed pause notes also mark 36 tokens. Dashes mark 24 tokens, or 10 percent exactly. Deleted pauses account for the remaining 24 tokens. The category total is 72 plus 48 plus 36 plus 36 plus 24 plus 24. That sum is 240, so the codebook is exhaustive. No token is counted twice in the principal treatment.\n\nThe distribution already reveals an editorial tendency in the model. Half the pauses become grammar rather than evidence. Another tenth disappear without any visible trace. Only four tenths retain an explicit hesitation sign. Those signs are ellipsis, dash, and bracketed note combined. Their combined count is 96 of 240 tokens. The combined share is therefore 40 percent exactly. Most silence has been converted before interpretation starts.\n\nFEB testimony research shows why that conversion matters historically. Rosenheck used memoirs and published oral testimonies as sources [1]. Such publications already passed through editors and institutions. Their punctuation cannot be treated as the veteran's own. A polished page may reflect a publisher's house style. It may also reflect an association's commemorative purpose. Source criticism must include that publication pathway. Otherwise, editorial smoothness becomes false biographical evidence.\n\nThe second result compares certainty across transcript versions. Clean clauses invite certain reading in 96 cases. The clean certainty rate is 80 percent of 120. Marked clauses invite certain reading in 42 cases. The marked certainty rate is 35 percent of 120. Subtracting gives a gap of 45 percentage points. The words did not change between those versions. Punctuation alone carries the modelled difference in inference.\n\nThat gap is large enough to alter historical argument. A clean quotation can support a firm narrative sentence. The same marked quotation demands a qualifying clause. Historians write differently when qualification seems necessary. They may seek corroboration before naming a date. They may attribute a motive more cautiously to officers. They may also notice the interviewer's role in prompting. Editorial surface thus reaches into footnotes and conclusions.\n\nDate trust shows a smaller but still material effect. Clean versions credit the stated date in 84 cases. That rate equals 70 percent of the clause sample. Marked versions credit the date in 54 cases. That rate equals 45 percent of the same sample. The difference is 25 percentage points exactly. Dates are where testimony and report often collide. Punctuation can decide which source looks careless first.\n\nConsider a fictional clause about a February attack. The veteran pauses, restarts, and then names a day. Clean punctuation prints the day as a settled fact. Marked punctuation shows the search before the day. The military report may give a neighbouring date instead. A clean transcript makes the conflict look like contradiction. A marked transcript makes it look like retrieval under pressure. Both readings still require external corroboration for settlement.\n\nEmotion attribution moves in the opposite direction. Clean clauses assign emotion in 36 of 120 cases. That rate is 30 percent of the clause sample. Marked clauses assign emotion in 78 cases. That rate is 65 percent of the same sample. The marked version therefore adds 35 percentage points. Visible hesitation invites readers to imagine feeling. That invitation can humanise or sentimentalise the speaker.\n\nRecent FEB memory research warns against sentimental simplification. Oliveira and colleagues analysed veteran nurses' discourses of reinstatement [11]. Their sources included written, oral, and photographic documents. The nurses' struggle concerned status, gender, and military belonging. Emotion there was tied to institutional exclusion and recognition. A pause in such testimony may carry protest, not fragility. Marking the pause preserves a cue without decoding it. Readers must still interpret the cue through context.\n\nMethodological writing on transcription supports that restraint. Nascimento and Steinbruch criticise reports that merely say interviews were transcribed [12]. They demand detail about norms, reflexivity, and procedure. An archive following their advice would publish its convention. It would state whether pauses were timed or impressionistic. It would state who transcribed and who revised. It would also state what the narrator approved. Those details let readers discount punctuation effects intelligently.\n\nSensitivity analysis tests whether conclusions depend on fragile inputs. Suppose half the full stops became bracketed notes instead. Full stops would fall from 72 to 36 tokens. Their share would fall from 30 to 15 percent. Bracketed notes would rise from 36 to 72 tokens. Visible hesitation would then cover 132 of 240 tokens. That share would equal 55 percent of the sample. Editorial policy alone can flip the apparent voice.\n\nSuppose instead that deleted pauses became ellipses. Ellipses would rise from 36 to 60 tokens. Their share would become 25 percent exactly. Visible hesitation would cover 120 of 240 tokens. That is exactly half the pause sample. No spoken word changes under either sensitivity test. Only the archive's representational contract changes. The exercise proves possibility, not real-world frequency.\n\nCounterarguments deserve serious weight in editorial practice. Heavy pause marking can make testimony hard to read. It can also stigmatise speakers with less formal education. Bucholtz warned that denaturalized forms can carry stigma [3]. A page full of stumbles may invite unfair judgement. Accessibility for students and general readers also matters. Clean reading editions therefore have a legitimate purpose. The problem begins when the clean edition hides its making.\n\nA two-layer archive solves much of that tension. Layer one preserves audio with time-coded transcript segments. Layer two offers a readable edition for quotation. The readable edition links back to audio timestamps. Its preface names every regularisation rule applied. Quotations about certainty should cite the marked layer. Quotations about narrative content may cite either layer. That division respects both evidence and readability.\n\nThe military report should receive a parallel two-layer treatment. A facsimile preserves stamps, corrections, and marginal notes. A transcription makes the report searchable and quotable. Editorial expansions should appear inside square brackets. Uncertain readings should carry a visible question mark. The report's own hesitations then remain available. Symmetry prevents testimony from bearing all visible doubt. Both genres become artefacts with makers and conventions.\n\nTeaching can use the composite without any archival access. Students receive the same clause in both versions. They rate certainty before discussing the punctuation difference. They then identify which mark moved their judgement. Next, they compare the clause with a fictional report line. Finally, they rewrite one historical sentence with proper qualification. The lesson teaches source criticism through editorial surface. It also teaches that uncertainty is information, not failure.\n\nFour audit rules summarise the practical proposal here. Rule one counts principal treatments for consequential pauses. Rule two reports clean and marked certainty separately. Rule three names the transcription convention in every publication. Rule four keeps audio or facsimile beside the transcript. A fifth rule protects narrators from stigmatising display. Together, the rules convert a vague fidelity claim into evidence. They also make disagreement between editors discussable and revisable.\n\nLimitations remain substantial and should guide future research. Real pause duration may matter more than mark type. Interviewer prompts may explain some hesitation better than memory. Regional speech patterns may affect reader inference unfairly. Digital search may privilege clean text even more strongly. Reader experiments should test actual students and historians. Archival coding should replace every invented input used here. Until then, the framework is a disciplined hypothesis generator.\n\nThe clause-level pattern also affects how quotations travel. A clean quotation fits easily into a commemorative speech. It can be printed on a plaque without awkward marks. A marked quotation resists ceremonial use and invites questions. Institutions may therefore prefer clean versions for public memory. Nora's sites of memory often need such portable phrases [6]. The preference is understandable and still historically consequential. Portability rewards certainty effects created by punctuation alone. Archives should notice when celebration selects the smoothest surface.\n\nDigital repositories intensify that selection pressure every year. Search results display snippets stripped of surrounding context. A snippet with ellipses may look broken to casual readers. A snippet with full stops looks authoritative and complete. Recommendation systems may rank the cleaner transcript higher. Students then cite the version they found first. The marked layer can exist yet remain practically invisible. Preservation without discoverability is only half a solution. Metadata should state the transcription convention in searchable fields.\n\nThere is also a risk in the opposite editorial direction. Marking every breath can turn dignity into spectacle. Readers may focus on frailty instead of historical content. Families may experience the marked page as disrespectful. Narrator agreements should govern display choices where possible. A veteran may prefer a clean public edition. That preference deserves respect after informed discussion. The archive can still preserve the marked research layer. Consent and evidence can coexist through layered access.\n\nThe composite numbers help frame that negotiation concretely. Editors can show narrators both versions of one clause. They can explain the 45 point certainty gap. They can ask which surface the narrator recognises as fair. That conversation itself becomes part of the archive record. It documents how representation was chosen and by whom. Bucholtz's politics of transcription then becomes a practical dialogue [3]. Power is not eliminated, but it is made answerable.\n\nFuture archival coding should stratify pauses by claim type. Date pauses may behave differently from place pauses. Person-name pauses may carry grief or loyalty concerns. Action pauses may mark moral judgement about orders. Each type could receive its own treatment distribution. Certainty effects could then be estimated by claim type. Teaching examples could target the most sensitive category. The present composite pools all types for clarity only. Pooling is a limitation, not a finding about veterans."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit transcript punctuation after the pause. The setting was a FEB veteran testimony beside a military report. The method used a declared composite with checkable counts. It coded 240 pause tokens by principal punctuation treatment. It compared clean and pause-marked versions of 120 clauses. Those choices kept pause, mark, and reader inference separate. That separation is the heart of the new framework.\n\nResults show why the separation matters for historians. Full stops closed 72 tokens, or 30 percent exactly. Clean clauses invited certain reading at 80 percent. Pause-marked clauses invited certain reading at 35 percent. The certainty gap reached 45 percentage points. Date trust differed by 25 percentage points. Emotion attribution rose by 35 points when hesitation stayed visible. Punctuation therefore shapes certainty, date trust, and feeling together.\n\nThe conclusion is not that every pause must be printed. Readable editions serve students, families, and general readers. Heavy marking can stigmatise a speaker unfairly [3]. The conclusion is that editorial choices must stay visible. Archives should preserve audio beside the transcript. Publications should name the convention they applied. Quotations about certainty should use the marked layer. Reports deserve facsimiles and bracketed editorial expansions too.\n\nPortelli's lesson survives the counting exercise intact [2]. Oral testimony reveals meaning, subjectivity, and belief. Those qualities are historical evidence, not decorative colour. A pause may hold grief, protest, searching, or tact. The historian must interpret it with context and corroboration. Deleting it removes the cue before interpretation begins. Preserving it without interpretation is only the first step. Honest punctuation keeps the question open for research.\n\nThis framework contributes a practical audit for oral sources. It turns fidelity from a slogan into counted decisions. It gives teachers a clause-level exercise in source criticism. It gives editors rules for clean and marked layers. It gives archivists a reason to fund audio preservation. Future work should replace composite inputs with archival coding. Reader studies should test certainty effects with real audiences. Until then, the full stop after the pause deserves suspicion.\n\nEditors can begin with three inexpensive changes tomorrow morning. First, add a convention note to every published transcript. Second, link each quotation to an audio timestamp. Third, preserve one marked layer even when publishing clean text. None of those steps requires new recording equipment. All three make certainty effects visible to later readers. Small archives can adopt them without large budgets. Large repositories can encode them in metadata standards.\n\nTeachers can also begin without waiting for new archives. One clause in two versions teaches the central lesson. Students discover that punctuation guides historical judgement. They learn to ask who typed the page they trust. They also learn to read reports as made documents. That double lesson serves every later source exercise. Uncertainty becomes a clue rather than an embarrassment. The pause, properly preserved, teaches students how history is made.\n\nThe veteran in this composite never existed as a person. His pause nevertheless resembles pauses in real recorded testimony. That resemblance is exactly why the audit deserves attention. Every archive holding oral sources makes punctuation decisions daily. Every reader inherits those decisions, usually without noticing them. Counting the decisions is a first act of honesty. Keeping the audio audible is the second act. Together, they let certainty be argued rather than manufactured. That is the standard this audit recommends."
+    }
+  ],
+  "slug": "feb-veteran-testimony-transcript-punctuation-pause-certainty-audit-history",
+  "tables": [
+    {
+      "caption": "Declared composite of 240 invented pause tokens by principal punctuation treatment in a fictional FEB veteran testimony.",
+      "rows": [
+        [
+          "Principal treatment",
+          "Tokens",
+          "Share of 240"
+        ],
+        [
+          "Full stop",
+          "72",
+          "30 percent"
+        ],
+        [
+          "Comma",
+          "48",
+          "20 percent"
+        ],
+        [
+          "Ellipsis",
+          "36",
+          "15 percent"
+        ],
+        [
+          "Bracketed pause note",
+          "36",
+          "15 percent"
+        ],
+        [
+          "Dash",
+          "24",
+          "10 percent"
+        ],
+        [
+          "Deleted, no mark",
+          "24",
+          "10 percent"
+        ],
+        [
+          "Total",
+          "240",
+          "100 percent"
+        ]
+      ],
+      "source": "Declared composite teaching model stated in this article; all tokens, clauses and counts are invented inputs, not archival measurements."
+    },
+    {
+      "caption": "Declared composite reader judgements for 120 identical uncertainty-bearing clauses in clean versus pause-marked transcript versions.",
+      "rows": [
+        [
+          "Judgement and version",
+          "Cases",
+          "Rate"
+        ],
+        [
+          "Certain reading, clean",
+          "96 of 120",
+          "80 percent"
+        ],
+        [
+          "Certain reading, pause-marked",
+          "42 of 120",
+          "35 percent"
+        ],
+        [
+          "Date credited, clean",
+          "84 of 120",
+          "70 percent"
+        ],
+        [
+          "Date credited, pause-marked",
+          "54 of 120",
+          "45 percent"
+        ],
+        [
+          "Emotion attributed, clean",
+          "36 of 120",
+          "30 percent"
+        ],
+        [
+          "Emotion attributed, pause-marked",
+          "78 of 120",
+          "65 percent"
+        ]
+      ],
+      "source": "Declared composite teaching model stated in this article; judgements are invented inputs for hand checking, not participant data."
+    }
+  ],
+  "title": "The Full Stop After the Pause: Auditing Transcript Punctuation in a FEB Veteran Testimony"
+}
