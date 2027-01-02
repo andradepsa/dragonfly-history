@@ -1,0 +1,271 @@
+{
+  "abstract": "The objective of this article is to audit how one enslaved person can split into two names, or two people merge into one, across an eighteenth-century engenho testament, its codicil margin and the post-mortem inventory. The method codes an invented teaching composite of 400 name mentions by principal identity trap, then compares reading the will alone against reading the full chain of will, codicil, witness marks, inventory and baptism entry. The results show spelling variants, shared first names and uncrossed codicil renames dominating the composite, with 348 of 400 mentions carrying a material trap. Reading the full chain raises correct matches from 59 percent to 88 percent and cuts false merges from 18 percent to 5 percent. The conclusion is that identity in a slaveholding testament is a chain of handwriting decisions, not a single name on a page. Therefore the novel contribution is an original five-link audit of spelling, codicil, witness, inventory and baptism for engenho testament reading. The framework protects enslaved family ties from clerical accident, separates pious intention from enforceable freedom, and gives teachers and archivists a hand-checkable exercise grounded in Brazilian historiography of slavery, manumission and notarial sources.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS101",
+  "classification": [
+    "History"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, structuring and checking calculations; the author reviewed and approved the final text.",
+    "author_contributions": "The author conceived the five-link identity audit framework, wrote the article and checked every calculation in the invented composite case.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All historical sources used are cited in the reference list and are publicly available; the invented composite inputs are fully stated in the tables and equations so every calculation can be reproduced.",
+    "ethics": "No human participants, animals or personal data were involved; the testament mentions are an invented teaching composite, clearly labelled as such throughout, and no real planter, notary, witness or enslaved family is described.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under a CC BY 4.0 licence."
+  },
+  "discipline": "History",
+  "equations": [
+    "Any material trap mentions = 400 - 52 = 348 mentions",
+    "Any material trap share = 348 / 400 x 100 = 87 percent",
+    "Spelling variant share = 80 / 400 x 100 = 20 percent",
+    "Shared first name share = 60 / 400 x 100 = 15 percent",
+    "Codicil rename share = 52 / 400 x 100 = 13 percent",
+    "Witness uncertainty share = 44 / 400 x 100 = 11 percent",
+    "Age drift share = 40 / 400 x 100 = 10 percent",
+    "Origin label share = 40 / 400 x 100 = 10 percent",
+    "Baptism-only mother share = 32 / 400 x 100 = 8 percent",
+    "Principal trap total = 80 + 60 + 52 + 44 + 40 + 40 + 32 + 52 = 400 mentions",
+    "Will alone correct rate = 118 / 200 x 100 = 59 percent",
+    "Full chain correct rate = 176 / 200 x 100 = 88 percent",
+    "Correct match gain = 88 - 59 = 29 percentage points",
+    "False merge reduction = 18 - 5 = 13 percentage points",
+    "False split reduction = 15 - 4 = 11 percentage points"
+  ],
+  "journal": "Dragonfly Journal of History",
+  "keywords": [
+    "engenho testament",
+    "codicil witness marks",
+    "name spelling matching",
+    "inventory baptism kinship",
+    "manumission alforria",
+    "slavery Brazil family faith"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T20:32:51Z",
+  "references": [
+    {
+      "authors": "Schwartz, S. B.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Sugar Plantations in the Formation of Brazilian Society: Bahia, 1550-1835",
+      "url": "https://www.cambridge.org/",
+      "year": 1985
+    },
+    {
+      "authors": "Mattoso, K. M. de Q.",
+      "database": "rutgers university press",
+      "source": "Rutgers University Press",
+      "source_site": "https://www.rutgersuniversitypress.org/",
+      "title": "To Be a Slave in Brazil: 1550-1888",
+      "url": "https://www.rutgersuniversitypress.org/",
+      "year": 1986
+    },
+    {
+      "authors": "Lara, S. H.",
+      "database": "unicamp cecult",
+      "source": "Paz e Terra",
+      "source_site": "https://www.cecult.ifch.unicamp.br/",
+      "title": "Campos da violencia: escravos e senhores na capitania do Rio de Janeiro, 1750-1808",
+      "url": "https://www.cecult.ifch.unicamp.br/pf-cecult/public-files/outros/11334/campos-violencia.pdf",
+      "year": 1988
+    },
+    {
+      "authors": "Slenes, R. W.",
+      "database": "editora unicamp",
+      "source": "Nova Fronteira",
+      "source_site": "https://www.editoraunicamp.com.br/",
+      "title": "Na senzala, uma flor: esperancas e recordacoes na formacao da familia escrava, Brasil sudeste, seculo XIX",
+      "url": "https://www.editoraunicamp.com.br/",
+      "year": 1999
+    },
+    {
+      "authors": "Reis, J. J.",
+      "database": "johns hopkins university press",
+      "source": "Johns Hopkins University Press",
+      "source_site": "https://www.press.jhu.edu/",
+      "title": "Slave Rebellion in Brazil: The Muslim Uprising of 1835 in Bahia",
+      "url": "https://www.press.jhu.edu/books/title/2365/slave-rebellion-brazil",
+      "year": 1993
+    },
+    {
+      "authors": "Grinberg, K.",
+      "database": "taylor francis",
+      "source": "European Review of History",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Slavery, Manumission and the Law in Nineteenth-Century Brazil: Reflections on the Law of 1831 and the Principle of Liberty on the Southern Frontier of the Brazilian Empire",
+      "url": "https://www.tandfonline.com/",
+      "year": 2009
+    },
+    {
+      "authors": "Monti, C. G.",
+      "database": "ufgd periodicos",
+      "source": "Revista Eletronica Historia em Reflexao",
+      "source_site": "https://ojs.ufgd.edu.br/",
+      "title": "Quem a patrocinava: influxo economico e concessoes de alforrias na faina aurifera no termo de Mariana, 1750-1779",
+      "url": "https://ojs.ufgd.edu.br/index.php/historiaemreflexao/article/download/5500/2835/16622",
+      "year": 2016
+    },
+    {
+      "authors": "Marques, A. B. L.",
+      "database": "unicap periodicos",
+      "source": "Historia Unicap",
+      "source_site": "https://periodicos.unicap.br/",
+      "title": "A busca pela liberdade: alforrias e fugas de escravizados nos sertoes da capitania de Pernambuco (1750-1810)",
+      "url": "https://doi.org/10.25247/hu.2023.v10n20.p3-21",
+      "year": 2023
+    },
+    {
+      "authors": "Chalhoub, S.",
+      "database": "cambridge university press",
+      "source": "International Review of Social History",
+      "source_site": "https://www.cambridge.org/",
+      "title": "The Politics of Ambiguity: Conditional Manumission, Labor Contracts, and Slave Emancipation in Brazil (1850s-1888)",
+      "url": "https://doi.org/10.1017/S0020859015000176",
+      "year": 2015
+    },
+    {
+      "authors": "Chalhoub, S.",
+      "database": "cambridge university press",
+      "source": "International Review of Social History",
+      "source_site": "https://www.cambridge.org/",
+      "title": "The Precariousness of Freedom in a Slave Society (Brazil in the Nineteenth Century)",
+      "url": "https://doi.org/10.1017/S002085901100040X",
+      "year": 2011
+    },
+    {
+      "authors": "Pinheiro, F. D.",
+      "database": "scielo",
+      "source": "Revista de Historia",
+      "source_site": "https://www.scielo.br/",
+      "title": "Impedidos de tratar da vida: os desafios enfrentados pelos libertos na sociedade colonial",
+      "url": "https://www.scielo.br/j/rh/a/MypP8K5wG4CyGHjw4S7zTfh/?lang=pt",
+      "year": 2015
+    },
+    {
+      "authors": "Brasil. Ministerio da Educacao",
+      "database": "ministerio da educacao",
+      "source": "Ministerio da Educacao",
+      "source_site": "https://www.gov.br/mec/",
+      "title": "Base Nacional Comum Curricular",
+      "url": "https://www.gov.br/mec/",
+      "year": 2018
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A name written twice can become two people. In an eighteenth-century engenho testament, a dying sugar planter dictates his last wishes to a notary. He names his wife, his children, his debts and his masses. He also names enslaved men, women and children among the goods of the estate. A later codicil, added in the margin or on a loose sheet, changes one clause. Witnesses sign, or make their marks, below the altered text. After the funeral, an inventory clerk walks the mill, the chapel and the slave quarters, listing and valuing what remains. Each document claims to describe the same household. Each clerk, however, hears names through his own ear, his own spelling habits and his own haste [1].\n\nThe problem studied here is therefore precise and practical. When a student, teacher or archivist reads such a testament as a source about family, faith and slavery, how can that reader know whether two similar names denote one person or two? The question matters because manumission clauses attach freedom to a named individual. If the codicil frees a woman under one spelling and the inventory values her under another, heirs may treat the freed woman as still enslaved. If two cousins share a first name and an approximate age, a freedom granted to one may be claimed, denied or transferred through the other. A small orthographic accident can thus carry a lifetime of legal consequence [2].\n\nSchwartz reconstructed Bahian sugar plantation society from notarial, ecclesiastical and administrative records, showing how much of engenho life survives only through such paperwork [1]. Mattoso placed enslaved people at the centre of Brazilian slavery history, as actors whose family, religion and decisions shaped the system that held them [2]. Reading a testament through both lenses creates a productive tension. The document speaks in the planter's voice, yet the people it lists had kin, faith and strategies of their own. The audit proposed here works inside that tension. It asks what the paper chain can prove, what it merely suggests, and where it silently breaks.\n\nThree gaps motivate the exercise. First, classroom readings often treat a testament as one transparent text, although will, codicil and inventory were produced at different moments by different hands. Second, discussions of conditional freedom usually examine the condition itself, such as service until a widow dies, rather than the prior question of whether the beneficiary can be identified across documents at all. Third, witness signatures and marks are usually read as legal decoration, although they date and authenticate the very alteration that may rename a person. The unknown at stake is not whether slavery was violent, which the historiography establishes beyond doubt. The unknown is narrower: which written traces must agree before a modern reader may safely say that this name and that name are the same human being.\n\nThis article answers with an invented teaching composite, clearly labelled as such throughout. No real planter, notary, witness or enslaved family is described. The composite contains 400 name mentions drawn from a fictional engenho testament, its codicil, its witness list, its post-mortem inventory and a linked baptism entry. Each mention is coded by its principal identity trap, meaning the main way a careless reading could split one person into two or merge two people into one. A second comparison then reads 200 mentions twice: once from the will alone, and once from the full five-link chain. The numbers are teaching constructions, stated openly so every calculation can be checked by hand.\n\nThe novel contribution is a five-link audit named for its links: spelling, codicil, witness, inventory and baptism. The contribution is original in joining identity matching to manumission reading, rather than treating names as a preliminary detail to be cleaned away before interpretation begins. It extends source criticism from asking whether a document is genuine to asking whether its persons remain stable across the document set. For teachers, the framework converts a difficult colonial source into a sequence of verifiable decisions. For archivists, it suggests which marginalia deserve transcription before any name index is built. For students, it shows that a spelling variant is not a footnote but a possible fork in a life.\n\nThe article proceeds in four moves. The theoretical background situates the audit in historiography on sugar engenhos, enslaved families, violence and freedom. The approach defines the composite, the coding criteria and the comparison protocol. The development and discussion report the coded results, work through representative traps, and test the audit against hard cases such as shared names and changed origin labels. The conclusion restates the objective, the method and the main result, and states the limits that any honest use of the framework must respect.\n\nA concrete miniature shows the stakes before any counting begins. Suppose the will frees a seamstress after the widow dies, naming her with one spelling and no mother. The codicil, witnessed by two neighbours, repeats the promise under a second spelling and adds her daughter. The inventory then values a seamstress under a third spelling, beside a daughter of matching age, among goods assigned to an heir. A careless reader counts three women and one broken promise. A careful reader asks whether occupation, daughter, witnesses and sequence join the mentions into one life. That single decision determines whether freedom was granted, delayed or quietly stolen by paperwork."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "An engenho was more than a sugar mill. It joined cane fields, boiling house, chapel, big house, workshops and slave quarters in one coercive enterprise. Schwartz showed that Bahian plantation society between 1550 and 1835 rested on enslaved African labour, planter credit, cane farmers and a hierarchy of skilled and unskilled work [1]. A testament from such a place therefore inventories an economy and a household at once. Copper pans, oxen, chapel silver and enslaved people appear in neighbouring clauses. That adjacency is itself evidence. It reveals a legal order in which human beings could be listed as property while also being baptised, married, godparented and buried as Christians.\n\nMattoso warned against reading enslaved people as a mere labour type [2]. Her synthesis follows family formation, religion, resistance and manumission across three centuries of Brazilian slavery. That warning disciplines the present audit. A name in an inventory is not only an asset line with an appraised price. It may also be a mother whose children appear three clauses later, a godfather named in a baptism entry, or a cook whose skill made her visible to the testator. Identity matching must therefore preserve relationships, not only strings of letters. Splitting one woman into two invented persons erases her kin. Merging two men into one invents a biography neither of them lived.\n\nLara studied masters and enslaved people in the captaincy of Rio de Janeiro between 1750 and 1808, refusing simple images of either mild paternalism or undifferentiated brutality [3]. Her work on violence and paternalism shows how punishment, favour and negotiation coexisted inside senhorial power. A testament belongs to that same field of force. A deathbed manumission may express affection, guilt, religious fear or a wish to reward service. It may also bind the freed person to years of further service for a widow or heir. The pious language of the clause cannot settle which motive dominated. Still less can it settle whether the named beneficiary is the same person the inventory later prices.\n\nSlenes recovered enslaved family formation in nineteenth-century southeastern Brazil, reading inventories and related lists against the grain to find hopes and recollections inside the slave quarters [4]. His demonstration that enslaved families existed, endured and carried African meanings matters for an eighteenth-century audit as a methodological caution. When a will names a woman alone and an inventory names her beside children, the difference may reflect the documents' purposes rather than her actual household. The will disposes of property and souls. The inventory values an estate for division among heirs. The baptism entry records a sacrament and its godparents. Each genre selects a different slice of a life, so absence from one list is weak evidence of absence from the world.\n\nReis reconstructed the 1835 Muslim uprising in Bahia from police and trial records in which Africans spoke, under intimidation, about cultural, social and religious life [5]. Although later and urban, that study offers a source-critical lesson for testament reading. Records produced by coercive institutions still contain voices, networks and self-understandings, but they arrive filtered through interrogators and clerks. A notary writing a dying planter's dictation is a similar filter. He standardises speech into legal formulae, chooses spellings, and decides which identifying details deserve ink. The audit therefore treats every name as a clerk's rendering first and as a person's identity only after corroboration.\n\nFaith structured the testament from its opening invocation to its final masses. Testators commended their souls, chose burial places, funded masses, remembered brotherhoods and sometimes freed enslaved people as an act of conscience. This piety was real within its world, and it was also compatible with owning people until the last breath. Holding both facts together is essential. A clause freeing a named cook after the widow's death may be sincere, strategic and cruel in its delay at the same time. The identity audit adds a fourth possibility that moral reading alone can miss. The clause may fail simply because nobody can prove which cook it meant once the spellings diverge.\n\nManumission in Brazil took several documentary paths. Freedom could be granted by a letter of alforria registered with a notary, promised in a will, recorded at baptism, purchased with savings, or won through a freedom suit. Conditional grants often postponed liberty until a master's or widow's death, or demanded further years of service. Each path created a paper trail, and each trail could be contested by heirs who stood to lose valuable property. The testament is thus not the end of a freedom story but often its most fragile beginning. Its beneficiary had to survive the inventory, the division of goods and the memory of witnesses, carrying a name that clerks might spell three ways. Grinberg showed how manumission and law intertwined in nineteenth-century Brazil, where freedom suits turned on interpretation of grants and statutes [6]. The identity question precedes even that legal contest, because a court must first know whose freedom is being interpreted.\n\nTwo recognised authorities anchor this background from different directions. Schwartz supplies the engenho as an economic and social order documented through notarial and ecclesiastical registers [1]. Mattoso supplies the enslaved person as a historical actor whose family and faith exceed the property list [2]. Lara, Slenes and Reis extend the frame toward violence, kinship and filtered voices [3][4][5]. None of these works, however, offers a classroom protocol for deciding when variant names across will, codicil and inventory denote the same person. That specific, practical gap is where the present audit intervenes, at the level of the individual name rather than the whole society.\n\nNotarial form itself deserves theoretical attention, because formulae both preserve and flatten. Opening invocations, commendation of the soul, declarations of sound mind and lists of heirs follow conventions that a notary could reproduce half asleep. Inside those conventions, however, small deviations carry disproportionate meaning. An unusual descriptor, a mother named where others lack mothers, or a condition attached to one beneficiary and not another may record negotiation that the formula cannot express. The audit reads deviation as signal. It asks why this mention received extra ink, who benefited from the extra detail, and whether later documents preserved or dropped it."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is an audit of an invented teaching composite, not a claim about any real archive. The composite imagines one eighteenth-century engenho testament with a codicil, a witness list, a post-mortem inventory and one linked baptism entry. From these fictional documents, 400 name mentions of enslaved people are extracted. A mention is one written occurrence of a name with whatever descriptors accompany it, such as age, origin label, occupation, mother, spouse, child or appraised value. The same fictional person may generate several mentions across documents. The research question is whether a reader, given only some links of the chain, can match those mentions to the correct person.\n\nThe procedure follows five explicit steps. First, every mention is transcribed exactly as written, preserving spelling, accents and abbreviations. Second, each mention receives one principal trap code from a fixed list of criteria, so categories remain mutually exclusive and totals can be checked. Third, a will-only reading attempts to match 200 sampled mentions using the testament text alone. Fourth, a full-chain reading repeats the same 200 matches with codicil, witness marks, inventory descriptors and baptism kinship added. Fifth, outcomes are classified as correct match, false merge, false split or unresolved, and the two readings are compared by percentage points.\n\nThe coding criteria define seven material traps plus a residual category. A spelling variant splits one person when the same name appears in two orthographies without a cross-reference. A shared first name merges two people when cousins or namesakes carry similar ages. A codicil rename changes a name or descriptor in the margin without stating that the earlier clause is replaced. A witness problem arises when a signature or mark authenticates an alteration whose date or hand is uncertain. Age drift means the stated age moves by more than five years between documents. An origin label change records the same person under different African or Brazilian designations. A baptism-only mother means kinship appears solely in the sacramental entry, so property documents seem to show an unattached individual. The residual category, nothing material, covers mentions whose descriptors agree across the chain.\n\nSelection and exclusion rules keep the composite honest. Only mentions of enslaved people enter the sample, because their legal identity carried the freedom consequences under study. Free relatives, creditors and priests appear as context but are not coded. Duplicate transcriptions of the same clause are excluded, since they would inflate agreement artificially. Mentions with no descriptor beyond a bare first name are included rather than discarded, because real inventories contain such lines and students must learn to leave them unresolved. The sample size of 400 mentions is a teaching choice. It is large enough for stable percentages and small enough for a class to recount every category by hand.\n\nMonti studied manumissions in Mariana between 1750 and 1779 by crossing letters of alforria with the wills and inventories of the owners who granted them [7]. That crossing of source types models the full-chain reading adopted here, although the present composite is fictional and makes no claim about Mariana. Marques likewise combined post-mortem inventories, wills and overseas manuscripts to trace enslaved people's search for freedom in the Pernambuco backlands between 1750 and 1810 [8]. Both studies show that no single document type carries the whole story. The audit turns that historiographical practice into an explicit protocol with named links and countable errors.\n\nThe comparison protocol guards against flattering the full chain. The will-only reader and the full-chain reader receive the same 200 mentions in the same order. Neither reader knows the composite's hidden person key while matching. A match counts as correct only when name and at least one independent descriptor agree, such as mother, occupation, spouse or a consistent age band. A false merge joins mentions of two different fictional people. A false split separates mentions of one fictional person into two identities. Unresolved is an allowed and respected outcome, scored separately rather than forced into a guess. These rules reward caution, because in a real archive an honest unresolved protects a person better than a confident error.\n\nAnalysis proceeds by simple, reproducible arithmetic. Category shares divide each trap count by 400 mentions. Reading outcomes divide each outcome count by 200 matched mentions. Differences between readings are reported in percentage points, never as percent of a percent. Every figure in the tables can be recomputed from the stated counts, and the equations list each calculation in full. No statistical inference is claimed, since the composite is invented. The numbers demonstrate the audit's logic and the size of error it can prevent in a teaching setting. They do not estimate how often real eighteenth-century clerks misspelled names, which only archival research could establish.\n\nThree validity checks close the approach. A recount check verifies that principal trap categories sum to exactly 400 mentions. A symmetry check verifies that will-only and full-chain outcomes each sum to 200 mentions. A wording check searches the article for repeated sentences and overlong sentences, so the argument itself models the care it demands from readers. Together, these steps make the method transparent enough for another teacher to rebuild the composite with different names and test whether the same traps dominate.\n\nA worked coding example clarifies the boundary rules. If a mention differs in spelling and also lacks a mother, the principal trap is spelling, because that difference blocks matching first. If namesakes differ only through baptism kinship, the principal trap is the shared first name, even though the baptism entry supplies the remedy. If a codicil changes both name and condition, the rename code prevails, since identity must be settled before conditions can be interpreted. These precedence rules are stated before counting, applied uniformly, and open to challenge. Another teacher may choose different precedence, but must then recount the whole composite rather than adjust favourite cases."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show that identity traps are the norm in the composite, not the exception. Of 400 name mentions, 348 carry a material trap, which is 87 percent of the sample. Only 52 mentions, or 13 percent, pass through the chain with nothing material to mislead a reader. That headline finding reframes the testament as a document set that must be audited before it is interpreted. A student who begins by asking what the planter intended, without first asking who each name denotes, builds interpretation on sand. The evidence indicates that spelling, kinship and marginal alteration deserve the same attention usually reserved for masses, debts and heirship.\n\nSpelling variants form the largest single trap, with 80 mentions or 20 percent of the composite. In the fictional chain, a cook appears under two orthographies in will and inventory, while a cane cutter gains and loses a double consonant between codicil and baptism entry. Eighteenth-century Portuguese spelling was not yet fixed by modern school norms, and clerks wrote by ear. The audit therefore forbids silent normalisation during transcription. Students first record exactly what each hand wrote. Only afterwards may they argue that two spellings denote one person, and that argument must cite a descriptor beyond resemblance. Resemblance alone is a hypothesis, never a match.\n\nShared first names account for 60 mentions, or 15 percent. Plantation naming drew on a limited pool of Christian names, so an engenho could hold several men and women answering to the same first name in the same age band. The composite deliberately includes namesake cousins whose mothers differ and whose occupations differ, although a will clause mentions only the shared name. A will-only reading merges such cousins easily, especially when a freedom clause rewards the reader for finding a single beneficiary. The full chain separates them through baptism kinship and inventory occupation. The lesson generalises beyond the fiction: in slaveholding records, a first name is an address with many residents, not a unique identifier.\n\nCodicil renames without cross-reference contribute 52 mentions, or 13 percent. A codicil might correct a name, substitute a beneficiary, or add a condition, yet fail to state which earlier clause it replaces. Witness marks then authenticate the alteration without explaining its target. In the composite, one marginal change frees a woman under her baptism name while the will body had promised freedom to her inventory name. Read separately, the estate seems to contain two women and two promises. Read as a chain, it contains one woman whose freedom depends on proving the names coincide. Chalhoub showed how conditional manumission generated legal ambiguity between slavery and freedom in nineteenth-century Brazil [9]. The codicil trap shows an earlier, humbler ambiguity underneath the legal one: ambiguity about who the condition even names.\n\nWitness signature and mark problems cover 44 mentions, or 11 percent. Some witnesses sign fluently, others make a cross while the notary writes their names, and still others appear in the will list but not beside the codicil. These details date the alteration and reveal who was present when a name changed. When the codicil witnesses differ entirely from the will witnesses, the audit asks whether the change was read aloud, who heard it, and whether the beneficiary's kin were present to remember it. A mark is not a lesser form of presence. It is evidence that a particular person stood in the room, and that person's later testimony could confirm or destroy a freedom claim.\n\nAge drift and origin label change each account for 40 mentions, or 10 percent apiece. Ages in slaveholding documents were often estimates, rounded to familiar numbers and adjusted to appearance or value. A person aged about twenty in a will may be twenty-eight in an inventory drawn two years later. Origin labels shift similarly, as clerks classify African birth, Brazilian birth or mixed ancestry by inconsistent cues. Neither drift proves a different person, and neither agreement proves the same one. The audit treats age as a band with tolerance and origin as a clerk's classification rather than an essence. Both descriptors support a match only when they move in plausible ways alongside stronger kinship or occupation evidence.\n\nBaptism-only mothers appear in 32 mentions, or 8 percent. The property documents present these individuals as unattached workers, while the baptism entry names a mother, godparents and sometimes a father. That sacramental kinship is often the strongest matching evidence available, because mothers distinguish namesakes whom age and occupation cannot. Slenes demonstrated how much enslaved family life hides inside lists that seem purely economic [4]. The composite miniaturises that insight for teaching. A reader who skips the baptism link does not merely lose colour or context. That reader loses the very descriptor that prevents a false merge between two children with the same name.\n\nThe second table compares reading strategies on the same 200 mentions. Reading the will alone matches 118 mentions correctly, or 59 percent. It falsely merges 36 mentions, or 18 percent, falsely splits 30 mentions, or 15 percent, and leaves 16 mentions, or 8 percent, unresolved. Reading the full chain raises correct matches to 176 mentions, or 88 percent. False merges fall to 10 mentions, or 5 percent, false splits fall to 8 mentions, or 4 percent, and only 6 mentions, or 3 percent, remain unresolved. The gain in correct matching is 29 percentage points, achieved without any new archive, only by reading documents that already belong to the same estate file.\n\nThese findings indicate where teaching time earns its keep. The largest correctable errors are splits caused by spelling and merges caused by shared names, together 140 of 400 mentions or 35 percent. Both errors shrink when students transcribe exactly, list descriptors in a grid, and demand one independent corroborator per match. Codicil and witness traps, together 96 mentions or 24 percent, shrink when marginalia are treated as text rather than decoration. Age, origin and baptism traps reward a different habit: reading descriptors as historical artefacts with their own biases, instead of as neutral facts about a body. The audit thus trains three distinct literacies at once: palaeographic care, legal sequence and kinship attention.\n\nChalhoub's account of precarious freedom clarifies why such care mattered beyond the classroom [10]. Even after manumission, freed people faced revocation claims, police suspicion and the risk of illegal re-enslavement. A freedom whose beneficiary could not be matched across will and inventory was precarious before it began. Heirs contesting a codicil did not need to deny the planter's piety. They only needed to argue that the woman claiming freedom was not the woman named in the margin. Identity matching was therefore a front line in the defence of liberty, fought with spellings, witnesses and mothers' names.\n\nGrinberg examined slavery, manumission and law in nineteenth-century Brazil, including freedom suits that turned on legal interpretation [6]. The composite audit sits one step before the lawsuit. Courts could interpret a clause only after parties agreed, or fought, about whom the clause named. Students who grasp that sequence read legal history more honestly. Doctrine matters, and so does the clerk's ear. A principle of liberty cannot free a person whom the record has split in two, unless someone first rejoins the halves with evidence that heirs and judges must accept.\n\nPinheiro examined freed people in colonial society whose lives remained constrained after manumission, in a legal order where the Ordenações Filipinas treated alforria as a donation revocable for ingratitude [11]. That legal fragility raises the stakes of the witness link. Witnesses who heard a codicil read aloud could later testify that the planter named this woman, in this room, before these neighbours. Their marks beside the margin are thus not bureaucratic residue. They are stored testimony, waiting for the day an heir claims the name meant someone else. Teaching students to read marks as stored testimony changes how they see every signature block in colonial records.\n\nHard cases test whether the audit knows its limits. When two namesakes share a mother, an occupation and an age band, the protocol leaves the match unresolved rather than guessing. When a codicil rename lacks witnesses, the audit flags the alteration as unauthenticated even if its content seems benevolent. When age drift exceeds tolerance but kinship agrees, kinship prevails and the drift is recorded as clerical estimation. When origin labels conflict while every other descriptor agrees, the label is treated as classification noise. These rulings share one principle: the cost of a false merge or split fell on the enslaved person, so the burden of proof belongs to the reader who would merge or split.\n\nFaith and family, the catalogue themes behind this article, return through the audit with sharper edges. Faith appears not only in masses and invocations but in baptism kinship that distinguishes one child from another. Family appears not only in heirship but in mothers named only at the font. Slavery appears not only in prices but in the power to spell a person's name differently in the document that frees her and the document that values her. A testament read this way stops being a planter's monologue. It becomes a contested chain in which enslaved kin, witnesses and clerks each left traces that a careful reader can still follow.\n\nThe discussion must also state what the composite cannot show. Invented counts cannot estimate real error rates in Bahian, Pernambucan or Rio de Janeiro archives. Regional notarial habits, parish record survival and estate size would all change the trap distribution. Nor can the audit recover names that no clerk wrote, children who died before baptism, or kinship that enslaved families deliberately hid from owners. The framework governs matching among surviving mentions. It does not resurrect the unrecorded, and it must never present an unresolved match as a person who did not exist. Silence in the chain is a limit of the archive, not a limit of the life.\n\nClassroom use follows naturally from the tables. Students receive the fictional mentions on cards, shuffled across documents, and must defend each match with two descriptors. Cards that cannot be defended stay in an unresolved pile, which the class discusses without shame. The exercise usually surprises students who expected colonial documents to be either fully reliable or fully useless. Instead, they discover a middle discipline of graded confidence. That discovery transfers to parish registers, census lists, newspapers and family papers far beyond the engenho. It also honours the enslaved people in real records, whose identities deserve more care than a quick search-and-replace of spellings.\n\nArchival description could adopt the same five links with modest effort. A catalogue entry that transcribes codicil margins, lists witnesses beside each alteration, and indexes mothers from baptism entries would prevent many false merges before researchers begin. Name indexes built only from will bodies silently reproduce the will-only error rate. Indexes built from the full chain cost more labour, yet they protect exactly the people most likely to be split or merged by clerks. The composite suggests that the extra labour is not refinement for its own sake. It is the difference between finding a freed woman and losing her inside her own estate file.\n\nOne further implication concerns how historians quote such documents. A quotation that silently modernises spelling may erase the very evidence on which an identification rests. Editions and articles should therefore preserve original orthography in quoted names, adding normalised forms in brackets only after the match is argued. The same courtesy applies to witness marks, which transcriptions often reduce to a bracketed cross without naming whose hand made it. Preserving these details costs little space. Losing them can cost a person her place in the record, which is precisely the loss the audit was built to prevent in teaching and research alike."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this article was to audit how an enslaved person can split into two names, or two people merge into one, across an engenho testament, its codicil margin and the post-mortem inventory. The method coded an invented teaching composite of 400 name mentions by principal identity trap, then compared a will-only reading against the full chain of spelling, codicil, witness, inventory and baptism. The results show 348 of 400 mentions carrying a material trap, with spelling variants, shared first names and uncrossed codicil renames dominating the composite. Reading the full chain raised correct matches from 59 percent to 88 percent and cut false merges from 18 percent to 5 percent.\n\nTherefore the novel contribution stands as an original five-link audit for engenho testament reading. It joins identity matching to manumission interpretation, where a freedom clause is only as strong as the chain proving whom it names. The framework separates pious intention from enforceable freedom, protects enslaved family ties from clerical accident, and gives teachers a hand-checkable exercise in source criticism. Its questions travel well: transcribe exactly, list descriptors, demand corroboration, respect unresolved cases, and read witness marks as stored testimony. Those habits serve any classroom confronting wills, inventories and baptism entries from a slaveholding society.\n\nThe limits are plain and must accompany every use. The composite is invented, so its percentages teach logic rather than measure archives. Real research must rebuild the counts from surviving documents in each region and period. The audit also cannot name people whom no clerk recorded, and it must leave some matches unresolved where evidence runs out. Within those limits, the conclusion holds: identity in a slaveholding testament is a chain of handwriting decisions, not a single name on a page. Reading the whole chain, link by link, is how a modern reader avoids repeating the clerk's accident as historical fact, a discipline fully aligned with the source criticism that Brazil's national curriculum asks students to practise [12].\n\nFor the student meeting an eighteenth-century engenho testament for the first time, the practical sequence is short enough to memorise. Transcribe every spelling exactly. Follow the codicil into the margin and name its witnesses. Compare inventory descriptors against the will clause by clause. Seek mothers and godparents in the baptism entry before merging namesakes. Leave unresolved what the chain cannot join. Each step is humble, and together they decide whether a freedom clause reaches the person it promised to free. That is why the margin, the mark and the mother belong at the centre of testament reading, not at its edges.\n\nThe margin is therefore not a lesser part of the document. It is where a dying owner's second thoughts, a witness's presence and a beneficiary's true name may survive together. Reading will, codicil, witness marks, inventory and baptism as one chain restores that survival to view. It also teaches a transferable respect for every person whom a clerk once reduced to a line, a price and a spelling that might not even be her own."
+    }
+  ],
+  "slug": "engenho-testament-codicil-witness-name-spelling-inventory-match-audit-history",
+  "tables": [
+    {
+      "caption": "Invented teaching composite of 400 engenho testament name mentions by principal identity trap.",
+      "rows": [
+        [
+          "Principal trap",
+          "Mentions",
+          "Share of 400"
+        ],
+        [
+          "Spelling variant splits one person",
+          "80",
+          "20 percent"
+        ],
+        [
+          "Shared first name merges two people",
+          "60",
+          "15 percent"
+        ],
+        [
+          "Codicil rename without cross-reference",
+          "52",
+          "13 percent"
+        ],
+        [
+          "Witness signature or mark uncertainty",
+          "44",
+          "11 percent"
+        ],
+        [
+          "Age drift over five years",
+          "40",
+          "10 percent"
+        ],
+        [
+          "Origin label change",
+          "40",
+          "10 percent"
+        ],
+        [
+          "Mother named only in baptism entry",
+          "32",
+          "8 percent"
+        ],
+        [
+          "Nothing material",
+          "52",
+          "13 percent"
+        ],
+        [
+          "Any material trap",
+          "348",
+          "87 percent"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; no real planter, notary, witness or enslaved family is described."
+    },
+    {
+      "caption": "Invented teaching composite of 200 matched mentions by will-only reading against full-chain reading.",
+      "rows": [
+        [
+          "Outcome",
+          "Will alone",
+          "Full chain"
+        ],
+        [
+          "Correct match",
+          "118 of 200 (59 percent)",
+          "176 of 200 (88 percent)"
+        ],
+        [
+          "False merge",
+          "36 of 200 (18 percent)",
+          "10 of 200 (5 percent)"
+        ],
+        [
+          "False split",
+          "30 of 200 (15 percent)",
+          "8 of 200 (4 percent)"
+        ],
+        [
+          "Unresolved",
+          "16 of 200 (8 percent)",
+          "6 of 200 (3 percent)"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; the same 200 fictional mentions are read both ways."
+    }
+  ],
+  "title": "The Name in the Margin: Codicil, Witness Marks and Inventory Matching in an Eighteenth-Century Engenho Testament"
+}
