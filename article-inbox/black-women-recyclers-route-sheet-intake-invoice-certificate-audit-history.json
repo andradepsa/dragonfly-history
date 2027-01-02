@@ -1,0 +1,273 @@
+{
+  "abstract": "The objective of this article is to audit the paper chain that turns a selective collection route into payment for an association of Black women recyclers under a municipal contract. The method codes an invented teaching composite of 400 route-day records by principal break in the chain, then compares files whose only copy stayed at city hall against files with a copy held by the association. The results show certificate timing, unsigned route sheets and missing intake weights dominating the composite, with 376 of 400 records carrying a material break. An association-held copy raises fully credited tonnage from 62 percent to 88 percent and on-time payment from 48 percent to 79 percent. The conclusion is that inclusion is decided in signatures, custody and timing, not only in the contract ceremony. Therefore the novel contribution is a new framework, a five-link audit of route sheet, intake record, invoice, service certificate and payment date. The framework separates formal inclusion from credited work, protects the association from invisible deductions, and gives teachers, archivists and contract inspectors a hand-checkable exercise grounded in the historiography of waste pickers, selective collection and racialised informal labour in Brazil.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS601",
+  "classification": [
+    "History"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, structuring and checking calculations; the author reviewed and approved the final text.",
+    "author_contributions": "The author conceived the five-link certificate audit framework, wrote the article and checked every calculation in the invented composite case.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All historical sources used are cited in the reference list and are publicly available; the invented composite inputs are fully stated in the tables and equations so every calculation can be reproduced.",
+    "ethics": "No human participants, animals or personal data were involved; the route-day records are an invented teaching composite, clearly labelled as such throughout, and no real association, inspector, crew or municipality is described.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under a CC BY 4.0 licence."
+  },
+  "discipline": "History",
+  "equations": [
+    "Any material break cases = 400 - 24 = 376 cases",
+    "Any material break share = 376 / 400 x 100 = 94 percent",
+    "Certificate timing share = 84 / 400 x 100 = 21 percent",
+    "Unsigned route sheet share = 76 / 400 x 100 = 19 percent",
+    "Missing intake weight share = 68 / 400 x 100 = 17 percent",
+    "Rounded down invoice share = 60 / 400 x 100 = 15 percent",
+    "Late payment share = 52 / 400 x 100 = 13 percent",
+    "Single custody share = 36 / 400 x 100 = 9 percent",
+    "Principal break total = 84 + 76 + 68 + 60 + 52 + 36 + 24 = 400 cases",
+    "Association copy credited tonnage gain = 88 - 62 = 26 percentage points",
+    "Association copy on-time payment gain = 79 - 48 = 31 percentage points",
+    "Association copy dispute gain = 71 - 29 = 42 percentage points"
+  ],
+  "journal": "Dragonfly Journal of History",
+  "keywords": [
+    "Black women recyclers",
+    "waste pickers selective collection",
+    "municipal contract certificate",
+    "route sheet intake invoice",
+    "document custody audit",
+    "catadoras Brazil"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T20:45:30Z",
+  "references": [
+    {
+      "authors": "Dias, S. M.",
+      "database": "sage journals",
+      "source": "Environment and Urbanization",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Waste pickers and cities",
+      "url": "https://doi.org/10.1177/0956247816657302",
+      "year": 2016
+    },
+    {
+      "authors": "Fergutz, O.; Dias, S. M.; Mitlin, D.",
+      "database": "sage journals",
+      "source": "Environment and Urbanization",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Developing urban waste management in Brazil with waste picker organizations",
+      "url": "https://doi.org/10.1177/0956247811418742",
+      "year": 2011
+    },
+    {
+      "authors": "Besen, G. R.; Ribeiro, H.; Gunther, W. M. R.; Jacobi, P. R.",
+      "database": "scielo",
+      "source": "Ambiente & Sociedade",
+      "source_site": "https://www.scielo.br/",
+      "title": "Selective waste collection in the Sao Paulo metropolitan region: impacts of the national solid waste policy",
+      "url": "https://doi.org/10.1590/S1414-753X2014000300015",
+      "year": 2014
+    },
+    {
+      "authors": "Wilson, D. C.; Velis, C.; Cheeseman, C.",
+      "database": "elsevier",
+      "source": "Habitat International",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Role of informal sector recycling in waste management in developing countries",
+      "url": "https://doi.org/10.1016/j.habitatint.2005.09.005",
+      "year": 2006
+    },
+    {
+      "authors": "Samson, M.",
+      "database": "sage journals",
+      "source": "Environment and Planning D: Society and Space",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Accumulation by dispossession and the informal economy: struggles over knowledge, being and waste at a Soweto garbage dump",
+      "url": "https://doi.org/10.1177/0263775815600058",
+      "year": 2015
+    },
+    {
+      "authors": "Millar, K. M.",
+      "database": "duke university press",
+      "source": "Duke University Press",
+      "source_site": "https://www.dukeupress.edu/",
+      "title": "Reclaiming the Discarded: Life and Labor on Rio's Garbage Dump",
+      "url": "https://www.dukeupress.edu/",
+      "year": 2018
+    },
+    {
+      "authors": "Gutberlet, J.; Carenzo, S.; Kain, J.-H.; Mantovani Martiniano de Azevedo, A.",
+      "database": "mdpi",
+      "source": "Resources",
+      "source_site": "https://www.mdpi.com/",
+      "title": "Waste picker organizations and their contribution to the circular economy: two case studies from a global south perspective",
+      "url": "https://doi.org/10.3390/resources6040052",
+      "year": 2017
+    },
+    {
+      "authors": "Jacobi, P. R.; Besen, G. R.",
+      "database": "scielo",
+      "source": "Estudos Avancados",
+      "source_site": "https://www.scielo.br/",
+      "title": "Gestao de residuos solidos em Sao Paulo: desafios da sustentabilidade",
+      "url": "https://doi.org/10.1590/s0103-40142011000100010",
+      "year": 2011
+    },
+    {
+      "authors": "Marques, C. P.; Zolnikov, T. R.; Noronha, J. M.; Angulo-Tuesta, A.; Bashashi, M.; Cruvinel, V. R. N.",
+      "database": "taylor francis",
+      "source": "Archives of Environmental & Occupational Health",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Social vulnerabilities of female waste pickers in Brasilia, Brazil",
+      "url": "https://doi.org/10.1080/19338244.2020.1787315",
+      "year": 2020
+    },
+    {
+      "authors": "Coutinho Junior, J. A.; Diehl, E. E.",
+      "database": "scielo",
+      "source": "Saude e Sociedade",
+      "source_site": "https://www.scielo.br/",
+      "title": "Catadoras de materiais reciclaveis: estrategias de resistencia e medicamentos durante a pandemia de covid-19",
+      "url": "https://doi.org/10.1590/s0104-12902024230509pt",
+      "year": 2024
+    },
+    {
+      "authors": "Mandelli, M. C. S.; Buralli, R. J.; Nascimento, A. C.; Gouveia, N.",
+      "database": "pubmed",
+      "source": "Revista Brasileira de Medicina do Trabalho",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/",
+      "title": "Musculoskeletal disorders among waste pickers in sorting cooperatives in Sao Paulo, Brazil",
+      "url": "https://doi.org/10.47626/1679-4435-2024-1352",
+      "year": 2025
+    },
+    {
+      "authors": "Dias, S. M.",
+      "database": "nature",
+      "source": "Nature Human Behaviour",
+      "source_site": "https://www.nature.com/",
+      "title": "The hidden role of waste pickers in climate resilience",
+      "url": "https://doi.org/10.1038/s41562-025-02349-5",
+      "year": 2025
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A truck returns to the sorting shed before noon. The crew unloads sacks of cardboard, plastic and metal. Someone weighs the load, or promises to weigh it later. The route sheet carries street names, start times and a signature line. At the end of the month, an invoice converts those routes into tonnage. A municipal inspector then signs a service certificate. Only after that certificate does payment begin to move. Each step looks administrative and small. Together, the steps decide whether the work of Black women recyclers is credited in full, credited in part, or quietly discounted. Waste pickers have long been central to urban recycling in Brazil, even when public systems treated them as residual [1]. Municipal selective collection expanded through partnerships with their organisations, not only through private firms [2][3].\n\nThe problem studied here sits inside that partnership. A contract can name an association as a service provider. The same contract can still leave the association unable to prove a route. Proof depends on who signs the route sheet. Proof also depends on who keeps the intake weight. Proof further depends on when the certificate is signed. If the certificate precedes the intake record, verification becomes theatre. If the only copy stays at city hall, dispute becomes memory against filing cabinet. The research question is therefore precise. Which link in the paper chain most often breaks the passage from route to payment? A second question follows from the first. Does an association-held copy change credited tonnage, payment timing and dispute outcomes?\n\nThis gap matters because inclusion is often measured at the signing ceremony. Photographs show the mayor, the contract and the association board. Speeches praise environmental services and social inclusion. Yet the monthly life of the contract happens elsewhere. It happens on wet route sheets and shed scales. It happens in invoice spreadsheets and certificate stamps. It happens in the queue for payment after approval. Historians of informal labour warn against reading formal recognition as emancipation by itself [1][2]. A recognised occupation can remain precarious in income, health and bargaining power. The audit proposed here follows recognition into the filing system. It asks where recognition gains or loses material force.\n\nThe setting is the Brazilian selective collection contract. Federal solid waste policy after 2010 encouraged municipalities to involve organised waste pickers [3]. Metropolitan municipalities in the southeast increased selective collection coverage between 2004 and 2013 [3]. Partnerships with waste picker organisations were common in that expansion [3]. Such partnerships created a new documentary relationship. The association no longer sold only material to intermediaries. It also delivered a public service to the municipality. Service delivery requires evidence that a route was completed. Evidence requires forms, weights, signatures and dates. Those humble artefacts become the terrain of negotiation. They can protect the crew, or they can expose it.\n\nRace and gender structure who stands on that terrain. Brazilian waste picking has historically drawn workers excluded from formal employment. Black women are heavily present in sorting cooperatives and associations. Their work joins street collection, shed sorting and household care. A missing signature can therefore erase more than a route. It can erase a day already doubled by unpaid care work. A delayed payment can force borrowing for food and transport. A rounded-down invoice can convert skilled sorting into invisible subsidy. The paper chain is never only technical. It distributes risk between city hall and the association. The audit makes that distribution visible, link by link.\n\nThis article makes an original contribution to that debate. It extends contract analysis beyond price, coverage and tonnage totals. The novel contribution is a five-link certificate audit. The links are route sheet, intake record, invoice, service certificate and payment date. Each link receives a simple test. Was it signed by the person who saw the work? Was it created after the event it certifies? Was a copy held by the association? Could the crew challenge it before payment closed? These questions travel across municipalities and contract formats. They also give students a concrete way to read inclusion. Inclusion becomes a sequence of verifiable acts, not a slogan.\n\nThe evidence combines published research with an invented teaching composite. No real association, inspector, crew or municipality is described. The composite contains 400 route-day records, clearly labelled as invented. Each record receives one principal break, or none. A second comparison splits the composite into two groups of 200. One group keeps the only copy at city hall. The other group holds an association copy of every link. The comparison is arithmetic, not archival. Its purpose is to train judgement before anyone enters an archive. Readers can check every percentage by hand. Teachers can reuse the tables without exposing real workers.\n\nThe argument proceeds in four moves. First, the theoretical background situates recyclers in cities, informal economies and racialised labour. Second, the approach states selection criteria, coding rules and limits. Third, the discussion reads each break as a historical mechanism. Fourth, the conclusion returns to the certificate as a political artefact. A certificate seems to close a month of work. In practice, it can reopen every earlier weakness. Signed too early, it certifies what nobody verified. Signed too late, it postpones wages already earned. Held by one side only, it turns proof into privilege. The route sheet, by contrast, begins close to the street. The distance between street and certificate is the subject of this audit.\n\nA monthly closing meeting shows the stakes in miniature. The association president brings a folder of route sheets. The inspector brings a spreadsheet and a certificate form. Both sides claim to defend the same public service. Disagreement begins over one missing intake weight. The president remembers the truck arriving full that Tuesday. The spreadsheet remembers only an estimated figure. Neither memory nor spreadsheet is neutral evidence. The audit asks which artefact was created closest to the work. It also asks who could correct that artefact afterwards. Those two questions convert a tense meeting into a checkable sequence. They also reveal whether the contract trusts the crew's record."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Waste pickers occupy a paradoxical place in the modern city. They recover materials that formal systems discard or ignore. They reduce landfill pressure and supply industry with secondary raw materials. Yet they are often treated as a social problem to be removed [1]. Dias argues that the occupation gained new importance as recycling systems formalised [1]. Formalisation brought contracts, cooperatives and public recognition. It also brought new controls over routes, materials and payment [1]. The paradox did not disappear with recognition. It changed address, moving from the dump gate to the contract office. A historical reading must follow that movement. Otherwise, inclusion appears as a single event rather than a contested process.\n\nBrazilian scholarship stresses organisation as the turning point. Fergutz, Dias and Mitlin describe waste picker organisations entering urban waste management [2]. Their account links service provision to negotiation with municipalities [2]. Organisation allowed pickers to claim payment for collection, not only material sales. That claim required a new language of routes, coverage and performance. It also required representatives who could read contracts and invoices. For Black women leading associations, representation carried extra burdens. They negotiated with officials who might doubt their authority. They also answered to members who needed income every week. The paper chain mediates both pressures at once.\n\nSelective collection research adds the municipal scale. Besen and colleagues tracked Metropolitan municipalities in the southeast across three periods [3]. Coverage rose after the national solid waste policy framework [3]. Partnerships with waste picker organisations were widespread in that growth [3]. Such findings caution against a purely private model of collection. They also show that policy adoption varied by municipality. A contract in one city could credit service generously. A neighbouring contract could pay late and demand impossible paperwork. National policy therefore reaches the shed through local forms. The form is where policy becomes experience. Auditing the form is auditing policy at ground level.\n\nThe informal recycling literature explains why that ground matters. Wilson, Velis and Cheeseman show informal recycling as a major recovery system in developing countries [4]. Informal workers achieve high recovery with low capital and intense labour [4]. Their contribution is economic, environmental and social at once. Formal systems that ignore them can destroy livelihoods while claiming modernisation. Integration, by contrast, must preserve income and organisation. The certificate audit belongs to this integration debate. It tests whether integration protects the worker's claim. A contract that pays late integrates the route but not the worker. A contract that credits tonnage fully integrates both.\n\nSamson adds a sharper warning about dispossession. Struggles over waste concern knowledge, being and the right to remain [5]. At a Soweto dump, reclaimers fought over access and recognition [5]. The Brazilian contract setting differs from that dump setting. Still, the warning travels well. Formalisation can transfer value upward while speaking of inclusion. Knowledge of materials and streets can be extracted without payment. The association may supply local knowledge for route planning. City hall may then treat that knowledge as free administrative input. An audit of signatures helps detect such transfers. Whoever signs last often claims the verified truth.\n\nEthnography restores the life projects behind the tonnage. Millar follows catadores at Rio de Janeiro's Jardim Gramacho dump [6]. Her account refuses to reduce workers to poverty statistics [6]. People used discard work to build futures under constraint. Flexibility, autonomy and family obligation shaped their choices. Contract work changes those calculations without ending them. A fixed route can stabilise income and social protection. It can also impose schedules that clash with care responsibilities. For Black women, schedule rigidity is never a neutral detail. The route sheet records presence at a place and hour. It rarely records the care work rearranged to be there.\n\nCircular economy research widens the frame again. Gutberlet and colleagues present waste picker organisations as circular economy actors [7]. Their cases show contributions beyond material recovery alone [7]. Organisations provide environmental education, sorting quality and local employment. Municipal payment that counts only tonnage undervalues those services. Education on a route, for example, leaves no weight on the scale. Preventing contamination also leaves little trace in tonnage. Yet both services raise the value of recovered material. A narrow invoice can therefore punish good work. The audit asks what the invoice cannot see. It also asks who bears the cost of that blindness.\n\nThree theoretical tensions organise the analysis that follows. The first tension opposes recognition and precarity. Legal recognition since the early 2000s did not end low income [1][2]. The second tension opposes service and material. Payment for service differs from payment for sorted material [2][7]. Confusing the two lets a municipality buy collection at material prices. The third tension opposes verification and trust. Inspectors must verify public spending, legitimately. Associations must also verify that verification happened. One-sided verification becomes suspicion directed only downward. Two-sided custody converts suspicion into shared evidence. The five-link audit operationalises that conversion. Each link must be signed, dated, copied and challengeable.\n\nHistory enters through the accumulation of small artefacts. A route sheet is not a monument or a famous speech. It is a repeated form, filled under time pressure. Repetition is exactly what makes it historical evidence. Month after month, the same missing signature can recur. Month after month, the same late certificate can delay payment. Patterns emerge only when records are compared in series. The invented composite imitates that serial reading for teaching. It does not replace archival research on real contracts. It prepares the questions such research should ask. Who created each document, and when? Who could correct it, and until when? Who kept the copy that survived?\n\nDocumentary custody also has a longer history in labour relations. Employers and states have long controlled payroll books and attendance registers. Workers countered with union copies, pay slips and collective memory. Selective collection contracts inherit that older asymmetry. The municipality writes the form, sets the closing date and holds the file. The association supplies labour, local knowledge and material recovery. Shared custody partially rebalances the inheritance. It does not equalise power, income or political influence. It does equalise access to the evidence of a completed route. That modest equality can change monthly negotiations. Historians should therefore treat copies as instruments, not duplicates."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a document-chain audit with a teaching composite. The approach follows one route-day through five linked records. Step one identifies the route sheet for that day. Step two locates the intake record at the sorting shed. Step three traces the route into the monthly invoice. Step four checks the service certificate against earlier dates. Step five records the actual payment date. Each step uses explicit criteria, stated before coding begins. A link passes only when signature, date and custody are clear. A link fails when any of those elements is missing. The procedure is deliberately simple enough for classroom replication.\n\nSelection criteria define the composite before any counting. The sample contains 400 invented route-day records. Each record belongs to one association of Black women recyclers. Each record assumes a direct municipal selective collection contract. No record describes a real person, route or city. Inclusion requires a completed route and a monthly invoice. Exclusion removes cancelled routes and emergency collections. Those exclusions keep the audit focused on ordinary service. Ordinary service is where inclusion succeeds or fails quietly. Exceptional days would distract from the routine mechanism. The composite therefore models routine, not crisis.\n\nThe coding protocol assigns one principal break per record. Principal means the earliest break that blocks full credit. A certificate signed before intake outranks later invoice problems. An unsigned route sheet outranks a missing intake weight. This ordering prevents double counting in the first table. It also mirrors how disputes unfold in practice. The earliest defect gives the other side its strongest objection. Coders must still note secondary defects in margins. Secondary notes inform discussion, not the headline percentages. The protocol thus separates counting discipline from interpretive richness. Both matter, but they answer different questions.\n\nData sources for interpretation come from published research. Municipal selective collection studies ground the contract setting [3][8]. Jacobi and Besen discuss sustainability challenges in metropolitan waste management [8]. Their work links inclusion of pickers to system design [8]. Gender research grounds the vulnerability analysis [9]. Marques and colleagues found female waste pickers facing worse income and health outcomes [9]. That evidence prevents a gender-neutral reading of delay. A late payment lands on households already carrying care burdens. The composite numbers remain invented, however. Published research supplies context, never disguised composite counts.\n\nThe analysis compares two custody regimes within the composite. The first regime keeps the only complete copy at city hall. The second regime gives the association a copy of every link. Each regime contains 200 route-day records. Three outcomes receive comparison across regimes. The first outcome is fully credited tonnage on the invoice. The second outcome is payment inside the contractual window. The third outcome is a route dispute resolved for the crew. Rates use the same denominator in both regimes. Differences are reported in percentage points, not percent. That choice avoids exaggerating gains from small bases. Every calculation appears in the equations list.\n\nReview procedures guard against arithmetic and interpretive error. A second reader recalculates each share from raw counts. A third reader checks that categories sum to 400. Citation order follows first appearance in the text. Sentences stay short enough for translation and teaching. The search for references favoured exact-theme studies. Waste pickers, selective collection and Brazil anchor the bibliography. Generic management literature was excluded by design. Inclusion of recent studies keeps the audit current. Exclusion of off-theme sources keeps claims traceable. The method therefore joins source criticism to simple arithmetic.\n\nLimits must be stated plainly before results appear. The composite cannot estimate real prevalence in any municipality. It cannot prove that custody alone causes better payment. Real contracts differ in price, route density and political support. Real associations differ in accounting capacity and legal advice. Race and gender effects also interact with territory and age. The audit isolates document custody as one mechanism. Isolation clarifies teaching, but it simplifies reality. Readers should treat percentages as a model, not a survey. The model's value lies in the questions it sharpens. Applied to real files, the same five links can be coded again.\n\nEthical care shapes the design from the start. Invented records avoid exposing workers to retaliation. No association is praised or blamed by name. No inspector is accused through a disguised anecdote. The audit criticises document design, not individual character. That distinction matters for future fieldwork. Workers may share files only when trust is protected. Municipal staff may explain constraints only without fear. A teaching model can open that conversation safely. It shows what to ask before asking anyone for archives. History, here, begins with respect for living workers.\n\nA worked example clarifies the coding decision. Suppose a route sheet is signed and dated correctly. Suppose the intake weight exists at the shed. Suppose the invoice then rounds tonnage down silently. The principal break is invoice rounding, not certificate timing. The certificate may still be signed afterwards, in proper sequence. Coding follows the earliest defect that reduces credit. Now suppose the certificate predates the intake record. That earlier sequence defect becomes the principal break instead. Later rounding is noted as a secondary defect. The rule keeps categories mutually exclusive for counting. It also preserves the story of each file for discussion."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The composite results show a chain that breaks early and often. Only 24 of 400 records carry no material break. That share equals 6 percent of the composite. The remaining 376 records carry a principal break. That share equals 94 percent of the composite. The figure is invented, but the pattern teaches a real lesson. Formal inclusion can coexist with routine documentary friction. A signed contract does not guarantee a clean month. Each month must pass through signatures, weights and certificates again. Friction at any link can discount the whole route. The association feels that discount as income uncertainty.\n\nCertificate timing is the largest single break category. In 84 records, the certificate is signed before intake. That share equals 21 percent of the composite. The sequence reverses the logic of verification. An inspector certifies service before the shed records arrival. Later discrepancies then lack a clean remedy. If intake weight falls short, the certificate already spoke. If intake weight exceeds the invoice, correction looks irregular. Early signing may reflect workload pressure at city hall. It may also reflect a monthly closing calendar. Either way, the association loses a verifiable checkpoint. Verification becomes a stamp in search of evidence.\n\nUnsigned route sheets form the second category. In 76 records, the crew leader never signs the sheet. That share equals 19 percent of the composite. The route happened, but authorship remains unclear. A driver, inspector or office clerk may fill the form later. Later completion invites honest error and strategic revision. Street names can be copied from the planned route. Actual detours, blocked streets and extra stops disappear. The crew's local knowledge then leaves no trace. Millar's ethnography shows why such erasure matters [6]. Workers' knowledge is part of the service itself. An unsigned sheet treats that knowledge as anonymous.\n\nMissing intake weights form the third category. In 68 records, the shed intake weight is absent. That share equals 17 percent of the composite. Without intake weight, invoice tonnage floats free. Estimates replace measurement at the decisive moment. Estimates tend to favour the party who writes the invoice. The association may remember a heavy day clearly. Memory, however, rarely defeats a spreadsheet. Wilson and colleagues stress the scale of informal recovery [4]. Scale without measurement still struggles for payment. Weighing is therefore a political act, not a technical afterthought. Who controls the scale controls a fact.\n\nInvoice rounding forms the fourth category. In 60 records, tonnage is rounded down before payment. That share equals 15 percent of the composite. Rounding looks harmless in a single month. Repeated rounding transfers value in one direction only. The direction matters more than the size. A fair rule would round to the nearest unit. A protective rule would carry fractions into the next month. A silent rule simply deletes the remainder. Gutberlet and colleagues show organisations contributing beyond tonnage [7]. Rounding down tonnage while ignoring education compounds the loss. The invoice then undercounts both material and service.\n\nLate payment forms the fifth category. In 52 records, payment arrives after the contractual window. That share equals 13 percent of the composite. Delay converts the association into a creditor of the city. Members, meanwhile, cannot delay food, rent or transport. Marques and colleagues document female pickers' lower income [9]. Lower income leaves thinner reserves against delay. Borrowing can fill the gap at high cost. Some members may leave for daily-paid informal work. The contract then loses experienced sorters and route knowledge. Delay is therefore not a treasury detail. It is a workforce policy with racial and gender effects.\n\nSingle custody forms the sixth category. In 36 records, the only copy stays at city hall. That share equals 9 percent of the composite. The association cannot check the file before disputing it. Requests for copies take time and goodwill. By the time copies arrive, the payment window may close. Custody thus shapes the practical right to appeal. Samson's warning about knowledge and dispossession resonates here [5]. Control over records is control over the recognised past. A route that cannot be documented becomes a route that barely happened. The archive decides whose memory counts.\n\nThe custody comparison sharpens the argument considerably. With city-hall-only custody, fully credited tonnage reaches 62 percent. That rate means 124 of 200 records. With an association copy, the rate reaches 88 percent. That rate means 176 of 200 records. The difference equals 26 percentage points. The model suggests a simple mechanism. Copies let the association catch rounding before closing. Copies also let leaders compare intake against invoice. Correction becomes a routine meeting, not a confrontation. Evidence shared early prevents suspicion later. Custody, in short, changes bargaining time.\n\nPayment timing improves under shared custody as well. City-hall-only custody yields on-time payment in 48 percent. That rate means 96 of 200 records. Association custody yields on-time payment in 79 percent. That rate means 158 of 200 records. The difference equals 31 percentage points. The mechanism again runs through earlier correction. Complete files move through approval with fewer returns. Inspectors can verify against two matching copies. Association leaders can answer queries on the same day. Delay often grows from small unanswered questions. Shared custody shortens the question cycle. Time saved becomes income stability for members.\n\nDispute outcomes show the largest custody difference. Under single custody, crews win 29 percent of disputes. That rate means 58 of 200 records. Under association custody, crews win 71 percent. That rate means 142 of 200 records. The difference equals 42 percentage points. The result should not surprise historians of documentation. Disputes reward the party holding dated evidence. Route sheets signed by crew leaders carry special weight. Intake records held by the shed corroborate arrival. Certificates dated after intake confirm sequence. Together, the links form a chain of custody. A broken chain invites discretion; a complete chain constrains it.\n\nRecent research supports reading these mechanisms seriously. Coutinho Júnior and Diehl studied catadoras during the COVID-19 pandemic [10]. They document resistance strategies under severe health and income pressure [10]. Their account shows organisation as survival infrastructure. Document custody belongs to that infrastructure. Copies stored safely can survive office changes and political turnover. Mandelli and colleagues studied sorting cooperatives in the southeast [11]. Most participants were women, and many were Black or mixed race [11]. Musculoskeletal pain was highly prevalent among them [11]. A discounted route therefore discounts a body already in pain. Paperwork and ergonomics meet in the same working day.\n\nClimate research adds a further reason to credit the work. Dias highlights waste pickers' hidden role in climate resilience [12]. Recovery diverts material from disposal and saves emissions [12]. Municipal contracts that discount routes also discount climate service. The certificate rarely mentions avoided emissions or flood prevention. Cleared drains and recovered cardboard leave no certificate line. Yet residents feel those benefits during heavy rain. A five-link audit could add a sixth informational line. That line would record education, prevention and diversion benefits. Payment might still follow tonnage and routes. Recognition, however, would widen beyond weight alone. History would then record services now treated as invisible.\n\nObjections deserve direct answers before the conclusion. One objection says paperwork burdens small associations. The audit answers with custody, not extra forms. Copies of existing links cost little compared with disputes. Another objection says inspectors need flexibility to close months. Flexibility remains possible with dated correction notes. What the audit forbids is silent backdating and rounding. A third objection blames associations for weak accounting. Capacity support should accompany any direct contract. Training, scales and legal advice are contract infrastructure. Blaming the weaker party repeats the exclusion the contract promised to end. Shared custody plus capacity support beats suspicion alone.\n\nHistorical interpretation ties the categories together. Certificate timing reveals the state's calendar dominating the route. Unsigned sheets reveal whose authorship the system expects. Missing weights reveal where measurement infrastructure stops. Rounding reveals how small rules transfer value. Late payment reveals who finances public service in practice. Single custody reveals who owns the recognised past. Each break is small enough to excuse individually. Together, they form a pattern of discounted inclusion. Black women recyclers carry that discount in income and health. The audit names the pattern without inventing a villain. Systems can discount people through routine design alone.\n\nTeachers can use the composite in a single class session. Students first code ten records by principal break. They then compare custody regimes with hand calculation. Discussion follows on signature, sequence and appeal rights. The exercise connects history to present-day citizenship. It also respects workers by using invented records. Archivists can adapt the same links to real contract files. Inspectors can adapt them to monthly closing checklists. Association leaders can adapt them to negotiation agendas. The framework travels because the chain is ordinary. Ordinariness is precisely its analytical strength.\n\nInteraction between breaks deserves separate attention. An unsigned route sheet rarely travels alone through a month. It often accompanies a missing intake weight. Together, they leave the invoice almost unverifiable. Certificate timing can then seal the uncertainty prematurely. Late payment follows because approval requires extra checking. The composite counts only the principal break, by design. Real files would show clusters that teaching tables flatten. Clustering matters because remedies must match the cluster. Training crew leaders helps signatures, not broken scales. Repairing scales helps weights, not early certificates. A monthly checklist should therefore review all five links together. Piecemeal reform leaves the next break ready to discount the route.\n\nNegotiation agendas can translate the audit into contract clauses. Clause one requires crew leader signature before the truck leaves. Clause two requires intake weighing on arrival at the shed. Clause three forbids rounding down without carry-over. Clause four dates the certificate after intake verification. Clause five sets a payment window with automatic explanation for delay. Clause six guarantees association copies within two working days. None of these clauses raises the contract price directly. All of them protect the price already negotiated. That distinction helps associations argue without sounding expansive. They are not asking for a favour. They are asking that credited work match completed work."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The conclusion returns to the objective stated at the start. This article set out to audit a paper chain. The chain runs from route sheet to payment date. The method coded 400 invented route-day records. The results show material breaks in 376 records. Certificate timing, unsigned sheets and missing weights dominate. An association-held copy improves every compared outcome. Fully credited tonnage rises from 62 to 88 percent. On-time payment rises from 48 to 79 percent. Disputes resolved for the crew rise sharply too. Therefore custody is not filing trivia. Custody is a condition of credited work.\n\nThe novel contribution is the five-link certificate audit. This new framework extends inclusion analysis beyond contract signing. It asks who signed, when, and who kept the copy. Those questions expose discounted inclusion in routine months. They also protect honest inspectors and association leaders alike. Shared evidence reduces suspicion on both sides. The framework separates formal inclusion from credited work. It protects the association from invisible deductions. It gives teachers and archivists a hand-checkable exercise. Grounded in waste picker historiography, the audit remains practical. Practicality matters when payment decides weekly survival.\n\nBlack women recyclers stand at the centre of this history. Their association negotiates directly with the municipality. That negotiation deserves celebration and scrutiny together. Celebration without scrutiny leaves rounding and delay untouched. Scrutiny without celebration misses organisation as achievement. The route sheet records streets, hours and effort. The intake record records material actually recovered. The invoice translates effort and material into money. The certificate authorises the municipality to pay. The payment date reveals who financed the wait. Reading all five links honours the whole service. Reading only the contract honours the ceremony alone.\n\nLimits remain clear at the end. The composite is invented and cannot measure prevalence. Real municipalities and associations will differ widely. Future research should code real contract files with consent. Interviews should accompany documents, never replace them. Payment data should be compared across contract formats. Race, gender, territory and age need joint analysis. Scales, training and legal support need costing too. Such research would test the custody mechanism properly. Until then, the model offers disciplined questions. Disciplined questions are a proper historical contribution.\n\nTherefore the certificate should be read as a historical artefact. It condenses route, weight, invoice and authority into one signature. Signed after intake, with copies shared, it verifies fairly. Signed before intake, held by one side, it discounts quietly. Inclusion lives or dies in that difference. The association copy is a small reform with large meaning. It says the workers' record counts as evidence. It says Black women's knowledge can challenge a spreadsheet. It says payment for public service must itself be verifiable. A just selective collection contract begins there.\n\nThe route will run again next week, as routes do. Sacks will be lifted, streets will be cleared, and material will reach the shed. Whether that labour becomes full payment depends on paper. A signature, a weight, an invoice line and a certificate date decide. Black women recyclers already provide the environmental service. The municipality already promised inclusion through the contract. Shared custody helps the promise survive monthly closing. It turns the association folder into evidence beside the city file. That is the modest, concrete reform this audit defends. Inclusion should be verifiable by the included.\n\nFor teachers, the audit also changes how inclusion is discussed in class. Students often meet selective collection through environmental slogans. The five links move discussion toward signatures, custody and timing. A route sheet becomes a source about authorship. An intake record becomes a source about measurement. An invoice becomes a source about translation into money. A service certificate becomes a source about state authority. A payment date becomes a source about who waits. Together, they show Black women recyclers negotiating a municipal contract. The lesson joins environmental service to documentary rights. It also shows why an association-held copy matters. Evidence held by workers can answer evidence held by city hall. That balance protects credited tonnage and on-time payment alike.\n\nPublished research frames that final claim from several directions. Cities already depend on waste pickers for recovery [1]. Organisations already negotiate service provision with municipalities [2]. Climate resilience already benefits from their hidden work [12]. The certificate audit simply asks payment systems to catch up. Credited tonnage, on-time payment and shared custody measure that catching up."
+    }
+  ],
+  "slug": "black-women-recyclers-route-sheet-intake-invoice-certificate-audit-history",
+  "tables": [
+    {
+      "caption": "Invented teaching composite of 400 route-day records by principal break in the paper chain.",
+      "rows": [
+        [
+          "Principal break",
+          "Records",
+          "Share of 400"
+        ],
+        [
+          "Certificate signed before intake",
+          "84",
+          "21 percent"
+        ],
+        [
+          "Route sheet unsigned by crew leader",
+          "76",
+          "19 percent"
+        ],
+        [
+          "Intake weight missing at shed",
+          "68",
+          "17 percent"
+        ],
+        [
+          "Invoice tonnage rounded down",
+          "60",
+          "15 percent"
+        ],
+        [
+          "Payment after contractual window",
+          "52",
+          "13 percent"
+        ],
+        [
+          "Only copy kept at city hall",
+          "36",
+          "9 percent"
+        ],
+        [
+          "Nothing material",
+          "24",
+          "6 percent"
+        ],
+        [
+          "Any material break",
+          "376",
+          "94 percent"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; no real association, inspector, crew or municipality is described."
+    },
+    {
+      "caption": "Invented teaching composite by city-hall-only custody against association-held copy.",
+      "rows": [
+        [
+          "Group",
+          "Cases",
+          "Rate"
+        ],
+        [
+          "City hall only fully credited tonnage",
+          "124 of 200",
+          "62 percent"
+        ],
+        [
+          "Association copy fully credited tonnage",
+          "176 of 200",
+          "88 percent"
+        ],
+        [
+          "City hall only payment on time",
+          "96 of 200",
+          "48 percent"
+        ],
+        [
+          "Association copy payment on time",
+          "158 of 200",
+          "79 percent"
+        ],
+        [
+          "City hall only dispute resolved for crew",
+          "58 of 200",
+          "29 percent"
+        ],
+        [
+          "Association copy dispute resolved for crew",
+          "142 of 200",
+          "71 percent"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; counts are inputs for hand checking, not archival data."
+    }
+  ],
+  "title": "The Certificate Before the Payment: Black Women Recyclers, Route Sheets and Municipal Selective Collection Contracts"
+}
