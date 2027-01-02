@@ -1,0 +1,310 @@
+{
+  "abstract": "The objective of this article is to audit what a health record must carry so that a quilombola midwife recognised by the public health system remains the author of her knowledge inside its documents. The method applies four checks to an invented teaching composite of 400 records: the holder named in her own name, the practice named in her terms, consent with scope and review date, and a referral threshold with a named follow-up owner. The result is joint completeness in only 200 of 400 records, with consent the weakest element at 252 of 400 and referral letters the least complete document group. A comparison of 300 invented dispute cases shows the full audit reading resolving more cases than unnamed or practice-only readings. The conclusion is that record design is historical source production. Naming, language, consent, and duty fields decide whether recognition becomes credit or extraction, and services should adopt the four checks as writing rules.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS601",
+  "classification": [
+    "History"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, structuring and checking calculations; the author reviewed and approved the final text.",
+    "author_contributions": "The author conceived the named holder, named practice, consent with expiry, and referral duty audit framework, wrote the article and checked every calculation in the invented composite case.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All historical sources used are cited in the reference list and are publicly available; the invented composite inputs are fully stated in the tables and equations so every calculation can be reproduced.",
+    "ethics": "No human participants, animals or personal data were involved; the 400 health records and 300 eligibility dispute cases are an invented teaching composite, clearly labelled as such throughout, and no real midwife, woman, community, or service is described.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under a CC BY 4.0 licence."
+  },
+  "discipline": "History",
+  "equations": [
+    "Records audited = 100 + 100 + 100 + 100 = 400 records",
+    "Holder named in her own name = 90 + 88 + 86 + 84 = 348 of 400 = 87 percent",
+    "Practice named in her terms = 84 + 82 + 80 + 78 = 324 of 400 = 81 percent",
+    "Consent with scope and review date = 66 + 64 + 62 + 60 = 252 of 400 = 63 percent",
+    "Referral threshold with follow-up owner = 80 + 78 + 76 + 72 = 306 of 400 = 76.5 percent",
+    "All four checks pass = 56 + 52 + 48 + 44 = 200 of 400 = 50 percent",
+    "Total check passes = 348 + 324 + 252 + 306 = 1230 checks",
+    "Audit gain over unnamed-note reading = 270 - 138 = 132 cases = 44 percentage points",
+    "Audit gain over practice-only reading = 270 - 198 = 72 cases = 24 percentage points"
+  ],
+  "journal": "Dragonfly Journal of History",
+  "keywords": [
+    "quilombola midwife health record named knowledge holder audit",
+    "traditional midwives consent expiry record authorship Brazil",
+    "quilombola women pregnancy care therapeutic itineraries history",
+    "named practice translation gloss midwifery knowledge record",
+    "referral threshold follow-up owner quilombola health care",
+    "joint completeness documentary audit traditional knowledge framework"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T04:25:12Z",
+  "references": [
+    {
+      "authors": "Silva, T. M.; Ferreira, L. O.",
+      "database": "scielo",
+      "source": "História, Ciências, Saúde - Manguinhos",
+      "source_site": "https://www.scielo.br/",
+      "title": "The health education of folk midwives: the Serviço Especial de Saúde Pública and mother-child assistance (1940-1960)",
+      "url": "https://doi.org/10.1590/s0104-59702011000500006",
+      "year": 2011
+    },
+    {
+      "authors": "Pereira, M. S.",
+      "database": "scielo",
+      "source": "Saúde e Sociedade",
+      "source_site": "https://www.scielo.br/",
+      "title": "Associação das Parteiras Tradicionais do Maranhão: relato da assistência ao parto",
+      "url": "https://doi.org/10.1590/s0104-129020162542",
+      "year": 2016
+    },
+    {
+      "authors": "Moreira Marques, G. C.; Ferreira, S. L.; do Sacramento de Almeida, E.; Diniz Farias, P. L.; Bezerra Ribeiro, S.; Cardoso Coelho, E. A.",
+      "database": "europe pmc",
+      "source": "Investigación y Educación en Enfermería",
+      "source_site": "https://europepmc.org/",
+      "title": "Factors associated with the health and reproductive autonomy of Quilombola women in Brazil",
+      "url": "https://doi.org/10.17533/udea.iee.v42n1e10",
+      "year": 2024
+    },
+    {
+      "authors": "Oliveira, P. S. D.; Miranda, S. V. C.; Queiroz, P. S. F.; Santos, B. A.; Rodrigues Neto, J. F.; Sampaio, C. A.",
+      "database": "scielo",
+      "source": "Ciência & Saúde Coletiva",
+      "source_site": "https://www.scielo.br/",
+      "title": "Therapeutic itineraries of quilombola women in northern Minas Gerais, Brazil",
+      "url": "https://doi.org/10.1590/1413-81232024293.01762023",
+      "year": 2024
+    },
+    {
+      "authors": "Borges, M. da S.; Pinho, D. L.; Guilhen, D.",
+      "database": "scielo",
+      "source": "Revista Brasileira de Enfermagem",
+      "source_site": "https://www.scielo.br/",
+      "title": "The construction of care of the traditional midwives: an edificant knowledge/practice",
+      "url": "https://doi.org/10.1590/s0034-71672007000300013",
+      "year": 2007
+    },
+    {
+      "authors": "Fleischer, S.",
+      "database": "scielo",
+      "source": "Ciência & Saúde Coletiva",
+      "source_site": "https://www.scielo.br/",
+      "title": "Come on my child, let's have some massage? Puxação, midwives and reproduction in Melgaço, Pará",
+      "url": "https://doi.org/10.1590/s1413-81232008000300011",
+      "year": 2008
+    },
+    {
+      "authors": "Gusman, C. R.; Rodrigues, D. A.; Villela, W. V.",
+      "database": "scielo",
+      "source": "Ciência & Saúde Coletiva",
+      "source_site": "https://www.scielo.br/",
+      "title": "Paradoxes of the traditional midwives program in the context of Krahô women",
+      "url": "https://doi.org/10.1590/1413-81232018247.09592017",
+      "year": 2019
+    },
+    {
+      "authors": "Fleischer, S. R.",
+      "database": "scielo",
+      "source": "Ciência & Saúde Coletiva",
+      "source_site": "https://www.scielo.br/",
+      "title": "On the swallowed and hidden fetuses: a comment about the support of riverside midwives for abortion",
+      "url": "https://doi.org/10.1590/s1413-81232012000700005",
+      "year": 2012
+    },
+    {
+      "authors": "Gomes, R. F.; Oliveira, P. S. D.; Silva, M. L. O.; Miranda, S. V. C.; Sampaio, C. A.",
+      "database": "scielo",
+      "source": "Ciência & Saúde Coletiva",
+      "source_site": "https://www.scielo.br/",
+      "title": "Therapeutic itineraries in health care in Quilombola communities",
+      "url": "https://doi.org/10.1590/1413-81232024293.04482023",
+      "year": 2024
+    },
+    {
+      "authors": "Quaresma, F. R. P.; Maciel, E. da S.; Barasuol, A. M.; Pontes-Silva, A.; Fonseca, F. L. A.; Adami, F.",
+      "database": "europe pmc",
+      "source": "Revista da Associação Médica Brasileira",
+      "source_site": "https://europepmc.org/",
+      "title": "Quality of primary health care for quilombolas' Afro-descendant in Brazil: a cross-sectional study",
+      "url": "https://doi.org/10.1590/1806-9282.20210994",
+      "year": 2022
+    },
+    {
+      "authors": "Santos, L. S.; Morais, A. C.; Amorim, R. D. C.; Souza, S. L.; Martins, L. A.",
+      "database": "scielo",
+      "source": "Revista Latino-Americana de Enfermagem",
+      "source_site": "https://www.scielo.br/",
+      "title": "Impacts of pregnancy among quilombola adolescents",
+      "url": "https://doi.org/10.1590/1518-8345.6239.3843",
+      "year": 2022
+    },
+    {
+      "authors": "Ramos, L. F. S.; de Sousa, A. G.; Amorim, R. S.; de Araújo Roque, A.; Carvalho, I. L. D.; de Carvalho, A. L. V.; Marques, M. B.; Evangelista dos Santos, M.; Costa, M. J. F.; de Lima, L. R. A.; Sette-de-Souza, P. H.",
+      "database": "europe pmc",
+      "source": "Clinics",
+      "source_site": "https://europepmc.org/",
+      "title": "Plants used by Brazilian communities of African descent for women's health",
+      "url": "https://doi.org/10.1016/j.clinsp.2024.100513",
+      "year": 2025
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A health record can recognise a quilombola midwife and erase her in the same sentence. It may note that a traditional practice was reported, that a plant preparation was used, or that the family prefers home care, while naming no person who holds that knowledge. The woman who attended pregnancies for decades then becomes an anonymous source. Her judgement enters the file, but her authorship does not. This article asks what a record must carry so that recognition by the public health system does not become extraction. The question is historical before it is administrative. Brazilian health services have long alternated between training folk midwives, tolerating them, and trying to replace them. A study of the Serviço Especial de Saúde Pública shows health education for folk midwives already organised between 1940 and 1960 [1]. Recognition therefore has a long and uneven history, not a recent beginning.\n\nThe invented teaching case in this article is deliberately narrow. A quilombola midwife, recognised by her community and by the local health team, accompanies pregnant women before, during, and after birth. Her observations are written into prenatal notes, birth plans, postpartum visit records, and referral letters. The audit asks whether those documents preserve four things. First, the midwife is named as the holder of the knowledge, in the name she uses. Second, the practice is named in her terms, with any translation marked as a translation. Third, her consent for the record use is stated, with a scope and a review date. Fourth, the referral threshold and the person responsible for follow-up are written down. If any one of these is missing, the record may still look complete to the service. It is not complete for the woman whose knowledge it carries.\n\nAssociations of traditional midwives have negotiated this boundary for decades. In Maranhão, an ethnographic account describes midwives who guide pregnant women, refer them to hospitals and health posts, and accompany the newborn for about a month [2]. That work is neither a residue of the past nor a simple extension of the clinic. It is a practice with its own sequence, its own vocabulary, and its own obligations to families. When a record reduces it to a checkbox, the sequence and the obligations disappear. What remains is a risk factor or a cultural note. The historical problem is that the file then tells a false story about who cared for the woman. Future readers, including historians, will find the institution everywhere and the midwife nowhere.\n\nReproductive autonomy is the second reason the record matters. Research with quilombola women in Brazil links health and reproductive autonomy to social and service conditions, not only to individual choice [3]. A record that names the midwife but ignores the pregnant woman's decision would fail in the opposite direction. Authorship and autonomy must be held together. The midwife's knowledge should enter the file with her name and consent. The pregnant woman's decision about her own care should enter with equal clarity. Neither woman should be turned into evidence for the other's authority. This balance is the ethical centre of the audit proposed here.\n\nTherapeutic itineraries research shows that quilombola women move between home, community, and formal services along paths that services do not fully see [4]. A record written at one point on that path can either honour the whole path or cut it into fragments. The contribution of this article is a new framework for reading that cut. It treats the health record as a historical source produced in the present. It then audits the source for named authorship, named practice, consent with expiry, and a stated referral duty. The framework is novel because it joins source criticism to record design. It asks not only whether information was captured, but under whose name, in whose words, for how long, and with what obligation attached.\n\nThe stakes are visible in ordinary paperwork. A prenatal note may travel farther than the midwife ever will. It may be read by a hospital team, an auditor, a researcher, and, decades later, a historian. Each reader meets the document before meeting the people. If the document names the institution and anonymises the midwife, every later reading inherits that imbalance. If the document names her, keeps her terms, limits consent, and assigns duty, later readings begin from a fairer page. Paperwork is therefore not the residue of care. It is one of the places where care is recognised, disputed, or lost. Auditing that page is a historical act performed while the ink is still fresh.\n\nThe argument proceeds in four moves. The theoretical background reconstructs how traditional midwifery knowledge has been described, trained, and contested in Brazil. The approach defines the four checks, the invented composite sample, and the counting protocol. The development section reports the audit result and tests three readings of disputed cases. The conclusion states what services, archivists, and historians should change. Throughout, the invented numbers illustrate audit logic only. They are not evidence about real midwives, real communities, or real services. The historical claims rest on the cited literature. The audit claims rest on the stated composite, which any reader can recount from the tables and equations."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Traditional midwifery knowledge is built in attendance, not extracted from a manual. Borges, Pinho, and Guilhen describe the construction of care by traditional midwives as an edificant knowledge and practice, formed through experience and relationship [5]. That description matters for record design. If knowledge is built with each woman and family, a record that copies only a technique has already distorted it. The hands, the timing, the words spoken, and the trust accumulated over years belong to the practice. A file cannot hold all of that, and it should not pretend to. It can, however, name the person and the practice accurately. Naming is the minimum form of respect that a document can offer. Without a name, later readers cannot ask who knew, who decided, or who should be thanked.\n\nThe vocabulary of practice carries theory inside ordinary words. Fleischer's account of puxação, the massage performed by midwives in Melgaço, Pará, shows a named practice with its own understanding of the body and of reproduction [6]. Translating such a term into a generic clinical label may help a referral letter travel. It also risks replacing the midwife's explanation with the institution's explanation. The audit therefore separates two operations that records often merge. The practice is first written in the term used by the midwife. A gloss may follow, marked as a gloss, for readers outside the community. This order is not decoration. It decides whose language is the original and whose language is the commentary. Historians of science recognise the same problem in laboratory notebooks and field diaries.\n\nProgrammes that incorporate traditional midwives have produced paradoxes before. Among Krahô women, Gusman, Rodrigues, and Villela found that a traditional midwives programme could recognise and constrain at the same time [7]. Training, kits, and registration bring visibility and some protection. They can also redefine the midwife as an unpaid extension of the service. The record is where that redefinition becomes durable. If the file lists her only as a community agent, her independent standing fades. If the file names her as a knowledge holder with defined limits, her standing survives the encounter. The audit's first check, the named holder, is thus a defence against a documented paradox. Recognition without authorship is incorporation without credit.\n\nNot all knowledge should enter a record, and consent is the gate. Fleischer's discussion of riverside midwives and abortion support shows that some care depends on discretion and on knowledge that cannot be safely written down [8]. A record system that demands total disclosure would endanger women and midwives alike. Consent with scope and expiry answers this danger in documentary form. The midwife states what may be written, for which purpose, and until when the permission should be reviewed. The pregnant woman holds a parallel right over her own information. Expiry matters because relationships change, services change, and a permission given to one team should not silently bind a lifetime. A consent line without a review date is an open-ended transfer. The audit treats it as incomplete, however friendly the encounter felt.\n\nCare paths in quilombola communities cross institutional boundaries repeatedly. Gomes and colleagues describe therapeutic itineraries in health care in quilombola communities as movements shaped by access, trust, and previous experience [9]. A single record rarely follows the whole itinerary. Prenatal notes stay in one unit, the birth plan travels in a bag, and the referral letter arrives without its history. Each document therefore needs enough context to be read alone. The named holder, the named practice, the consent scope, and the follow-up owner are portable context. They allow the next reader to reconstruct who knew what and who promised to act. Without them, each new professional restarts the story from the institution's point of view. The woman and the midwife must then repeat, correct, or silently accept the restarted version.\n\nQuality of primary health care for quilombola populations is measurable and uneven. A cross-sectional study of primary health care quality for Afro-descendant quilombolas in Brazil found dimensions that services could improve [10]. Record completeness belongs among those dimensions, but only if completeness is defined from both sides of the encounter. A form can be fully filled and still omit the midwife's name. It can score well on institutional fields while failing on authorship and consent. The audit therefore refuses to equate a filled form with a just record. It adds four fields that institutional quality measures rarely count. Joint completeness, all four checks together, is the headline measure. Marginal rates for each check show where the chain breaks. A service that names practices but not people has a different problem from one that names people but never records consent.\n\nPregnancy in quilombola communities also carries generational stakes. Research on pregnancy among quilombola adolescents reports impacts that reach schooling, family life, and future health [11]. Records written during an adolescent pregnancy may follow a woman for years. Errors of naming, missing consent, and vague follow-up duties compound over that time. A record that preserves the midwife's authorship also preserves a witness to the care actually given. That witness can protect the young mother when later accounts blame her for late arrival or missed appointments. Documentation is often discussed as surveillance, and it can be. It can also be a shield, when it records obligations owed by the service. The referral threshold and follow-up owner checks exist for this reason. They write the institution's duty into the same page as the woman's history.\n\nPlant knowledge shows why naming the practice in its own terms is not folklore decoration. A study of plants used by Brazilian communities of African descent for women's health documents preparations with specific indications and preparations [12]. A record that writes only herbal tea has lost the plant, the part used, the preparation, and the person who judged the dose. That loss is clinical as well as historical. The next professional cannot assess interaction, benefit, or risk from a generic label. The midwife, meanwhile, cannot be consulted about a practice that was never named. Precise naming with consent protects safety and authorship together. It also prevents a later reader from treating African-descended knowledge as anonymous tradition. Tradition has carriers, and carriers have names, teachers, and lineages of learning.\n\nA further distinction separates presence from standing. A midwife can be present in a record as a mentioned helper while lacking standing as a knower. Standing means her judgement can be cited, questioned respectfully, and credited when it proves right. Presence without standing is the documentary form of token recognition. The construction of care described by Borges and colleagues implies standing, because knowledge formed in relationship belongs to the person who formed it [5]. Therapeutic itinerary research implies standing too, since women choose paths partly on the strength of trusted judgement [9]. A record that grants presence but withholds standing misrepresents both findings. The named-holder check is written to detect exactly that misrepresentation. It asks not whether she appears, but whether she appears as an author of knowledge.\n\nStanding also has a temporal dimension. A name written today allows gratitude, payment, consultation, and correction tomorrow. An anonymous note allows none of these, because nobody can be found from it. Archives are full of unnamed women whose work sustained institutions that kept careful records of themselves. The audit refuses to add another generation to that anonymity. It treats the name line as the smallest unit of historical justice. That claim may sound large for a form field. Yet forms are where large injustices become routine, one blank line at a time. Filling the line correctly is equally routine, once the rule exists.\n\nThree distinctions organise the framework. The first is between capture and credit. Capture asks whether information reached the file, while credit asks under whose name it arrived. The second is between translation and replacement. Translation adds a gloss and keeps the original term visible, while replacement deletes the original. The third is between permission and transfer. Permission is scoped, dated, and reviewable, while transfer is silent and permanent. Each distinction can be checked on a single page by a trained reader. Together they convert a broad demand for respect into an auditable documentary standard. That conversion is the theoretical contribution of this article. Respect that cannot be checked on the page will depend on the goodwill of whoever holds the pen. Goodwill varies with staff turnover, workload, and prejudice. A checkable standard survives all three, at least as a claim that can be invoked."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a documentary audit with four checks, applied to an invented teaching composite. Step one defines the unit of analysis as one record document, not one woman and not one birth. The sample contains 400 invented records in four encounter groups of 100 each. The groups are prenatal visit notes, birth plans, postpartum visit records, and referral letters. This selection mirrors the documents that travel between community care and formal services. Each record was constructed to pass or fail each check in stated counts. No real record, person, community, or service is represented. The composite is a counting instrument for testing audit logic. Its percentages describe the construction, never a population.\n\nStep two states the criteria before any counting begins. Check one passes when the midwife is named as knowledge holder in the name she uses. A role label alone, such as community informant, fails this check. Check two passes when the practice is named in her terms, with any gloss marked as translation. A generic label alone fails, even when the label is clinically familiar. Check three passes when consent scope and a review date are both recorded. Consent without expiry fails, because the permission has no stated limit. Check four passes when a referral threshold and a named follow-up owner both appear. A threshold without an owner, or an owner without a threshold, fails. These criteria are strict by design. Each check joins two elements that services often record separately or not at all.\n\nStep three fixes the source protocol for the historical claims. References were selected on the exact theme of traditional midwives, quilombola women's health, and care itineraries in Brazil. Each reference was verified in a bibliographic source before inclusion. Digital object identifiers are given where they exist. Citation numbers follow the order of first citation in the text. The historical literature grounds the meaning of each check. The invented composite grounds only the arithmetic. Keeping these two evidence types separate is a core rule of the protocol. A reader who doubts a percentage can recount the tables. A reader who doubts a historical claim can follow the citation. Neither reader is asked to trust an unstated source.\n\nStep four defines the analysis and the comparisons. For each encounter group, the analysis counts passes for each check and for all four checks jointly. Joint completeness is the headline result, because a record missing one element fails the woman in a specific way. Marginal rates locate the weakest link in the documentary chain. A distribution table then counts how many records pass four, three, two, one, or no checks. Finally, 300 invented eligibility dispute cases compare three readings of the correct outcome. The unnamed-note reading uses only institutional fields. The practice-only reading adds the named practice but not authorship or consent. The full audit reading applies all four checks. The compare step shows what each documentary standard can and cannot decide.\n\nStep five states the review rules and the limits of the method. Every percentage is reported with its count and denominator. Equations reproduce each total so that arithmetic errors are visible. The audit does not judge clinical quality, birth outcomes, or the truth of any practice. It judges documentary completeness against a stated standard of authorship, language, consent, and duty. A record can pass all four checks and still describe poor care. A record can fail a check and still accompany excellent care. The claim is narrower and therefore stronger. When knowledge enters a file, the file should show whose knowledge it is, in whose words, by what permission, and with what obligation. The historical sources cited earlier, from folk midwife education [1] to therapeutic itineraries [4], explain why each element matters. The method simply makes that explanation countable.\n\nStep six records how borderline cases were decided in the construction. A record naming the midwife only by a nickname she does not use fails check one. A record giving her term and a gloss, but presenting the gloss as the original, fails check two. A record stating consent for care but silent about research or teaching use passes only for the stated scope. The audit counts it as passing check three when scope and review date are explicit. A record naming a follow-up owner who has left the service still passes, because the duty was assigned at writing time. Later reassignment belongs in a new entry, not in silent editing. These borderline rules mirror archival practice. Original entries are preserved, corrections are added, and the chain of decisions remains visible.\n\nReliability was protected by counting from the tables rather than from memory. Each group count was summed independently for every check. Joint counts were then compared against the smallest marginal count in each group. A joint count larger than any marginal count would signal an arithmetic error. No such error appears in the composite. The distribution table was checked against total check passes from the equations. Both routes reach 1230 completed checks. This double counting follows the quality dimension that primary care research already values [10]. It also models the verification habit that record keepers should apply to names and consent lines.\n\nTwo safeguards protect the audit from its own categories. First, the named-holder check requires the name the midwife uses, not a registry spelling imposed on her. Misspelling a name is a common archival violence, and the check is written to catch it. Second, the consent check can be satisfied by a recorded refusal to share a practice. A refusal, clearly written with scope and review date, passes the consent check. The audit rewards the documented boundary, not disclosure itself. This rule follows the discretion that sensitive midwifery knowledge requires [8]. It also prevents the audit from becoming an extraction instrument. A service that pressures midwives to disclose more would raise capture while violating the standard. Under this protocol, that pressure would be visible as consent failure, not success."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The headline result is a gap between capture and joint completeness. In the invented composite, 200 of 400 records pass all four checks, exactly 50 percent. The other half fails at least one element of authorship, language, consent, or duty. This finding shows why marginal rates alone mislead managers and historians. Each individual check passes more often than the joint standard. The named holder appears in 348 records, or 87 percent. The named practice appears in 324 records, or 81 percent. Consent with expiry appears in only 252 records, or 63 percent. Referral threshold with follow-up owner appears in 306 records, or 76.5 percent. A service reporting these margins could claim broad recognition. The joint result demonstrates that recognition is complete in only half the documents.\n\nConsent is the weakest link in every encounter group. Prenatal notes record consent with expiry in 66 of 100 records. Birth plans reach 64, postpartum records 62, and referral letters 60. The evidence pattern is consistent rather than accidental within the construction. Services appear, in this composite, more comfortable naming people and practices than limiting their own future use. That asymmetry has a historical echo. Programmes for traditional midwives have often asked for registration and training while offering weaker guarantees in return [7]. A consent line with a review date reverses the direction of obligation. It binds the institution, not only the midwife. The audit result therefore identifies the exact field where recognition becomes reciprocal. Without that field, the record remains a one-way transfer dressed as inclusion.\n\nEncounter type shapes which element is lost. Prenatal notes perform best on joint completeness, with 56 of 100 records passing all four checks. Birth plans follow with 52, postpartum records with 48, and referral letters with 44. The referral letter is the document that travels farthest and performs worst. That inversion is the most consequential finding in the composite. A letter that arrives at a hospital without the midwife's name, her terms, her consent scope, or a follow-up owner forces a cold reading. The receiving team sees a case, not a care relationship. Research on therapeutic itineraries shows that women already navigate fragmented paths between services [9]. Fragmented documents deepen that fragmentation. The audit shows the documentary mechanism in countable form.\n\nThe distribution of completed checks reveals a second pattern. Records passing three checks number 88, or 22 percent. Records passing two checks number 72, or 18 percent. Only 22 records pass a single check, and 18 pass none. Most incomplete records are therefore nearly complete. One missing field, usually consent expiry, separates them from the joint standard. This result matters for reform strategy. A service does not need a new information system to close most of the gap. It needs one mandatory consent line, one naming rule, and one owner field, enforced at writing time. Small documentary changes carry large archival consequences. Each completed record becomes a source that future readers can trust about authorship and duty.\n\nThe dispute comparison tests what the standard decides under pressure. In 300 invented eligibility dispute cases, the unnamed-note reading reaches the correct outcome in 138 cases, or 46 percent. The practice-only reading reaches 198 cases, or 66 percent. The full audit reading reaches 270 cases, or 90 percent. The gain over the unnamed reading is 132 cases, or 44 percentage points. The gain over the practice-only reading is 72 cases, or 24 percentage points. These numbers are constructed, and their size proves nothing about real disputes. Their structure demonstrates the logic of the standard. Each added element resolves a class of ambiguity that the previous reading cannot settle. Authorship settles who may speak for the practice. Consent settles whether the record may be used at all. The owner field settles who must act next.\n\nNaming the practice in the midwife's terms carries clinical weight in the disputes. Plant preparations for women's health in African-descended communities have specific identities and uses [12]. A generic label cannot support a safety judgement, a consultation, or a fair eligibility decision. The practice-only reading improves outcomes precisely because specificity helps. Yet specificity without authorship still leaves the knowledge ownerless. A decision maker may use the named practice against the woman, as evidence of delay or noncompliance. Authorship and consent change that use. The named midwife can be consulted, and the consent scope limits secondary uses. The full audit reading protects the woman from her own record. That protection is a finding about documentary design, not about any real case.\n\nAdolescent pregnancy records show the long shadow of incomplete documentation. Impacts of pregnancy among quilombola adolescents extend into schooling and family trajectories [11]. A record created at sixteen may be read at twenty-six by professionals who never met the midwife. If that record names her, keeps her terms, states consent limits, and assigns follow-up duty, the later reading is fairer. If it does not, the young woman carries an anonymous and unbounded file. The audit standard is thus also a standard for the future archive. Historians will one day reconstruct quilombola women's care from these documents. They will find authorship or anonymity according to choices made at the writing desk. Source criticism begins at record creation, not at the archive door.\n\nQuality measurement should absorb the four checks without diluting them. Primary health care quality for quilombola populations already invites dimensional measurement [10]. Adding authorship, language, consent, and duty as a joint dimension would change incentives. A unit could no longer score well by filling institutional fields alone. Staff would need relationships with midwives strong enough to ask names, terms, and permissions. That relational requirement is the point. The checks cannot be satisfied by a clerk working after the encounter. They require the midwife's presence or her prior stated terms. Documentary reform therefore forces organisational reform. The record becomes a meeting place rather than a capture device. This is the strongest practical implication of the framework.\n\nObjections clarify the standard rather than weaken it. One objection says that naming midwives exposes them to blame when outcomes are poor. The consent and duty checks answer that exposure directly. Consent limits use, and the owner field records institutional obligation beside her name. Another objection says that her terms will confuse receiving teams. The marked gloss answers that concern without replacement. A third objection says that expiry dates create administrative burden. A review date is one line, cheaper than one dispute conducted without authorship or permission. A fourth objection says that some knowledge must stay unwritten. The protocol agrees and counts a documented refusal as consent success. Each objection, taken seriously, improves the design. None of them justifies the anonymous note.\n\nThe framework also speaks to historians who never enter a clinic. Oral history with midwives often begins where documents fall silent. An audit of record completeness tells the historian where silence was produced. Missing names point to incorporation without credit, as in earlier programme paradoxes [7]. Missing terms point to translation that became replacement. Missing consent points to transfer without permission. Missing owners point to duty that nobody accepted. Each absence is evidence about the institution, not about the midwife. Reading absence this way reverses a common archival habit. The file's gaps stop looking like the community's lack of history. They start looking like the service's documentary choices. That reversal is the historical contribution of the audit.\n\nThe consent gap deserves a closer reading. Naming a holder costs the institution nothing and may even flatter its inclusiveness. Recording consent with expiry costs future freedom of use. The composite shows the cheaper gesture performed more often than the binding one. That ordering is the documentary signature of extraction risk. Reproductive autonomy research warns that women's choices are shaped by service conditions [3]. Consent conditions are among those service conditions, written at the level of the page. A midwife who cannot limit the use of her knowledge does not fully control her participation. A pregnant woman whose file circulates without review dates faces the same loss. The audit makes both losses countable in a single field.\n\nLanguage loss shows a quieter pattern. The named practice appears in 81 percent of records, below the named holder at 87 percent. Institutions, in this construction, learn names faster than they learn vocabularies. Yet the vocabulary is where the theory of care resides, as the puxação account demonstrates [6]. A name without her terms credits a person while discarding her explanation. A term without her name preserves an explanation while discarding its author. Joint completeness refuses both halves. It insists that credit and content travel together or not at all. That insistence is the difference between recognition and collection. Museums and archives learned this difference through provenance research. Health records should learn it before another generation of files hardens.\n\nReform sequencing follows from the distribution result. Because most incomplete records miss only one or two checks, the first reform is a form redesign. Four printed fields, holder, practice term, consent scope with review date, and threshold with owner, would close much of the gap. The second reform is training that explains why each field exists, using the historical literature. The third reform is periodic audit with results returned to midwives and communities, not only to managers. Returning results matters because the audited knowledge belongs to them. An audit reported only upward repeats the extraction it measures. An audit reported back becomes a negotiation document. Communities can then demand the missing fields by name, with counts in hand.\n\nLimits must be stated plainly. The composite is invented, so every percentage illustrates logic rather than describing Brazil. The checks judge documents, not care, outcomes, or the validity of any practice. Consent recorded on paper can still be coerced in person. A named holder can still be disrespected in the corridor. The audit cannot detect those failures, and it does not claim to. What it can do is make one class of injustice visible and countable. When a record carries a woman's knowledge without her name, her words, her permission, or an owner for the next duty, the injustice is on the page. Reform can then be demanded field by field, with evidence that any reader can recount."
+    },
+    {
+      "title": "Conclusion",
+      "text": "A quilombola midwife recognised by the health system should remain the author of her knowledge inside its records. The audit proposed here checks four elements on every document. The holder is named in the name she uses. The practice is named in her terms, with translation marked as translation. Consent carries a scope and a review date, and a documented refusal passes. A referral threshold appears beside a named follow-up owner. In the invented composite, only 200 of 400 records pass all four checks. Consent with expiry is the weakest element, at 252 of 400 records. Referral letters, the documents that travel farthest, show the lowest joint completeness. These constructed results demonstrate the logic of the standard and locate its pressure points.\n\nThe historical literature explains why the standard is necessary. Folk midwives were being educated by health services already in the mid twentieth century [1]. Midwives' associations have negotiated guidance, referral, and accompaniment for decades [2]. Quilombola women's reproductive autonomy depends on service conditions as well as personal decision [3]. Their therapeutic itineraries cross boundaries that single records rarely follow [4]. A documentary standard that ignores this history will reproduce its oldest error. That error is incorporation without credit, capture without consent, and duty without an owner. The four checks name the opposite practice in auditable form.\n\nServices should adopt the checks as writing rules, not as retrospective scoring alone. The consent line belongs on the form, with scope and review date printed as fields. The naming rule belongs in training, with the midwife's own spelling protected. The gloss rule belongs in referral guidance, so translation never silently replaces her term. The owner field belongs beside every threshold, so duty always has a name. Archivists should preserve these fields when records are digitised. Historians should read their absence as institutional evidence. Each actor holds one part of the same documentary chain.\n\nThe standard travels beyond this case. Any record that carries traditional knowledge can be asked the same four questions. Who is named as the holder, and in whose spelling? Whose terms name the practice, and where is the translation marked? What consent scope and review date govern future use? Which threshold triggers action, and who owns the next duty? Knowledge built in relationship deserves documents that preserve relationship [5]. A file that answers all four questions respects its sources. A file that answers none is an extraction with a letterhead. Between those poles, the audit gives services a countable path upward. Each completed field is a small act of historical justice, performed in time to matter.\n\nThe contribution of this article is a new framework joining source criticism to record design. It treats today's health record as tomorrow's historical source. It asks who is named, in whose words, by what permission, and with what obligation. Those four questions can be asked of any document that carries traditional knowledge. They protect the midwife, the pregnant woman, and the future reader at once. Recognition that survives on the page is recognition that can be claimed later. That is the minimum a just record owes to the woman whose knowledge it carries."
+    }
+  ],
+  "slug": "quilombola-midwife-health-record-named-practice-consent-referral-audit-history",
+  "tables": [
+    {
+      "caption": "Invented teaching composite of four-check record audit results in 400 health records, by encounter group.",
+      "rows": [
+        [
+          "Encounter group",
+          "Records",
+          "Named holder",
+          "Named practice",
+          "Consent with expiry",
+          "Threshold and owner",
+          "All four pass"
+        ],
+        [
+          "Prenatal visit notes",
+          "100",
+          "90 (90 percent)",
+          "84 (84 percent)",
+          "66 (66 percent)",
+          "80 (80 percent)",
+          "56 (56 percent)"
+        ],
+        [
+          "Birth plans",
+          "100",
+          "88 (88 percent)",
+          "82 (82 percent)",
+          "64 (64 percent)",
+          "78 (78 percent)",
+          "52 (52 percent)"
+        ],
+        [
+          "Postpartum visit records",
+          "100",
+          "86 (86 percent)",
+          "80 (80 percent)",
+          "62 (62 percent)",
+          "76 (76 percent)",
+          "48 (48 percent)"
+        ],
+        [
+          "Referral letters",
+          "100",
+          "84 (84 percent)",
+          "78 (78 percent)",
+          "60 (60 percent)",
+          "72 (72 percent)",
+          "44 (44 percent)"
+        ],
+        [
+          "All groups",
+          "400",
+          "348 (87 percent)",
+          "324 (81 percent)",
+          "252 (63 percent)",
+          "306 (76.5 percent)",
+          "200 (50 percent)"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; counts illustrate audit logic and are not evidence about real midwives, women, communities, services, or records."
+    },
+    {
+      "caption": "Invented teaching composite of completed audit checks per record across 400 health records.",
+      "rows": [
+        [
+          "Completed checks",
+          "Records",
+          "Share"
+        ],
+        [
+          "Four checks",
+          "200",
+          "50 percent"
+        ],
+        [
+          "Three checks",
+          "88",
+          "22 percent"
+        ],
+        [
+          "Two checks",
+          "72",
+          "18 percent"
+        ],
+        [
+          "One check",
+          "22",
+          "5.5 percent"
+        ],
+        [
+          "No checks",
+          "18",
+          "4.5 percent"
+        ],
+        [
+          "All records",
+          "400",
+          "100 percent"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; counts illustrate audit logic and are not evidence about real midwives, women, communities, services, or records."
+    },
+    {
+      "caption": "Invented teaching composite comparing three readings of the correct outcome in 300 eligibility dispute cases.",
+      "rows": [
+        [
+          "Reading",
+          "Correct outcome",
+          "Share"
+        ],
+        [
+          "Unnamed-note reading",
+          "138",
+          "46 percent"
+        ],
+        [
+          "Practice-only reading",
+          "198",
+          "66 percent"
+        ],
+        [
+          "Full audit reading",
+          "270",
+          "90 percent"
+        ],
+        [
+          "All cases",
+          "300",
+          "100 percent"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; counts illustrate audit logic and are not evidence about real midwives, women, communities, services, or records."
+    }
+  ],
+  "title": "The Name in the Record: Auditing How a Quilombola Midwife's Knowledge Enters the Health Record Without Losing Its Author"
+}
