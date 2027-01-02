@@ -1,0 +1,291 @@
+{
+  "abstract": "The objective of this article is to audit what a route diary must record so that GPS waypoints and mobile bank timestamps for Sahara nomad pastoralists can be read as history rather than as a simple modernization story about devices and progress. The method applies four checks to an invented teaching composite of 400 route-day entries: purpose of the move, water and pasture condition, named decision maker, and timing of signal or bank events. The result is joint completeness in only 194 of 400 entries, falling from 68 of 100 with daily signal to 28 of 100 with no signal until a town. A comparison of 300 invented disputes shows the full audit reaching the stated outcome more often than track-only or bank-only readings. The conclusion is that gaps record infrastructure and diary form before they record people, and that purpose, condition, decider, and timing decide whether movement appears as wandering or as work.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS105",
+  "classification": [
+    "History"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, structuring and checking calculations; the author reviewed and approved the final text.",
+    "author_contributions": "The author conceived the purpose, resource condition, named decision maker, and event timing audit framework, wrote the article and checked every calculation in the invented composite case.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All historical sources used are cited in the reference list and are publicly available; the invented composite inputs are fully stated in the tables and equations so every calculation can be reproduced.",
+    "ethics": "No human participants, animals or personal data were involved; the 400 route-day entries and 300 interpretation disputes are an invented teaching composite, clearly labelled as such throughout, and no real household, herd, well, market, or bank account is described.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under a CC BY 4.0 licence."
+  },
+  "discipline": "History",
+  "equations": [
+    "Route-day entries audited = 100 + 100 + 100 + 100 = 400 entries",
+    "Purpose of move recorded = 94 + 90 + 86 + 80 = 350 of 400 = 87.5 percent",
+    "Resource condition recorded = 88 + 84 + 78 + 70 = 320 of 400 = 80 percent",
+    "Named decision maker recorded = 82 + 76 + 68 + 58 = 284 of 400 = 71 percent",
+    "Event timing recorded = 90 + 78 + 62 + 44 = 274 of 400 = 68.5 percent",
+    "All four checks pass = 68 + 56 + 42 + 28 = 194 of 400 = 48.5 percent",
+    "Total check passes = 350 + 320 + 284 + 274 = 1228 checks",
+    "Audit gain over GPS-track-only reading = 258 - 171 = 87 cases = 29 percentage points",
+    "Audit gain over bank-record-only reading = 258 - 144 = 114 cases = 38 percentage points"
+  ],
+  "journal": "Dragonfly Journal of History",
+  "keywords": [
+    "sahara nomad pastoralists gps waypoint mobile bank route diary audit history",
+    "pastoral mobility nomadism sedentarization typology gps tracking",
+    "mobile money nomadic livestock keepers pastoralists timing",
+    "tuareg sahara desert pastoralists mobility history",
+    "purpose resource condition decision maker event timing framework",
+    "route diary source criticism wandering working herders"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T04:50:50Z",
+  "references": [
+    {
+      "authors": "Kradin, N. N.",
+      "database": "journal of world-systems research",
+      "source": "Journal of World-Systems Research",
+      "source_site": "https://jwsr.pitt.edu/",
+      "title": "Nomadism, Evolution and World-Systems: Pastoral Societies in Theories of Historical Development",
+      "url": "https://doi.org/10.5195/jwsr.2002.266",
+      "year": 2002
+    },
+    {
+      "authors": "Spengler, R. N.; Miller, A. V.; Schmaus, T.; Motuzaite Matuzeviciute, G.; Miller, B. K.; Wilkin, S.; Taylor, W. T. T.; Li, Y.; Roberts, P.; Boivin, N.",
+      "database": "jstor",
+      "source": "Current Anthropology",
+      "source_site": "https://www.journals.uchicago.edu/",
+      "title": "An Imagined Past? Nomadic Narratives in Central Asian Archaeology",
+      "url": "https://doi.org/10.1086/714245",
+      "year": 2021
+    },
+    {
+      "authors": "Biagetti, S.",
+      "database": "springer",
+      "source": "Pastoralism",
+      "source_site": "https://link.springer.com/",
+      "title": "Desert pastoralists: the Kel Tadrart Tuareg from south west Libya",
+      "url": "https://doi.org/10.1186/s13570-015-0027-8",
+      "year": 2015
+    },
+    {
+      "authors": "Lecocq, B.",
+      "database": "cambridge university press",
+      "source": "International Review of Social History",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Unemployed Intellectuals in the Sahara: The Teshumara Nationalist Movement and the Revolutions in Tuareg Society",
+      "url": "https://doi.org/10.1017/S0020859004001658",
+      "year": 2004
+    },
+    {
+      "authors": "Adriansen, H. K.",
+      "database": "springer",
+      "source": "Human Ecology",
+      "source_site": "https://link.springer.com/",
+      "title": "Going Where the Grass Is Greener: On the Study of Pastoral Mobility in Ferlo, Senegal",
+      "url": "https://doi.org/10.1023/A:1015692730088",
+      "year": 2002
+    },
+    {
+      "authors": "Adriansen, H. K.; Nielsen, T. T.",
+      "database": "springer",
+      "source": "GeoJournal",
+      "source_site": "https://link.springer.com/",
+      "title": "The geography of pastoral mobility: A spatio-temporal analysis of GPS data from Sahelian Senegal",
+      "url": "https://doi.org/10.1007/s10708-005-5646-y",
+      "year": 2005
+    },
+    {
+      "authors": "Adriansen, H. K.",
+      "database": "wiley",
+      "source": "The Geographical Journal",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "Understanding pastoral mobility: the case of Senegalese Fulani",
+      "url": "https://doi.org/10.1111/j.1475-4959.2008.00278.x",
+      "year": 2008
+    },
+    {
+      "authors": "Moritz, M.; Galehouse, Z.; Hao, Q.; Garabed, R. B.",
+      "database": "springer",
+      "source": "Human Ecology",
+      "source_site": "https://link.springer.com/",
+      "title": "Can One Animal Represent an Entire Herd? Modeling Pastoral Mobility Using GPS/GIS Technology",
+      "url": "https://doi.org/10.1007/s10745-012-9483-6",
+      "year": 2012
+    },
+    {
+      "authors": "Rutten, M.; Mwangi, M.",
+      "database": "brill",
+      "source": "Transforming Innovations in Africa: Explorative Studies on Appropriation in African Societies",
+      "source_site": "https://brill.com/",
+      "title": "Mobile cash for nomadic livestock keepers: The impact of the mobile phone money innovation (M-Pesa) on Maasai pastoralists in Kenya",
+      "url": "https://doi.org/10.1163/9789004245440_006",
+      "year": 2012
+    },
+    {
+      "authors": "Liao, C.; Clark, P. E.; DeGloria, S. D.; Barrett, C. B.",
+      "database": "elsevier",
+      "source": "Applied Geography",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Complexity in the spatial utilization of rangelands: Pastoral mobility in the Horn of Africa",
+      "url": "https://doi.org/10.1016/j.apgeog.2017.07.003",
+      "year": 2017
+    },
+    {
+      "authors": "Hauck, S.; Rubenstein, D. I.",
+      "database": "springer",
+      "source": "Pastoralism",
+      "source_site": "https://link.springer.com/",
+      "title": "Pastoralist societies in flux: A conceptual framework analysis of herding and land use among the Mukugodo Maasai of Kenya",
+      "url": "https://doi.org/10.1186/s13570-017-0090-4",
+      "year": 2017
+    },
+    {
+      "authors": "Liao, C.; Agrawal, A.; Clark, P. E.; Levin, S. A.; Rubenstein, D. I.",
+      "database": "springer",
+      "source": "Landscape Ecology",
+      "source_site": "https://link.springer.com/",
+      "title": "Landscape sustainability science in the drylands: mobility, rangelands and livelihoods",
+      "url": "https://doi.org/10.1007/s10980-020-01068-8",
+      "year": 2020
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A dot moves across a phone screen in the Sahara, pauses near a well, then turns toward a market town. A second record, kept by a mobile bank, shows a small transfer received on the same evening. Put together, the two traces can look like proof that an old way of life has finally entered modern time. This article asks a slower historical question. What must a route diary record before a GPS waypoint and a bank timestamp can be read as evidence about nomad pastoralists, rather than as a celebration of devices?\n\nThe question matters because the opposition between nomad and sedentary still organizes much casual writing about drylands. In that ladder, movement means backwardness and settlement means progress. Histories of pastoral societies have long challenged such evolutionary schemes, showing that mobile herders were tied into wider political and commercial worlds [1]. Archaeology has likewise warned against an imagined past in which every mobile group is cast as the opposite of farmers and towns [2]. A phone does not dissolve that old typology by itself.\n\nDesert pastoralists in the central Sahara have sustained life in extremely arid country through detailed knowledge of patchy resources. Ethnoarchaeological work with the Kel Tadrart Tuareg traced camps, routes, and abandonment without treating mobility as failure to settle [3]. Twentieth-century Tuareg history also shows drought, rebellion, migration, and new intellectual movements reshaping society from within [4]. Against that background, a waypoint is not a transparent window. It is a selected point, recorded for a reason, inside a longer decision about animals, water, kin, and risk.\n\nImagine a herding household that walks animals toward grazing after rain is reported two valleys away. The phone has no signal for three days, so the transfer from a relative is only confirmed at a market. A later reader who sees the bank timestamp first may think the money caused the move. A reader who sees only the GPS track may think grass alone caused it. Both readings are tidy, and both may be wrong. The order of events, the purpose stated before departure, and the person who decided are what separate explanation from storytelling.\n\nThis article therefore proposes a new framework for reading the route diary as a historical source. Its contribution is an audit with four checks: the purpose of the move, the condition of water and pasture, the named decision maker, and the timing of signal or bank events against the move itself. The framework is novel in joining the satellite trace and the money trace to the older historical problem of typologies. It asks whether the record preserves work and judgement, or only movement and payment.\n\nThe case used to test the audit is an invented teaching composite, stated plainly as such throughout. It contains 400 route-day entries divided by signal condition, and 300 invented disputes about how a journey should be interpreted. No real household, herd, well, market, or bank account is described. The numbers illustrate the logic of completeness, in the same spirit that a classroom map exercise illustrates scale. They cannot tell us how any actual Sahara family behaved.\n\nThree claims follow from the exercise. First, a track without purpose turns skilled work into wandering, however precise its coordinates may be. Second, a bank record without timing turns support, debt, or obligation into a simple sign of inclusion. Third, completeness falls fastest where signal is rarest, so the archive is thinnest exactly where the typology is most tempted to speak confidently. The sections below develop each claim, compare rival readings, and state what a better diary would need to keep.\n\nA classroom version of the problem makes the stakes visible. Give students a map with a confident line, a date, and a payment notice, and many will narrate progress before they ask who drew the line. Give the same students a note saying that the herd waited because a well queue was long, and the story changes at once. The line has not moved, but its meaning has. Historical thinking lives in that difference, between a trace that invites projection and a source that can answer back.\n\nThere is also a question of respect hidden inside the technical one. To call movement wandering is to deny that route knowledge is knowledge. To call a transfer inclusion is to assume that the receiving end of a system is the whole of economic life. Pastoral histories, from Saharan camps to Sahelian grazing orbits, show people reasoning under constraint with inherited skill [3][5]. A diary worthy of that reasoning must keep the reasons, not only the coordinates that reasons produced.\n\nThe article proceeds in that spirit. It first reviews how typologies, mobility research, GPS representation, and mobile money studies frame the problem. It then states an audit protocol with explicit criteria and an invented sample. After that, it develops the counts, compares single-trace readings with the full audit, and considers privacy and teaching uses. The conclusion returns to the opening screen, where a moving dot still waits for a historian to ask what the dot cannot say."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Evolutionary typologies placed pastoral nomads on a lower rung than settled farmers and city dwellers. Kradin showed how such schemes struggled to classify steppe pastoral societies that were politically complex and connected to larger world systems [1]. The problem was not a lack of facts about movement. It was a theory that decided in advance what movement meant. Once mobility is coded as an earlier stage, every later technology is read as rescue from that stage, and the herder becomes a survivor rather than a contemporary.\n\nSpengler and colleagues made a parallel point for Central Asian archaeology, where a nomadic bias could turn mixed farming and herding into a pure mobile type [2]. Their warning travels well beyond one region. A category can manufacture the evidence that seems to confirm it. If a diary is designed only to count kilometres and transactions, it will find kilometres and transactions. It will miss grazing judgement, negotiation over wells, care for weak animals, and the household labour that makes a route possible at all.\n\nSaharan evidence resists the pure type from another direction. Biagetti described Kel Tadrart Tuareg pastoralists adapting to the almost rainless Acacus mountains, with settlement patterns shaped by scarce and patchy resources [3]. Camps were made, used, and abandoned within a knowledgeable practice, not outside history. Lecocq, writing on Tuareg society after independence, drought, and rebellion, showed intellectual and political change unfolding among people too easily pictured as guardians of an unchanging tradition [4]. Mobility and change were never opposites in that record.\n\nPastoral mobility research then gave the discussion a finer vocabulary. Adriansen followed Senegalese Fulani herders in Ferlo and asked where the grass was greener from the herder point of view, not only from the satellite view [5]. With Nielsen, she used GPS measurements of cattle movement in Sahelian Senegal to map mobility across seasons and scales [6]. The device mattered, but so did interpretation. A line on a map still needed a reason for turning, waiting, splitting a herd, or coming back.\n\nAdriansen later argued that understanding pastoral mobility required attention to livelihood strategies and to how pastoralists themselves used movement [7]. That distinction is central here. Two identical tracks can carry opposite meanings. One may be a confident move toward known grazing after rain. Another may be a forced detour because a well is crowded, a border post is closed, or a sick animal cannot keep pace. Distance alone cannot tell confidence from compulsion, and speed alone cannot tell skill from distress.\n\nGPS studies also exposed a representational problem inside the herd. Moritz and colleagues asked whether one collared animal could represent an entire herd, testing GPS and GIS modelling across daily movements and seasonal orbits [8]. The historical analogue is direct. One phone, usually held by one person, cannot automatically represent a household. Who carries the handset, who charges it, who knows the bank code, and who stays with children or old people are questions of representation. A diary that names only the device holder quietly promotes that person into the whole family.\n\nMobile money research adds the second trace. Rutten and Mwangi studied Maasai pastoralists in Kenya and the impact of M-Pesa mobile phone money on nomadic livestock keepers [9]. Their subject was not a gadget in isolation, but appropriation inside an existing society. Money arriving by phone can pay for feed, veterinary care, transport, school costs, or a debt. It can also create new obligations to senders and new exposure when a transfer fails. The timestamp records an event in a payment system, not the meaning of that event in a household.\n\nLater dryland synthesis stressed that mobility remains a core strategy while its measurement stays ambiguous. Liao and colleagues used GPS tracking collars to examine complex rangeland use by pastoralist cattle herds in the Horn of Africa [10]. Hauck and Rubenstein, studying Mukugodo Maasai households, linked herding to markets, land privatization, mobile phones, and unequal access to resources [11]. Liao and coauthors then reviewed mobility, rangelands, and livelihoods together, noting that declining mobility carries large consequences for dryland sustainability [12]. None of these works licenses a simple before-and-after story.\n\nThe theoretical point can be stated as a rule of reading. A source answers only the questions its form allows it to answer. A coordinate answers where a device was, within error, at a recorded time. A bank entry answers when a system settled a transfer, under its own rules. Neither answers why a route changed, who argued for waiting, what the pasture looked like, or whether the money arrived before or after the decision. Those answers need fields that a diary either keeps or loses.\n\nThis is where the history of typologies returns with practical force. If the missing fields are treated as unimportant, the old ladder reappears in digital dress. The settled reader, with daily signal and a bank branch nearby, becomes the measure of a complete life. The mobile herder, whose record has gaps because signal and charging points are scarce, becomes incomplete by design. The audit proposed here reverses that judgement. It treats the gap as information about infrastructure, and it refuses to convert missing context into a verdict about people.\n\nFour concepts therefore anchor the framework. Purpose distinguishes work from wandering. Resource condition distinguishes choice from compulsion. Named decision making distinguishes a household from a handset. Event timing distinguishes cause, support, and consequence in the relation between money and movement. Together they form a minimal grammar for a route diary. A record that keeps all four can be argued with, corrected, and compared. A record that keeps none can only be admired for its precision or pitied for its gaps, and both responses repeat the typology.\n\nSource criticism offers an older language for the same discipline. Historians ask who produced a document, for whom, under what pressure, and with what silences. A route diary produced by a phone platform answers those questions differently from a diary kept by a household. The platform records what its sensors and servers can settle. The household records what its members judge worth remembering. Confusing the two producers is the first error, and it is an error with a long pedigree in colonial reporting about mobile peoples [1][4].\n\nScale is a second theoretical issue. A daily waypoint, a seasonal orbit, and a lifetime of route knowledge are not the same object at different zoom levels. GPS research on pastoral mobility had to choose temporal and spatial scales, and those choices shaped the patterns that appeared [6][10]. A diary audit must therefore state its unit honestly. The route-day used here is a reading unit, not a natural unit of pastoral life. It is small enough to check timing and purpose, and large enough to hold a decision.\n\nAgency is the third issue, and it is where typologies most often cheat. A ladder needs a passive subject who is carried upward by settlement, schooling, or technology. The literature refuses that subject. Fulani herders in Ferlo, Tuareg communities after drought and rebellion, and Maasai households under market pressure all appear as actors negotiating constraint [4][7][11]. Naming a decision maker in a diary is thus a theoretical act. It restores the verb to a person, instead of leaving movement as something that merely happened to a population.\n\nMoney, finally, is not a neutral lubricant added to movement from outside. Transfers carry kinship, obligation, reputation, and sometimes shame. A payment can free a household to wait for better grazing, or it can bind a young herder to a sender in a distant town. Mobile money research on nomadic livestock keepers showed appropriation inside social relations, not escape from them [9]. The timing check in this audit is therefore also a kinship check. It asks when a promise entered a decision, not only when a balance changed."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is a source audit, not a field survey and not a claim about real Sahara households. Its method begins by defining the unit of analysis. One route-day entry is a single day in an invented diary, containing a waypoint or track segment, a short note, and any signal or mobile bank event attached to that day. The sample contains 400 such entries. They are divided into four groups of 100 by signal condition, because signal shapes what can be recorded and when a transfer can be confirmed.\n\nThe selection criteria for the four groups are deliberately plain. In the first group, signal is available daily. In the second, signal appears every few days. In the third, signal is reached mainly at a weekly market. In the fourth, there is no signal until a town is reached. These are teaching categories, not measurements of any real network. Their purpose is to compare completeness under different recording conditions while holding the audit questions constant across all 400 entries.\n\nStep one of the protocol checks purpose. An entry passes when it states why the move, wait, split, or return was undertaken, in terms a later reader can test. Heading to named grazing, avoiding a crowded well, seeking veterinary help, and returning for a family obligation all pass. A bare arrow, a distance total, or the word moving does not pass. The criterion follows the mobility literature, where the herder reason for turning is part of the evidence [5][7].\n\nStep two checks resource condition. An entry passes when water, pasture, animal condition, or weather is described well enough to judge whether the route was chosen or forced. A note that a well queue lasted until evening passes, as does a note that new grass was thin but water was near. Silence about resources fails, even when coordinates are exact. This step keeps the audit honest about dryland ecology, where patchiness is the normal condition rather than an exception [3][12].\n\nStep three checks the named decision maker. An entry passes when a person or a defined household role is recorded as deciding, advising, dissenting, or staying behind. The point is not to expose private names in a real archive. In a real diary, roles could protect privacy while still preserving agency. The check exists because one phone cannot represent a whole household, just as one collared animal may not represent a herd [8]. Without this field, labour and disagreement vanish behind the device.\n\nStep four checks event timing. An entry passes when the order of decision, departure, signal contact, and bank settlement can be reconstructed. A transfer confirmed after arrival must not be rewritten as the cause of departure. A promise received before departure, even if settlement came later, is a different historical fact. This procedure follows mobile money research that treats appropriation and obligation as social processes, not as timestamps alone [9]. Timing is the guard against false causation.\n\nThe analysis then counts passes by group and by check, and it counts how many entries pass all four checks together. Joint completeness is the headline measure, because a diary that is strong on purpose but silent on timing can still mislead. The review also records the distribution of completed checks per entry, from none to four. That distribution shows whether weakness is spread thinly across many entries or concentrated in entries that explain almost nothing about themselves.\n\nA second comparison tests interpretation rather than completeness. It uses 300 invented disputes, each presenting a journey that could be read in rival ways. Three readings are compared against a stated correct outcome inside the teaching construction. The first reading uses the GPS track only. The second uses the bank record only. The third uses the full four-check audit. The compare step is intentionally unfair to single-trace readings, because that unfairness is the historical point being examined.\n\nSeveral exclusions protect the exercise from overclaiming. No entry is treated as evidence about Tuareg, Fulani, Maasai, or any other real people. No percentage is offered as a field result. No recommendation is made about surveillance, because a diary kept for history and a tracker imposed for control are different instruments. The data source for every number is the invented composite stated in the tables and equations, so each calculation can be reproduced and challenged on its own terms.\n\nQuality control inside the protocol is simple. Group totals must sum to 400, check totals must match the distribution of completed checks, and dispute readings must share the same denominator of 300. Any entry that failed a check was not rescued by eloquence in another field. That strictness mirrors source criticism in history, where a beautiful narrative cannot substitute for a missing date or an unnamed actor [1][2]. The audit is a reading discipline before it is a counting exercise.\n\nTwo worked examples show how the criteria bite. In the first invented entry, a track pauses near a well, the note states that the queue was long and two animals were weak, an elder is recorded as advising a wait until evening, and a transfer promise is logged before the decision to stay. That entry passes all four checks. In the second, the track is longer and cleaner, the bank notice is exact, but no purpose, condition, decider, or order is recorded. That entry passes none, despite superior device precision.\n\nThe protocol also separates absence of an event from absence of a record. A day with no transfer can still pass the timing check, if the diary states that no signal was sought and no payment was expected. A day with a transfer can fail, if settlement time is given without any relation to departure. This distinction prevents the audit from rewarding busy days and punishing quiet ones. It follows the source rule that silence must be interpreted, not merely counted, a rule central to criticizing nomadic narratives [2].\n\nReliability inside the teaching construction was checked by arithmetic rather than by a second coder. Row totals, column totals, the completed-check distribution, and the dispute denominator were reconciled before interpretation began. That is a modest standard, suited to an invented composite. A real archive would need consent, language checking, and community review of categories. The method markers are nevertheless explicit here, so a reader can see where judgement entered: in the four criteria, the signal groups, and the decision to prize joint completeness over single-field strength."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is that joint completeness is much lower than any single check suggests. Purpose is recorded in 350 of 400 entries, resource condition in 320, named decision maker in 284, and event timing in 274. Yet only 194 entries pass all four checks together, or 48.5 percent. The finding shows why a diary can feel rich while still failing as evidence. Each field looks respectable alone, but the historical argument needs the fields together, on the same day, for the same decision.\n\nSignal condition explains much of the gradient. Entries with daily signal pass all four checks in 68 of 100 cases. The figure falls to 56 where signal appears every few days, to 42 at a weekly market, and to 28 where there is no signal until a town. The evidence demonstrates an archival inequality before it demonstrates anything about herders. Where infrastructure is thin, the record is thin, and a careless reader will mistake thinness of record for thinness of life.\n\nPurpose is the strongest check, and that strength is instructive. Even in the town-only group, 80 of 100 entries state why a move or wait occurred. People narrate their work when a diary gives them a place to do so. The result supports the older mobility literature, in which herders explain movement through grazing, water, and livelihood strategy rather than through restlessness [5][7]. Wandering, in this construction, is usually a failure of the form, not a description of the person.\n\nResource condition is weaker, at 320 of 400 overall, and it drops to 70 in the town-only group. That weakness matters because purpose without condition can still flatter or blame wrongly. A move toward grazing sounds enterprising until the reader learns that the nearer well had failed. A wait sounds idle until animal condition is recorded. Dryland research has repeatedly tied mobility to patchy resources and variable rain [10][12]. A diary that omits condition invites the settled reader to supply a moral instead.\n\nThe named decision maker check reaches only 284 of 400, and the shortfall is not a clerical detail. When no decider is named, the phone holder becomes the household by default. Women who manage milk, children, small stock, or cash at camp can disappear from a route that depended on their judgement. Older relatives who advised waiting can vanish as well. The herd representation problem identified in GPS research has a household twin [8]. One trace, however detailed, is a sample with a politics.\n\nEvent timing is the weakest check overall, at 274 of 400, and it collapses to 44 in the town-only group. This is the most dangerous weakness for causal storytelling. A transfer settled at a market can be misread as the reason for a journey that began days earlier for grass or water. Conversely, a promise that truly enabled departure can be lost if only settlement time survives. Mobile money enters pastoral life through obligations and expectations, not only through settled balances [9]. Timing preserves that difference.\n\nThe distribution of completed checks sharpens the picture. In the composite, 194 entries pass four checks, 100 pass three, 60 pass two, 32 pass one, and 14 pass none. The middle is therefore large: 160 entries are partly legible. Partial legibility is where typologies do their quiet work. A reader fills the missing field from habit, and habit still carries the ladder from nomad to sedentary that historians have criticized [1][2]. The audit makes that filling visible instead of letting it pass as common sense.\n\nThe dispute comparison shows the practical cost of single-trace reading. Across 300 invented disputes, the full audit reaches the stated correct outcome in 258 cases, or 86 percent. A GPS-track-only reading reaches it in 171 cases, and a bank-record-only reading in 144. The audit gain is 87 cases over the track alone and 114 over the bank record alone. The result does not prove that real disputes would break this way. It shows what kind of error each single trace is built to make.\n\nTrack-only reading fails mainly on meaning. It knows distance, direction, and pause, but not whether a pause was rest, negotiation, illness, or waiting for a well queue to clear. It can measure a detour without knowing whether the detour was skill or exclusion. GPS research itself moved beyond raw lines toward scale, context, and herder explanation [6][10]. A historian who stops at the line is therefore behind the geographers, not ahead of them.\n\nBank-only reading fails mainly on causation and obligation. It knows that value moved, but not who promised what, whether the transfer repaid an old debt, or whether it arrived too late to affect the route. It also privileges the person whose name or number is attached to the account. Studies of pastoral households under market integration warn that access to phones, cash, and land is unequal inside communities [11]. A payment trace can thus record inclusion for one member and dependence for another at the same time.\n\nRead together, the two failures explain the appeal and the danger of the modernization story. The track supplies movement, the bank supplies money, and the ladder supplies the plot. Movement plus money is then narrated as arrival. Saharan and Sahelian histories refuse that plot, because change, trade, faith, politics, and technology were present long before the smartphone [3][4]. The new framework offered here is therefore not anti-technology. It is anti-shortcut. It asks the device record to earn its historical claims field by field.\n\nA better route diary would be modest in design and strict in habit. It would keep four short fields beside any waypoint: purpose, resource condition, decision role, and event order. It would allow voice notes where writing is burdensome, and it would record no-signal days as entries rather than as blanks. It would separate the time a promise was heard from the time a transfer settled. Above all, it would be kept with the household, not merely about it, so that correction is possible before an archive hardens.\n\nPrivacy is part of that design, not an afterthought. Exact well locations, herd size, and cash timing can expose people to theft, taxation, or coercion. A historical diary may need delayed release, coarse coordinates, or role names instead of personal names. The audit checks whether a decision maker is represented, not whether a stranger can identify that person. This distinction protects the source and the people in it. Completeness for history must not become completeness for surveillance.\n\nTeachers can use the composite without pretending it is fieldwork. Students can be given a track, a bank timestamp, and a missing purpose field, then asked what story they invented to fill the gap. The exercise exposes the typology in the act of reading. It also teaches a transferable source skill: ask who made the record, under what infrastructure, for what audience, and with which fields missing. Those questions serve equally well for a colonial report, a family photograph, or a satellite image.\n\nLimitations remain plain. The composite cannot estimate real completeness, real signal coverage, or real banking practice in the Sahara. Its groups are cleaner than lived routes, where signal, kinship, weather, and markets overlap in messy ways. Its four checks do not exhaust meaning, since language, humour, faith, and memory also carry history. What the exercise demonstrates is narrower and still useful. When purpose, condition, decider, and timing are absent, interpretation does not stop. It defaults, and the default is often the oldest typology in the room.\n\nThe gradient by signal condition deserves a second look, because it can be misread as a plea for more coverage alone. Better signal would indeed help a diary keep timing and confirm transfers sooner. But coverage without better fields would only produce faster thin records. A household could upload a waypoint every hour and still leave purpose, condition, and decider unrecorded. Infrastructure is necessary for the archive proposed here, yet the form of the diary decides whether infrastructure becomes evidence or merely volume.\n\nThere is a related risk in the opposite direction. Once completeness becomes a target, officials may demand complete diaries from people who owe them no such account. Route knowledge can be livelihood protection, and cash timing can be safety information. The audit was built to criticize readers, not to discipline herders. Its proper use is retrospective and consensual: to judge what a surviving record can support, and to design voluntary diaries whose keepers control release. Any use that turns the four checks into a compliance score would betray the argument.\n\nComparison with sedentary records exposes another asymmetry. A town household also makes decisions under constraint, but its archive is thick by default: rent receipts, school notes, clinic cards, bank statements, and messages with timestamps. Nobody asks that household to prove it is historical. The mobile household, by contrast, is asked to explain movement itself. The audit narrows that double standard. It asks for the same ordinary context that settled life receives automatically, and it refuses to treat the absence of that context as a trait of nomads [1][12].\n\nThe strongest single field, purpose, also carries a warning about language. A purpose note translated too quickly can flatten local categories for grazing, water, obligation, or rest into administrative words. Route diaries in real settings would need the keeper language first, with translation treated as interpretation. That caution follows from the mobility literature, where herder explanations changed what a track meant [5][7]. In the composite, purpose is a clean pass-or-fail field. In life, it would be the richest and least mechanical part of the record.\n\nWhat, then, does the full audit add that goodwill alone cannot? It adds a stopping rule. When purpose is missing, the reader stops before calling a move wandering. When timing is missing, the reader stops before calling money a cause. When the decider is missing, the reader stops before crediting the phone holder with a household strategy. Those stops are the contribution in practice. They convert humility from a mood into a procedure that another reader can inspect, dispute, and improve."
+    },
+    {
+      "title": "Conclusion",
+      "text": "A GPS waypoint and a mobile bank timestamp do not, by themselves, move a nomad pastoralist from one side of a typology to the other. They record a device position and a settled transfer. History begins when the diary also preserves purpose, resource condition, the named decision maker, and the order of events. In the invented composite, only 194 of 400 entries kept all four together, and completeness fell with signal scarcity rather than with any quality of the herders.\n\nThe conclusion is a reading rule with a contribution beyond this case. Audit the fields before admiring the trace, and treat gaps as evidence about infrastructure and form before treating them as evidence about people. That rule honours the scholarship that challenged evolutionary ladders and nomadic bias [1][2], and it follows mobility and mobile money research toward context, representation, and timing [6][9]. A route diary built on those checks would let movement appear as work, judgement, and contemporary life, which is what the record should have shown all along.\n\nThree practical consequences follow for anyone who keeps, teaches, or publishes such records. First, design the diary around decisions, not around devices, so that purpose and condition sit beside every waypoint. Second, preserve event order with special care, separating promise, departure, contact, and settlement whenever they differ. Third, protect the keepers through role names, coarse locations, and delayed release, because a complete historical source must not become a complete exposure. Each consequence is cheap compared with the cost of a confident misreading.\n\nFor teachers, the composite offers a compact lesson in typology criticism. Students can watch their own narration change when a missing field is restored, and they can name the ladder they had silently climbed. That experience is worth more than memorizing a definition of nomadism. It shows how categories enter through gaps in evidence, and how source criticism closes those gaps or marks them honestly. The Sahara case is distant for many classrooms, but the reading habit travels to any archive [2][3].\n\nFor researchers, the audit is a minimum, not a ceiling. Real route diaries would add language, memory, faith, humour, and dispute in forms no four-field grid can contain. They would also be governed by consent and by the right of keepers to withhold. The minimum still matters, because it prevents the most damaging shortcut: letting a precise trace and a settled transfer impersonate an explanation. Precision is a virtue of instruments. Explanation is a duty of historians.\n\nThe moving dot on the screen need not be distrusted, and the bank notice need not be dismissed. Both can serve history when a diary keeps the work around them. Purpose tells why the route turned. Condition tells what the land and animals allowed. The named decider tells whose judgement carried the day. Timing tells whether money enabled, followed, or merely accompanied the move. With those four fields present, movement can be read as contemporary life under constraint. Without them, the oldest typology will read it for us, and it will call working people wanderers again."
+    }
+  ],
+  "slug": "sahara-nomad-gps-waypoint-mobile-bank-route-diary-audit-history",
+  "tables": [
+    {
+      "caption": "Invented teaching composite of four-check route diary audit results in 400 route-day entries, by signal condition.",
+      "rows": [
+        [
+          "Signal condition",
+          "Entries",
+          "Purpose",
+          "Resource condition",
+          "Decision maker",
+          "Event timing",
+          "All four pass"
+        ],
+        [
+          "Signal daily",
+          "100",
+          "94 (94 percent)",
+          "88 (88 percent)",
+          "82 (82 percent)",
+          "90 (90 percent)",
+          "68 (68 percent)"
+        ],
+        [
+          "Signal every few days",
+          "100",
+          "90 (90 percent)",
+          "84 (84 percent)",
+          "76 (76 percent)",
+          "78 (78 percent)",
+          "56 (56 percent)"
+        ],
+        [
+          "Signal at weekly market",
+          "100",
+          "86 (86 percent)",
+          "78 (78 percent)",
+          "68 (68 percent)",
+          "62 (62 percent)",
+          "42 (42 percent)"
+        ],
+        [
+          "No signal until town",
+          "100",
+          "80 (80 percent)",
+          "70 (70 percent)",
+          "58 (58 percent)",
+          "44 (44 percent)",
+          "28 (28 percent)"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; counts illustrate audit logic and are not evidence about real households, herds, wells, markets, banks, or records."
+    },
+    {
+      "caption": "Invented teaching composite of completed audit checks per route-day entry across 400 diary entries.",
+      "rows": [
+        [
+          "Completed checks",
+          "Entries",
+          "Share"
+        ],
+        [
+          "4",
+          "194",
+          "48.5 percent"
+        ],
+        [
+          "3",
+          "100",
+          "25 percent"
+        ],
+        [
+          "2",
+          "60",
+          "15 percent"
+        ],
+        [
+          "1",
+          "32",
+          "8 percent"
+        ],
+        [
+          "0",
+          "14",
+          "3.5 percent"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; counts illustrate audit logic and are not evidence about real households, herds, wells, markets, banks, or records."
+    },
+    {
+      "caption": "Invented teaching composite comparing three readings of the correct outcome in 300 route interpretation disputes.",
+      "rows": [
+        [
+          "Reading",
+          "Correct outcome",
+          "Share"
+        ],
+        [
+          "Full four-check audit",
+          "258",
+          "86 percent"
+        ],
+        [
+          "GPS track only",
+          "171",
+          "57 percent"
+        ],
+        [
+          "Mobile bank record only",
+          "144",
+          "48 percent"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; counts illustrate audit logic and are not evidence about real households, herds, wells, markets, banks, or records."
+    }
+  ],
+  "title": "Wandering or Working? Auditing the GPS Waypoint and Mobile Bank Diary of Sahara Nomad Pastoralists"
+}
