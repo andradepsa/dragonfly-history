@@ -1,0 +1,276 @@
+{
+  "abstract": "The objective of this article is to audit how a transparent daycare queue can still lose a family at the last step, when a vacancy offer expires before the telephone call is answered. The method codes an invented teaching composite of 400 vacancy-offer records by principal contact trap, then compares a short phone-only window against a multi-channel window of five working days with a dated second contact. The results show that 340 of the 400 invented records, or 85 percent, carry a material contact trap, led by a single registered phone number in 68 records and a 48-hour window that runs through a weekend in 60 records. In the comparison, confirmed acceptance rises from 118 of 200 cases, or 59 percent, to 172 of 200, or 86 percent, while a missed contact recorded as refusal falls from 37 percent to 9 percent. The conclusion is that publishing the queue order is necessary but not sufficient: the offer, the contact window and the return to the original position must also be public, dated and checkable, so that no family needs a councillor, a broker or a favour to keep a place it already earned by waiting.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS602",
+  "classification": [
+    "History"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, structuring and checking calculations; the author reviewed and approved the final text.",
+    "author_contributions": "The author conceived the vacancy-offer audit framework, wrote the article and checked every calculation in the invented composite case.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All historical sources used are cited in the reference list and are publicly available; the invented composite inputs are fully stated in the tables and equations so every calculation can be reproduced.",
+    "ethics": "No human participants, animals or personal data were involved; the vacancy-offer records are an invented teaching composite, clearly labelled as such throughout, and no real town, council, daycare centre or family is described.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under a CC BY 4.0 licence."
+  },
+  "discipline": "History",
+  "equations": [
+    "Any material trap records = 400 - 60 = 340 records",
+    "Any material trap share = 340 / 400 x 100 = 85 percent",
+    "Single phone number share = 68 / 400 x 100 = 17 percent",
+    "Weekend window share = 60 / 400 x 100 = 15 percent",
+    "Two largest system traps = 68 + 60 = 128 records",
+    "Two largest system traps share = 128 / 400 x 100 = 32 percent",
+    "Principal trap total = 68 + 60 + 52 + 48 + 44 + 36 + 32 + 60 = 400 records",
+    "Confirmation gain = 86 - 59 = 27 percentage points",
+    "False refusal difference = 37 - 9 = 28 percentage points",
+    "Restoration gain = 79 - 23 = 56 percentage points"
+  ],
+  "journal": "Dragonfly Journal of History",
+  "keywords": [
+    "daycare queue vacancy offer",
+    "phone contact window expiry",
+    "transparent queue councillor favour",
+    "clientelism Brazil municipality",
+    "early childhood places access",
+    "administrative burden waiting list"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T00:58:06Z",
+  "references": [
+    {
+      "authors": "Domingos, M.",
+      "database": "crossref",
+      "source": "Latin American Perspectives",
+      "source_site": "https://doi.org/",
+      "title": "The Powerful in the Outback of the Brazilian Northeast",
+      "url": "https://doi.org/10.1177/0094582X03261201",
+      "year": 2004
+    },
+    {
+      "authors": "Braun Neto, J.; Araujo, V. M.; Schommer, P. C.; Raupp, F. M.",
+      "database": "scielo",
+      "source": "Cadernos de Gestao Publica e Cidadania",
+      "source_site": "https://www.scielo.br/",
+      "title": "Construcao colaborativa de criterios para acesso e gestao de vagas na educacao infantil em municipios catarinenses",
+      "url": "https://doi.org/10.12660/cgpc.v31.n4.99270",
+      "year": 2026
+    },
+    {
+      "authors": "Raikes, A.; Alvarenga Lima, J. H.-N.; Abuchaim, B.",
+      "database": "crossref",
+      "source": "Children",
+      "source_site": "https://doi.org/",
+      "title": "Early Childhood Education in Brazil: Child Rights to ECE in Context of Great Disparities",
+      "url": "https://doi.org/10.3390/children10060919",
+      "year": 2023
+    },
+    {
+      "authors": "Nichter, S.",
+      "database": "crossref",
+      "source": "Latin American Research Review",
+      "source_site": "https://doi.org/",
+      "title": "Vote Buying in Brazil: From Impunity to Prosecution",
+      "url": "https://doi.org/10.25222/larr.412",
+      "year": 2021
+    },
+    {
+      "authors": "Bernardini, R.; Kang, T. H.; Wink Junior, M. V.",
+      "database": "crossref",
+      "source": "Estudos em Avaliacao Educacional",
+      "source_site": "https://doi.org/",
+      "title": "A Daycare Need Index for Brazilian Municipalities, 2018-2020",
+      "url": "https://doi.org/10.18222/eae.v33.8675_en",
+      "year": 2022
+    },
+    {
+      "authors": "Abramowicz, A.; Tebet, G. G. C.",
+      "database": "scielo",
+      "source": "Pro-Posicoes",
+      "source_site": "https://www.scielo.br/",
+      "title": "Educacao infantil: um balanco a partir do campo das diferencas",
+      "url": "https://doi.org/10.1590/1980-6248-2016-0114",
+      "year": 2017
+    },
+    {
+      "authors": "Hoyler, T.; Marques, E.",
+      "database": "scielo",
+      "source": "Revista Brasileira de Ciencias Sociais",
+      "source_site": "https://www.scielo.br/",
+      "title": "Local politics and intraparty coordination in the electoral dobradas in Sao Paulo",
+      "url": "https://doi.org/10.1590/3811000/2022",
+      "year": 2023
+    },
+    {
+      "authors": "Frey, A.",
+      "database": "crossref",
+      "source": "Journal of Public Economics",
+      "source_site": "https://doi.org/",
+      "title": "Cash transfers, clientelism, and political enfranchisement: Evidence from Brazil",
+      "url": "https://doi.org/10.1016/j.jpubeco.2019.05.002",
+      "year": 2019
+    },
+    {
+      "authors": "Nichter, S.; Nunnari, S.",
+      "database": "crossref",
+      "source": "Comparative Political Studies",
+      "source_site": "https://doi.org/",
+      "title": "Declared Support and Clientelism",
+      "url": "https://doi.org/10.1177/00104140211066208",
+      "year": 2022
+    },
+    {
+      "authors": "Moynihan, D.; Herd, P.; Harvey, H.",
+      "database": "crossref",
+      "source": "Journal of Public Administration Research and Theory",
+      "source_site": "https://doi.org/",
+      "title": "Administrative Burden: Learning, Psychological, and Compliance Costs in Citizen-State Interactions",
+      "url": "https://doi.org/10.1093/jopart/muu009",
+      "year": 2015
+    },
+    {
+      "authors": "Herd, P.; Moynihan, D.",
+      "database": "crossref",
+      "source": "Journal of Economic Perspectives",
+      "source_site": "https://doi.org/",
+      "title": "Administrative Burdens in the Social Safety Net",
+      "url": "https://doi.org/10.1257/jep.20231394",
+      "year": 2025
+    },
+    {
+      "authors": "Nikzad, A.; Strack, P.",
+      "database": "crossref",
+      "source": "Management Science",
+      "source_site": "https://doi.org/",
+      "title": "Equity and Efficiency in Dynamic Matching: Extreme Waitlist Policies",
+      "url": "https://doi.org/10.1287/mnsc.2023.01212",
+      "year": 2024
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A mother waits fourteen months for a daycare place. Her name climbs a published list, slowly, in public, exactly as the new rules promise. Then a vacancy opens on a Friday afternoon. An unknown number rings twice while she is on a bus, with the phone buried in a bag and a sleeping child on her shoulder. On Monday she learns that the offer expired after 48 hours, that the place went to the next family, and that her file now reads refused. She did not refuse anything. She missed a call.\n\nThis small scene is invented, and every number in this article comes from an invented teaching composite stated in full below. No real town, council, daycare centre or family is described. The scene is nevertheless built around a real historical problem in Brazil: how a public benefit that was once distributed as a personal favour can be turned into a right that a family holds without asking anyone. For more than a century, local power in much of Brazil worked through personal dependence. The classic account of coronelismo describes a municipal order in which protection, jobs, medicine and documents flowed downward from a local boss, while loyalty and votes flowed upward in return [1]. Later work warns against treating that order as a timeless national character, and shows colonels negotiating, competing and adapting rather than simply commanding [1]. The warning matters here, because the daycare queue is not a survival from 1910. It is a modern administrative device, built precisely to break the older logic of the favour.\n\nThe catalogue variant behind this article is a councillor who refuses a personal favour and creates a transparent public queue for daycare places. That refusal is the moral centre of the story, and recent Brazilian research on collaboratively built criteria for access to early childhood places shows councillors, education secretaries and families treating transparency of criteria, open data and communication as one connected problem, not as separate ornaments [2]. Yet a queue has more than one moment. There is the moment of registration, the long moment of waiting, and the short, decisive moment of the offer. Reform usually governs the first two moments with great care: who may register, which priority criteria apply, in what order names appear. The third moment, the offer itself, is often left to a telephone, a deadline and a clerk's note. This article argues that the offer moment is where the favour can quietly return, not because anyone sells the place, but because only a family with a stable phone, a predictable working day and someone who knows whom to call can reliably answer in time.\n\nThe stakes are not small. Early childhood education in Brazil combines progressive rights on paper with deep disparities in actual access, and children from birth to three years remain the least covered group, with waiting lists long in urban areas [3]. A daycare place is therefore not a minor convenience. It shapes whether a caregiver can keep a job, whether a grandmother can return to work, and whether a small child eats, plays and is cared for in a safe place during the day. When a place is lost through an expired phone window, the loss is recorded in the language of choice, as refusal or withdrawal, although no choice was made. That false record is the historical echo this article follows: a right converted back into a favour by the design of the last administrative step.\n\nThree questions organise the audit. First, which contact traps can turn a correct queue position into a lost place? Second, how large is each trap in a transparent invented composite that any reader can recount by hand? Third, what changes when the offer window is redesigned with several contact channels, working days instead of calendar hours, and a guaranteed return to the original queue position after a missed contact? The answers are offered as a teaching instrument for historians, councillors and families who want to read a queue the way earlier generations learned to read a patron's promise: by asking who can actually use it, and on what terms.\n\nThe scene also explains why families keep asking councillors for help even after a transparent queue is created. From the family's side, the request is not corruption; it is insurance against a system whose last step she cannot see. She has watched neighbours lose places for reasons nobody explained, and she knows that a word from the mandate can reopen a file. Until the offer step becomes as public as the list, that insurance will look rational, and the councillor who refuses it will pay a political price for a design failure she did not create. Fixing the window is therefore also a defence of honest mandates: it removes the everyday emergencies that make favour-trading look like representation, and it lets a councillor spend her authority on buildings, staffing and budgets, where scarcity is actually decided."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The historical background begins with the favour as a system of government. In the Brazil of the First Republic, roughly 1889 to 1930, the municipality was the place where the state was actually met: the registry office, the school place, the medicine, the road, the job. Victor Nunes Leal's classic analysis, discussed and criticised by Domingos, tied coronelismo to the superimposition of representative forms on a social and economic structure of dependence [1]. The point for this article is not that a modern daycare queue resembles a coronel's veranda. It does not. The point is the direction of dependence. Under the favour system, the citizen needed a person. Under a rights system, the citizen needs a rule that works even when no person intervenes. Every administrative step should be tested against that difference.\n\nClientelism did not end with the First Republic, and its modern study is careful about mechanisms. Nichter shows that Brazil outlawed vote buying for many years while prosecutions remained rare, and that enforcement after Law 9840 of 1999 turned campaign handouts into a leading reason for politicians to be removed from office, with municipal politicians accounting for the vast majority of cases [4]. The lesson is double. Law matters, and law alone does not reach the counter where a benefit is handed over. A transparent queue is a local law of exactly this kind: it governs the list, but the offer still passes through hands, phones, timetables and notes. Where the hand-over is opaque, a broker can reappear, offering to watch the list, to warn the family, to speak to the secretary. The broker sells precisely the certainty that the public system failed to provide.\n\nResearch on early childhood places in Santa Catarina municipalities found that the criteria co-created by public actors covered transparency of criteria, open data and communication, citizen participation and usability, governance, allocation and catchment areas, and equity with legal prioritisation [2]. Communication appears in that list as a criterion in its own right, which supports the argument here: telling the family, in time and through a channel she can actually use, is part of allocation, not an afterthought to it. The same study reports a municipality that already used priority criteria and transparency defined through its municipal education council, showing that the queue can be a governed public object rather than a favour bank [2].\n\nScarcity makes the offer moment sharper. Raikes, Alvarenga Lima and Abuchaim describe Brazilian early childhood policy as progressive in rights and uneven in delivery, with access for children aged birth to three far below preschool coverage and with poorer households much less likely to obtain childcare [3]. Bernardini, Kang and Wink Junior built a Daycare Need Index for Brazilian municipalities from priority criteria that include urban residence, poverty, single parenthood and an economically active mother or main caregiver [5]. Those criteria name exactly the families for whom a phone window is hardest: a single parent in informal work, paid by the day, whose number changes when credit runs out, cannot treat an unknown call at 14:20 on a Friday as a reliable appointment. A priority rule that selects for vulnerability and an offer rule that selects for telephone stability work against each other. The queue can be fair in order and unfair in delivery.\n\nAbramowicz and Tebet, reviewing early childhood education between 1995 and 2016 through the field of differences, trace how expansion, rights language and outsourced provision advanced together, so that access grew while the form of provision changed [6]. Their history warns against reading any single instrument, such as a published list, as the whole policy. A list can expand while the effective right contracts at the margin, for example when contracted places, part-time places or distant places are offered on terms a family cannot accept, and the refusal is then recorded as the family's decision. The offer audit extends that warning to the telephone window.\n\nLocal politics research adds the broker back into the picture. Hoyler and Marques follow a councillor in the state capital's mobilisation network across the 2018 and 2020 elections and show how mandates, brokers and personal ties mediate political exchange at local level [7]. A councillor who refuses favours is therefore swimming against a real current: residents reasonably expect the mandate to solve individual problems, because for generations that is what mandates did. Frey's study of Bolsa Familia shows the opposite possibility at national scale: a redistributive programme shielded from political intermediaries reduced incumbency advantage and support for clientelistic parties, because families no longer needed a broker to reach the benefit [8]. The daycare queue aims at the same shielding, at municipal scale. Nichter and Nunnari add that citizens may declare support publicly when post-election benefits depend on being seen as a supporter [9]. A family that believes a place depends on gratitude will perform gratitude. A family that receives a dated, public, checkable offer does not need to.\n\nTwo further literatures name the mechanism. Administrative burden research defines the costs citizens face in learning about a service, complying with its demands and bearing the psychological weight of the encounter [10]. A 48-hour phone window is a compliance cost disguised as a neutral deadline, and later synthesis shows such burdens can undermine the very goals a programme exists to achieve [11]. Waitlist research, finally, shows that policies which prioritise those who wait longer can still produce severe inequality in assignment probabilities unless their design is examined as a whole [12]. Order is not outcome. This article applies that sentence to the last 48 hours of a fourteen-month wait.\n\nA final historical caution concerns the word transparency itself. Publishing a list is an act of disclosure; guaranteeing an offer is an act of administration. Brazilian municipalities have often been better at the first than the second, because disclosure is cheap, visible and finished on the day of publication, while administration is repetitive, invisible and never finished. The queue belongs to both worlds. Its order can be photographed for a report, but its offers happen one telephone call at a time, on ordinary afternoons, with no audience. Historians of local power should therefore read the offer log, where one exists, with the same attention given to speeches and laws: who was called, when, through which channel, with what deadline, and with what recorded outcome. That log, dull as it looks, is where the distance between the republic of rights and the municipality of favours can be measured, month by month, without accusing any single clerk."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is a hand-checkable audit of an invented composite, not a field study. The composite contains 400 vacancy-offer records. Each record is one offer of a daycare place to the family at the front of a queue, in an unnamed invented municipality, under a published list with priority criteria. The records were constructed for teaching, with round numbers, so that every share can be verified with pencil arithmetic. Nothing in the composite measures a real municipality, and no rate reported here should be quoted as Brazilian data. What the composite does is force each trap to be named, counted and compared, in the same spirit in which a historian codes a run of letters or a ledger before interpreting it.\n\nEach of the 400 records is coded by its principal contact trap, meaning the first material obstacle that could prevent the family from confirming the place inside the offer window. The categories are mutually exclusive by construction, so they sum to 400. A record coded as nothing material reached the family in time, through a channel she could use, with a clear deadline and a clear way to confirm. The other seven categories describe failures of contact, timing or record keeping, not failures of the family. Coding the principal trap only is a deliberate simplification, declared here: real offers can carry two or three traps at once, so the composite understates combined difficulty. The simplification keeps the arithmetic honest and the categories teachable.\n\nThe seven traps are these. A single registered phone number, with no second contact, appears in 68 records. A 48-hour window that runs through a weekend appears in 60 records. An unknown caller identification that the family reasonably blocks or ignores appears in 52 records. A prepaid number changed since registration appears in 48 records. A call placed during a work shift with no callback route appears in 44 records. A message left with a neighbour or relative without a date appears in 36 records. A second contact promised without a date appears in 32 records. Nothing material appears in 60 records. The reader can already see the shape of the argument: the largest traps are properties of the system, a single number accepted at registration and a window counted in calendar hours, not properties of the mother.\n\nThe second part of the composite compares two offer designs across 200 invented cases each. The first design is the short phone-only window: one registered number, 48 calendar hours, expiry recorded as refusal, and re-entry, if any, at the end of the queue. The second design is the multi-channel window: five working days, contact attempted by phone, text message and a dated note at the daycare centre or health post, a named callback number, and a guaranteed return to the original queue position when contact fails without a confirmed refusal. Three outcomes are counted in each design: the offer confirmed, a missed contact recorded as refusal, and the family restored to the original position after a missed contact. The comparison is again invented, and its function is to show which design variables move which outcome, not to estimate an effect size for any real town.\n\nThree reading rules govern the interpretation. First, a missed contact is never read as a refusal unless the family confirms refusal through a channel she chose. Second, every deadline is read in the family's week, not the office's week: 48 hours from Friday afternoon is not two days of opportunity, it is a weekend. Third, the councillor test is applied to every step: if a step works only when a councillor, broker or well-connected neighbour intervenes, the step still belongs to the favour system, whatever the published list says. These rules connect the counting to the history. Domingos warns that local power adapted rather than vanished [1], Nichter shows enforcement reaching municipal practice only when institutions acted [4], and the Santa Catarina criteria treat communication as part of allocation [2]. The audit simply asks whether the offer step passes the same test as the list.\n\nLimitations are plain. The composite has no real denominator, no real municipality and no observed families. Its categories were chosen by the author, and another auditor might split the traps differently, for example separating a changed number from a phone without credit. The comparison holds queue order and priority criteria constant, so it says nothing about which children should come first. It also says nothing about building more daycare places, which remains the only cure for scarcity itself [3][5]. What the method can do is discipline a conversation that often stays at the level of intention. A councillor who refuses favours deserves a system that refuses them too, at 14:20 on a Friday, when nobody is watching.\n\nOne more coding decision should be explicit. The composite treats the family as the unit that confirms or misses the offer, although in life the caregiver who registered may not be the person who answers the phone, collects the child or signs the enrolment. Grandmothers, older siblings and neighbours all appear in real contact chains, and the multi-channel design deliberately uses them, with the family's permission recorded at registration. Coding them as part of the family's chosen contact network, rather than as informal leakage, is a normative choice: the office should follow the network the family trusts, instead of demanding that one registered adult be permanently reachable. The same choice explains why an undated message with a neighbour counts as a trap while a dated note at a chosen message point counts as a channel. The difference is not the neighbour. The difference is the date, the deadline and the callback name written down."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is the size of the problem inside a queue that is, by construction, transparent and correctly ordered. Of the 400 invented offer records, 340 carry a material contact trap and only 60 carry nothing material. In shares, any material trap accounts for 85 percent of offers. That figure is invented, but the structure it displays is the article's central claim: correctness of order and reliability of delivery are different variables. A family can be first in line and still never receive the place, without any official breaking the published rule. The list was honoured. The call was made. The window expired. Each step can be defended in isolation, while the outcome reproduces the old dependence, because the family that knows someone in the secretariat hears about the vacancy on Friday, and the family that knows nobody hears about the expiry on Monday.\n\nThe ranking of traps matters for reform, because the largest traps are the cheapest to fix. A single registered phone number leads with 68 records, or 17 percent. Registration forms usually ask for one number because one number is tidy. For a family whose phone is shared, prepaid or frequently replaced, one number is a single point of failure accepted by the office at the moment of registration, months before the offer. Asking for a second contact, a relative, a neighbour, a health post, costs one extra line on a form. The second trap, a 48-hour window running through a weekend, accounts for 60 records, or 15 percent. Counting working days instead of calendar hours costs nothing at all; it is a definition. Together these two system-side traps make 128 of 400 records, or 32 percent of all offers, before any question of family behaviour arises. A reform that fixes only these two already removes the largest block of loss.\n\nThe middle traps describe the telephone itself as an unequal instrument. Unknown caller identification accounts for 52 records, or 13 percent. Families block unknown numbers for good reasons: fraud, debt collection, harassment. An office that calls from an unidentified line asks the family to lower a defence she needs every other day of the year. A prepaid number changed since registration accounts for 48 records, or 12 percent, and a call during a work shift with no callback route accounts for 44 records, or 11 percent. These three traps, 144 records or 36 percent together, fall hardest on exactly the households that priority criteria are meant to favour: poor, single-parent, economically active caregivers [5]. Administrative burden research predicts this pattern, because compliance costs are not distributed evenly across citizens; they concentrate where time, money and stable documentation are scarcest [10][11]. The queue first selects for need, then the telephone selects against it.\n\nThe last two traps are failures of record. A message left with a neighbour without a date accounts for 36 records, or 9 percent, and a second contact promised without a date accounts for 32 records, or 8 percent. Together they are 68 records, or 17 percent, in which the office believes it communicated and the family has nothing checkable: no date, no deadline in writing, no name to call back. Undated communication is the administrative form of the favour. A favour is also undated, personal and impossible to appeal. A right, by contrast, leaves a dated trace that a third party can inspect. This is why the Santa Catarina criteria join transparency of criteria with open data and communication rather than treating publication of the list as the end of the task [2]. The trace must survive the phone call.\n\nThe comparison of designs shows how much of the loss is design rather than destiny. Under the short phone-only window, the offer is confirmed in 118 of 200 invented cases, or 59 percent. Under the multi-channel window of five working days, confirmation rises to 172 of 200, or 86 percent. The gain is 27 percentage points, obtained without building a single new classroom and without changing who stands first in the queue. A missed contact recorded as refusal falls from 74 of 200 cases, or 37 percent, to 18 of 200, or 9 percent, a difference of 28 percentage points. That second figure may matter more than the first, because the false refusal record follows the family. It can remove her from priority, justify offering the next vacancy elsewhere, and teach her that the public system counts her silence as a decision. Restoration to the original queue position after a missed contact rises from 46 of 200 cases, or 23 percent, to 158 of 200, or 79 percent, a gain of 56 percentage points. Restoration is the purest test of the rights idea: the place in line was earned by waiting, and a missed call does not spend it.\n\nRead historically, these numbers describe a transfer of risk. The short window transfers all contact risk to the family, although the office controls the timing, the channel and the record. The multi-channel window keeps a fair share of risk with the office, which is the party that created the deadline. Coronelismo transferred risk in the same direction: the dependent bore the uncertainty, the patron kept the discretion [1]. Clientelism research shows that discretion at municipal level is exactly where contingent exchange flourishes, and where enforcement had to be built deliberately [4]. A broker's value is the gap between the published rule and the lived outcome. Every trap in the composite widens that gap, and every dated, multi-channel, restorable step narrows it. Frey found that shielding a benefit from intermediaries changed electoral behaviour itself [8]; a shielded daycare offer should, by the same logic, change what families believe they owe, and to whom. Nichter and Nunnari show that declared support responds to expected post-election benefits [9], so a family that no longer expects to need a protector has less reason to perform loyalty for one.\n\nObjections deserve direct answers. The first objection is speed: a vacancy held for five working days is a cot empty while another child waits. The objection is real, and the composite does not hide it. But the short window does not fill the cot faster in any fair sense; it fills it with the family easiest to reach, which is a different allocation rule from the published one, adopted silently. Nikzad and Strack show that waitlist rules which appear to honour waiting can produce unequal assignment probabilities unless the whole policy is examined [12]. If a municipality truly prefers reachability, it should publish that criterion and defend it in the council chamber, where the councillor who refused favours can be heard. What it should not do is publish need and practise reachability.\n\nThe second objection is cost: text messages, dated notes and callback staffing take time. The composite suggests the cost is smaller than the loss it prevents, because the two largest traps are definitional, a second contact line and working-day counting. The remaining channels can ride on institutions families already visit, the health post, the daycare centre itself, the social assistance reference centre. The third objection is privacy: a note left at a health post reveals that a family seeks a daycare place. That risk is genuine and must be designed against, with sealed notes, first names only where the family agrees, and channels chosen by the family at registration rather than imposed by the office. Privacy chosen by the family is protection; silence imposed by a single phone number is not.\n\nA fourth objection comes from the councillor herself. Residents will still knock on her door when a call is missed, and refusing to intervene can look like indifference. The audit reframes her answer. She does not say that nothing can be done. She says that the dated record will be checked, that restoration to the original position is automatic, and that her office will publish how many offers expired each month and why. That is oversight, not favour, and it is the kind of local political work that Hoyler and Marques show mandates actually performing through their networks [7], redirected from individual rescue to rule repair. Abramowicz and Tebet's history suggests why this matters over time: rights expand or contract through the accumulated form of provision, not only through declarations [6]. A queue whose offers expire silently teaches families, month after month, that the list is theatre and the broker is real. A queue whose offers arrive through chosen channels, with dates and restoration, teaches the opposite lesson with the same repetition.\n\nThe practical proposal is therefore short enough to fit on the registration form. Register two contacts and one chosen message point. Publish the offer rule beside the queue: five working days, named callback number, identified caller where the telephone system allows it. Record refusal only when the family confirms it. Restore the original position automatically after a missed contact, once, without petition. Publish monthly counts of offers made, confirmed, expired and restored, by trap category, so the next auditor does not need an invented composite. None of this requires a new building, a new law at federal level, or a councillor willing to distribute favours. It requires treating the last 48 hours with the same seriousness as the fourteen months before them, because for the family at the front of the queue, those hours are the policy.\n\nThere is also a lesson here for how success should be counted. Municipal reports usually count places created, children enrolled and names waiting. Those three numbers can all improve while offer expiry quietly worsens, because each expired offer still ends in an enrolment, just of a different child. The queue looks shorter, the centre looks full, and the family that lost its place disappears from every indicator except, perhaps, a refusal column nobody audits. Adding four monthly counts, offers made, offers confirmed, offers expired and positions restored, would make the last step visible at almost no cost, and would let families compare municipalities the way they already compare waiting times. What gets counted gets defended in budget meetings. What stays inside a clerk's notebook gets defended by nobody, and is eventually defended, for a price, by a broker."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this article was to audit the moment a transparent daycare queue is most likely to betray its own promise: the expiry of a vacancy offer before a family can answer. The invented composite of 400 offers found material contact traps in 340 records, or 85 percent, led by a single registered phone number and a 48-hour window running through a weekend. The comparison of designs found confirmation rising from 59 percent to 86 percent, false refusal falling from 37 percent to 9 percent, and restoration to the original position rising from 23 percent to 79 percent when the window became multi-channel, counted in working days and backed by automatic restoration. These are teaching numbers, declared as invented from the first page, and their value lies in the categories and the arithmetic, which any municipality can repeat with real records.\n\nThe historical claim stands behind the counting. Brazil's municipal favour system taught generations that a public benefit arrives through a person, with gratitude as its price [1][4]. A published queue refuses that lesson at the level of order. This article argues that the refusal must extend to the level of delivery: the offer, the window, the record and the return. Communication is part of allocation [2], scarcity makes each lost place costly [3][5], and compliance burdens fall hardest on the families priority criteria exist to serve [10][11]. A councillor who will not trade places for loyalty deserves, and can demand, an offer system that does not trade them for telephone stability instead.\n\nTherefore the conclusion is practical. Register a second contact. Count working days. Identify the caller and name the callback number. Date every message. Record refusal only when it is confirmed. Restore the original position after a missed contact without petition, and publish the monthly counts. A family that waited fourteen months in public should not lose its place to a silent phone on a Friday afternoon, and should never need to find a protector to prove that she did not refuse what she was never truly offered.\n\nFor the historian, the expired call is a small document with a long ancestry. It shows a right arriving through a channel designed for a more stable life than the one its holder leads, and then being recorded as her refusal. For the councillor, it is a repair list short enough to finish in one term. For the family, it is the difference between waiting as a citizen and waiting as a supplicant. The queue already says, in public, that her child is next. The offer must learn to say the same thing, in time, through a channel she chose, with a date she can check and a position she cannot lose by missing one call on a bus. When it does, the favour loses its last hiding place in the daycare system, and the published list finally means what it promises.\n\nNone of these steps asks a family to be grateful, to attend a rally, to display a sticker or to remember who helped. That silence is the sound of a right working. The older system was noisy with personal obligation; the newer one should be almost boring, a dated message, a named number, a position restored without a petition. Boredom, in municipal administration, is often what equality feels like from inside. A queue that bores the broker and reassures the mother has done historical work, even if no plaque records the afternoon the telephone finally rang from a number she recognised, with five working days to answer and nothing owed to anyone for the place her waiting had already earned."
+    }
+  ],
+  "slug": "daycare-queue-vacancy-offer-expiry-phone-contact-window-audit-history",
+  "tables": [
+    {
+      "caption": "Invented teaching composite of 400 daycare vacancy-offer records by principal contact trap.",
+      "rows": [
+        [
+          "Principal trap",
+          "Records",
+          "Share of 400"
+        ],
+        [
+          "Single registered phone number",
+          "68",
+          "17 percent"
+        ],
+        [
+          "48-hour window through weekend",
+          "60",
+          "15 percent"
+        ],
+        [
+          "Unknown caller identification",
+          "52",
+          "13 percent"
+        ],
+        [
+          "Prepaid number changed",
+          "48",
+          "12 percent"
+        ],
+        [
+          "Call during work shift, no callback",
+          "44",
+          "11 percent"
+        ],
+        [
+          "Undated message with neighbour",
+          "36",
+          "9 percent"
+        ],
+        [
+          "Second contact promised, undated",
+          "32",
+          "8 percent"
+        ],
+        [
+          "Nothing material",
+          "60",
+          "15 percent"
+        ],
+        [
+          "Any material trap",
+          "340",
+          "85 percent"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; no real town, council, daycare centre or family is described."
+    },
+    {
+      "caption": "Invented teaching composite by short phone-only window against multi-channel five-working-day window.",
+      "rows": [
+        [
+          "Group",
+          "Cases",
+          "Rate"
+        ],
+        [
+          "Phone-only offer confirmed",
+          "118 of 200",
+          "59 percent"
+        ],
+        [
+          "Multi-channel offer confirmed",
+          "172 of 200",
+          "86 percent"
+        ],
+        [
+          "Phone-only missed contact as refusal",
+          "74 of 200",
+          "37 percent"
+        ],
+        [
+          "Multi-channel missed contact as refusal",
+          "18 of 200",
+          "9 percent"
+        ],
+        [
+          "Phone-only original position restored",
+          "46 of 200",
+          "23 percent"
+        ],
+        [
+          "Multi-channel original position restored",
+          "158 of 200",
+          "79 percent"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; counts are inputs for hand checking, not municipal or field data."
+    }
+  ],
+  "title": "The Call That Expired: A Daycare Queue Vacancy Offer, Phone Contact Window and Lost Place Audit"
+}
