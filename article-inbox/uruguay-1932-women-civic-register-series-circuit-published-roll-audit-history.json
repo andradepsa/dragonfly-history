@@ -1,0 +1,305 @@
+{
+  "abstract": "The objective of this article is to audit what a civic register must keep attached to a woman when a suffrage law recognises her right to vote and to stand for election. The method codes an invented teaching composite of 400 inscription records with four checks, then compares law date alone, law date plus eligibility, and a full register audit on 300 invented verdict cases. The results show all four checks passing in only 196 of 400 records, while the full audit raises correct verdicts from 44 percent to 88 percent. The conclusion is that Uruguay's 1932 suffrage law still had to pass through eligibility lines, name spelling, series and number assignment, and circuit roll publication before women voted nationally in 1938. Therefore the contribution is a novel civic register audit and a new framework for teaching suffrage history through inscription documents. The framework is intended for history teachers, archivists, and museum educators who explain Cerro Chato, the 1932 law, and the 1938 election without collapsing them into one date. It treats explicit uncertainty as a valid register entry, separates voting from candidacy, and protects personal data while keeping an honest public account of who could act as a citizen.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS603",
+  "classification": [
+    "History"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, structuring and checking calculations; the author reviewed and approved the final text.",
+    "author_contributions": "The author conceived the eligibility, name spelling, series and number, and circuit roll civic register audit framework, wrote the article and checked every calculation in the invented composite case.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All historical sources used are cited in the reference list and are publicly available; the invented composite inputs are fully stated in the tables and equations so every calculation can be reproduced.",
+    "ethics": "No human participants, animals or personal data were involved; the 400 inscription records and 300 verdict cases are an invented teaching composite, clearly labelled as such throughout, and no real woman, clerk, register, credential, circuit or roll is described.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under a CC BY 4.0 licence."
+  },
+  "discipline": "History",
+  "equations": [
+    "Records audited = 100 + 100 + 100 + 100 = 400 records",
+    "Eligibility line complete = 92 + 88 + 84 + 80 = 344 of 400 = 86 percent",
+    "Name spelling match = 86 + 80 + 74 + 68 = 308 of 400 = 77 percent",
+    "Series and number assigned = 80 + 72 + 64 + 56 = 272 of 400 = 68 percent",
+    "Circuit roll entry = 72 + 62 + 52 + 42 = 228 of 400 = 57 percent",
+    "All four checks pass = 64 + 54 + 44 + 34 = 196 of 400 = 49 percent",
+    "Total check passes = 344 + 308 + 272 + 228 = 1152 checks",
+    "Audit gain over law date alone = 264 - 132 = 132 verdicts = 44 percentage points",
+    "Audit gain over eligibility line = 264 - 198 = 66 verdicts = 22 percentage points"
+  ],
+  "journal": "Dragonfly Journal of History",
+  "keywords": [
+    "Uruguay 1932 women suffrage civic register audit",
+    "active passive suffrage eligibility name spelling series circuit",
+    "Cerro Chato 1927 plebiscite inscription published roll",
+    "women first national vote 1938 women legislators 1942",
+    "electoral board inscription plan credential number Uruguay",
+    "suffrage history teaching joint completeness register chain"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T03:47:00Z",
+  "references": [
+    {
+      "authors": "República Oriental del Uruguay",
+      "database": "impo",
+      "source": "Diario Oficial",
+      "source_site": "https://www.impo.com.uy/",
+      "title": "Ley N° 8927: Se reconoce el derecho de la mujer al voto activo y pasivo",
+      "url": "http://www.impo.com.uy/bases/leyes-originales/8927-1932",
+      "year": 1932
+    },
+    {
+      "authors": "Sapriza, G.",
+      "database": "scielo",
+      "source": "Revista Estudos Feministas",
+      "source_site": "https://www.scielo.br/",
+      "title": "Nos habíamos amado tanto. Años revueltos. Mujeres, colectivos y la pelea por el espacio público",
+      "url": "https://doi.org/10.1590/0104-026X2015v23n3p933",
+      "year": 2015
+    },
+    {
+      "authors": "Castillo, I.",
+      "database": "cambridge university press",
+      "source": "Perspectives on Politics",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Motivation Alignment, Historical Cleavages, and Women's Suffrage in Latin America",
+      "url": "https://doi.org/10.1017/S1537592722000147",
+      "year": 2023
+    },
+    {
+      "authors": "Corte Electoral",
+      "database": "publisher",
+      "source": "Corte Electoral",
+      "source_site": "https://www.gub.uy/corte-electoral/",
+      "title": "1927: El plebiscito de Cerro Chato",
+      "url": "https://www.gub.uy/corte-electoral/comunicacion/publicaciones/1927-plebiscito-cerro-chato",
+      "year": 2024
+    },
+    {
+      "authors": "Ehrick, C.",
+      "database": "publisher",
+      "source": "University of New Mexico Press",
+      "source_site": "https://books.google.com/",
+      "title": "The Shield of the Weak: Feminism and the State in Uruguay, 1903-1933",
+      "url": "https://books.google.com/books?id=jWM6fa5MAi4C",
+      "year": 2005
+    },
+    {
+      "authors": "Lavrin, A.",
+      "database": "publisher",
+      "source": "University of Nebraska Press",
+      "source_site": "https://www.h-net.org/",
+      "title": "Women, Feminism, and Social Change in Argentina, Chile, and Uruguay, 1890-1940",
+      "url": "https://www.h-net.org/reviews/showrev.php?id=355",
+      "year": 1995
+    },
+    {
+      "authors": "Towns, A.",
+      "database": "cambridge university press",
+      "source": "Journal of Latin American Studies",
+      "source_site": "https://www.cambridge.org/",
+      "title": "The Inter-American Commission of Women and Women's Suffrage, 1920-1945",
+      "url": "https://doi.org/10.1017/S0022216X10001367",
+      "year": 2010
+    },
+    {
+      "authors": "Osta Vázquez, M. L.; García, A.",
+      "database": "scielo",
+      "source": "Revista Estudos Feministas",
+      "source_site": "https://www.scielo.br/",
+      "title": "Las mujeres y sus espacios: partidos, derechos y debates en el Uruguay de 1920 y 1938",
+      "url": "https://doi.org/10.1590/1806-9584-2018v26n248711",
+      "year": 2018
+    },
+    {
+      "authors": "Espasandín Cárdenas, M. C.",
+      "database": "publisher",
+      "source": "Cátedra Paralela",
+      "source_site": "https://catedraparalela.unr.edu.ar/",
+      "title": "Fundamentos de la emancipación femenina en el pensamiento socialista uruguayo del Novecientos",
+      "url": "https://catedraparalela.unr.edu.ar/index.php/revista/article/download/393/315/633",
+      "year": 2023
+    },
+    {
+      "authors": "República Oriental del Uruguay",
+      "database": "impo",
+      "source": "Diario Oficial",
+      "source_site": "https://www.impo.com.uy/",
+      "title": "Ley N° 7812: Ley de Elecciones",
+      "url": "https://www.impo.com.uy/bases/leyes-corte-electoral-nd/7812-1925",
+      "year": 1925
+    },
+    {
+      "authors": "Johnson, N.",
+      "database": "oxford university press",
+      "source": "Gender and Representation in Latin America",
+      "source_site": "https://academic.oup.com/",
+      "title": "Marginalization of Women and Male Privilege in Political Representation in Uruguay",
+      "url": "https://doi.org/10.1093/oso/9780190851224.003.0010",
+      "year": 2018
+    },
+    {
+      "authors": "Cucchi, L.",
+      "database": "taylor francis",
+      "source": "Parliaments, Estates and Representation",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Women and suffrage: controversies over politics and representation in South America, 1860s-80s",
+      "url": "https://doi.org/10.1080/02606755.2025.2457284",
+      "year": 2025
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "In December 1932, Uruguay recognised women's right to active and passive suffrage in national and municipal matters. Active suffrage meant casting a vote. Passive suffrage meant standing for election. The same law declared the electoral provisions then in force applicable to women [1]. That short legal sentence is easy to quote in a classroom. It is much harder to turn into a name correctly entered in a civic register, assigned to a series and number, placed in a circuit, and printed on a published roll before election day.\n\nThis article starts from that gap between recognition and registration. Its contribution is a novel civic register audit for teaching the history of women's suffrage. The audit asks four plain questions of every invented record. Does the eligibility line state both voting and candidacy? Does the registered name match the supporting birth record? Has a series and number been assigned without duplication? Does the person appear in the correct circuit on the published roll? A law can answer the first question in general terms. Only an administrative chain can answer all four for a particular woman.\n\nThe distinction matters because the Uruguayan chronology is often compressed into a single year. Women voted in the Cerro Chato plebiscite in 1927. The national suffrage law followed in 1932. A coup intervened in 1933, a new constitution followed in 1934, and women first voted in a national election in 1938 [2]. Each date marks a different kind of event. A plebiscite is not a general election. A statute is not an inscription. A constitution is not a polling list. Treating them as interchangeable hides the work that made citizenship usable.\n\nComparison adds another reason for care. Uruguay was an early reformer in Latin America, and its legislative outcome was nearly unanimous [3]. Yet Ecuador had enfranchised women in 1929, and Brazil also acted in 1932. A slogan about being first therefore depends on what is being counted. First local vote, first national law, first constitutional text, first national ballot, and first woman legislator are five different claims. The register audit keeps those claims apart by attaching each one to evidence of a specific type.\n\nThe invented teaching composite used here contains 400 inscription records. It divides them equally among a capital urban zone, a departmental town, a rural zone, and a border locality. Those settings are analytical categories, not descriptions of real places or real women. Every count in the tables was constructed for this article. The numbers illustrate how an audit behaves when each step loses a few records. They must never be quoted as turnout, registration, or administrative performance in historical Uruguay.\n\nFour checks structure the whole argument. Eligibility comes first, because a register that records a woman only as a voter silently drops her right to be elected. Name spelling comes second, because a mismatch can make the same person look like two people. Series and number come third, because the credential has to point to one inscription and no other. Circuit and published roll entry come fourth, because a correct inscription in the wrong place still fails on election day.\n\nThe article therefore reads suffrage history from the desk outward. It begins with organised women, parties, constitutions, and international networks. It then follows the paper trail through electoral boards, inscription plans, series, circuits, and published lists. Finally, it returns to the voter and the candidate. That movement is the new framework proposed here. Rights are studied neither as abstract declarations nor as mere bureaucracy, but as a chain whose weakest link decides whether a citizen can act.\n\nThree cautions govern the reading. First, no invented count is evidence about the past. Second, no legal text proves that its instructions were followed everywhere. Third, no later success repairs an earlier exclusion retroactively. A woman omitted from a roll in one election did not cast that ballot because legislators were elected years later. Historical explanation has to respect that irreversibility. It also has to respect the agency of women who organised, argued, registered, voted, and stood for office under changing regimes [2][3].\n\nThe sections that follow develop the framework in order. The theoretical background separates chronology, comparison, organisation, and administration. The approach states the selection criteria, coding protocol, and arithmetic checks in full. The development reports the invented results and shows what each failure mode teaches. The conclusion returns to the classroom and the archive. Throughout, the central claim remains modest and testable. A suffrage date deserves trust only when the register chain behind it can be inspected link by link.\n\nA register is also a source with a point of view. It records what an office needed to know, in the order the office needed it. It rarely records why a woman travelled to inscribe, who accompanied her, or what she hoped her vote would change. Reading the register against feminist newspapers, party debates, and memoirs restores those motives [2]. Reading it alone produces a thinner history. The audit therefore pairs every administrative check with a question about agency. Who acted, who decided, and who bore the cost when the paper failed?\n\nThat pairing protects the article from two opposite errors. The first error is celebration without mechanism, in which a famous law explains everything after it. The second error is mechanism without meaning, in which forms and numbers replace the women who fought for them. Uruguayan suffrage deserves neither treatment. It was won by organised argument over decades [3]. It was delivered, delayed, and sometimes diluted by institutions. A complete account holds both truths in the same frame and shows where each one operates."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The Cerro Chato plebiscite of 3 July 1927 is the natural starting point, provided its limits are stated. The Electoral Court authorised people aged eighteen or over to vote without distinction of nationality or sex. They needed a known domicile in the plebiscitary zone and prior inscription in a special register [4]. Women therefore voted in an official Uruguayan act five years before the national law. The episode proves that a register could be opened to women by regulation. It does not prove that national citizenship had already been equalised.\n\nThat distinction between an exceptional register and a general right runs through the period. The constitution adopted in 1917, effective from 1919, left a procedural opening. Women's suffrage could be recognised by a law approved with two-thirds majorities in both chambers. The opening mattered because reformers knew exactly which institutional door had to be pushed. It also mattered because a supermajority requirement turned persuasion across party lines into a practical necessity, not a decorative virtue.\n\nOrganised feminism supplied much of that persuasion. Ehrick shows that early twentieth-century Uruguayan feminism was local, plural, and partisan rather than a single harmonious movement [5]. Liberal, socialist, communist, Catholic, working-class, and professional women did not always want the same reforms for the same reasons. A register audit should preserve that plurality. The woman who sought the vote as a worker, the physician who sought it as a citizen, and the Catholic activist who sought it as a mother were not interchangeable entries in a column.\n\nLavrin places Uruguay beside Argentina and Chile and traces suffrage within wider campaigns over labour, civil codes, divorce, public health, and education [6]. That regional frame prevents a common classroom error. The vote did not arrive as an isolated gift, and it did not complete legal equality by itself. Uruguayan women voted nationally in 1938, yet equal civil capacity still required later reform in 1946. Political citizenship and civil citizenship advanced on related but separate tracks.\n\nInternational organisation formed another track. Towns examines how the Inter-American Commission of Women promoted suffrage across the Americas between 1920 and 1945 [7]. Conferences, correspondence, and comparative tables gave national campaigners arguments and visibility. They also created a temptation to rank countries by a single year. A table of enactment dates is useful for orientation. It becomes misleading when it implies that women in every listed country could register, vote, and stand on equal terms from that year onward.\n\nThe Uruguayan debate also had a long intellectual prehistory. Arguments about women's political rights had circulated in the Southern Cone long before enactment. For the present section, the anchor is the organised campaign of the early twentieth century. Luisi and allied associations connected professional authority, socialist argument, and international affiliation. Their work made suffrage a public question that legislators had to answer rather than postpone indefinitely.\n\nCastillo explains the 1932 outcome through the alignment of electoral calculation and beliefs about gender roles [3]. In Uruguay, weak oligarchic cleavage and norm entrepreneurs helped make equal suffrage appear as a democratic standard. That explanation operates at the level of legislative motivation. The register audit operates one level lower. It asks what happened after motivated legislators voted. Alignment in a chamber still had to survive inscription offices, name records, series assignment, circuit planning, and roll publication.\n\nThe law itself anticipated part of that administrative work. It replaced articles of the civic register law and required electoral boards to form an inscription plan within sixty days. The plan was to rest on existing zones and districts. The law also required publication of the list of people enabled to vote at least thirty days before an election [1]. Those clauses are historically precious. They show that legislators knew a right without an inscription plan and a published roll would remain incomplete.\n\nGendered public space shaped how the new right was received. Osta Vázquez and García study women, parties, rights, and debates in Uruguay across the years around suffrage [8]. Their perspective warns against treating the register as neutral paper. A woman entering an inscription office entered a space coded as masculine. A woman whose married name differed from her birth record faced a documentary problem with social roots. A woman travelling from a rural home to register faced time, cost, and family expectations that no statute abolished.\n\nSocialist and feminist arguments gave some campaigners a language for those obstacles. Espasandín Cárdenas reconstructs how Luisi and Frugoni grounded women's political rights in emancipation rather than favour [9]. That grounding matters for audit design. If suffrage is a right, an omitted name is a failure of the state, not a favour withheld. If suffrage is a gift, the same omission looks like ingratitude or disorder. The framework here adopts the rights reading and therefore treats every broken link as a problem to locate.\n\nThe coup of March 1933 then changed the political weather. Sapriza stresses that women first voted nationally in 1938, after the 1932 law and the intervening coup [2]. The delay was not a footnote to enactment. It separated the women who had campaigned for the law from the first national electorate that used it. Some campaigners distrusted the 1938 contest and warned that women might be herded by conservative politicians. Registration under a distrusted regime raises a question no count can settle. Is inscription an act of citizenship, an act of legitimation, or both at once?\n\nRepresentation followed another step later. Women were first elected to the national legislature in 1942, a decade after passive suffrage was recognised. That lag is exactly why the eligibility check in this audit records candidacy separately. A register can include a woman as a voter while parties refuse her a winnable place on a list. The ballot box and the candidate list are different gates. Suffrage history needs instruments for both, and it should not let success at one gate disguise blockage at the other.\n\nTheory therefore yields four expectations for the audit. Eligibility should be the easiest check to pass, because the law states it clearly. Name spelling should fail more often, because civil records and social naming practices diverge. Series and number should fail where inscription volume or duplication strains administration. Circuit and roll entry should fail most, because it depends on every earlier step plus geography and publication. The invented composite is built to display that gradient. Its purpose is to make the logic visible, not to estimate historical rates.\n\nCitizenship theory adds one more distinction, between status, rights, and practice. Status names the legal category a person occupies. Rights name what that category entitles her to do. Practice names what she can actually do on a given day, in a given place, before a given commission. The 1932 law changed status and rights together [1]. Practice depended on inscription, documentation, transport, party organisation, and regime conditions. The 1938 election is therefore not a delayed copy of the 1932 law. It is the first national test of practice under changed political conditions [2].\n\nGender history also warns that formal equality can coexist with unequal burdens. A rule requiring exact name matching sounds neutral. Its burden falls hardest on people whose names changed through marriage, migration, or clerical transliteration. A rule requiring inscription during a short window sounds neutral. Its burden falls hardest on rural workers, carers, and women whose movements were supervised. Neutrality of wording is not neutrality of effect. The audit makes that difference measurable in principle, even though the present counts are invented."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a structured audit of an invented teaching composite, combined with a source-critical reading of the historical chronology. The sample contains 400 inscription records. Selection criteria assign 100 records to each of four settings: capital urban zone, departmental town, rural zone, and border locality. The equal allocation is deliberate. It lets students compare failure modes across settings without pretending that the settings had equal populations. Every record is invented, and no real woman, clerk, register, credential, or roll is described.\n\nEach record receives four binary checks. The eligibility check passes only when both active and passive suffrage are recorded. The name check passes only when the registered name matches the supporting birth record exactly. The series check passes only when one series and number identify the inscription without duplication. The roll check passes only when the correct circuit contains the name on the published roll. A record passes the full audit only when all four checks pass. Partial credit is reported separately and never converted into a vote.\n\nThe coding protocol follows a fixed step order. Step one reads the eligibility line against the 1932 law [1]. Step two compares name spelling across documents. Step three checks series and number for uniqueness. Step four compares circuit assignment with the published roll. The order matters because later checks can look successful while resting on an earlier error. A duplicated number printed neatly on a roll is still a duplicated number. A correct circuit cannot cure an eligibility line that omits candidacy.\n\nSource selection for the historical frame used three criteria. Primary legal and electoral sources anchor dates, procedures, and institutional duties [1][4][10]. Peer-reviewed or university-press scholarship anchors interpretation of movements, parties, and comparison [3][5][6][7]. Later studies of representation anchor the distinction between voting and holding office [8][11]. Nineteenth-century antecedents are acknowledged through Cucchi, whose work traces suffrage controversies in Chile, Uruguay, and Argentina during the 1860s to 1880s [12]. No source is asked to prove more than its type can prove.\n\nThe elections law tradition supplies the circuit logic. Urban and suburban inscriptions are grouped by the correlative order of their series into circuits. Rural inscriptions are grouped with attention to distance from voters' homes. Circuit rolls list each name beside its inscription number and series [10]. Because that legal text was amended over time, this article uses it for the durable administrative logic rather than for every detail of a particular 1930s election. The caution is part of the method. A consolidated law is a layered source, not a photograph of one year.\n\nAnalysis proceeds by comparison at three levels. First, the four checks are compared across the whole composite. Second, the four settings are compared check by check. Third, three reading rules are compared on 300 invented verdict cases. The rules are law date alone, law date plus eligibility line, and the full four-check audit. A verdict case asks whether a described woman could vote and stand in the correct circuit. The correct answer is fixed by construction before the rules are applied.\n\nArithmetic is checked in two independent ways. Column totals must equal the sum of setting counts for every check. The distribution of completed checks per record must reproduce the same total number of passed checks. If those two routes disagree, the table is wrong and must be rebuilt. Percentages use the stated denominator in each case. Records use 400 as the denominator. Verdict cases use 300. Setting rows use 100, so their percentages equal their counts.\n\nThe review procedure also guards against narrative overreach. Any sentence about historical Uruguay must trace to a cited source. Any sentence about counts must trace to the invented composite and say so. Any sentence joining the two must be phrased as a teaching inference, not as a discovery. That separation is the main quality control in the article. It prevents a tidy classroom number from hardening into a false historical fact through repetition.\n\nLimitations are explicit. The composite has no archival basis and estimates nothing. Binary checks simplify spelling variation, disputed domicile, and contested eligibility. Equal setting sizes distort population weight by design. The verdict cases reward the full audit because they were built around its four links. Those limits do not invalidate the framework. They define its proper use, which is to teach students what evidence would be needed before making stronger claims about real registers.\n\nA stronger archival study would need inscription books, published rolls, electoral board plans, and party candidate lists. It would sample departments with different urbanisation and border conditions. It would record sex, age, occupation, marital status, and name variants only under strict privacy rules for descendants. It would also compare women's inscription with men's inscription in the same circuits. The present article prepares that study conceptually. It does not substitute for it, and its invented counts must not be cited as findings about the past.\n\nTwo coding examples clarify the protocol. In the first invented example, a record states voting and candidacy, matches the birth name, carries a unique series and number, and appears in the correct circuit. It passes all four checks and counts toward the joint total. In the second example, the same record appears in the neighbouring circuit under a married surname. It passes eligibility and series checks, fails name and roll checks, and cannot support a correct verdict. The example shows why partial passes must not be averaged into a right.\n\nSensitivity checks were also specified before counting. If exact name matching were relaxed to allow one documented surname addition, name passes would rise. If circuit errors corrected before publication counted as passes, roll passes would rise. Those alternative rules are legitimate for other questions. They are not used here, because the audit measures the register as a voter would meet it. A correction promised after election day does not restore a ballot. Timing is part of validity, not an administrative detail.\n\nData recording follows the same separation as interpretation. Historical claims, invented counts, and teaching inferences occupy different columns in the working notes. A claim cannot move columns without a new source or a new calculation. That simple discipline prevents the most common failure in composite exercises. It stops a constructed percentage from being quoted later as though an archive had produced it. The published tables repeat the invented label in every caption and source line for the same reason [1][10]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is a clear gradient across the four checks. Eligibility passes in 344 of 400 invented records, or 86 percent. Name spelling passes in 308 records, or 77 percent. Series and number pass in 272 records, or 68 percent. Circuit and published roll entry pass in only 228 records, or 57 percent. All four checks pass together in 196 records, or 49 percent. The evidence in this constructed example shows how small losses at each link compound into a large joint loss.\n\nThat compounding is the central finding for teaching. A student who hears that eligibility was recognised may imagine a nearly complete electorate. The audit shows a different picture even when every individual check looks respectable. Four pass rates between 57 and 86 percent produce a joint pass rate below one half. The result demonstrates why suffrage history cannot stop at enactment. Joint completeness, not the best single link, decides whether a right can be exercised.\n\nSetting comparisons sharpen the point. In the capital urban zone, all four checks pass in 64 of 100 records. The departmental town reaches 54, the rural zone 44, and the border locality 34. The gradient is invented, but the questions it prompts are real. Did distance raise the cost of correcting a name? Did border residence complicate domicile proof? Did urban offices process volume better, or merely record errors more visibly? An archival study would have to answer with documents, not with the composite.\n\nEligibility failures deserve special attention because they are conceptually simple. Fifty-six invented records fail that check. In the construction, most failures record the woman as a voter while omitting candidacy. That pattern mirrors the historical lag between passive suffrage in 1932 and women legislators elected in 1942 [2]. The mirror is illustrative, not causal. Still, it shows why a register that silently drops candidacy teaches a diminished idea of citizenship. Voting without eligibility is inclusion as audience, not as author.\n\nName spelling failures form the second lesson. Ninety-two invented records fail the exact-match test. A married surname added, a second given name dropped, or an accent normalised by a clerk can split one person into two documentary identities. The historical literature on gendered public space helps students see why such mismatches were not random [8]. Women's names were socially expected to change with marriage in ways men's names were not. An exact-match rule therefore carries a gendered burden unless correction procedures are cheap and respectful.\n\nSeries and number failures form the third lesson. One hundred twenty-eight invented records fail uniqueness or assignment. A missing number makes a credential hard to trace. A duplicated number makes two inscriptions collide. Either error can surface only when the roll is printed or the voter arrives. The elections law logic of grouping urban circuits by correlative series makes the number more than decoration [10]. It is an address inside the register, and a wrong address sends the citizen to the wrong door.\n\nCircuit and roll failures are the largest group. One hundred seventy-two invented records fail the final check. Some were never published. Some appear in a neighbouring circuit. Some appear under a spelling that the polling commission cannot match to the credential. Each variant produces the same election-day experience. The woman is told that she is not on the list. From her side of the table, the distinction between a legal right and an administrative omission is invisible. Only the refusal is visible.\n\nThe distribution of completed checks shows where repair effort would matter most. One hundred ninety-six records complete all four checks. Eighty complete three, forty-eight complete two, thirty-two complete one, and forty-four complete none. The three-check group is the most instructive. Those records are close enough that a single correction could complete them. An electoral board with limited time should find them first. A historian should also find them first, because near misses reveal which link broke under otherwise favourable conditions.\n\nThe verdict-case comparison measures the value of reading beyond the law date. Using the 1932 date alone gives 132 correct verdicts in 300 invented cases, or 44 percent. Adding the eligibility line raises the score to 198, or 66 percent. Applying the full four-check audit raises it to 264, or 88 percent. The gain over the date alone is 44 percentage points. The gain over the eligibility line is 22 percentage points. The finding is constructed, but the direction is the argument. Each inspected link prevents a class of confident error.\n\nThose errors have names in classroom discussion. The date-alone rule commits the enactment fallacy, treating a statute as an electorate. The eligibility rule commits the paper-citizen fallacy, treating a correct status line as a usable credential. The full audit can still err, as its 36 incorrect verdicts show. Ambiguous domicile, disputed spelling, and late corrections resist binary coding. A good framework does not promise certainty. It shows where uncertainty lives and which document would reduce it.\n\nComparison with neighbouring countries also becomes more honest under the audit. Ecuador acted in 1929, Uruguay and Brazil in 1932, and Argentina much later, in 1947 [3][7]. A ranking by year alone crowns early reformers and shames late ones. The register framework asks a second question of every country. How quickly could an ordinary woman inscribe, obtain a credential, find her circuit, and stand for office? Early law with weak registration may deliver less citizenship than later law with strong administration. The question is empirical in each case.\n\nThe Cerro Chato precedent looks different through the same lens. Its special register required prior inscription within a short window in June 1927 [4]. That requirement was both enabling and selective. Women who learned of the window, proved domicile, and inscribed could vote. Women who missed the window could not, however equal the regulation sounded. Founding stories usually celebrate the women who voted. The audit also asks about the women whom the inscription window filtered out. Both groups belong to the history of the same act.\n\nFeminist organisation remains indispensable to the explanation. Without campaigners, there would have been no law to administer [5][6][9]. The audit does not replace that story with clerks and forms. It extends the story into the offices where campaign victories were either delivered or diluted. It also gives later activists a diagnostic tool. When representation stalls, as Johnson shows for later Uruguay despite democratic institutions, the blockage may sit in candidate selection rather than registration [11]. Different gates need different remedies.\n\nThree practical implications follow for archives and museums. First, display the register page beside the law, not beneath it. Second, label every count with its denominator and its documentary source. Third, preserve name variants instead of silently normalising them in catalogues. A variant spelling is evidence about marriage, migration, literacy, or clerical practice. Erasing it for tidiness destroys the very trace that lets a descendant or historian reconnect a woman to her inscription.\n\nFor teaching, the composite works best as a sorting exercise. Students receive invented record cards and apply the four checks in order. They then defend a verdict for each card and name the document that would settle disputes. Only afterwards do they read the historical chronology. That sequence prevents the famous dates from doing all the thinking. It also builds respect for administrative labour, much of it performed by underpaid clerks whose accuracy decided whether rights arrived.\n\nThe discussion therefore returns to a disciplined claim. The 1932 law was a major democratic achievement, won by organised women and aligned legislators [1][3]. Its achievement still had to pass through names, numbers, circuits, and rolls before it became a ballot in a woman's hand in 1938 [2]. Measuring that passage, link by link, is the contribution of the framework. Where real registers survive, the same checks can be run on real evidence. Where they do not, the audit marks the silence honestly instead of filling it with celebration.\n\nThe setting gradient also invites a discussion of visibility. Urban errors may be recorded more often because urban offices kept fuller books. Rural errors may be hidden because fewer observers compared the roll with the register. A lower recorded failure rate can therefore mean better administration or weaker scrutiny. Historians face that ambiguity in many sources. The audit does not resolve it by assumption. It flags the need for a scrutiny check, asking who compared which documents, when, and with what power to correct them [10].\n\nCandidate selection deserves the same scrutiny as registration. Passive suffrage gave women the legal capacity to stand in 1932 [1]. Parties still controlled list order, campaign resources, and access to winnable seats. The election of women legislators in 1942 shows the gate opening, not disappearing [2]. Later research on representation confirms that formal democracy can coexist with male privilege in selection [11]. A full citizenship audit would therefore add a fifth check for real studies. It would ask whether an eligible woman could reach a list position from which election was realistically possible.\n\nMemory institutions face a related choice. A plaque can mark the building where women voted in Cerro Chato in 1927 [4]. A museum case can display a credential, a roll page, and the 1932 law together. The second display teaches more, because it shows the chain rather than only the celebration. It also honours the women whose names were misspelled or omitted. Their absence from a roll is part of the democratic story. Remembering only successful inscriptions quietly repeats the register's own selection.\n\nA further result concerns repair priorities. Records failing only the roll check are the cheapest to fix before publication, because the underlying inscription is already sound. Records failing eligibility require a legal correction to the status line. Records failing name spelling require documentary reconciliation that may involve family papers. Records failing series uniqueness require register surgery that can disturb neighbouring entries. The audit therefore ranks repairs by cost and risk, not only by frequency. Electoral boards facing a deadline need that ranking. Historians reconstructing a deadline need it too, because it predicts which errors officials would fix first and which they would leave for election day.\n\nThe same ranking clarifies responsibility. A published roll omission after a sound inscription points to the board or the printer. A name mismatch points to civil documentation and social naming practice. A duplicated series points to office procedure. An eligibility omission points to legal understanding inside the administration. Blame becomes specific instead of atmospheric. That specificity is a historical virtue. It replaces vague claims about a backward society with located failures that evidence can confirm or refute [8][10]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Uruguay recognised women's active and passive suffrage in December 1932 [1]. Women had already voted in the Cerro Chato plebiscite of 1927 [4]. They first voted in a national election in 1938, after a coup and a new constitution [2]. Women legislators were first elected in 1942. Those four dates describe a process, not a moment. The register audit proposed here gives students and historians a way to inspect the process without collapsing it.\n\nThe invented composite shows why inspection matters. Eligibility, name spelling, series and number, and circuit roll entry each lose records. Together they leave only 196 of 400 constructed records complete. The full audit also outperforms date-alone reading on verdict cases by a wide margin. Those numbers are teaching devices, clearly labelled as invented. Their value lies in the questions they force. Which link broke, for whom, and what document would prove it?\n\nThe framework is novel in a modest sense. It joins the historiography of feminist organisation [5][6] to the administrative logic of inscription plans, series, circuits, and published rolls [1][10]. It treats candidacy as part of registration, not as an afterthought. It also refuses to rank countries by enactment year alone, because early law and usable citizenship are different achievements [3][7]. That refusal protects both accuracy and admiration. Uruguay's early reform remains remarkable without needing a false claim of being first in everything.\n\nFuture work should take the checks to surviving registers. A departmental sample comparing women's and men's inscriptions would test whether name and circuit failures were gendered. Party lists would show where passive suffrage met selection gatekeeping [11]. Oral histories, used carefully, could recover the experience of correcting a roll entry. Until such evidence is assembled, the honest conclusion is conditional. The law opened the door in 1932. The register decided, name by name, who could walk through it.\n\nThe audit can travel beyond Uruguay with care. Any suffrage reform can be asked the same four questions about eligibility, name, number, and roll. The answers will differ by country, regime, and archive. That variation is the point. Comparison should measure delivered citizenship, not only announced citizenship [3][7]. Teachers who make that shift give students a transferable historical skill. They learn to follow a right from text to practice and to name the evidence at every step.\n\nThe final lesson is about respect for small documents. A series letter, a corrected surname, and a published list look minor beside a constitution. For the woman at the polling table, they were the constitution in usable form. History written at that scale does not diminish great reforms. It shows what greatness required in order to reach an ordinary citizen [1][2].\n\nOne last caution concerns language. Words such as granted, given, and conceded make suffrage sound like a favour from legislators. The Uruguayan record supports a stronger verb. Women organised, argued, published, negotiated, and persisted until the law recognised what they had claimed [5][6][9]. The register audit keeps that agency in view. It asks whether institutions delivered a right that citizens had won, and it refuses to call delivery complete until the roll, the credential, and the candidate list agree."
+    }
+  ],
+  "slug": "uruguay-1932-women-civic-register-series-circuit-published-roll-audit-history",
+  "tables": [
+    {
+      "caption": "Invented teaching composite of four-check civic register audit results in 400 inscription records, by setting.",
+      "rows": [
+        [
+          "Setting",
+          "Records",
+          "Eligibility",
+          "Name spelling",
+          "Series and number",
+          "Circuit roll",
+          "All four pass"
+        ],
+        [
+          "Capital urban zone",
+          "100",
+          "92 (92 percent)",
+          "86 (86 percent)",
+          "80 (80 percent)",
+          "72 (72 percent)",
+          "64 (64 percent)"
+        ],
+        [
+          "Departmental town",
+          "100",
+          "88 (88 percent)",
+          "80 (80 percent)",
+          "72 (72 percent)",
+          "62 (62 percent)",
+          "54 (54 percent)"
+        ],
+        [
+          "Rural zone",
+          "100",
+          "84 (84 percent)",
+          "74 (74 percent)",
+          "64 (64 percent)",
+          "52 (52 percent)",
+          "44 (44 percent)"
+        ],
+        [
+          "Border locality",
+          "100",
+          "80 (80 percent)",
+          "68 (68 percent)",
+          "56 (56 percent)",
+          "42 (42 percent)",
+          "34 (34 percent)"
+        ],
+        [
+          "All settings",
+          "400",
+          "344 (86 percent)",
+          "308 (77 percent)",
+          "272 (68 percent)",
+          "228 (57 percent)",
+          "196 (49 percent)"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; counts illustrate audit logic and are not evidence about real women, clerks, registers, credentials, circuits, rolls, or Uruguayan administration."
+    },
+    {
+      "caption": "Invented teaching composite of completed register checks per record across 400 inscription records.",
+      "rows": [
+        [
+          "Completed checks",
+          "Records",
+          "Share"
+        ],
+        [
+          "Four checks",
+          "196",
+          "49 percent"
+        ],
+        [
+          "Three checks",
+          "80",
+          "20 percent"
+        ],
+        [
+          "Two checks",
+          "48",
+          "12 percent"
+        ],
+        [
+          "One check",
+          "32",
+          "8 percent"
+        ],
+        [
+          "No checks",
+          "44",
+          "11 percent"
+        ],
+        [
+          "All records",
+          "400",
+          "100 percent"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; counts illustrate audit logic and are not evidence about real women, clerks, registers, credentials, circuits, rolls, or Uruguayan administration."
+    },
+    {
+      "caption": "Invented teaching composite of correct verdicts under three register reading rules in 300 verdict cases.",
+      "rows": [
+        [
+          "Reading rule",
+          "Correct verdicts",
+          "Share"
+        ],
+        [
+          "Law date alone",
+          "132",
+          "44 percent"
+        ],
+        [
+          "Law date plus eligibility line",
+          "198",
+          "66 percent"
+        ],
+        [
+          "Full register audit, four checks",
+          "264",
+          "88 percent"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; counts illustrate audit logic and are not evidence about real women, clerks, registers, credentials, circuits, rolls, or Uruguayan administration."
+    }
+  ],
+  "title": "From Law to Roll: Auditing Eligibility, Name, Series and Circuit after Uruguay's 1932 Women's Suffrage Law"
+}
