@@ -1,0 +1,305 @@
+{
+  "abstract": "The objective of this article is to audit what a summons had to keep attached to a dispute before the Althing could hear it in Commonwealth Iceland. The method codes an invented teaching composite of 400 summons records with four checks, then compares assembly date alone, date plus witnesses, and a full summons audit on 300 invented verdict cases. The checks are place and date, witnesses named, notice delivered, and panel route identified. The results show all four checks passing in only 212 of 400 records, while the full audit raises correct verdicts from 42 percent to 86 percent. The conclusion is that a millennial assembly tradition still depended on fragile links between a named place, named witnesses, delivered notice, and an identified panel route. Therefore the contribution is a novel summons audit and a new framework for teaching Commonwealth Iceland through procedure rather than through a single founding date. The framework separates the medieval assembly from the modern state without a standing army. It also treats explicit uncertainty as a valid entry, so students can see where a case could fail before any judgment began.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS603",
+  "classification": [
+    "History"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, structuring and checking calculations; the author reviewed and approved the final text.",
+    "author_contributions": "The author conceived the place and date, witnesses named, notice delivered, and panel route summons audit framework, wrote the article and checked every calculation in the invented composite case.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All historical sources used are cited in the reference list and are publicly available; the invented composite inputs are fully stated in the tables and equations so every calculation can be reproduced.",
+    "ethics": "No human participants, animals or personal data were involved; the 400 summons records and 300 verdict cases are an invented teaching composite, clearly labelled as such throughout, and no real Icelander, summons, witness, panel, court or assembly record is described.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under a CC BY 4.0 licence."
+  },
+  "discipline": "History",
+  "equations": [
+    "Records audited = 100 + 100 + 100 + 100 = 400 records",
+    "Place and date stated = 94 + 90 + 86 + 82 = 352 of 400 = 88 percent",
+    "Witnesses named = 88 + 82 + 76 + 70 = 316 of 400 = 79 percent",
+    "Notice delivered = 82 + 74 + 66 + 58 = 280 of 400 = 70 percent",
+    "Panel route identified = 76 + 66 + 56 + 46 = 244 of 400 = 61 percent",
+    "All four checks pass = 68 + 58 + 48 + 38 = 212 of 400 = 53 percent",
+    "Total check passes = 352 + 316 + 280 + 244 = 1192 checks",
+    "Audit gain over assembly date alone = 258 - 126 = 132 verdicts = 44 percentage points",
+    "Audit gain over date plus witnesses = 258 - 192 = 66 verdicts = 22 percentage points"
+  ],
+  "journal": "Dragonfly Journal of History",
+  "keywords": [
+    "Iceland Althing summons place witnesses notice panel route audit",
+    "Commonwealth Iceland Gragas assembly procedures legal process",
+    "godar thingmen quarter courts fifth court medieval Iceland",
+    "summons witnesses notice defendant panel teaching framework",
+    "Iceland assembly no king private enforcement citizenship history",
+    "joint completeness summons chain historical source criticism"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T03:52:00Z",
+  "references": [
+    {
+      "authors": "Karlsson, G.",
+      "database": "publisher",
+      "source": "University of Minnesota Press",
+      "source_site": "https://books.google.com/",
+      "title": "The History of Iceland",
+      "url": "https://books.google.com/books?id=mLk_Ox4pPTAC",
+      "year": 2000
+    },
+    {
+      "authors": "Dennis, A.; Foote, P.; Perkins, R.",
+      "database": "publisher",
+      "source": "University of Manitoba Press",
+      "source_site": "https://books.google.com/",
+      "title": "Laws of Early Iceland: Gragas I",
+      "url": "https://books.google.com/books?id=sMEKAQAAIAAJ&source=gbs_book_other_versions_r&cad=3",
+      "year": 1980
+    },
+    {
+      "authors": "Johannesson, J.",
+      "database": "publisher",
+      "source": "University of Manitoba Press",
+      "source_site": "https://www.google.ca/",
+      "title": "A History of the Old Icelandic Commonwealth: Islendinga Saga",
+      "url": "https://www.google.ca/books/edition/A_History_of_the_Old_Icelandic_Commonwea/EHi5xgEACAAJ?hl=en&sa=X&ved=2ahUKEwiDwsqCnaWXAxXUj4kEHX0ED3sQiqUDegQIDBAM",
+      "year": 1974
+    },
+    {
+      "authors": "Byock, J. L.",
+      "database": "publisher",
+      "source": "University of California Press",
+      "source_site": "https://books.google.com/",
+      "title": "Medieval Iceland: Society, Sagas, and Power",
+      "url": "https://books.google.com/books?id=l2RbqulaQZgC&source=gbs_book_other_versions_r&cad=3",
+      "year": 1988
+    },
+    {
+      "authors": "Miller, W. I.",
+      "database": "publisher",
+      "source": "University of Chicago Press",
+      "source_site": "https://press.uchicago.edu/",
+      "title": "Bloodtaking and Peacemaking: Feud, Law, and Society in Saga Iceland",
+      "url": "https://press.uchicago.edu/ucp/books/book/chicago/B/bo3774429.html",
+      "year": 1990
+    },
+    {
+      "authors": "Sigurdsson, J. V.",
+      "database": "publisher",
+      "source": "Odense University Press",
+      "source_site": "https://books.google.de/",
+      "title": "Chieftains and Power in the Icelandic Commonwealth",
+      "url": "https://books.google.de/books?id=JGrm7T5O6PcC",
+      "year": 1999
+    },
+    {
+      "authors": "Friedman, D.",
+      "database": "publisher",
+      "source": "Journal of Legal Studies",
+      "source_site": "https://chicagounbound.uchicago.edu/",
+      "title": "Private Creation and Enforcement of Law: A Historical Case",
+      "url": "https://chicagounbound.uchicago.edu/jls/vol8/iss2/9",
+      "year": 1979
+    },
+    {
+      "authors": "Solvason, B. T. R.",
+      "database": "springer",
+      "source": "Constitutional Political Economy",
+      "source_site": "https://link.springer.com/",
+      "title": "Institutional Evolution in the Icelandic Commonwealth",
+      "url": "https://doi.org/10.1007/BF02393284",
+      "year": 1993
+    },
+    {
+      "authors": "Gogloza, W.",
+      "database": "publisher",
+      "source": "Ius Novum",
+      "source_site": "https://iusnovum.lazarski.pl/",
+      "title": "Adjudication of Disputes in the Icelandic Commonwealth",
+      "url": "https://doi.org/10.26399/iusnovum.v14.1.2020.09/w.gogloza",
+      "year": 2020
+    },
+    {
+      "authors": "Posner, R. A.",
+      "database": "jstor",
+      "source": "Michigan Law Review",
+      "source_site": "https://www.jstor.org/",
+      "title": "Medieval Iceland and Modern Legal Scholarship",
+      "url": "https://doi.org/10.2307/1289428",
+      "year": 1992
+    },
+    {
+      "authors": "Miller, W. I.",
+      "database": "cambridge university press",
+      "source": "The Cambridge History of Old Norse-Icelandic Literature",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Gragas and the Legal Culture of Commonwealth Iceland",
+      "url": "https://doi.org/10.1017/9781108762618.027",
+      "year": 2024
+    },
+    {
+      "authors": "Geloso, V.; Leeson, P. T.",
+      "database": "cairn",
+      "source": "Revue d'economie politique",
+      "source_site": "https://shs.cairn.info/",
+      "title": "Are Anarcho-Capitalists Insane? Medieval Icelandic Conflict Institutions in Comparative Perspective",
+      "url": "https://doi.org/10.3917/redp.306.0115",
+      "year": 2020
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A famous assembly can hide the small steps that made a case possible. Students often meet Iceland through two attractive facts, a very old assembly and no standing army today. Those facts invite a shortcut. The shortcut says that people gathered, spoke, decided, and went home under laws that everyone already knew. The problem is that a dispute did not become a case merely because an assembly existed. Somebody had to summon an opponent to a stated place at a stated time. Witnesses had to be named while memory was still fresh. Notice had to reach the other side. A court or panel route had to be identified before argument could begin. This article asks a narrower question. What exactly had to stay attached to a summons before the Althing could hear a dispute in Commonwealth Iceland [1][2]?\n\nThe Commonwealth is usually dated from the establishment of the Althing around 930 to submission to the Norwegian king in 1262 to 1264. Karlsson presents that long period as an era without a monarch or central authority, reconstructed from written and archaeological sources [1]. The laws known as Grágás preserve detailed assembly procedures, although the surviving manuscripts are later than many events they describe [2]. That time gap matters for teaching. A rule copied in a later manuscript is evidence about legal culture, not a photograph of one summer at Thingvellir. Jóhannesson likewise treats government, church, voyages, and settlement as parts of one changing Commonwealth rather than as a frozen constitution [3]. The summons therefore belongs to a moving system. It linked farms, chieftains, assembly men, courts, and seasonal travel in one fragile chain.\n\nThere was no king and no central executive to serve papers or enforce every judgment. Chieftains, the goðar, held chieftaincies and drew support from thingmen who could attach themselves to a chieftain. Byock uses historical writings, sagas, and intricate laws to explain how that social order functioned without a royal administration [4]. Miller shows that feud, vengeance, law, and peacemaking were bound together rather than arranged as separate worlds [5]. Sigurðsson argues that chieftain power rested on personal qualities, wealth, friends, assembly men, and kin [6]. A summons moved through that same network. Its strength depended on who spoke it, who heard it, who witnessed it, and whose support stood behind the party who brought the case.\n\nFriedman made medieval Iceland famous in law and economics by stressing private creation and private enforcement of law [7]. That reading is illuminating, but it can also flatten procedure into a slogan. Private enforcement did not mean informal enforcement. On the contrary, the absence of a sheriff made formality more important, not less. A claimant needed a public act that opponents and witnesses could later remember and repeat. The contribution of this article is a novel summons audit for teaching that formality. It is also a new framework for separating four questions that textbooks often merge. Where and when was the opponent summoned? Who witnessed the summons? Did notice actually reach the defendant? Which panel or court was expected to hear the matter?\n\nThe empirical part is an invented teaching composite, and it must be read only as such. It contains 400 invented summons records, divided into four quarter routes of 100 records each. Each record is coded on four checks: place and date stated, witnesses named, notice delivered, and panel route identified. A second invented set contains 300 verdict cases. Those cases compare three reading rules: assembly date alone, assembly date plus witnesses named, and the full four-check audit. No invented count is evidence about real medieval Icelanders. The numbers exist to make joint completeness visible. A chain can look strong at each separate link and still fail often when all links must hold together.\n\nThe objective is therefore both historical and pedagogical. Historically, the article restores procedure to a story often told through founding dates and famous assemblies. Pedagogically, it gives teachers a checklist that students can apply to saga scenes, law passages, museum labels, and textbook captions. The audit also guards against a modern confusion. The present-day Icelandic state has no standing army, but that modern arrangement is not the Commonwealth. The medieval assembly operated without a king, yet it still contained hierarchy, coercion, outlawry, compensation, and unequal access to support. Citizenship in that world was not modern equal citizenship. Keeping those distinctions clear is the first step toward honest history [1][4].\n\nA summons also had a social temperature. Spoken calmly before neighbours, it could open a path to compensation and restored honour. Spoken as a public insult, it could harden kin groups and make settlement look like surrender. Miller's account of feud shows why that tone mattered, because law and vengeance were not sealed in separate rooms [5]. The audit does not code tone, and that omission is deliberate. Tone is hard to recover from later narratives and easy to invent. The four checks stay with features a reader can point to in a text. That restraint makes disagreement productive. Two students can dispute whether notice was delivered, then return to the passage and settle the coding from words on the page.\n\nThere is a further reason to begin with summons rather than judgment. Judgments are dramatic, so they attract attention in textbooks and museum displays. Summonses are procedural, so they are skipped. Yet the skipped step decides who gets to appear as a party at all. A person never summoned, never witnessed, or never routed to a panel may vanish from the record without ever losing a case. That silence can later look like consent, weakness, or absence of conflict. The audit teaches suspicion toward that appearance. It asks whether the record shows a fair chance to answer, or only a famous assembly in the background [4][6]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The sources for Commonwealth Iceland are rich and uneven at the same time. Karlsson notes that Iceland was founded late, in the Viking Age, and left copious written and archaeological evidence about its origin [1]. The sagas narrate disputes with legal detail, but they were written later and shaped by literary choices. The law collection called Grágás is equally complex. Dennis, Foote, and Perkins translated the Codex Regius text with material from other manuscripts, including Christian laws and assembly procedures [2]. Their introduction warns readers, in effect, to treat the laws as a layered record. Some provisions may preserve old practice. Others may reflect later systematisation, church influence, or the concerns of copyists. A summons audit must therefore code what a source states, not what a modern reader wishes it had stated.\n\nThe Althing met in summer at Thingvellir and combined legislative, judicial, and social functions. The Law Council, the Lögrétta, made and amended laws. The lawspeaker recited the law over his term and advised on procedure. Quarter courts heard cases, and a fifth court was later created for cases that deadlocked or fell outside ordinary routes. Jóhannesson describes the Commonwealth as a comprehensive political order lasting from settlement to 1262 [3]. Byock stresses that laws, sagas, and historical writings must be read together to understand power [4]. None of that made attendance automatic. Travel took days, haymaking competed for labour, weather closed routes, and a party needed food, horses, booth space, and supporters. A summons named a future gathering that geography could still defeat.\n\nChieftaincy was the hinge between household and assembly. A thingman owed support to his goði, and a goði needed thingmen for numbers, prestige, and court appointments. Sigurðsson places assembly men among the bases of chieftain power, alongside wealth, kin, friends, and personal qualities [6]. That relationship affected summonses in practical ways. Knowing the defendant's chieftain helped determine where and how a case could be brought. A weak claimant might transfer a claim or seek a stronger protector. A strong defendant might make notice dangerous or make witnesses reluctant. The audit's panel route check captures part of that reality. It asks whether the record identifies the expected forum, not whether the forum was fair. Fairness is a second question, and it cannot be answered from a route label alone.\n\nMiller's account of feud and peacemaking warns against treating law as the opposite of violence [5]. A summons could be a step toward settlement, arbitration, compensation, outlawry, or renewed feud. It publicly fixed a claim and a deadline. It also created a moment at which supporters could count strength and opponents could negotiate. Byock similarly treats feud as an institution that channelled conflict into accepted patterns, not simply as chaos [4]. In that setting, witnesses were more than bystanders. Named witnesses carried the memory of words spoken at a farm, a church, a local assembly, or another public place. If their names were lost, the summons itself could become contestable. The witness check therefore measures memory infrastructure, not decorative detail.\n\nInstitutional readings of the Commonwealth differ sharply, and the differences are instructive. Solvason describes institutional evolution in a Commonwealth that emerged without a conventional state and later broke down [8]. Gogłoza reconstructs dispute adjudication in a polity with legislative and judicial apparatus but no organised executive [9]. Both accounts help students see why procedure mattered. Where no executive serves notice, the claimant's own act must be made public and memorable. Where courts depend on chieftains and parties, the route to a panel is part of the case. A summons was thus a small piece of statecraft without a state. It manufactured common knowledge: this claim, this opponent, this place, this time, these witnesses.\n\nLegal scholars have also warned against turning Iceland into a ready-made model for modern arguments. Posner reviewed Miller's book as a challenge to modern legal scholarship, precisely because saga Iceland joined sophisticated law to a stateless order [10]. Miller's later chapter on Grágás and legal culture returns to the laws as evidence of how Commonwealth Icelanders understood their own order [11]. Geloso and Leeson compare medieval Icelandic conflict institutions with state-governed Europe and question simple claims about living standards under private governance [12]. Their comparative caution matters here. An audit can show where a summons chain breaks in an invented exercise. It cannot prove that private law was just, efficient, or transferable. The historical claim must stay smaller than the modern temptation.\n\nThe four checks translate that background into observable questions. Place and date test whether the summons fixed a rendezvous that others could verify. Witnesses named test whether memory had identifiable carriers. Notice delivered tests whether the defendant had a real chance to appear, settle, or prepare a defence. Panel route identified tests whether the dispute had a forum beyond the claimant's announcement. Each check is a modern audit translation, not a medieval form with four boxes. That distinction protects the exercise from anachronism. Students are not asked to imagine a clerk stamping a summons. They are asked to notice what a narrative or law passage must supply before a hearing becomes plausible. Silence in a source then becomes a finding about the source, not automatic proof that nothing happened [2][11].\n\nThe geography of assembly travel also belongs in the background. Thingvellir was a named place, but reaching it required seasonal timing, river crossings, horses, food, and labour left behind at the farm. Karlsson's long history keeps settlement, farming, church, and politics in one frame, which helps students resist a purely constitutional story [1]. A summons date that ignored haymaking or weather could be formally correct and practically empty. The place and date check therefore has a material edge. It asks not only whether a rendezvous was named, but whether the named time belonged to a world of travel and work. In the invented composite that material edge is simplified. In real source work it would require maps, calendars, and farm labour to be read beside the legal words.\n\nCompensation and outlawry formed the horizon behind many summonses. A defendant who ignored a claim risked escalating penalties, while a claimant who pressed too hard risked feud or loss of support. Friedman stresses that enforcement was private, so a judgment still needed parties able and willing to act [7]. Gogloza likewise separates adjudication from executive enforcement [9]. That separation explains why notice mattered before any verdict. Notice gave the defendant a chance to calculate. Settlement might cost silver, livestock, land, or honour. Defiance might cost more. Appearance might display strength even in defeat. A summons was thus an economic and social signal, not only a legal trigger. The audit's notice check captures the moment when that calculation became possible.\n\nSource genre changes what each check can prove. A law passage states how a summons ought to be made. A saga scene shows how a narrator wanted readers to imagine one summons. A genealogy may preserve names without procedure. A later legal manuscript may systematise older practice for new purposes. Dennis, Foote, and Perkins give readers the assembly procedures in translation, but translation does not remove those genre differences [2]. Miller's legal culture argument is useful precisely because it treats law as part of a wider social imagination [11]. Students should therefore code genre beside each check. A missing witness in a law passage means something different from a missing witness in a battle narrative. The audit sheet needs a genre column in classroom use, even though the composite counts do not include one."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit built in explicit steps. The first step was source selection. The article selected general histories, the Grágás translation, and studies of chieftains, feud, adjudication, and institutional change [1][2][5][6][9]. The selection criteria were direct relevance to assembly procedure and enough authority to support the historical frame. The second step was concept translation. Legal and narrative material was converted into four checks that a student can apply without specialist training. The third step was composite construction. Four hundred invented summons records were allocated evenly across southern, northern, eastern, and western routes. The fourth step was analysis. Separate pass rates, joint completeness, check distribution, and three reading rules were compared with simple arithmetic.\n\nThe sample is invented, and the protocol states that fact before any result is reported. Each quarter route contributes exactly 100 records, so route comparisons use the same denominator. The data are counts, not observations of real people. The source of every number is the teaching construction in the tables. Inclusion required a record to be assigned to one route and coded on all four checks. Exclusion applied to any reading that treated a missing check as silently satisfied. That exclusion rule is the heart of the exercise. In source criticism, an unstated witness is not a named witness. An assumed delivery is not delivered notice. An implied court is not an identified panel route. Explicit uncertainty is coded as not passing, while remaining visible for discussion.\n\nCoding criteria were fixed before the counts were interpreted. Place and date pass only when both a named assembly place and a stated meeting time are present. Witnesses named pass only when at least one witness is identified by name or by a stable household reference. Notice delivered passes only when the record states delivery to the defendant or to a responsible household member. Panel route identified passes only when a quarter court, fifth court, local assembly route, or arbitration panel is named. A record passes the full audit only when all four checks pass. The procedure is deliberately strict. It rewards explicitness because medieval procedure depended on public memory. It also penalises elegant narratives that skip the steps a claimant could not skip [2][11].\n\nThe comparison uses three reading rules on 300 invented verdict cases. The weakest rule uses assembly date alone. It imitates a caption that says a case was brought to the Althing in a given summer and then treats the hearing as established. The middle rule adds witnesses named. It imitates a stronger reading that checks memory carriers but still assumes notice and forum. The strongest rule applies the full summons audit. It requires place and date, witnesses, notice, and panel route before a verdict of ready to hear is counted as correct. The review question is simple. How much error disappears when each additional link is required? The answer is reported in counts and percentage points, never as a claim about real medieval success rates.\n\nSeveral safeguards keep the invented scenario honest. First, every table source states that the counts are invented and are not evidence about real administration. Second, the equations expose all additions, so any reader can reproduce the totals. Third, the route gradient is labelled as a teaching device, not as a map of medieval competence. Southern records pass more often in the composite because the exercise needs a visible gradient for discussion. That gradient must not be quoted as a finding about southern Icelanders. Fourth, the article separates source silence from historical absence. A saga may omit notice delivery because the narrator cares about a speech, not because notice failed. The audit codes the record as incomplete, then asks what kind of source would complete it.\n\nThe analysis also compares joint completeness with separate pass rates. That comparison is where the framework earns its keep. A single check can pass in most records while all four pass in only about half. Students who report only the highest rate will overstate readiness. Students who report only the lowest rate will miss where repair is easiest. The distribution of completed checks adds a third view. It shows how many records are one link away from completeness and how many lack almost everything. Those groups need different teaching responses. A record missing only panel route invites a question about forum. A record missing witnesses, notice, and route invites a question about whether a summons happened at all. The method therefore turns arithmetic into source criticism [8][9].\n\nLimitations are part of the approach, not an afterthought. The composite cannot estimate real summons failure in Commonwealth Iceland. It cannot rank quarters, chieftains, or centuries. It cannot decide whether Grágás provisions describe practice, aspiration, or later legal learning. It also simplifies a world in which settlement, arbitration, compensation, and feud could interrupt formal process at many points [5]. The value of the exercise is narrower and stronger. It trains readers to demand the links that a hearing presupposes. Once that habit is formed, students can return to real sources and ask better questions. They can also recognise when a museum label, textbook, or modern political argument has skipped from assembly fame to assumed justice without passing through notice, witnesses, and forum [10][12].\n\nReproducibility was tested by hand before interpretation. Route counts were added across quarters, check counts were added across the four checks, and the distribution was weighted to confirm the same total of 1192 passes. The verdict rules were checked in the same way, with gains expressed both as counts and as percentage points. That arithmetic discipline matters because invented examples often drift. A table can quietly contradict an equation, or an abstract can quote a rate that the text never earned. Here the abstract, tables, equations, and discussion all use the same four totals. Place and date equal 352, witnesses named equal 316, notice delivered equals 280, and panel route equals 244. Joint completeness equals 212 in every place where it appears.\n\nA second coding pass considered borderline cases that students are likely to raise. If witnesses are described only as neighbours, the record fails witnesses named unless a stable household reference identifies them. If notice is left with a servant, the record passes only when the text presents that servant as responsible for the household. If a panel is implied by the word court, the record fails panel route until the forum is named. If place is named but time is only summer, the record fails place and date because both parts are required. These borderline rules are strict, but they are visible. A teacher may relax one rule for a particular source, provided the change is announced and every record is recoded. Silent relaxation is what the audit forbids [2][9].\n\nThe classroom version can be run in one lesson or spread across a source unit. In one lesson, students code the invented composite and debate repair order. In a longer unit, they code a law passage, a saga scene, and a textbook caption with the same four checks. The protocol stays constant while the genre changes. That constancy is the point. It reveals how much each genre supplies and how much it assumes. A law passage may supply panel route but no named defendant. A saga may supply witnesses and speeches but skip delivery. A caption may supply only place and date. Comparing those profiles teaches more than ranking sources as good or bad. Each source becomes legible as a partial chain [1][2]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is a descending staircase across the four checks. Place and date pass in 352 of 400 invented records, or 88 percent. Witnesses named pass in 316 records, or 79 percent. Notice delivered passes in 280 records, or 70 percent. Panel route identified passes in 244 records, or 61 percent. The evidence shows a clear pattern for teaching. The easiest link to state is the rendezvous. The hardest link to state is the forum. That ordering is plausible as a classroom device because a famous assembly place is memorable, while court route requires institutional knowledge. It is not evidence that medieval Icelanders forgot forums more often than dates. The finding concerns the audit logic. Each additional institutional detail creates another place where a record can be incomplete.\n\nJoint completeness is much lower than any single check. All four checks pass in 212 of 400 records, or 53 percent. A reader who quoted only place and date would report 88 percent readiness. A reader who quoted only panel route would report 61 percent. The full audit reports 53 percent, because a record must survive every link. This demonstrates why separate percentages can mislead in institutional history. The Commonwealth did not need one good feature. It needed a sequence: announcement, memory, notice, forum, travel, hearing, judgment, and enforcement. The summons audit covers only the first part of that sequence. Even there, joint completeness cuts the headline rate by 35 percentage points from the strongest single check. That gap is the article's central numerical lesson.\n\nThe route gradient gives students a second pattern to interrogate. In the invented composite, all four checks pass in 68 southern records, 58 northern records, 48 eastern records, and 38 western records. Each route has the same denominator of 100, so the differences are easy to see. The correct response is not to declare one quarter more lawful than another. The correct response is to ask what the gradient represents in the exercise. It may represent distance from Thingvellir, density of support, quality of record keeping, or simply the designer's need for variation. In a real source exercise, students would have to earn such an explanation from evidence. Here the gradient is a warning label. Numbers can look geographical while their cause is only pedagogical design [1][3].\n\nThe distribution of completed checks shows where repair would matter most. Four checks are complete in 212 records. Three checks are complete in 64 records, and two checks in another 64 records. One check is complete in 24 records, and no check is complete in 36 records. The total number of check passes is 1192, which matches the sum of the four separate pass counts. The 64 records with three checks are the most instructive group. Each lacks only one link, so a single better source could change the verdict. The 36 records with no checks are different. They resemble a bare claim that a dispute existed, with no rendezvous, no witnesses, no notice, and no forum. Treating both groups as simply incomplete would waste the distinction.\n\nThe verdict comparison shows the cost of weak reading rules. Assembly date alone produces 126 correct verdicts in 300 invented cases, or 42 percent. Adding witnesses named raises the count to 192 correct verdicts, or 64 percent. The full summons audit raises it to 258 correct verdicts, or 86 percent. The gain over date alone is 132 verdicts, or 44 percentage points. The gain over date plus witnesses is 66 verdicts, or 22 percentage points. These results demonstrate the value of requiring notice and panel route, not only memory. A named witness can prove that words were spoken. That witness cannot, by that fact alone, prove that the defendant received notice or that a competent panel waited at the other end [2][9].\n\nNotice delivered deserves special attention because it connects procedure to fairness. In the composite, notice passes in 280 records and fails in 120 records. Those failures are not minor clerical gaps. A defendant who never received notice could not gather supporters, prepare witnesses, seek arbitration, or decide whether settlement was cheaper than defiance. Miller's feud process makes that preparation socially visible: kin, friends, and chieftains had to be mobilised before a hearing [5]. Sigurðsson's account of power likewise implies that appearance at the assembly displayed support as well as argument [6]. A summons that reached only the claimant's own circle was therefore a performance, not yet a case. The audit marks that difference. It refuses to let public announcement substitute for delivered notice.\n\nPanel route is the weakest check, passing in only 244 records. That weakness opens a discussion about institutional knowledge. Students may know the word Althing and still not know which court should hear a case, how judges were nominated, or when arbitration replaced a court. Byock and Jóhannesson both present a Commonwealth with layered assemblies and courts, not one undifferentiated gathering [3][4]. Gogłoza's adjudication account also separates legislative and judicial apparatus from executive enforcement [9]. The panel route check forces that separation into the open. It asks whether the record names a forum with authority over the dispute. Without that link, a summons points toward a crowd. With it, a summons points toward a decision procedure, however unequal that procedure may have been.\n\nWitnesses named sit between rendezvous and notice in the staircase, passing in 316 records. Their position is historically suggestive for teaching, even though the count is invented. In a society where law was recited and many acts were oral, named witnesses were a storage technology. They stored the wording, place, and audience of a summons in human memory. Grágás assembly procedures repeatedly presuppose such public acts and later testimony [2]. Miller's legal culture chapter helps students see why formality and memory belonged together [11]. When witnesses are unnamed, later denial becomes easier and settlement becomes harder to stabilise. The audit therefore treats witness naming as infrastructure. It is closer to a register entry than to a narrative ornament, even though no modern register is implied.\n\nThe framework also clarifies what the modern no-standing-army fact can and cannot explain. Modern Iceland's defence arrangement belongs to a recognised state with police, coast guard, alliances, and written administration. Commonwealth Iceland had assemblies, chieftains, courts, compensation, and outlawry, but no king and no central executive [1][7]. Solvason and Geloso and Leeson show why that contrast attracts institutional theorists [8][12]. The summons audit slows that attraction down. Before asking whether private law worked, students must ask how a claim became hearable. Before praising assembly longevity, they must ask who could summon, who had to travel, who witnessed, who received notice, and who judged. Longevity alone does not prove equal access. Procedure is where access becomes visible.\n\nFor classroom use, the audit works best as a sequence of repairs. Give students a short saga passage or textbook paragraph about a dispute. Ask them to code place and date, witnesses, notice, and panel route from the text alone. Then ask what source would repair each missing link: a law passage, a genealogy, a place-name study, a chieftain biography, or a second narrative. The invented composite supplies the arithmetic expectation before the real text is opened. Students learn that 88 percent on one check can coexist with 53 percent joint completeness. They also learn that uncertainty is not failure. An explicit unknown is better than a silent assumption, because it tells the next reader exactly where the chain broke [10][11].\n\nThe staircase also helps separate memory failure from access failure. Witnesses named fail in 84 invented records, while notice delivered fails in 120 records. A memory failure means the act may have happened but cannot be proved later. An access failure means the defendant may never have had a chance to answer. Those are different injustices, and they need different remedies. Better witness naming repairs proof. Better delivery repairs opportunity. Panel route fails in 156 records, the largest failure count of the four checks. That failure is institutional. It means the dispute lacks a named decision path. Students who merge all failures into one word, incomplete, miss the diagnosis. The audit keeps the failures apart so that discussion can name the exact broken link [8][9].\n\nThere is a risk that the audit makes procedure look more mechanical than it was. Real parties could settle before the assembly, transfer claims, seek arbitration, intimidate witnesses, or turn a hearing into a show of force. Byock and Miller both keep those possibilities inside the legal story rather than outside it [4][5]. The four checks should therefore be read as a floor, not as a complete theory of justice. Passing all four checks does not prove fairness. It proves only that the record supplies rendezvous, memory, notice, and forum. Failing one check does not prove that no justice occurred. It proves that the record, as coded, cannot show a hearable case. That modest claim is strong enough for teaching and honest enough for history.\n\nThe comparison with modern citizenship should be handled with the same modesty. Commonwealth Iceland had political participation without modern equal citizenship, and assembly fame without a central executive. Karlsson and Sigurðsson both show a society ordered by chieftains, households, kin, and assembly support [1][6]. Students can admire the durability of the Althing while still asking who was excluded, who travelled, who spoke, and who judged. The summons audit gives those questions a concrete object. Instead of debating democracy in the abstract, the class examines one chain of acts. That shift from label to chain is the framework's wider contribution. It can be carried to other assemblies, courts, and registers without pretending that all institutions were the same [10][12].\n\nA final discussion point concerns repair order. If a teacher could improve only one link in the invented composite, panel route offers the largest numerical headroom, because it fails in 156 records. Yet the largest headroom is not automatically the most important repair. Notice delivered may matter more for fairness, even though it fails in fewer records. Witnesses named may matter more for later proof, because memory decays and parties die. Place and date may matter most for coordination, because a missed rendezvous wastes travel and labour. The audit does not choose among those values. It displays the trade-off with counts attached. That is a better classroom outcome than a single score. Students must argue which repair serves justice, which serves proof, and which serves coordination, using the same table for different conclusions [5][11]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This study set out to test a simple historical habit. When a source says that a dispute reached the Althing, readers should ask what carried the claim there. In Commonwealth Iceland, that carrier was a summons built from public acts rather than from a central office [1][2]. The audit separated those acts into rendezvous, memory, delivery, and forum. Each act could succeed while another failed. That separation is the point. A named meeting place did not guarantee named witnesses. Named witnesses did not guarantee that the defendant received notice. Delivered notice did not guarantee an identified panel route. Hearability was joint, or it was not established at all.\n\nThe invented composite made that jointness countable without pretending to measure the medieval past. Four hundred constructed records were coded across four quarter routes. A further 300 constructed verdict cases compared weaker and stronger reading rules. Only 212 records satisfied every check at once. Correct verdicts rose from 126 under date alone to 258 under the complete audit. Those figures belong to the exercise, not to Thingvellir. Their use is disciplinary. They show how quickly confidence falls when each presupposed link must be shown. They also show why a single impressive percentage should never stand for a whole institution [8][9].\n\nThe historical lesson is not that the Commonwealth was a failure. It endured for more than three centuries, produced sophisticated law, and left an assembly tradition of genuine importance [1][3]. Nor is the lesson that private enforcement was secretly modern or secretly just. Chieftains, thingmen, kin, wealth, and reputation shaped who could summon and who could answer [5][6]. The narrower lesson concerns evidence. Longevity, fame, and legal sophistication do not remove the need to trace a claim from announcement to forum. Where that trace breaks, the historian should mark the break instead of filling it with admiration.\n\nThe modern contrast needs the same care. Present-day Iceland has no standing army, but it also has a recognised state, written administration, police, and alliances. Commonwealth Iceland had assemblies, courts, compensation, and outlawry without a king or central executive [7]. Putting those arrangements in one sentence can illuminate difference, or it can manufacture continuity. The summons audit chooses difference. It asks students to explain how a case became hearable in each setting, rather than treating assembly age as proof of sameness. That question travels well. It can be asked of other assemblies and registers while respecting what made each institution distinct [10][12].\n\nFor teaching, the practical rule fits on a board. Do not let a famous assembly do the work of a summons. Ask for place and date, witnesses named, notice delivered, and panel route identified. Mark what the source states, mark what it omits, and name the evidence that could repair each omission. That habit protects students from both cynicism and romance. It shows a Commonwealth that was legally sophisticated and socially unequal at the same time [3][4]. It also shows why procedure belongs at the centre of citizenship history. Rights that cannot be summoned, witnessed, delivered, and routed may exist as words, but they do not yet exist as a hearing.\n\nThe contribution is therefore a novel way to read an old assembly, and a new framework for keeping its chain visible. It does not replace Karlsson, Byock, Miller, Sigurðsson, or the Grágás translation. It gives students a disciplined first pass before they enter those richer accounts [1][2][4][5][6]. Used that way, uncertainty becomes information. An explicit unknown tells the next reader where proof stopped. A silent assumption tells the next reader nothing. Between those two choices, honest history should always prefer the visible gap [11]."
+    }
+  ],
+  "slug": "iceland-althing-summons-witness-naming-notice-panel-audit-history",
+  "tables": [
+    {
+      "caption": "Invented teaching composite of four-check summons audit results in 400 summons records, by quarter route.",
+      "rows": [
+        [
+          "Quarter route",
+          "Records",
+          "Place and date",
+          "Witnesses named",
+          "Notice delivered",
+          "Panel route",
+          "All four pass"
+        ],
+        [
+          "Southern route",
+          "100",
+          "94 (94 percent)",
+          "88 (88 percent)",
+          "82 (82 percent)",
+          "76 (76 percent)",
+          "68 (68 percent)"
+        ],
+        [
+          "Northern route",
+          "100",
+          "90 (90 percent)",
+          "82 (82 percent)",
+          "74 (74 percent)",
+          "66 (66 percent)",
+          "58 (58 percent)"
+        ],
+        [
+          "Eastern route",
+          "100",
+          "86 (86 percent)",
+          "76 (76 percent)",
+          "66 (66 percent)",
+          "56 (56 percent)",
+          "48 (48 percent)"
+        ],
+        [
+          "Western route",
+          "100",
+          "82 (82 percent)",
+          "70 (70 percent)",
+          "58 (58 percent)",
+          "46 (46 percent)",
+          "38 (38 percent)"
+        ],
+        [
+          "All routes",
+          "400",
+          "352 (88 percent)",
+          "316 (79 percent)",
+          "280 (70 percent)",
+          "244 (61 percent)",
+          "212 (53 percent)"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; counts illustrate audit logic and are not evidence about real Icelanders, summonses, witnesses, panels, courts, or Commonwealth administration."
+    },
+    {
+      "caption": "Invented teaching composite of completed summons checks per record across 400 summons records.",
+      "rows": [
+        [
+          "Completed checks",
+          "Records",
+          "Share"
+        ],
+        [
+          "Four checks",
+          "212",
+          "53 percent"
+        ],
+        [
+          "Three checks",
+          "64",
+          "16 percent"
+        ],
+        [
+          "Two checks",
+          "64",
+          "16 percent"
+        ],
+        [
+          "One check",
+          "24",
+          "6 percent"
+        ],
+        [
+          "No checks",
+          "36",
+          "9 percent"
+        ],
+        [
+          "All records",
+          "400",
+          "100 percent"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; counts illustrate audit logic and are not evidence about real Icelanders, summonses, witnesses, panels, courts, or Commonwealth administration."
+    },
+    {
+      "caption": "Invented teaching composite of correct verdicts under three summons reading rules in 300 verdict cases.",
+      "rows": [
+        [
+          "Reading rule",
+          "Correct verdicts",
+          "Share"
+        ],
+        [
+          "Assembly date alone",
+          "126",
+          "42 percent"
+        ],
+        [
+          "Assembly date plus witnesses named",
+          "192",
+          "64 percent"
+        ],
+        [
+          "Full summons audit, four checks",
+          "258",
+          "86 percent"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; counts illustrate audit logic and are not evidence about real Icelanders, summonses, witnesses, panels, courts, or Commonwealth administration."
+    }
+  ],
+  "title": "Summoned to the Althing: Auditing Place, Witnesses, Notice and Panel Route in Commonwealth Iceland"
+}
